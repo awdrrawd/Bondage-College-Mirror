@@ -54801,6 +54801,10 @@ var AssetFemale3DCG = [
 						Name: "Andrea",
 						AllowTypes: { LMF: 9 },
 					},
+										{
+						Name: "John",
+						AllowTypes: { LMF: 10 },
+					},
 					{
 						Name: "Amelia",
 						AllowTypes: { ACF: 1 },
@@ -54813,6 +54817,11 @@ var AssetFemale3DCG = [
 						Name: "Rose2",
 						AllowTypes: { Vagabond: 1 },
 					},
+					{
+						Name: "Haphi",
+						AllowTypes: { Snep: 1 },
+					},
+
 				],
 			},
 			{

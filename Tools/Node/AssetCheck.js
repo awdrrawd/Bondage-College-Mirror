@@ -1427,6 +1427,17 @@ function testAllowExpression(assets) {
 }
 
 /**
+ * Fail when {@link AssetInventoryIDValidate} reports an InventoryID problem or a new hole.
+ * @param {vm.Context} context
+ */
+function testValidateInventoryID(context) {
+	const messages = /** @type {string[]} */ (context.AssetInventoryIDValidate(true));
+	for (const message of messages) {
+		error(message);
+	}
+}
+
+/**
  * Strigify and parse the passed object to get the correct Array and Object prototypes, because VM uses different ones.
  * This unfortunately results in Functions being lost and replaced with a dummy function
  * @template {object} T
@@ -1685,4 +1696,5 @@ function sanitizeVMOutput(input) {
 	testSelfBlock(assetList, extendedItemSuperRecord);
 	testIllegalClothesEffects(assetList, effectCategories);
 	testAllowExpression(assetList);
+	testValidateInventoryID(context);
 })();

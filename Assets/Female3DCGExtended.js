@@ -26262,6 +26262,7 @@ var AssetFemale3DCGExtended = {
 						{}, // Liri
 						{}, // Alicia
 						{}, // Andrea
+						{}, // John
 					],
 					DrawData: {
 						elementData: [
@@ -26292,6 +26293,9 @@ var AssetFemale3DCGExtended = {
 							},
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Andrea.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_John.png",
 							},
 						],
 					},
@@ -26330,6 +26334,23 @@ var AssetFemale3DCGExtended = {
 							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Rose2.png",
+							},
+						],
+					},
+				},
+				{
+										Name: "Snep",
+					Key: "Snep",
+					DrawImages: true,
+					Options: [
+						{}, // Off
+						{}, // Haphi
+					],
+					DrawData: {
+						elementData: [
+							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Haphi.png",
 							},
 						],
 					},

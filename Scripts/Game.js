@@ -1,7 +1,7 @@
 "use strict";
 
 /** BC's version */
-var GameVersion = "R134";
+var GameVersion = "R135Alpha1";
 
 const GameVersionFormat = /^R([0-9]+)(?:(Alpha|Beta)([0-9]+)?)?$/;
 
@@ -41,7 +41,19 @@ async function GameStart(isNode=false) {
 	GLDrawLoad(null, false);
 	AssetLoadAll();
 	MapDataLoad();
-	await AssetInventoryIDValidate();
+	// Skips these validations in production environments
+	const url = window.location.href.toLowerCase();
+	const BC_URLS = [
+		"bondageprojects.elementfx.com",
+		"bondageeurope.com",
+		"bondage-europe.com",
+		"bondage-asia.com",
+	];
+	if (!BC_URLS.some(u => url.includes(u))) {
+		for (const message of AssetInventoryIDValidate()) {
+			console.error(message);
+		}
+	}
 	CommandsLoad();
 	await TextPrefetchFile(InterfaceStringsPath).loadedPromise;
 	ServerInit();

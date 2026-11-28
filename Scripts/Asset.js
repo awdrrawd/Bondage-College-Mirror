@@ -1264,18 +1264,12 @@ function AssetTextGet(msg) {
 }
 
 /**
- * Validates that the InventoryID is setup properly in the Female3DCG assets
- * Launched each time the game is started for assets maker to apply corrections
- * Outputs all possible errors in the console log, it runs aynscronious
+ * Validates that the InventoryID is setup properly in the Female3DCG assets.
+ * Launched each time the game is started for assets maker to apply corrections.
+ * @param {boolean} [debugHoles] When set, also compare unused IDs from 100 through the highest allocated InventoryID against the known gaps. Defaults to false.
+ * @returns {string[]} Messages describing each problem. Empty when every ID is valid.
  */
-async function AssetInventoryIDValidate() {
-
-	// Skips these validations in production environments
-	let URL = window.location.href.toLowerCase();
-	if (URL.includes("bondageprojects.elementfx.com")) return;
-	if (URL.includes("bondageprojects.com")) return;
-	if (URL.includes("bondage-europe.com")) return;
-
+function AssetInventoryIDValidate(debugHoles=false) {
 	const allAssets = AssetFemale3DCG.reduce((assets, group) => {
 		const objAssets = /** @type {AssetDefinition[]} */ (group.Asset.filter(a => CommonIsObject(a)));
 		return assets.concat(objAssets);
@@ -1284,6 +1278,8 @@ async function AssetInventoryIDValidate() {
 	const realLastID = Math.max(...allAssets.map(a => a.InventoryID ?? 0 ));
 	let lastId = realLastID;
 
+	/** @type {string[]} */
+	const errors = [];
 	/** @type {Map<string, AssetDefinition[]>} */
 	const buyGroups = new Map();
 	/** @type {AssetDefinition[][]} */
@@ -1293,11 +1289,11 @@ async function AssetInventoryIDValidate() {
 		const isFreeOrUnbuyableAsset = (A.Value == null || A.Value === 0 || A.Enable === false);
 
 		if (A.InventoryID && isFreeOrUnbuyableAsset) {
-			console.error(`Unnecessary InventoryID on asset "${A.Name}", remove it`);
+			errors.push(`Unnecessary InventoryID on asset "${A.Name}", remove it`);
 		} else if (!A.InventoryID && !isFreeOrUnbuyableAsset && !A.BuyGroup && A.Value !== -1 && !A.RemoveAtLogin) {
 			// Additional checks are for scenario-only items
 			lastId++;
-			console.error(`Missing InventoryID on asset "${A.Name}", suggesting ${lastId}`);
+			errors.push(`Missing InventoryID on asset "${A.Name}", suggesting ${lastId}`);
 		}
 
 		// Warn for all Inventory IDs that are duplicated out of a buy group
@@ -1306,9 +1302,9 @@ async function AssetInventoryIDValidate() {
 			let match;
 			if ((match = buyAssets.find(asset => asset.InventoryID !== A.InventoryID))) {
 				lastId++;
-				console.error(`InventoryID should be the same within BuyGroup ${A.BuyGroup}, ${A.Name} (${A.InventoryID}) is different: ${match.Name} (${match.InventoryID}), suggesting ${lastId}`);
+				errors.push(`InventoryID should be the same within BuyGroup ${A.BuyGroup}, ${A.Name} (${A.InventoryID}) is different: ${match.Name} (${match.InventoryID}), suggesting ${lastId}`);
 			} else if ((match = allAssets.find(asset => asset.InventoryID === A.InventoryID && asset.BuyGroup !== A.BuyGroup))) {
-				console.error(`InventoryID matching without being in the same BuyGroup ${A.BuyGroup}, ${A.Name} (${A.InventoryID}) is different: ${match.Name} (${match.InventoryID})`);
+				errors.push(`InventoryID matching without being in the same BuyGroup ${A.BuyGroup}, ${A.Name} (${A.InventoryID}) is different: ${match.Name} (${match.InventoryID})`);
 			}
 			buyAssets.push(A);
 			buyGroups.set(A.BuyGroup, buyAssets);
@@ -1321,21 +1317,50 @@ async function AssetInventoryIDValidate() {
 			// Find matches with different names that either have no buygroup or aren't part of the same buygroup
 			if ((match = inventoryAssets.find(asset => (!asset.BuyGroup || !A.BuyGroup || asset.BuyGroup !== A.BuyGroup) && asset.Name !== A.Name))) {
 				lastId++;
-				console.error(`InventoryID should be different between different BuyGroups: asset "${A.Name}", buyGroup: ${A.BuyGroup}, ID ${A.InventoryID}, doesn't match: "${match.Name}", buyGroup: ${match.BuyGroup}, ID: ${match.InventoryID}, suggesting ${lastId}`);
+				errors.push(`InventoryID should be different between different BuyGroups: asset "${A.Name}", buyGroup: ${A.BuyGroup}, ID ${A.InventoryID}, doesn't match: "${match.Name}", buyGroup: ${match.BuyGroup}, ID: ${match.InventoryID}, suggesting ${lastId}`);
 			}
 			inventoryAssets.push(A);
 			inventoryIDs[A.InventoryID] = inventoryAssets;
 		}
 	}
-	const debugHoles = false;
+
 	if (debugHoles) {
+		// Inventory saves compress contiguous IDs, so a new gap has to be recorded here on purpose.
+		const knownInventoryIDHoles = new Set([
+			165,
+			204,
+			343,
+			512,
+			641,
+			732,
+			1202,
+			1247,
+			1281,
+			1294,
+			1295,
+			1296,
+			1435,
+		]);
 		/** @type {Set<number>} */
 		const holes = new Set();
 		for (let index = 100; index < inventoryIDs.length; index++) {
 			if (!inventoryIDs[index]) holes.add(index);
 		}
-		console.error(`Known holes in InventoryIDs: ${[...holes.values()]}`);
+		// @ts-expect-error Needs ES2025; AssetCheck has it, but not browser BC
+		const introduced = holes.difference(knownInventoryIDHoles);
+		// @ts-expect-error Needs ES2025; AssetCheck has it, but not browser BC
+		const filled = knownInventoryIDHoles.difference(holes);
+		if (introduced.size) {
+			errors.push(
+				`Introduced InventoryID holes: ${Array.from(introduced).join(", ")}. `
+				+ "Fill them before allocating a higher ID, or add them to knownInventoryIDHoles if the gap is intentional."
+			);
+		}
+		if (filled.size) {
+			errors.push(`InventoryID holes ${Array.from(filled).join(", ")} are no longer holes. Remove them from knownInventoryIDHoles.`);
+		}
 	}
+	return errors;
 }
 
 function AssetLoadCheckActivities() {

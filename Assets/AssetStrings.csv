@@ -9513,6 +9513,8 @@ ItemHandheldPlushieOptionLMF8,Alicia
 ItemHandheldPlushieSetLMF8,SourceCharacter places a cute Alicia plushie in DestinationCharacter hands.
 ItemHandheldPlushieOptionLMF9,Andrea
 ItemHandheldPlushieSetLMF9,SourceCharacter places a cute Andrea plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionLMF10,John
+ItemHandheldPlushieSetLMF10,SourceCharacter places a cute Andrea plushie in DestinationCharacter hands.
 ItemHandheldPlushieModuleACF,ACF
 ItemHandheldPlushieSelectACF,ACF
 ItemHandheldPlushieACFSelect,Choose the plushie:
@@ -9529,6 +9531,13 @@ ItemHandheldPlushieOptionVagabond0,None
 ItemHandheldPlushieSetVagabond0,SourceCharacter removes a plushie from DestinationCharacter hands.
 ItemHandheldPlushieOptionVagabond1,Rose
 ItemHandheldPlushieSetVagabond1,SourceCharacter places a cute Rose plushie in DestinationCharacter hands.
+ItemHandheldPlushieModuleSnep,Snep
+ItemHandheldPlushieSelectSnep,Snep
+ItemHandheldPlushieSnepSelect,Choose the plushie:
+ItemHandheldPlushieOptionSnep0,None
+ItemHandheldPlushieSetSnep0,SourceCharacter removes a plushie from DestinationCharacter hands.
+ItemHandheldPlushieOptionSnep1,Haphi
+ItemHandheldPlushieSetSnep1,SourceCharacter places a cute Haphi plushie in DestinationCharacter hands.
 ItemHandheldPlushieModulePosition,Position
 ItemHandheldPlushieSelectPosition,Where the plushie is:
 ItemHandheldPlushieOptionPosition0,In hands
