@@ -1,7 +1,7 @@
 # Filtered Code Mirrors
 This is a **code-only mirror** of BondageClub and related extensions, without any media files
 (images, audio, video, fonts, 3D assets, etc.).  
-This repository currently keeps six filtered source snapshots.
+This repository currently keeps seven filtered source snapshots.
 Each snapshot lives at the root of a separate branch, so GitHub's **Download ZIP** produces a clean, single project.
 
 | Branch                                                                         | Upstream content                                                                                         |
@@ -12,6 +12,7 @@ Each snapshot lives at the root of a separate branch, so GitHub's **Download ZIP
 | [`bcx`](https://github.com/awdrrawd/Bondage-College-Mirror/tree/bcx) | [Jomshir98/bondage-club-extended](https://github.com/Jomshir98/bondage-club-extended), `master` |
 | [`lscg`](https://github.com/awdrrawd/Bondage-College-Mirror/tree/lscg) | [littlesera/LSCG](https://github.com/littlesera/LSCG), `main` |
 | [`bcplus`](https://github.com/awdrrawd/Bondage-College-Mirror/tree/bcplus) | [Seles84/bc-plus](https://github.com/Seles84/bc-plus), `main` |
+| [`sce`](https://github.com/awdrrawd/Bondage-College-Mirror/tree/sce) | [Proudkiller0015/sce](https://github.com/Proudkiller0015/sce), `main` |
 
 The `main` branch only contains this documentation, the sync workflow, the
 reusable workflows shared by the liko plugins (`reusable-bc-compat.yml`,
@@ -52,7 +53,7 @@ terms before using or redistributing these mirrors.
 # 過濾後的程式碼鏡像
 
 這是一個 **BondageClub 與相關擴充的純代碼鏡像站**，不帶任意媒體檔案（圖片、音訊、影片、字型、3D 素材等）。
-這個倉庫目前保存了六份經過過濾的原始碼快照。每份快照都放在各自獨立分支的根目錄下，
+這個倉庫目前保存了七份經過過濾的原始碼快照。每份快照都放在各自獨立分支的根目錄下，
 這樣使用 GitHub 的 **Download ZIP** 就能直接得到一份乾淨、單一的專案。
 
 | 分支                                                                             | 上游來源                                                                                                         |
@@ -63,6 +64,7 @@ terms before using or redistributing these mirrors.
 | [`bcx`](https://github.com/awdrrawd/Bondage-College-Mirror/tree/bcx) | [Jomshir98/bondage-club-extended](https://github.com/Jomshir98/bondage-club-extended), `master` |
 | [`lscg`](https://github.com/awdrrawd/Bondage-College-Mirror/tree/lscg) | [littlesera/LSCG](https://github.com/littlesera/LSCG), `main` |
 | [`bcplus`](https://github.com/awdrrawd/Bondage-College-Mirror/tree/bcplus) | [Seles84/bc-plus](https://github.com/Seles84/bc-plus), `main` |
+| [`sce`](https://github.com/awdrrawd/Bondage-College-Mirror/tree/sce) | [Proudkiller0015/sce](https://github.com/Proudkiller0015/sce), `main` |
 
 `main` 分支只放這份說明文件、同步用的 workflow、liko 各插件共用的 reusable workflow
 （`reusable-bc-compat.yml`、`reusable-sync-i18n.yml`，修改會影響所有呼叫端），以及一個透過 GitHub Pages
