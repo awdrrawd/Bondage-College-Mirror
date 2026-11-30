@@ -1308,6 +1308,9 @@ ItemHandheld,Diaper,Diaper
 ItemHandheld,MiniDolls,Mini Dolls
 ItemHandheld,Rattle,Rattle
 ItemHandheld,ToyHammer,Toy Hammer
+ItemHandheld,ButterflyGag,Butterfly Gag
+ItemHandheld,HeartRingGag,Heart Ring Gag
+ItemHandheld,HeartGag,Heart Gag
 ItemHands,,Hands
 ItemHands,BalletBootsMittens,Ballet Boots Mittens
 ItemHands,CheerleaderPomPoms,Pom Pom Mitts
@@ -1607,6 +1610,9 @@ ItemMouth,OverfilledGag,Overfilling Gag
 ItemMouth,XmasStickerGag,Christmas Sticker Gag
 ItemMouth,BallGag2,Adjustable Ball Gag
 ItemMouth,PacifierClip,Pacifier Clip
+ItemMouth,ButterflyGag,Butterfly Gag
+ItemMouth,HeartRingGag,Heart Ring Gag
+ItemMouth,HeartGag,Heart Gag
 ItemMouth2,,Mouth
 ItemMouth3,,Mouth
 ItemNeck,,Neck
@@ -1661,6 +1667,9 @@ ItemNeck,SteampunkCollar,Steampunk Collar
 ItemNeck,RibbonCollar,Ribbon Collar
 ItemNeck,RestrictCollar,Bold Collar
 ItemNeck,PaddedChoker,Padded Choker
+ItemNeck,ButterflyGag,Butterfly Gag
+ItemNeck,HeartRingGag,Heart Ring Gag
+ItemNeck,HeartGag,Heart Gag
 ItemNeckAccessories,,Collar
 ItemNeckAccessories,CollarAutoShockUnit,Automatic Shock Unit
 ItemNeckAccessories,CollarBell,Bell
@@ -1852,6 +1861,7 @@ ItemVulva,WiredEgg,Wired Vibrating Egg
 ItemVulva,FullCasingCage,Full Casing Cage
 ItemVulva,LatexNulge,Latex Nulge
 ItemVulva,Ballspreader,Ball Spreader Cage
+ItemVulva,HeartChastityCage,Heart Chastity Cage
 ItemVulvaPiercings,,Clitoris
 ItemVulvaPiercings,AdornedClitPiercing,Adorned Clitoris Piercing
 ItemVulvaPiercings,BarbellClitPiercing,Barbell Clitoris Piercing
@@ -2005,7 +2015,6 @@ Shoes,,Shoes
 Shoes,AnimeGirlBoots,Cosplay Girl Boots
 Shoes,AnkleBoots1,Ankle Boots
 Shoes,AnkleStrapShoes,Ankle Strap Shoes
-Shoes,BalletHeels1,Ballet Hi-Shoes
 Shoes,BarefootSandals1,Barefoot Sandals
 Shoes,Boots1,Boots
 Shoes,Clogs,Platform Clogs
@@ -2030,7 +2039,6 @@ Shoes,MaryShoes,Mary Special
 Shoes,MistressBoots,Mistress Boots
 Shoes,PawBoots,Paw Boots
 Shoes,PeeptoeHeels,Peep-toe Heels
-Shoes,PonyBoots,Pony Boots
 Shoes,PrintedCrocs,Plastic Sandals
 Shoes,PumpHighHeels,Pump High Heels
 Shoes,Sandals,Strap Sandals
@@ -2049,7 +2057,6 @@ Shoes,StreetBoots,Street Boots
 Shoes,TallerBoots,Combo Boots
 Shoes,ThickSlippers,Thick Slippers
 Shoes,ThighBoots, Latex ThighBoots
-Shoes,ThighHighLatexHeels,Latex Heels
 Shoes,ToeNails,Toe Nails
 Shoes,ToeRing,Toe Rings
 Shoes,WesternBoots,Western Boots

@@ -915,24 +915,16 @@ function ElementPosition(ElementOrID, X, Y, W, H) {
 		[W, H] = [H, W];
 	}
 
-	// compute font size and apply
-	ElementSetFontSize(E);
-	const font = parseFloat(E.style.fontSize);
-
 	// compute dimensions
-	const height = H != null ? ElementCanvasScaledHeight(H) : 4 + font * 1.15;
-	const width = ElementCanvasScaledWidth(W);
-
-	// compute top/left to center
-	const posX = ElementCanvasScaledY(Y, 'top') - height / 2;
-	const posY = ElementCanvasScaledX(X - W / 2, 'left');
-
+	// Default to 1 standard lineheight + an extra 4px margin
+	const height = H != null ? `${ElementCanvasScaledHeight(H)}px` : "calc(4px + 1.15em)";
 	CommonAssign(E.style, {
 		position: 'fixed',
-		top: posX + 'px',
-		left: posY + 'px',
-		width: width + 'px',
-		height: height + 'px'
+		top: `${ElementCanvasScaledY(Y, 'top')}px`,
+		left: `${ElementCanvasScaledX(X, 'left')}px`,
+		width: `${ElementCanvasScaledWidth(W)}px`,
+		height: height,
+		transform: 'translate(-50%, -50%)',
 	});
 }
 
@@ -957,13 +949,14 @@ function ElementPositionFixed(ElementOrID, X, Y, W, H, anchorPosition = 'top-lef
 		return;
 	}
 
-	ElementSetFontSize(E);
 	ElementSetPosition(E, X, Y, anchorPosition);
 	ElementSetSize(E, W, H ?? null);
 }
 
 /**
  * Draws an existing HTML element at a specific position within the document. The element will not be centered on its given coordinates unlike the ElementPosition function.
+ *
+ * Note that usage of {@link ElementPositionFixed} in combination with CSS-based font-size specification is generally recommended over this function.
  * @param {ElementHelp.ElementOrId} ElementOrID - The id of the input tag to (re-)position.
  * @param {number} Font - The size of the font to use.
  * @param {number} X - Starting point of the element on the X axis.
@@ -2951,10 +2944,13 @@ function ElementSetSize(elementOrId, width = null, height = null) {
 /**
  * Sets the font size of an element scaled relative to the smaller canvas dimension.
  * @param {ElementHelp.ElementOrId} elementOrId
- * @param {number | 'auto'} targetFontSize
+ * @param {number | 'auto'} [targetFontSize] The target font size (px units) as to be scaled by the canvas size. `"auto"` is equivalent to `40`.
  */
-function ElementSetFontSize(elementOrId, targetFontSize = 'auto') {
+function ElementSetFontSize(elementOrId, targetFontSize = 40) {
 	const element = ElementWrap(elementOrId);
+	if (targetFontSize === "auto") {
+		targetFontSize = 40;
+	}
 
 	if (!element) {
 		console.error("A call to ElementSetFontSize was made on non-existent element with ID", elementOrId);
@@ -2965,10 +2961,7 @@ function ElementSetFontSize(elementOrId, targetFontSize = 'auto') {
 	const canvasHeight = MainCanvas.canvas.clientHeight;
 
 	const scaleFactor = Math.min(canvasWidth, canvasHeight) / 1000;
-
-	const autoFontSize = MainCanvas.canvas.clientWidth <= MainCanvas.canvas.clientHeight * 2 ? MainCanvas.canvas.clientWidth / 50 : MainCanvas.canvas.clientHeight / 25;
-
-	const fontSize = targetFontSize === 'auto' ? autoFontSize : targetFontSize * scaleFactor;
+	const fontSize = targetFontSize * scaleFactor;
 
 	CommonAssign(element.style, {
 		fontSize: fontSize + 'px',

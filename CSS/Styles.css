@@ -3,6 +3,10 @@ html {
 	height: 100%;
 	padding: 0px;
 	margin: 0px;
+	/* Equivalent to 40 of BC's canvas scaled font size */
+	font-size: min(4vh, 2vw);
+	font-size: min(4dvh, 2dvw);
+	font-family: Arial, sans-serif;
 }
 
 body {

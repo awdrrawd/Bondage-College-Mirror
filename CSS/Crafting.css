@@ -4,8 +4,14 @@
 	padding-left: min(1.5dvh, 0.75dvw);
 }
 
+/* While no side list is open, the preview and its body area grid move left into the free space */
 #crafting-screen > .screen-main-container {
-	grid-template: "left main right" / 3fr 1.75fr 3fr;
+	grid-template: "left main right" / 1.75fr 3fr 3fr;
+}
+
+/* With a side list open the middle column is exactly as wide as the body area grid, so it is never cut off */
+#crafting-screen:has(#crafting-left-panel > [role="menuitemradio"][aria-checked="true"]) > .screen-main-container {
+	grid-template: "left main right" / 3fr auto 3fr;
 }
 
 #crafting-accept-button[aria-disabled="false"] #crafting-accept-button-tooltip-disabled {
@@ -78,6 +84,11 @@
 	height: calc(2.5 * var(--menu-button-size));
 }
 
+/* Slightly smaller labels so longer item names fit */
+#crafting-asset-grid .button-image ~ .button-label {
+	font-size: 0.62em;
+}
+
 #crafting-padlock-grid button[data-hidden-asset]:not([aria-checked="true"]),
 #crafting-asset-grid button[data-hidden-asset]:not([aria-checked="true"]),
 #crafting-asset-grid button[data-hidden-group]:not([aria-checked="true"]) {
@@ -109,7 +120,13 @@
 #crafting-center-panel {
 	display: flex;
 	height: 100%;
-	width: 100%;
+	width: min(45vh, 22.5vw);
+	width: min(45dvh, 22.5dvw);
+}
+
+/* The areas the crafted item can occupy, as thick as the character dialog draws occupied areas (5 canvas units) */
+#crafting-center-panel [role="radio"][data-equipped]:not([aria-checked="true"]) {
+	border-width: calc(2.5 * var(--border-width));
 }
 
 #crafting-extended-button,

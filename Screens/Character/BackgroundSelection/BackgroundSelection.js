@@ -184,12 +184,12 @@ function BackgroundSelectionTagChanged() {
  * @type {ScreenResizeHandler}
  */
 function BackgroundSelectionResize(load) {
-	ElementPositionFix(Background.elementID.tagFilter, 36, 550, 35, 300, 65);
+	ElementPositionFixed(Background.elementID.tagFilter, 550, 35, 300, 65);
 	ElementPosition(Background.elementID.searchFilter, 1350, 60, 400);
-	ElementPositionFix(Background.elementID.btnPrev, 36, 1585, 25, 90, 90);
-	ElementPositionFix(Background.elementID.btnNext, 36, 1685, 25, 90, 90);
-	ElementPositionFix(Background.elementID.btnCancel, 36, 1785, 25, 90, 90);
-	ElementPositionFix(Background.elementID.btnAccept, 36, 1885, 25, 90, 90);
+	ElementPositionFixed(Background.elementID.btnPrev, 1585, 25, 90, 90);
+	ElementPositionFixed(Background.elementID.btnNext, 1685, 25, 90, 90);
+	ElementPositionFixed(Background.elementID.btnCancel, 1785, 25, 90, 90);
+	ElementPositionFixed(Background.elementID.btnAccept, 1885, 25, 90, 90);
 }
 
 /**

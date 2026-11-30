@@ -168,7 +168,3 @@ function RelogKeyDown(event) {
 function RelogExit() {
 	window.location.reload();
 }
-
-function RelogResize() {
-	ElementSetFontSize(RelogIDs.subscreen, "auto");
-}

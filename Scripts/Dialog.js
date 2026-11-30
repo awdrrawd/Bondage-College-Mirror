@@ -935,10 +935,11 @@ function DialogMenuBack() {
 			break;
 
 		case "colorExpression": {
-			if (!DialogExpressionPreviousMode) return;
-			const { mode, group } = DialogExpressionPreviousMode;
-			DialogChangeMode(mode ?? "dialog");
-			DialogChangeFocusToGroup(Player, group);
+			const { mode = "dialog", group } = DialogExpressionPreviousMode ?? {};
+			DialogChangeMode(mode);
+			if (group) {
+				DialogChangeFocusToGroup(Player, group);
+			}
 			DialogExpressionPreviousMode = null;
 		}
 			break;
@@ -1907,7 +1908,7 @@ function DialogEnterItemsSearchMode(C, input = undefined) {
 	DialogItemSearchBar.setAttribute("value", input ?? "");
 	const insPoint = input?.length ?? 0;
 	DialogItemSearchBar.setSelectionRange(insPoint, insPoint);
-	ElementPositionFix("DialogItemSearch", 40, 1005, 25, 625, 60);
+	ElementPositionFixed("DialogItemSearch", 1005, 25, 625, 60);
 	DialogMenuButtonBuild(C);
 }
 
@@ -5721,6 +5722,19 @@ function DialogDrawTopMenu(C) {
 
 var DialogFocusGroup = {
 	/**
+	 * Marks the given areas of a body area grid with the same outline the character dialog uses for occupied areas.
+	 * @param {string} id - The ID of the body area grid
+	 * @param {ReadonlySet<string>} groupNames - The (dynamic) group names of the areas to mark
+	 */
+	MarkEquipped(id, groupNames) {
+		const grid = document.getElementById(id);
+		if (!grid) return;
+		for (const button of grid.querySelectorAll("button[role=radio]")) {
+			button.toggleAttribute("data-equipped", groupNames.has(button.getAttribute("name") ?? ""));
+		}
+	},
+
+	/**
 	 *
 	 * @param {string} id - The ID for the to-be created focus group grid
 	 * @param {(this: HTMLButtonElement, ev: PointerEvent) => any} clickListener - The listener to-be executed upon selecting a group; the group name can be retrieved from `this.name`
@@ -5827,12 +5841,34 @@ function DialogDraw() {
 	// Check that there's actually a character selected
 	if (!CurrentCharacter) return;
 
-	// Draw both the player and the interaction character
-	if (!CurrentCharacter.IsPlayer())
-		DrawCharacter(Player, 0, 0, 1);
-	DrawCharacter(CurrentCharacter, 500, 0, 1);
-
 	const C = CharacterGetCurrent();
+	if (!C) return;
+
+	const showGroups = !!C.FocusGroup
+		&& DialogMenuMode !== "colorDefault"
+		&& DialogMenuMode !== "colorExpression"
+		&& DialogMenuMode !== "colorItem";
+	const hidingNames = ServerPlayerIsInChatRoom() && ChatRoomHideIconState >= ChatRoomHideIconStateType.NO_NAME;
+	const drawName = CurrentScreen !== "Private" && CurrentScreen !== "PrivateBed" && CurrentScreen !== "PrivateRansom"
+		&& (CurrentModule === "Room" || (CurrentModule === "Online" && !hidingNames));
+	const showChatOverlay = ChatRoomHideIconState <= ChatRoomHideIconStateType.NO_ICONS;
+	const drawArousalMeter = CurrentScreen === "Private" || CurrentScreen === "PrivateBed"
+		|| (CurrentScreen === "ChatRoom" && showChatOverlay);
+	const drawOverlay = CurrentScreen !== "ChatRoom" || showChatOverlay;
+	// If the *actual* current character isn't the player, this is a conversation; draw the player
+	if (!CurrentCharacter.IsPlayer())
+		DrawCharacter(Player, 0, 0, 1, {
+			drawZones: C === Player && showGroups,
+			drawName,
+			drawArousalMeter,
+			drawOverlay,
+		});
+	DrawCharacter(CurrentCharacter, 500, 0, 1, {
+		drawZones: C === CurrentCharacter && showGroups,
+		drawName,
+		drawArousalMeter,
+		drawOverlay,
+	});
 
 	// Drawing the character causes ScriptDraw hooks to be called, some of which
 	// can cause the dialog to close (like the Futuristic Training Belt)

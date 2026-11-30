@@ -154,5 +154,4 @@ function DisclaimerClose(accepted) {
 function DisclaimerResize() {
 	ElementSetPosition(DisclaimerIDs.screen, 100, 100);
 	ElementSetSize(DisclaimerIDs.screen, 1800, 800);
-	ElementSetFontSize(DisclaimerIDs.screen, "auto");
 }

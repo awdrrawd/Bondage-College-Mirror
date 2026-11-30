@@ -50,7 +50,7 @@ function PrivateRansomRun() {
 
 	// Draw the ransomed character on the left
 	if (!PrivateRansomCharacter) return;
-	DrawCharacter(PrivateRansomCharacter, 150, 100, 0.8);
+	DrawCharacter(PrivateRansomCharacter, 150, 100, 0.8, { drawName: false });
 
 	// Draw the ransom note, in 5 lines
 	for (let T = 0; T <= 5; T++)

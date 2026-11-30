@@ -265,11 +265,14 @@ function ChatRoomCharacterViewDraw() {
 		}
 
 		// Draw the character, it's status bubble and it's overlay
-		DrawCharacter(ChatRoomCharacterDrawlist[charIdx], charX, charY, roomZoom);
-		DrawStatus(ChatRoomCharacterDrawlist[charIdx], charX, charY, roomZoom);
-		if (ChatRoomCharacterDrawlist[charIdx].MemberNumber != null) {
-			ChatRoomCharacterViewDrawOverlay(ChatRoomCharacterDrawlist[charIdx], charX, charY, roomZoom);
-		}
+		const showArousalMeter = ChatRoomHideIconState <= ChatRoomHideIconStateType.NO_ICONS;
+		DrawCharacter(ChatRoomCharacterDrawlist[charIdx], charX, charY, roomZoom, {
+			drawName: ChatRoomHideIconState <= ChatRoomHideIconStateType.NO_AROUSAL_BAR,
+			drawStatusBubble: true,
+			drawArousalMeter: showArousalMeter,
+			drawOverlay: showArousalMeter,
+		});
+		ChatRoomCharacterViewDrawOverlay(ChatRoomCharacterDrawlist[charIdx], charX, charY, roomZoom);
 	});
 
 }
@@ -408,12 +411,5 @@ function ChatRoomCharacterViewDrawOverlay(C, CharX, CharY, Zoom) {
 				}
 			}
 		}
-	}
-
-	// Draws the red prison timer for Pandora prisoners and green timer for guards
-	if (ChatRoomGetGame() === "Prison") {
-		const time = C.Game?.Prison?.Timer ?? CurrentTime;
-		const color = PandoraPenitentiaryIsInmate(C) ? "#FF8080" : PandoraPenitentiaryIsGuard(C) ? "#80FF80" : "";
-		DrawText(TimerToString(time - CurrentTime), CharX + 252 * Zoom, CharY + 922 * Zoom, color, "Black");
 	}
 }

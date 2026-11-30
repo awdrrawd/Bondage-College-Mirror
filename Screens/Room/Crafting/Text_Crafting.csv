@@ -118,3 +118,4 @@ Upload,Import crafting code
 UploadFailure,Failed to parse the passed crafting code
 UploadPrompt,Please paste the crafting code. Importing crafting codes will overwrite existing settings. Are you sure?
 UploadSuccess,Crafting code successfully parsed
+NoItem,Nothing equipped

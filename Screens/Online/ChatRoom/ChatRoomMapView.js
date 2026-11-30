@@ -37,10 +37,27 @@ var ChatRoomMapViewEditBackup = [];
 var ChatRoomMapViewUpdatePlayerNext = null;
 /** @type {null | number} */
 var ChatRoomMapViewUpdateLastMapDataNext = null;
-/** @type {null | OnlineCharacter} */
-var ChatRoomMapViewFocusedCharacter = null;
-var ChatRoomMapViewFocusedCharacterX = 0;
-var ChatRoomMapViewFocusedCharacterY = 0;
+/**
+ * @type {never}
+ * @deprecated Use {@link ChatRoomMapViewHoveredCharacter.C}
+ */
+var ChatRoomMapViewFocusedCharacter = /** @type {never} */ (null);
+/**
+ * @type {never}
+ * @deprecated Use {@link ChatRoomMapViewHoveredCharacter.X}
+ */
+var ChatRoomMapViewFocusedCharacterX = /** @type {never} */ (0);
+/**
+ * @type {never}
+ * @deprecated Use {@link ChatRoomMapViewHoveredCharacter.Y}
+ */
+var ChatRoomMapViewFocusedCharacterY = /** @type {never} */ (0);
+/**
+ * The character a click should act on: the sprite under the cursor, or a shared-tile name tag.
+ * `nameTag` means the label is already drawn, so the sprite nickname and status icons stay hidden.
+ * @type {null | { C: OnlineCharacter, X: number, Y: number, Zoom: number, nameTag?: boolean }}
+ */
+var ChatRoomMapViewHoveredCharacter = null;
 var ChatRoomMapViewSuperPowersActive = false;
 // The base number of miliseconds required to reach a new tile
 var ChatRoomMapViewBaseMovementSpeed = 200;
@@ -87,7 +104,7 @@ var ChatRoomMapViewKeysPressed = {
 var ChatRoomMapViewStartOfKeyPress = 0;
 /** @type {Map<number, OnlineCharacter[]>} */
 var ChatRoomMapViewCharacterMap = new Map();
-/** @type {{ C: OnlineCharacter, rect: RectTuple, charX: number, charY: number }[]} */
+/** @type {{ C: OnlineCharacter, rect: RectTuple, charX: number, charY: number, zoom: number }[]} */
 var ChatRoomMapViewNameTags = [];
 /** TRUE while an admin picks where the selected teleport pad sends to */
 var ChatRoomMapViewTeleportPadPicking = false;
@@ -175,7 +192,7 @@ function ChatRoomMapViewSetSplitPosition(width) {
 	}
 	if (chatDiv) {
 		chatDiv.removeAttribute("hidden");
-		ChatRoomInputResize(chatDiv);
+		document.getElementById("InputChat")?.dispatchEvent(new InputEvent("input"));
 	}
 	ChatRoomMapViewSplitPosition = CommonClamp(width, ChatRoomMapViewSplitPositionMin, ChatRoomMapViewSplitPositionMax);
 	ElementSetSize("chat-room-content", ChatRoomMapViewSplitPosition);
@@ -1676,6 +1693,8 @@ function ChatRoomMapViewDrawGrid(Left, Top, Width, Height) {
 	}
 	/** @type {{ stack: OnlineCharacter[], x: number, y: number, charX: number, charY: number }[]} */
 	const sharedTiles = [];
+	/** @type {{ C: OnlineCharacter, x: number, y: number }[]} */
+	const drawnCharacters = [];
 	// While a teleport pad's menu is open, the pad and where it sends to are outlined
 	const padMenuIndex = ChatRoomMapViewTeleportPadIndex != null && !ChatRoomMapViewDialogMenu?.hidden ? ChatRoomMapViewTeleportPadIndex : null;
 	const padDestination = padMenuIndex != null ? MapManager.Map.getTeleporterDestination(padMenuIndex) : null;
@@ -1683,11 +1702,11 @@ function ChatRoomMapViewDrawGrid(Left, Top, Width, Height) {
 	// Manages collisions, moves the player if she's on a tile that cannot be entered
 	ChatRoomMapViewCollision();
 
-	// TileWidth = TileHeight = TileSize
+	// Defines the width and height of the visible tile
 	const TileSize = Height / Math.max(ChatRoomMapViewPerceptionRange * 2+1,1);
+	const characterZoom = TileSize * 1.8 / 1000;
 	const EditSize = (ChatRoomMapViewEditRange - 1) * TileSize;
 	const activeTool = ChatRoomMapViewGetActiveTool();
-	let CharacterUnderCursor = null;
 	let FogActive = ChatRoomMapFogIsActive();
 
 	const MaxRangeX = Math.ceil(Width / (2 * TileSize)) + 1;
@@ -1697,7 +1716,9 @@ function ChatRoomMapViewDrawGrid(Left, Top, Width, Height) {
 	const OffsetY = (Height - TileSize) / 2;
 
 	// Clears the tile and character selection
-	ChatRoomMapViewFocusedCharacter = null;
+	ChatRoomMapViewEditSelection = [];
+	ChatRoomMapViewFocusedCharacter = /** @type {never} */ (null);
+	ChatRoomMapViewHoveredCharacter = null;
 
 	// Prepares the fog if needed
 	if (!ChatRoomMapViewTileFog || ChatRoomMapViewTileFog.length != ChatRoomMapViewWidth * ChatRoomMapViewHeight) {
@@ -1873,26 +1894,38 @@ function ChatRoomMapViewDrawGrid(Left, Top, Width, Height) {
 			let C = ChatRoomMapViewGetCharacterAtPos(X, Y);
 			if (C) {
 
-				// Draws the character on the grid
-				DrawCharacter(C, Left + ScreenX + (TileSize * 0.05), Top + ScreenY - (TileSize * 0.85), TileSize * 1.8 / 1000);
+				// Tiles drawn afterwards cover whatever sticks out of the cell, so only the avatar is drawn here
+				const charX = Left + ScreenX + (TileSize * 0.05);
+				const charY = Top + ScreenY - (TileSize * 0.85);
+				DrawCharacter(C, charX, charY, characterZoom, {
+					drawName: false,
+					drawStatusBubble: false,
+					drawArousalMeter: false,
+					drawOverlay: false,
+				});
+				drawnCharacters.push({ C, x: charX, y: charY });
 				const stack = ChatRoomMapViewCharacterMap.get(X + Y * ChatRoomMapViewWidth);
 				if (stack && stack.length > 1) {
 					sharedTiles.push({
 						stack,
 						x: Left + ScreenX + TileSize / 2,
-						y: Top + ScreenY - TileSize * 0.85,
-						charX: Left + ScreenX + TileSize * 0.05,
-						charY: Top + ScreenY - TileSize * 0.85,
+						y: charY,
+						charX,
+						charY,
 					});
 				}
-				DrawStatus(C, Left + ScreenX + (TileSize * 0.05), Top + ScreenY - (TileSize * 0.85), TileSize * 1.8 / 1000);
 
 				// Keeps the character under the cursor
-				if (MouseIn(Left + ScreenX + (TileSize * 0.05), Top + ScreenY - (TileSize * 0.85), TileSize * 0.9, TileSize * 1.8)) {
-					ChatRoomMapViewFocusedCharacter = C;
-					ChatRoomMapViewFocusedCharacterX = Left + ScreenX + (TileSize * 0.05);
-					ChatRoomMapViewFocusedCharacterY = Top + ScreenY - (TileSize * 0.85);
-					CharacterUnderCursor = { Character: C, StatusBaseX: TileCanvasX + (TileSize / 2), StatusBaseY: TileCanvasY + TileSize - 20 };
+				if ((MouseX >= charX) && (MouseX <= Left + ScreenX + (TileSize * 0.95)) && (MouseY >= charY) && (MouseY <= Top + ScreenY + (TileSize * 0.95))) {
+					ChatRoomMapViewHoveredCharacter = {
+						C: C,
+						X: charX,
+						Y: charY,
+						Zoom: characterZoom,
+					};
+					ChatRoomMapViewFocusedCharacter = /** @type {never} */ (ChatRoomMapViewHoveredCharacter.C);
+					ChatRoomMapViewFocusedCharacterX = /** @type {never} */ (ChatRoomMapViewHoveredCharacter.X);
+					ChatRoomMapViewFocusedCharacterY = /** @type {never} */ (ChatRoomMapViewHoveredCharacter.Y);
 				}
 
 				// Draw the water effect if character stands in water
@@ -2009,11 +2042,24 @@ function ChatRoomMapViewDrawGrid(Left, Top, Width, Height) {
 					DrawImageResize(MapGetAssetUrl("Tile", "Fog", "Half"), Math.floor(ScreenX), Math.floor(ScreenY), Math.ceil(TileSize), Math.ceil(TileSize));
 		}
 
+	// Status, arousal and game icons are drawn once the grid is done, so later tiles do not cover them
+	const showArousalMeter = ChatRoomHideIconState <= ChatRoomHideIconStateType.NO_ICONS;
+	for (const drawn of drawnCharacters) {
+		if (drawn.C.FixedImage != null) continue;
+		DrawCharacter(drawn.C, drawn.x, drawn.y, characterZoom, {
+			drawAvatar: false,
+			drawName: false,
+			drawStatusBubble: true,
+			drawArousalMeter: showArousalMeter,
+			drawOverlay: showArousalMeter,
+		});
+	}
+
 	// Name tags to pick each character sharing a tile, hidden while editing since clicks place doodads then
 	ChatRoomMapViewNameTags = [];
 	MainCanvas.font = CommonGetFont(24);
 	if (!activeTool || !activeTool.canPaint()) {
-		/** @type {{ C: OnlineCharacter, name: string, rect: RectTuple, charX: number, charY: number }[]} */
+		/** @type {{ C: OnlineCharacter, name: string, rect: RectTuple, charX: number, charY: number, zoom: number }[]} */
 		const placed = [];
 		/** @type {(rect: RectTuple) => boolean} */
 		const overlaps = (rect) => placed.some(tag => RectOverlapsWithRect(rect, tag.rect));
@@ -2038,7 +2084,7 @@ function ChatRoomMapViewDrawGrid(Left, Top, Width, Height) {
 					}
 				}
 				tagY = Math.max(Top, tagY);
-				placed.push({ C: tag.C, name: tag.name, rect: [tagX, tagY, tag.width, tagHeight], charX: shared.charX, charY: shared.charY });
+				placed.push({ C: tag.C, name: tag.name, rect: [tagX, tagY, tag.width, tagHeight], charX: shared.charX, charY: shared.charY, zoom: characterZoom });
 			}
 		}
 		for (const tag of placed) {
@@ -2048,21 +2094,22 @@ function ChatRoomMapViewDrawGrid(Left, Top, Width, Height) {
 			DrawRect(x, y, width, height, hover ? "#505050E0" : "#000000B0");
 			DrawEmptyRect(x, y, width, height, tag.C.IsPlayer() ? "Cyan" : color, 2);
 			DrawTextFit(tag.name, x + width / 2, y + height / 2 + 1, width - 12, color, "Black");
-			ChatRoomMapViewNameTags.push({ C: tag.C, rect: tag.rect, charX: tag.charX, charY: tag.charY });
+			ChatRoomMapViewNameTags.push({ C: tag.C, rect: tag.rect, charX: tag.charX, charY: tag.charY, zoom: tag.zoom });
 			if (hover) {
-				ChatRoomMapViewFocusedCharacter = tag.C;
-				ChatRoomMapViewFocusedCharacterX = tag.charX;
-				ChatRoomMapViewFocusedCharacterY = tag.charY;
-				CharacterUnderCursor = null;
+				ChatRoomMapViewHoveredCharacter = { C: tag.C, X: tag.charX, Y: tag.charY, Zoom: tag.zoom, nameTag: true };
+				ChatRoomMapViewFocusedCharacter = /** @type {never} */ (tag.C);
+				ChatRoomMapViewFocusedCharacterX = /** @type {never} */ (tag.charX);
+				ChatRoomMapViewFocusedCharacterY = /** @type {never} */ (tag.charY);
 			}
 		}
 	}
 	MainCanvas.font = CommonGetFont(36);
 
-	// If the user hovers the mouse over a tile occupied by a character
-	if (CharacterUnderCursor) {
-		DrawText(CharacterNickname(CharacterUnderCursor.Character), CharacterUnderCursor.StatusBaseX, CharacterUnderCursor.StatusBaseY, (CommonIsColor(CharacterUnderCursor.Character.LabelColor)) ? CharacterUnderCursor.Character.LabelColor : "White", "Black");
-		ChatRoomDrawCharacterStatusIcons(CharacterUnderCursor.Character, CharacterUnderCursor.StatusBaseX - 125, CharacterUnderCursor.StatusBaseY - 40, 0.5);
+	// Sprite hover draws the nickname and status icons. A name tag already shows the name, so it does not.
+	if (ChatRoomMapViewHoveredCharacter && !ChatRoomMapViewHoveredCharacter.nameTag) {
+		const { C, X, Y, Zoom } = ChatRoomMapViewHoveredCharacter;
+		DrawCharacterName(C, X, Y, Zoom, { fontSizeZoom: 1.0 });
+		ChatRoomDrawCharacterStatusIcons(C, X, Y, Zoom);
 	}
 
 }
@@ -2827,38 +2874,35 @@ function ChatRoomMapViewClick() {
 	// Taps don't hover first, so the name tags are checked on click too
 	const nameTag = ChatRoomMapViewNameTags.find(tag => MouseIn(...tag.rect));
 	if (nameTag) {
-		ChatRoomMapViewFocusedCharacter = nameTag.C;
-		ChatRoomMapViewFocusedCharacterX = nameTag.charX;
-		ChatRoomMapViewFocusedCharacterY = nameTag.charY;
+		ChatRoomMapViewHoveredCharacter = { C: nameTag.C, X: nameTag.charX, Y: nameTag.charY, Zoom: nameTag.zoom, nameTag: true };
+		ChatRoomMapViewFocusedCharacter = /** @type {never} */ (nameTag.C);
+		ChatRoomMapViewFocusedCharacterX = /** @type {never} */ (nameTag.charX);
+		ChatRoomMapViewFocusedCharacterY = /** @type {never} */ (nameTag.charY);
 	}
 
 	// When clicking on a character
-	if ((MouseX <= ChatRoomMapViewSplitPosition) && (ChatRoomMapViewFocusedCharacter != null) && (ChatRoomMapViewEditMode != "Tile") && (ChatRoomMapViewEditMode != "Object") && (ChatRoomMapViewEditMode != "ObjectSettings") && !ChatRoomMapViewEditStarted) {
+	if ((MouseX <= ChatRoomMapViewSplitPosition) && (ChatRoomMapViewHoveredCharacter != null) && (ChatRoomMapViewEditMode != "Tile") && (ChatRoomMapViewEditMode != "Object") && (ChatRoomMapViewEditMode != "ObjectSettings") && !ChatRoomMapViewEditStarted) {
 
+		// Grab the X, Y and zoom we calculated while drawing
+		const { C, X: CharX, Y: CharY, Zoom } = ChatRoomMapViewHoveredCharacter;
 		// Checks if the arousal meter is showing
-		let MeterShow = ChatRoomMapViewFocusedCharacter.IsPlayer();
-		if (!ChatRoomMapViewFocusedCharacter.IsPlayer() && Player.ArousalSettings.ShowOtherMeter) {
-			if (ChatRoomMapViewFocusedCharacter.ArousalSettings.Visible === "Access") {
-				MeterShow = ChatRoomMapViewFocusedCharacter.AllowItem;
-			} else if (ChatRoomMapViewFocusedCharacter.ArousalSettings.Visible === "All") {
+		let MeterShow = C.IsPlayer();
+		if (!C.IsPlayer() && Player.ArousalSettings.ShowOtherMeter) {
+			if (C.ArousalSettings.Visible === "Access") {
+				MeterShow = C.AllowItem;
+			} else if (C.ArousalSettings.Visible === "All") {
 				MeterShow = true;
 			}
 		}
 
 		// If we clicked on the thermometer, we zoom/unzoom it
 		if (MeterShow) {
-
-			// Defines the X, Y and zoom of the character
-			let CharX = ChatRoomMapViewFocusedCharacterX;
-			let CharY = ChatRoomMapViewFocusedCharacterY;
-			let Zoom = (1 / ((ChatRoomMapViewPerceptionRange * 2) + 1)) * 1.8;
-
 			// Zoom or unzoom
-			if (MouseIn(CharX + 60 * Zoom, CharY + 400 * Zoom, 80 * Zoom, 100 * Zoom) && !ChatRoomMapViewFocusedCharacter.ArousalZoom) { ChatRoomMapViewFocusedCharacter.ArousalZoom = true; return; }
-			if (MouseIn(CharX + 50 * Zoom, CharY + 615 * Zoom, 100 * Zoom, 85 * Zoom) && ChatRoomMapViewFocusedCharacter.ArousalZoom) { ChatRoomMapViewFocusedCharacter.ArousalZoom = false; return; }
+			if (MouseIn(CharX + 60 * Zoom, CharY + 400 * Zoom, 80 * Zoom, 100 * Zoom) && !C.ArousalZoom) { C.ArousalZoom = true; return; }
+			if (MouseIn(CharX + 50 * Zoom, CharY + 615 * Zoom, 100 * Zoom, 85 * Zoom) && C.ArousalZoom) { C.ArousalZoom = false; return; }
 
 			// If the player can manually control her arousal, we set the progress manual and change the facial expression, it can trigger an orgasm at 100%
-			if (ChatRoomMapViewFocusedCharacter.IsPlayer() && MouseIn(CharX + 50 * Zoom, CharY + 200 * Zoom, 100 * Zoom, 500 * Zoom) && ChatRoomMapViewFocusedCharacter.ArousalZoom) {
+			if (C.IsPlayer() && MouseIn(CharX + 50 * Zoom, CharY + 200 * Zoom, 100 * Zoom, 500 * Zoom) && C.ArousalZoom) {
 				if (PreferenceArousalAtLeast(Player, "Manual") && !PreferenceArousalAtLeast(Player, "Automatic")) {
 					const Arousal = Math.round((CharY + 625 * Zoom - MouseY) / (4 * Zoom));
 					ActivitySetArousal(Player, Arousal);
@@ -2869,12 +2913,12 @@ function ChatRoomMapViewClick() {
 			}
 
 			// Don't do anything if the thermometer is clicked without access to it
-			if (MouseIn(CharX + 50 * Zoom, CharY + 200 * Zoom, 100 * Zoom, 415 * Zoom) && ChatRoomMapViewFocusedCharacter.ArousalZoom) return;
+			if (MouseIn(CharX + 50 * Zoom, CharY + 200 * Zoom, 100 * Zoom, 415 * Zoom) && C.ArousalZoom) return;
 
 		}
 
 		// Focuses on the character
-		ChatRoomFocusCharacter(ChatRoomMapViewFocusedCharacter);
+		ChatRoomFocusCharacter(C);
 
 	}
 

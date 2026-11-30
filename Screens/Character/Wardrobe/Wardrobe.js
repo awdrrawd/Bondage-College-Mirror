@@ -1045,7 +1045,7 @@ function WardrobeDrawToCanvas(canvasId, character, zoom = 1) {
 
 	const { ctx, canvas } = entry;
 	ctx.clearRect(0, 0, canvas.width, canvas.height);
-	DrawCharacter(character, 0, 0, zoom, true, ctx);
+	DrawCharacter(character, 0, 0, zoom, { respectHeightRatio: true, destCanvas: ctx });
 	entry.signature = signature;
 }
 

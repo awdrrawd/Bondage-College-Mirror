@@ -383,73 +383,87 @@ function ActivityCanBeDone(C, Activity, Group) {
 }
 
 /**
- * Calculates the effect of an activity performed on a zone
- * @param {Character} S - The character performing the activity
- * @param {Character} C - The character on which the activity is performed
- * @param {ActivityName | ItemActivity} A - The activity performed
- * @param {AssetGroupItemName} Z - The group/zone name where the activity was performed
- * @param {number} [Count] - If the activity is done repeatedly, this defines the number of times, the activity is done.
- * If you don't want an activity to modify arousal, set this parameter to '0'
- * @param {Asset | null} [Asset] - The asset used to perform the activity
- * @returns {void} - Nothing
+ * Type guard for ItemActivity
+ * @param {unknown} data
+ * @returns {data is ItemActivity}
  */
-function ActivityEffect(S, C, A, Z, Count=1, Asset) {
-
-	// Converts from activity name to the activity object
-	/** @type {ItemActivity} */
-	let itemActivity;
-	let activity = null;
-	if (typeof A === "string") {
-		activity = AssetGetActivity(C.AssetFamily, A);
-		if (!activity) return;
-		itemActivity = { Activity: activity, Group: Z };
-	} else itemActivity = A;
-	activity = itemActivity.Activity;
-	Count = CommonClamp(Count ?? 1, 1, Infinity);
-
-	// Calculates the next progress factor
-	let Factor = (PreferenceGetActivityFactor(C, activity.Name, (C.IsPlayer())) * 5) - 10; // Check how much the character likes the activity, from -10 to +10
-	Factor = Factor + (PreferenceGetZoneFactor(C, Z) * 5) - 10; // The zone used also adds from -10 to +10
-	Factor = Factor + Math.floor((Math.random() * 8)); // Random 0 to 7 bonus
-	if ((C.ID != S.ID) && (((!C.IsPlayer()) && C.IsLoverOfPlayer()) || ((C.IsPlayer()) && S.IsLoverOfPlayer()))) Factor = Factor + Math.floor((Math.random() * 8)); // Another random 0 to 7 bonus if the target is the player's lover
-	Factor = Factor + ActivityFetishFactor(C) * 2; // Adds a fetish factor based on the character preferences
-	Factor = Factor + Math.round(Factor * (Count - 1) / 3); // if the action is done repeatedly, we apply a multiplication factor based on the count
-
-	// Grab the relevant expression from either the asset or the activity
-	const expression = Asset?.ActivityExpression?.[activity.Name] ?? activity.ActivityExpression;
-	if (Array.isArray(expression))
-		InventoryExpressionTriggerApply(C, expression);
-
-	ActivitySetArousalTimer(C, activity, Z, Factor);
-	//if (S.IsPlayer()) return;
-	if (C.IsNpc()) return;
-	ActivityRunLogic(S, C, Z, itemActivity);
+function ActivityIsItemActivity(data) {
+	const obj = /** @type {ItemActivity} */ (data);
+	return "Activity" in obj
+		&& CommonIsObject(obj.Activity)
+		&& "Group" in obj
+		&& typeof obj.Group === "string";
 }
 
 /**
- * Used for arousal events that are not activities, such as stimulation events
- * @param {Character} S - The character performing the activity
- * @param {Character} C - The character on which the activity is performed
- * @param {number} Amount - The base amount of arousal to add
- * @param {AssetGroupItemName} Z - The group/zone name where the activity was performed
- * @param {number} [Count] - If the activity is done repeatedly, this defines the number of times, the activity is done.
- * If you don't want an activity to modify arousal, set this parameter to '0'
- * @param {Asset} [Asset] - The asset used to perform the activity
+ * Applies the effect of an activity
+ *
+ * @param {Character} source - The character performing the activity
+ * @param {Character} target - The character on which the activity is performed
+ * @param {Activity|ItemActivity|ActivityName|number} activityOrAmount - The activity performed, or a flat amount of arousal to add
+ * @param {AssetGroupItemName} group - The group where the activity is performed
+ * @param {number} [count] - If the activity is done repeatedly, this defines the number of times the activity is done.
+ * @param {Asset | null} [asset] - The asset used to perform the activity
  * @returns {void} - Nothing
  */
-function ActivityEffectFlat(S, C, Amount, Z, Count=1, Asset) {
+function ActivityEffect(source, target, activityOrAmount, group, count, asset) {
+	// Calculate the arousal factor for the given activity, or use the passed value
+	let factor = 0;
 
-	// Converts from activity name to the activity object
-	if ((Amount == null) || (typeof Amount != "number")) return;
-	if ((Count == null) || (Count == undefined) || (Count == 0)) Count = 1;
+	// Converts activityOrAmount into the item activity we need
+	/** @type {ItemActivity | undefined} */
+	let itemActivity;
+	if (typeof activityOrAmount === "number") {
+		factor = activityOrAmount;
+	} else if (typeof activityOrAmount === "string" || typeof activityOrAmount === "object") {
+		if (ActivityIsItemActivity(activityOrAmount)) {
+			itemActivity = activityOrAmount;
+		} else {
+			const act = (typeof activityOrAmount === "string") ? AssetGetActivity(target.AssetFamily, activityOrAmount) : activityOrAmount;
+			if (!act) return;
+			itemActivity = { Activity: act, Group: group };
+		}
 
-	// Calculates the next progress factor
-	let Factor = Amount; // Check how much the character likes the activity, from -10 to +10
-	Factor = Factor + (PreferenceGetZoneFactor(C, Z) * 5) - 10; // The zone used also adds from -10 to +10
-	Factor = Factor + ActivityFetishFactor(C) * 2; // Adds a fetish factor based on the character preferences
-	Factor = Factor + Math.round(Factor * (Count - 1) / 3); // if the action is done repeatedly, we apply a multiplication factor based on the count
+		// Check how much the character likes the activity, from -10 to +10
+		factor = (PreferenceGetActivityFactor(target, itemActivity.Activity.Name, target.IsPlayer()) * 5) - 10;
+	} else {
+		return;
+	}
 
-	ActivitySetArousalTimer(C, null, Z, Factor, Asset);
+	count = CommonClamp(count ?? 1, 1, Infinity);
+
+	// The zone used also adds from -10 to +10
+	factor = factor + (PreferenceGetZoneFactor(target, group) * 5) - 10;
+
+	if (itemActivity) {
+		// Random 0 to 7 bonus
+		factor = factor + Math.floor((Math.random() * 8));
+
+		// Another random 0 to 7 bonus if the target is the player's lover
+		if ((target.ID != source.ID) && (!target.IsPlayer() && target.IsLoverOfPlayer() || target.IsPlayer() && source.IsLoverOfPlayer()))
+			factor = factor + Math.floor((Math.random() * 8));
+	}
+
+	// Adds a fetish factor based on the character preferences
+	factor = factor + ActivityFetishFactor(target) * 2;
+
+	// If the action is done repeatedly, we apply a multiplication factor based on the count
+	factor = factor + Math.round(factor * (count - 1) / 3);
+
+	if (itemActivity) {
+		// Grab the relevant expression from either the asset or the activity
+		const activity = itemActivity.Activity;
+		const expression = asset?.ActivityExpression?.[activity.Name] ?? activity.ActivityExpression;
+		if (Array.isArray(expression))
+			InventoryExpressionTriggerApply(target, expression);
+
+		ActivitySetArousalTimer(target, activity, group, factor, asset);
+		if (target.IsPlayer() && itemActivity) {
+			ActivityRunLogic(source, target, group, itemActivity);
+		}
+	} else {
+		ActivitySetArousalTimer(target, null, group, factor, asset);
+	}
 }
 
 /**
@@ -482,8 +496,8 @@ function ActivitySetArousal(C, Progress) {
 /**
  * Sets an activity progress on a timer, activities are capped at MaxProgress
  * @param {Character} C - The character for which to set the timer for
- * @param {null | Activity} Activity - The activity for which the timer is for
- * @param {AssetGroupItemName | "ActivityOnOther"} Zone - The target zone of the activity
+ * @param {Activity | null} Activity - The activity for which the timer is for
+ * @param {AssetGroupItemName} Zone - The target zone of the activity
  * @param {number} Progress - Progress to set
  * @param {Asset | null} [Asset] - The asset used to perform the activity
  * @returns {void} - Nothing
@@ -496,9 +510,9 @@ function ActivitySetArousalTimer(C, Activity, Zone, Progress, Asset) {
 
 	// Make sure we do not allow orgasms if the activity (MaxProgress or MaxProgressSelf) or the zone (AllowOrgasm) doesn't allow it
 	let Max = ((Activity == null || Activity.MaxProgress == null) || (Activity.MaxProgress > 100)) ? 100 : Activity.MaxProgress;
-	if (Max > 95 && Zone !== "ActivityOnOther" && !PreferenceGetZoneOrgasm(C, Zone)) Max = 95;
+	if (Max > 95 && !PreferenceGetZoneOrgasm(C, Zone)) Max = 95;
 	// For activities on other, it cannot go over 2/3
-	if (Max > 67 && Zone === "ActivityOnOther") {
+	if (Max > 67 && C.IsPlayer()) {
 		if (["PenetrateSlow", "PenetrateFast"].includes(Activity?.Name ?? "") && Asset && Asset.Group.Name === "Pussy" && Asset.Name === "Penis") {
 			// If it's a penis penetration, don't cap it. This makes the cap either 100 or 95, depending on the character orgasm setting
 			Max = PreferenceGetZoneOrgasm(Player, "ItemVulva") ? 100 : 95;
@@ -837,7 +851,7 @@ function ActivityVibratorLevel(C, Level) {
  * @param {Character} Source - The character who performed the activity
  * @param {Character} Target - The character on which the activity was performed
  * @param {Activity} Activity - The activity performed
- * @param {AssetGroup} Group - The group on which the activity is performed
+ * @param {AssetItemGroup} Group - The group on which the activity is performed
  * @param {Asset | null} [Asset] - The asset used to perform the activity
  * @returns {void} - Nothing
  */
@@ -848,7 +862,7 @@ function ActivityRunSelf(Source, Target, Activity, Group, Asset) {
 	let Factor = (PreferenceGetActivityFactor(Player, Activity.Name, false) * 5) - 10; // Check how much the player likes the activity, from -10 to +10
 	Factor = Factor + Math.floor((Math.random() * 8)); // Random 0 to 7 bonus
 	if (Target.IsLoverOfPlayer()) Factor = Factor + Math.floor((Math.random() * 8)); // Another random 0 to 7 bonus if the target is the player's lover
-	ActivitySetArousalTimer(Player, Activity, "ActivityOnOther", Factor, Asset);
+	ActivitySetArousalTimer(Player, Activity, Group.Name, Factor, Asset);
 }
 
 /**
@@ -877,7 +891,8 @@ function ActivityBuildChatTag(character, group, activity, isLabel = false) {
 function ActivityRun(actor, acted, targetGroup, ItemActivity, sendMessage=true) {
 	ActivityLog(`${actor.Name} on ${acted.Name}: triggering activity on group ${targetGroup.Name}`, ItemActivity);
 	const Activity = ItemActivity.Activity;
-	const UsedAsset = ItemActivity && ItemActivity.Item ? ItemActivity.Item.Asset : null;
+	const UsedAsset = ItemActivity?.Item?.Asset;
+
 	let group = ActivityGetGroupOrMirror(acted.AssetFamily, targetGroup.Name);
 	if (!group) return;
 	// If the player does the activity on herself or an NPC, we calculate the result right away
@@ -951,13 +966,15 @@ function ActivityRunLogic(actor, acted, targetGroup, ItemActivity) {
  * @returns {void} - Nothing
  */
 function ActivityArousalItem(Source, Target, Asset) {
+	if (!Asset.Group.IsItem()) return;
 	const AssetActivity = Asset.DynamicActivity(Source);
 	if (!AssetActivity) return;
+
 	const Activity = AssetGetActivity(Target.AssetFamily, AssetActivity);
 	if (!Activity) return;
 	if (Source.IsPlayer() && !Target.IsPlayer()) ActivityRunSelf(Source, Target, Activity, Asset.Group);
 	if (PreferenceArousalAtLeast(Target, "Hybrid") && (Target.IsPlayer() || Target.IsNpc()))
-		ActivityEffect(Source, Target, AssetActivity, /** @type {AssetGroupItemName} */ (Asset.Group.Name));
+		ActivityEffect(Source, Target, AssetActivity, Asset.Group.Name);
 }
 
 /**

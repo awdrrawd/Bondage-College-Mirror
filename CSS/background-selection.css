@@ -1,0 +1,3 @@
+#background-subscreen > *:not(#background-input-search) {
+	font-size: 0.9em;
+}

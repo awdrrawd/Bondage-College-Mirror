@@ -86,7 +86,7 @@ function InformationSheetRun() {
 	const ctx = portrait.getContext("2d");
 	if (!ctx) return;
 	ctx.clearRect(0, 0, portrait.width, portrait.height);
-	DrawCharacter(C, 0, 0, 1, true, ctx);
+	DrawCharacter(C, 0, 0, 1, { drawName: false, respectHeightRatio: true, destCanvas: ctx, drawOverlay: false });
 	if (C.IsPlayer()) InformationSheetRefreshSkills(C);
 }
 

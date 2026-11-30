@@ -17284,6 +17284,70 @@ var AssetFemale3DCGExtended = {
 				Chat: "BallGagMouthSet",
 			},
 		}, // RopeBallGag
+		HeartRingGag: {
+			Archetype: ExtendedArchetype.TYPED,
+			ChatTags: [CommonChatTags.SOURCE_CHAR, CommonChatTags.DEST_CHAR],
+			Options: [
+				{
+					Name: "Loose",
+					Property: {
+						Effect: [E.GagLight],
+					},
+				},
+				{
+					Name: "Tight",
+					Property: {
+						Effect: [E.GagNormal],
+					},
+				},
+			],
+			DialogPrefix: {
+				Header: "ItemMouthHeartRingGagSelect",
+				Option: "ItemMouthHeartRingGag",
+				Chat: "ItemMouthHeartRingGagSet",
+				Npc: "ItemMouthHeartRingGag",
+			},
+		},
+		HeartGag: {
+			Archetype: ExtendedArchetype.TYPED,
+			ChatTags: [
+				CommonChatTags.SOURCE_CHAR,
+				CommonChatTags.DEST_CHAR,
+				CommonChatTags.ASSET_NAME,
+			],
+			Options: [
+				{
+					Name: "Shiny",
+					Property: {
+						Effect: [E.GagLight],
+					},
+				},
+				{
+					Name: "Matt",
+					Property: {
+						Effect: [E.GagLight],
+					},
+				},
+				{
+					Name: "TightShiny",
+					Property: {
+						Effect: [E.GagNormal],
+					},
+				},
+				{
+					Name: "TightMatt",
+					Property: {
+						Effect: [E.GagNormal],
+					},
+				},
+			],
+			DialogPrefix: {
+				Header: "ItemMouthHeartGagSelect",
+				Option: "ItemMouthHeartGag",
+				Chat: "ItemMouthHeartGagSet",
+				Npc: "ItemMouthHeartGag",
+			},
+		},
 		HarnessBallGag: {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: { AssetName: "BallGag" },
@@ -17665,6 +17729,50 @@ var AssetFemale3DCGExtended = {
 				Chat: "PlugGagMouthSet",
 			},
 		}, // OTNPlugGag
+		ButterflyGag: {
+			Archetype: ExtendedArchetype.TYPED,
+			ChatTags: [
+				CommonChatTags.SOURCE_CHAR,
+				CommonChatTags.DEST_CHAR,
+				CommonChatTags.ASSET_NAME,
+			],
+			ChatSetting: TypedItemChatSetting.FROM_TO,
+			Options: [
+				{
+					Name: "Empty",
+				},
+				{
+					Name: "SmallBall",
+					Property: {
+						Effect: [E.GagEasy],
+					},
+				},
+				{
+					Name: "MediumBall",
+					Property: {
+						Effect: [E.GagNormal],
+					},
+				},
+				{
+					Name: "LargeBall",
+					Property: {
+						Effect: [E.GagHeavy],
+					},
+				},
+				{
+					Name: "Dildo",
+					Property: {
+						Effect: [E.GagTotal],
+					},
+				},
+			],
+			DialogPrefix: {
+				Header: "ItemMouthButterflyGagSelect",
+				Option: "ItemMouthButterflyGag",
+				Chat: "ItemMouthButterflyGagSet",
+				Npc: "ItemMouthButterflyGag",
+			},
+		},
 		TechnoGag: {
 			Archetype: ExtendedArchetype.TYPED,
 			Options: [
@@ -18687,6 +18795,19 @@ var AssetFemale3DCGExtended = {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: { GroupName: "ItemMouth", AssetName: "CupholderGag" },
 		},
+		ButterflyGag: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: {
+				GroupName: "ItemMouth",
+				AssetName: "ButterflyGag",
+			},
+			DialogPrefix: {
+				Header: "ItemMouthButterflyGagSelect",
+				Option: "ItemMouthButterflyGag",
+				Chat: "ItemMouthButterflyGagSet",
+				Npc: "ItemMouthButterflyGag",
+			},
+		},
 		Ribbons: {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: { GroupName: "ItemMouth", AssetName: "Ribbons" },
@@ -18828,6 +18949,19 @@ var AssetFemale3DCGExtended = {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: { GroupName: "ItemMouth", AssetName: "AsylumMuzzle" },
 		}, // AsylumMuzzle
+		HeartRingGag: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: {
+				GroupName: "ItemMouth",
+				AssetName: "HeartRingGag",
+			},
+			DialogPrefix: {
+				Header: "ItemMouthHeartRingGagSelect",
+				Option: "ItemMouthHeartRingGag",
+				Chat: "ItemMouthHeartRingGagSet",
+				Npc: "ItemMouthHeartRingGag",
+			},
+		},
 		CompGag: {
 			Archetype: ExtendedArchetype.MODULAR,
 			CopyConfig: { GroupName: "ItemMouth", AssetName: "CompGag" },
@@ -18841,6 +18975,19 @@ var AssetFemale3DCGExtended = {
 				Option: "ItemMouthBishopGag",
 			},
 		}, // BishopGag
+		HeartGag: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: {
+				GroupName: "ItemMouth",
+				AssetName: "HeartGag",
+			},
+			DialogPrefix: {
+				Header: "ItemMouthHeartGagSelect",
+				Option: "ItemMouthHeartGag",
+				Chat: "ItemMouthHeartGagSet",
+				Npc: "ItemMouthHeartGag",
+			},
+		},
 		BallGag2: {
 			Archetype: ExtendedArchetype.MODULAR,
 			CopyConfig: { GroupName: "ItemMouth", AssetName: "BallGag2" },
@@ -18920,6 +19067,19 @@ var AssetFemale3DCGExtended = {
 				AssetName: "FuturisticHarnessPanelGag",
 			},
 		},
+		ButterflyGag: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: {
+				GroupName: "ItemMouth",
+				AssetName: "ButterflyGag",
+			},
+			DialogPrefix: {
+				Header: "ItemMouthButterflyGagSelect",
+				Option: "ItemMouthButterflyGag",
+				Chat: "ItemMouthButterflyGagSet",
+				Npc: "ItemMouthButterflyGag",
+			},
+		},
 		FuturisticHarnessBallGag: {
 			Archetype: ExtendedArchetype.MODULAR,
 			CopyConfig: {
@@ -18987,6 +19147,19 @@ var AssetFemale3DCGExtended = {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: { GroupName: "ItemMouth", AssetName: "TechnoGag" },
 		}, // TechnoGag
+		HeartRingGag: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: {
+				GroupName: "ItemMouth",
+				AssetName: "HeartRingGag",
+			},
+			DialogPrefix: {
+				Header: "ItemMouthHeartRingGagSelect",
+				Option: "ItemMouthHeartRingGag",
+				Chat: "ItemMouthHeartRingGagSet",
+				Npc: "ItemMouthHeartRingGag",
+			},
+		},
 		MilkBottle: {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: { GroupName: "ItemMouth", AssetName: "MilkBottle" },
@@ -19018,6 +19191,19 @@ var AssetFemale3DCGExtended = {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: { GroupName: "ItemMouth", AssetName: "PremiumMuzzle" },
 		}, // PremiumMuzzle
+		HeartGag: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: {
+				GroupName: "ItemMouth",
+				AssetName: "HeartGag",
+			},
+			DialogPrefix: {
+				Header: "ItemMouthHeartGagSelect",
+				Option: "ItemMouthHeartGag",
+				Chat: "ItemMouthHeartGagSet",
+				Npc: "ItemMouthHeartGag",
+			},
+		},
 		OverfilledGag: {
 			Archetype: ExtendedArchetype.MODULAR,
 			CopyConfig: { GroupName: "ItemMouth", AssetName: "OverfilledGag" },
@@ -26339,7 +26525,7 @@ var AssetFemale3DCGExtended = {
 					},
 				},
 				{
-										Name: "Snep",
+					Name: "Snep",
 					Key: "Snep",
 					DrawImages: true,
 					Options: [
@@ -26351,6 +26537,23 @@ var AssetFemale3DCGExtended = {
 							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Haphi.png",
+							},
+						],
+					},
+				},
+				{
+					Name: "DataRoom",
+					Key: "DataRoom",
+					DrawImages: true,
+					Options: [
+						{}, // Off
+						{}, // Skye
+					],
+					DrawData: {
+						elementData: [
+							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Skye.png",
 							},
 						],
 					},

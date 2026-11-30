@@ -22,7 +22,7 @@
 	--progress-color: rgba(0, 0, 0, 0.4);
 
 	--gap: min(0.8vh, 0.4vw);
-	--font-size: 1em;
+	--font-size: medium;
 	--z-index: 100;
 	--box-shadow: 0 min(0.8vh, 0.4vw) min(1.2vh, 0.6vw) rgba(0, 0, 0, 0.2);
 	--icon-size: 0;

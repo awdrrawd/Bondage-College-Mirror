@@ -197,6 +197,7 @@ export default defineConfig([
 		rules: {
 			// .d.ts are ambient declarations; 'use strict' does not apply.
 			strict: "off",
+			"jsdoc/require-param-type": "off",
 		},
 	},
 	{

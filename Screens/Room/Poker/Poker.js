@@ -122,7 +122,7 @@ function PokerDrawPlayer(P, X, Y) {
 	}
 
 	// For regular bondage club characters
-	if (P.Type == "Character" && P.Character) DrawCharacter(P.Character, X, Y - 60, 1, false);
+	if (P.Type == "Character" && P.Character) DrawCharacter(P.Character, X, Y - 60, 1, { respectHeightRatio: false });
 
 	// Draw the top text
 	if ((PokerMode != "") && (P.Text != "")) {

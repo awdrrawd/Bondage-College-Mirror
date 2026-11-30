@@ -29,7 +29,7 @@ function PreferenceSubscreenArousalLoad() {
 function PreferenceSubscreenArousalRun() {
 
 	// Draws the main labels and player
-	DrawCharacter(Player, 50, 50, 0.9, false);
+	DrawCharacter(Player, 50, 50, 0.9, { respectHeightRatio: false });
 	MainCanvas.textAlign = "left";
 	DrawText(TextGet("ArousalActive"), 550, 225, "Black", "Gray");
 	DrawText(TextGet("ArousalStutter"), 550, 460, "Black", "Gray");

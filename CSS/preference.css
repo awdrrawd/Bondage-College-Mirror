@@ -140,16 +140,18 @@
 
 .preference-settings-grid.preference-settings-aligned-grid {
 	grid-template-columns:
-		min-content minmax(0, max-content) min(40vh, 20vw)
+		min-content auto min(40vh, 20vw)
 		min-content;
 	grid-template-columns:
-		min-content minmax(0, max-content) min(40dvh, 20dvw)
+		min-content auto min(40dvh, 20dvw)
 		min-content;
 	align-items: center;
 }
 
 .preference-settings-grid.preference-settings-aligned-grid > * {
 	grid-column: 1 / -1;
+	min-height: min(6vh, 3vw);
+	min-height: min(6dvh, 3dvw);
 }
 
 .preference-settings-grid.preference-settings-aligned-grid .preference-settings-dropdown,
@@ -337,6 +339,10 @@
 #preference-censored-words-grid .preference-settings-word {
 	white-space: wrap;
 	word-break: break-all;
+}
+
+#preference-censored-words-subtitle {
+	font-size: 0.6em;
 }
 
 /* #endregion CensoredWords */

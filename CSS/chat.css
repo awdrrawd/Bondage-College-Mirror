@@ -29,6 +29,18 @@
 	background-color: black;
 }
 
+#chat-room-div > *:not(#chat-room-top-menu) {
+	font-size: 0.9em;
+}
+
+#chat-room-div:has([data-fontsize="small"]) > *:not(#chat-room-top-menu) {
+	font-size: 0.7em;
+}
+
+#chat-room-div:has([data-fontsize="large"]) > *:not(#chat-room-top-menu) {
+	font-size: 1.1em;
+}
+
 .chat-room-sep-div > button {
 	width: 100%;
 	height: 100%;
@@ -872,7 +884,8 @@
 #chat-room-top-menu,
 #chat-room-struggle-bar {
 	/* Keep synced _or_ fire up `ChatRoomInputResize()` after unhiding on of these elements */
-	height: 2em;
+	height: min(6vh, 3vw);
+	height: min(6dvh, 3dvw);
 }
 
 .chat-room-struggle-item {

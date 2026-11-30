@@ -207,9 +207,6 @@ function CommonParseCSV(str) {
  *
  * If the file has been cached already it'll use that.
  *
- * @warning Note that due to the way fetching is async, the
- * array you'll get back won't be populated until the fetch completes
- *
  * @param {string} url - URL to load
  * @returns {Promise<string[][]>}
  */
@@ -1452,7 +1449,7 @@ function CommonStringTitlecase(str) {
 function CommonSetDocumentTitle({ prefix, suffix } = {}) {
 	prefix ??= "";
 	suffix ??= "Bondage Club";
-	const showName = (Player.GraphicsSettings?.ShowNameInTitle ?? true) && Player.Name;
+	const showName = (Player.GameplaySettings?.ShowNameInTitle ?? true) && Player.Name;
 	const name = showName ? `${CharacterNickname(Player)} • ` : "";
 	document.title = `${prefix}${name}${suffix}`;
 }

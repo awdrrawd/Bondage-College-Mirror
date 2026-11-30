@@ -143,6 +143,14 @@ function OnlineGameDrawCharacter(C, X, Y, Zoom) {
 	if (ChatRoomGetGame() === "ClubCard") GameClubCardDrawCharacter(C, X, Y, Zoom);
 	if (ChatRoomGetGame() === "LARP") GameLARPDrawCharacter(C, X, Y, Zoom);
 	if (ChatRoomGetGame() === "MagicBattle") GameMagicBattleDrawCharacter(C, X, Y, Zoom);
+	if (ChatRoomGetGame() === "Prison") {
+		if (!ServerPlayerIsInChatRoom()) return;
+		// Draws the red prison timer for Pandora prisoners and green timer for guards
+		const color = PandoraPenitentiaryIsInmate(C) ? "#FF8080" : PandoraPenitentiaryIsGuard(C) ? "#80FF80" : null;
+		if (color !== null) {
+			DrawText(TimerToString((C.Game?.Prison?.Timer ?? 0) - CurrentTime), X + 252 * Zoom, Y + 922 * Zoom, color, "Black");
+		}
+	}
 }
 
 /**

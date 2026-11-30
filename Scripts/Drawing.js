@@ -241,67 +241,103 @@ function DrawArousalThermometer(X, Y, Zoom, Progress, Automatic, Orgasm) {
  * @returns {void} - Nothing
  */
 function DrawArousalMeter(C, X, Y, Zoom) {
-	if (ActivityAllowed() && PreferenceArousalAtLeast(C, "Manual"))
-		if (C.IsPlayer() || (C.ArousalSettings.Visible == "Access" && C.AllowItem) || C.ArousalSettings.Visible == "All")
-			if (C.IsPlayer() || Player.ArousalSettings.ShowOtherMeter) {
-				const orgasm = C.ArousalSettings.OrgasmTimer > 0;
-				if (Player.ArousalSettings.VFX != "VFXInactive" && C.ArousalSettings.Progress > 0 && PreferenceArousalAtLeast(C, "Hybrid")) {
-					const Progress = C.ArousalSettings.VibratorLevel;
+	if (!ActivityAllowed() || !PreferenceArousalAtLeast(C, "Manual")) return;
+	// Other characters only draw when the player wants their meter and that character allows it
+	if (!C.IsPlayer() && !Player.ArousalSettings.ShowOtherMeter) return;
+	if (!C.IsPlayer() && (C.ArousalSettings.Visible != "Access" || !C.AllowItem) && C.ArousalSettings.Visible != "All") return;
 
-					if (Progress > 0) {
-						const animationTimeMax = 5000; // 5 seconds
-						const animationTimeLeft = Math.min(C.ArousalSettings.ChangeTime - CommonTime(), 0) + animationTimeMax;
+	const orgasm = C.ArousalSettings.OrgasmTimer > 0;
+	const vibratorLevel = C.ArousalSettings.VibratorLevel;
+	if (
+		vibratorLevel > 0
+		&& C.ArousalSettings.Progress > 0
+		&& Player.ArousalSettings.VFX != "VFXInactive"
+		&& PreferenceArousalAtLeast(C, "Hybrid")
+	) {
+		const animationTimeMax = 5000; // 5 seconds
+		const animationTimeLeft = Math.min(C.ArousalSettings.ChangeTime - CommonTime(), 0) + animationTimeMax;
+		const animated = Player.ArousalSettings.VFX == "VFXAnimated"
+			|| (Player.ArousalSettings.VFX == "VFXAnimatedTemp" && animationTimeLeft > 0);
 
-						DrawArousalGlow(
-							X + (C.ArousalZoom ? 50 : 90) * Zoom,
-							Y + (C.ArousalZoom ? 200 : 400) * Zoom,
-							C.ArousalZoom ? Zoom : Zoom * 0.2,
-							Progress,
-							Player.ArousalSettings.VFX == "VFXAnimated" || (Player.ArousalSettings.VFX == "VFXAnimatedTemp" && C.ArousalSettings.ChangeTime != null && animationTimeLeft > 0),
-							Math.max(0, animationTimeLeft / animationTimeMax),
-							orgasm);
-					}
-				}
+		DrawArousalGlow(
+			X + (C.ArousalZoom ? 50 : 90) * Zoom,
+			Y + (C.ArousalZoom ? 200 : 400) * Zoom,
+			C.ArousalZoom ? Zoom : Zoom * 0.2,
+			vibratorLevel,
+			animated,
+			Math.max(0, animationTimeLeft / animationTimeMax),
+			orgasm);
+	}
 
-				DrawArousalThermometer(
-					X + (C.ArousalZoom ? 50 : 90) * Zoom,
-					Y + (C.ArousalZoom ? 200 : 400) * Zoom,
-					C.ArousalZoom ? Zoom : Zoom * 0.2,
-					C.ArousalSettings.Progress,
-					PreferenceArousalAtLeast(C, "Automatic"),
-					orgasm);
+	DrawArousalThermometer(
+		X + (C.ArousalZoom ? 50 : 90) * Zoom,
+		Y + (C.ArousalZoom ? 200 : 400) * Zoom,
+		C.ArousalZoom ? Zoom : Zoom * 0.2,
+		C.ArousalSettings.Progress,
+		PreferenceArousalAtLeast(C, "Automatic"),
+		orgasm);
 
-				if (C.ArousalZoom && C.ArousalSettings.OrgasmCount <= 9999) {
-					MainCanvas.font = CommonGetFont(Math.round(36 * Zoom).toString());
-					DrawText(C.ArousalSettings.OrgasmCount.toString(), X + 100 * Zoom, Y + 655 * Zoom, "Black", "Gray");
-					MainCanvas.font = CommonGetFont(36);
-				}
-			}
+	if (C.ArousalZoom && C.ArousalSettings.OrgasmCount <= 9999) {
+		MainCanvas.font = CommonGetFont(Math.round(36 * Zoom).toString());
+		DrawText(C.ArousalSettings.OrgasmCount.toString(), X + 100 * Zoom, Y + 655 * Zoom, "Black", "Gray");
+		MainCanvas.font = CommonGetFont(36);
+	}
 }
 
 /**
- * Refreshes the character if not all images are loaded and draw the character canvas on the main game screen
+ * Refreshes the character if not all images are loaded and draws the character on screen
+ * @overload
  * @param {Character} C - Character to draw
  * @param {number} X - Position of the character on the X axis
  * @param {number} Y - Position of the character on the Y axis
  * @param {number} Zoom - Zoom factor
- * @param {boolean} [IsHeightResizeAllowed=true] - Whether or not the settings allow for the height modifier to be applied
- * @param {CanvasRenderingContext2D} [DrawCanvas] - The canvas to draw to; If undefined `MainCanvas` is used
+ * @param {DrawCharacterOptions} [options] - What to draw with the character
+ * @returns {void}
+ */
+/**
+ * @deprecated Pass {@link DrawCharacterOptions} instead of the positional flags
+ * @overload
+ * @param {Character} C - Character to draw
+ * @param {number} X - Position of the character on the X axis
+ * @param {number} Y - Position of the character on the Y axis
+ * @param {number} Zoom - Zoom factor
+ * @param {boolean} [IsHeightResizeAllowed] - Whether the character's height modifier is applied
+ * @param {CanvasRenderingContext2D} [DestCanvas] - Canvas to draw the avatar to. Defaults to `MainCanvas`
+ * @returns {void}
+ */
+/**
+ * Refreshes the character if not all images are loaded and draws it on screen.
+ * @param {Character} C - Character to draw
+ * @param {number} X - Position of the character on the X axis
+ * @param {number} Y - Position of the character on the Y axis
+ * @param {number} Zoom - Zoom factor
+ * @param {DrawCharacterOptions | boolean} [options] - Drawing options, or the legacy height-ratio flag
+ * @param {CanvasRenderingContext2D} [legacyCanvas] - Legacy canvas, used when `options` is the height-ratio flag
  * @returns {void} - Nothing
  */
-/* eslint-disable-next-line */
-function DrawCharacter(C, X, Y, Zoom, IsHeightResizeAllowed, DrawCanvas) {
-	// There's a few screens that call us with an invalid character, mainly because screen loading doesn't track when
-	// it actually completes; for example, the Management screen crashes in here, because it can't initialize its NPCs
-	// before the text file for it has been loaded and translated.
-	if (!C) return;
+function DrawCharacter(C, X, Y, Zoom, options, legacyCanvas) {
+	if (!CommonIsObject(options)) {
+		// This function has an alternate signature:
+		// function DrawCharacter(C: Character, X: number, Y: number, Zoom: number, IsHeightResizeAllowed?: boolean, DestCanvas?: CanvasRenderingContext2D)
+		// Because I didn't want to bother fixing up all callers, instead rewrap the flattened old arguments into the new option-style
+		options = {
+			respectHeightRatio: options,
+			destCanvas: legacyCanvas,
+		};
+	}
 
-	// Record that the character was drawn this frame
-	DrawLastCharacters.push(C);
-
-	// FIXME: that whole parameter is dangerous, as there's a bunch of calls in here that blindly draw directly onto MainCanvas.
+	// FIXME: The destCanvas parameter is dangerous, as there's a bunch of calls in here that blindly draw directly onto MainCanvas.
 	// Since it's only ever used by KD, please keep it that way ❤️
-	if (!DrawCanvas) DrawCanvas = MainCanvas;
+	let {
+		respectHeightRatio = true,
+		destCanvas = MainCanvas,
+		drawAvatar = true,
+		drawName = true,
+		drawArousalMeter = false,
+		drawStatusBubble = false,
+		drawZones = false,
+		drawOverlay = true,
+	} = options;
 
 	const OverrideDark = (
 		CurrentModule == "MiniGame"
@@ -313,17 +349,20 @@ function DrawCharacter(C, X, Y, Zoom, IsHeightResizeAllowed, DrawCanvas) {
 		|| (CurrentScreen === "ChatRoom") && (ChatRoomMapViewIsActive() === true) && (CurrentCharacter == null)
 	);
 
-	if (
-		C.IsPlayer()
-		|| OverrideDark
-		|| Player.GetBlindLevel() < 3
-	) {
+	if (!C.IsPlayer() && !OverrideDark && Player.GetBlindLevel() >= 3) return;
+
+	const HeightRatio = respectHeightRatio ? C.HeightRatio : 1;
+	const BlurLevel = Player.GetBlurLevel();
+
+	if (drawAvatar) {
+		// Record that the character was drawn this frame
+		DrawLastCharacters.push(C);
 
 		CharacterCheckHooks(C, CurrentCharacter != null);
 
 		// If there's a fixed image to draw instead of the character
 		if (C.FixedImage != null) {
-			DrawImageZoomCanvas(C.FixedImage, DrawCanvas, 0, 0, 500, 1000, X, Y, 500 * Zoom, 1000 * Zoom);
+			DrawImageZoomCanvas(C.FixedImage, destCanvas, 0, 0, 500, 1000, X, Y, 500 * Zoom, 1000 * Zoom);
 			return;
 		}
 
@@ -387,8 +426,7 @@ function DrawCharacter(C, X, Y, Zoom, IsHeightResizeAllowed, DrawCanvas) {
 		// If we must flip the canvas vertically
 		const IsInverted = (CurrentScreen != "KinkyDungeon") ? CharacterAppearsInverted(C) : false;
 
-		// Get the height ratio and X & Y offsets based on it
-		const HeightRatio = (IsHeightResizeAllowed == null || IsHeightResizeAllowed == true) ? C.HeightRatio : 1;
+		// Get the X & Y offsets based on the HeightRatio
 		const XOffset = CharacterAppearanceXOffset(C, HeightRatio);
 		const YOffset = CharacterAppearanceYOffset(C, HeightRatio);
 
@@ -399,13 +437,12 @@ function DrawCharacter(C, X, Y, Zoom, IsHeightResizeAllowed, DrawCanvas) {
 		const DestY = (IsInverted || YCutOff) ? 0 : YOffset;
 
 		// Apply blur filter if needed
-		const BlurLevel = Player.GetBlurLevel();
 		const needsBlur = !C.IsPlayer() && !OverrideDark && BlurLevel > 0;
 		if (needsBlur) {
 			MainCanvas.filter = `blur(${BlurLevel}px)`;
 		}
 		// Draw the character
-		DrawImageEx(Canvas, DrawCanvas, X + XOffset * Zoom, Y + DestY * Zoom, {
+		DrawImageEx(Canvas, destCanvas, X + XOffset * Zoom, Y + DestY * Zoom, {
 			SourcePos: [0, YStart, Canvas.width, SourceHeight],
 			Width: 500 * HeightRatio * Zoom,
 			Height: (1000 - DestY) * Zoom,
@@ -416,46 +453,66 @@ function DrawCharacter(C, X, Y, Zoom, IsHeightResizeAllowed, DrawCanvas) {
 		if (needsBlur) {
 			MainCanvas.filter = 'none';
 		}
-
-		// Draw the arousal meter & game images on certain conditions
-		if (CurrentScreen != "ChatRoom" || ChatRoomHideIconState <= ChatRoomHideIconStateType.NO_ICONS) {
-			DrawArousalMeter(C, X, Y, Zoom);
-			OnlineGameDrawCharacter(C, X, Y, Zoom);
-			if (C.HasHiddenItems) DrawImageZoomCanvas("Screens/Character/Player/HiddenItem.png", DrawCanvas, 0, 0, 86, 86, X + 54 * Zoom, Y + 880 * Zoom, 70 * Zoom, 70 * Zoom);
-		}
-
-		// Draws the character focus zones if we need too
-		if (
-			C.FocusGroup?.Zone != null
-			&& CurrentScreen != "Preference"
-			&& !CommonIncludes(/** @type {const} */(["colorDefault", "colorExpression", "colorItem"]), DialogMenuMode)
-		) {
-
-			// Draw all the possible zones in transparent colors (gray if free, yellow if occupied, red if blocker)
-			for (const group of AssetGroup) {
-				if (group.Zone != null && group.Name != C.FocusGroup.Name) {
-					let Color = "#80808040";
-					if (group.IsItem() && InventoryGroupIsBlocked(C, group.Name)) Color = "#88000580";
-					else if (InventoryGet(C, group.Name) != null) Color = "#D5A30080";
-					DrawAssetGroupZone(C, group.Zone, Zoom, X, Y, HeightRatio, Color, 5);
-				}
-			}
-
-			// Draw the focused zone in cyan
-			DrawAssetGroupZone(C, C.FocusGroup.Zone, Zoom, X, Y, HeightRatio, "cyan");
-		}
-
-		// Draw the character name below herself
-		if ((C.Name != "") && ((CurrentModule == "Room") || (CurrentModule == "Online" && !(ServerPlayerIsInChatRoom() && ChatRoomHideIconState >= ChatRoomHideIconStateType.NO_NAME))) && (CurrentScreen != "Private") && (CurrentScreen != "PrivateBed") && (CurrentScreen != "PrivateRansom"))
-			if (!ServerPlayerIsInChatRoom() || !ChatRoomMapViewIsActive() || CurrentCharacter)
-				if ((!Player.IsBlind() && BlurLevel <= 10) || (Player.GameplaySettings && Player.GameplaySettings.SensDepChatLog == "SensDepLight")) {
-					DrawCanvas.font = CommonGetFont(30);
-					const NameOffset = ServerPlayerIsInChatRoom() && (ChatRoomCharacter.length > 5 || (ChatRoomCharacter.length == 5 && CommonPhotoMode)) && CurrentCharacter == null ? -4 : 0;
-					DrawText(CharacterNickname(C), X + 255 * Zoom, Y + 980 * Zoom + NameOffset, (CommonIsColor(C.LabelColor)) ? C.LabelColor : "White", "Black");
-					DrawCanvas.font = CommonGetFont(36);
-				}
-
 	}
+
+	if (drawArousalMeter) {
+		DrawArousalMeter(C, X, Y, Zoom);
+	}
+
+	if (drawOverlay) {
+		OnlineGameDrawCharacter(C, X, Y, Zoom);
+		// XXX: this should move
+		if (C.HasHiddenItems) DrawImageZoomCanvas("Screens/Character/Player/HiddenItem.png", destCanvas, 0, 0, 86, 86, X + 54 * Zoom, Y + 880 * Zoom, 70 * Zoom, 70 * Zoom);
+	}
+
+	if (drawStatusBubble) {
+		DrawStatus(C, X, Y, Zoom);
+	}
+
+	// Draws the character focus zones if we need too
+	if (drawZones) {
+		// Draw all the possible zones in transparent colors (cyan if selected, gray if free, yellow if occupied, red if blocker)
+		for (const group of AssetGroup) {
+			if (!group.Zone) continue;
+			const isSelected = group.Name === C.FocusGroup?.Name;
+			let Color = "#80808040";
+			if (isSelected) {
+				Color = "#00FFFF";
+			} else if (group.IsItem() && InventoryGroupIsBlocked(C, group.Name)) {
+				Color = "#88000580";
+			} else if (InventoryGet(C, group.Name) != null) {
+				Color = "#D5A30080";
+			}
+			DrawAssetGroupZone(C, group.Zone, Zoom, X, Y, HeightRatio, Color, isSelected ? 5 : 3);
+		}
+	}
+
+	// Draw the character name below herself
+	if (C.Name != "" && drawName) {
+		if ((!Player.IsBlind() && BlurLevel <= 10) || Player.GameplaySettings.SensDepChatLog == "SensDepLight") {
+			DrawCharacterName(C, X, Y, Zoom, { destCanvas: destCanvas });
+		}
+	}
+}
+
+
+/**
+ * Draw the character's name
+ * @param {Character} C
+ * @param {number} X
+ * @param {number} Y
+ * @param {number} Zoom
+ * @param {object} [options]
+ * @param {CanvasRenderingContext2D} [options.destCanvas]
+ * @param {number} [options.fontSizeZoom]
+ */
+function DrawCharacterName(C, X, Y, Zoom, options) {
+	let { destCanvas = MainCanvas, fontSizeZoom = Zoom } = options ?? {};
+	const currentFont = destCanvas.font;
+	destCanvas.font = CommonGetFont(Math.floor(30 * fontSizeZoom));
+	const NameOffset = ServerPlayerIsInChatRoom() && (ChatRoomCharacter.length > 5 || (ChatRoomCharacter.length == 5 && CommonPhotoMode)) && !CurrentCharacter ? -4 : 0;
+	DrawText(CharacterNickname(C), X + 255 * Zoom, Y + 980 * Zoom + NameOffset, (CommonIsColor(C.LabelColor)) ? C.LabelColor : "White", "Black");
+	destCanvas.font = currentFont;
 }
 
 /**

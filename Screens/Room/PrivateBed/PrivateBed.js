@@ -94,7 +94,7 @@ function PrivateBedDrawCharacter(C) {
 		C.PrivateBedMoveTimer = CommonTime() + 10000 + Math.round(Math.random() * 20000);
 	}
 	if (C.IsNpc() && (C.PrivateBedActivityTimer < CommonTime())) PrivateBedNPCActivity(C);
-	DrawCharacter(C, C.PrivateBedLeft, C.PrivateBedTop, 1);
+	DrawCharacter(C, C.PrivateBedLeft, C.PrivateBedTop, 1, { drawName: false, drawArousalMeter: true });
 }
 
 /**

@@ -308,7 +308,6 @@ class ContextualMenuManagerImpl {
 		const anchor = this.#anchor;
 		if (!menu || !anchor) return;
 		const canvasRect = MainCanvas.canvas.getBoundingClientRect();
-		ElementSetFontSize(menu, 24);
 		const rect = menu.getBoundingClientRect();
 		const placed = this.#offsetBoxIntoViewport(
 			rect.width,

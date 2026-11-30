@@ -975,67 +975,43 @@ function PrivateDrawCharacter() {
 
 	// For each character to draw (maximum 4 at a time)
 	for (let C = PrivateCharacterOffset; (C < PrivateCharacter.length && C < PrivateCharacterOffset + 4); C++) {
-
-		// Make sure the NPC is not already in bed
-		if (!PrivateCharacter[C].PrivateBed) {
-
-			// If the character is rent, she won't show in the room but her slot is still taken
-			if (NPCEventGet(PrivateCharacter[C], "SlaveMarketRent") <= CurrentTime) {
-
-				// If the character is sent to the asylum, she won't show in the room but her slot is still taken
-				if (NPCEventGet(PrivateCharacter[C], "AsylumSent") <= CurrentTime) {
-
-					// If the character is being brainwashed by the Infiltration team, she wont' show in the room but her slot is still taken
-					if (NPCEventGet(PrivateCharacter[C], "NPCBrainwashing") <= CurrentTime) {
-						// If the character is kidnapped by Pandora's Box, a ransom note will be shown
-						if (NPCEventGet(PrivateCharacter[C], "Kidnap") <= CurrentTime) {
-
-							// Draw the NPC and the cage if needed
-							if (PrivateCharacter[C].Cage) DrawImage("Screens/Room/Private/CageBack.png", X + (C - PrivateCharacterOffset) * 470, 0);
-							DrawCharacter(PrivateCharacter[C], X + (C - PrivateCharacterOffset) * 470, 0, 1);
-							if (PrivateCharacter[C].Cage) DrawImage("Screens/Room/Private/CageFront.png", X + (C - PrivateCharacterOffset) * 470, 0);
-							if (LogQuery("Cage", "PrivateRoom") && !LogQuery("BlockCage", "Rule"))
-								if ((!Player.Cage) || (C == 0))
-									if (!PrivateCharacter[C].IsOwner())
-										DrawButton(X + 205 + (C - PrivateCharacterOffset) * 470, 900, 90, 90, "", "White", "Icons/Cage.png");
-
-						} else DrawImage("Screens/Room/PrivateRansom/RansomNote.png", X + 160 + (C - PrivateCharacterOffset) * 470, 375);
-					} else {
-
-						// Draw the "X being interrogated" text
-						DrawText(PrivateCharacter[C].Name, X + 235 + (C - PrivateCharacterOffset) * 470, 420, "White", "Black");
-						DrawText(TextGet("Brainwash3Day"), X + 235 + (C - PrivateCharacterOffset) * 470, 500, "White", "Black");
-
-					}
-				} else {
-
-					// Draw the "X in the asylum for a day" text
-					DrawText(PrivateCharacter[C].Name, X + 235 + (C - PrivateCharacterOffset) * 470, 420, "White", "Black");
-					DrawText(TextGet("AsylumDay"), X + 235 + (C - PrivateCharacterOffset) * 470, 500, "White", "Black");
-
-				}
-
-			} else {
-
-				// Draw the "X on rental for a day" text
-				DrawText(PrivateCharacter[C].Name, X + 235 + (C - PrivateCharacterOffset) * 470, 420, "White", "Black");
-				DrawText(TextGet("RentalDay"), X + 235 + (C - PrivateCharacterOffset) * 470, 500, "White", "Black");
-
-			}
-
+		const char = PrivateCharacter[C];
+		const charOffset = C - PrivateCharacterOffset;
+		if (char.PrivateBed) {
+			DrawText(char.Name, X + 235 + charOffset * 470, 420, "White", "Black");
+			DrawText(TextGet("InBed"), X + 235 + charOffset * 470, 500, "White", "Black");
+			DrawButton(X + 205 + charOffset * 470, 900, 90, 90, "", "White", "Icons/Bed.png");
+		} else if (NPCEventGet(char, "SlaveMarketRent") > CurrentTime) {
+			DrawText(char.Name, X + 235 + charOffset * 470, 420, "White", "Black");
+			DrawText(TextGet("RentalDay"), X + 235 + charOffset * 470, 500, "White", "Black");
+		} else if (NPCEventGet(PrivateCharacter[C], "AsylumSent") > CurrentTime) {
+			DrawText(char.Name, X + 235 + charOffset * 470, 420, "White", "Black");
+			DrawText(TextGet("AsylumDay"), X + 235 + charOffset * 470, 500, "White", "Black");
+		} else if (NPCEventGet(char, "NPCBrainwashing") > CurrentTime) {
+			DrawText(char.Name, X + 235 + charOffset * 470, 420, "White", "Black");
+			DrawText(TextGet("Brainwash3Day"), X + 235 + charOffset * 470, 500, "White", "Black");
+		} else if (NPCEventGet(char, "Kidnap") > CurrentTime) {
+			DrawImage("Screens/Room/PrivateRansom/RansomNote.png", X + 160 + charOffset * 470, 375);
 		} else {
-
-			// Draw the "X on rental for a day" text
-			DrawText(PrivateCharacter[C].Name, X + 235 + (C - PrivateCharacterOffset) * 470, 420, "White", "Black");
-			DrawText(TextGet("InBed"), X + 235 + (C - PrivateCharacterOffset) * 470, 500, "White", "Black");
-			DrawButton(X + 205 + (C - PrivateCharacterOffset) * 470, 900, 90, 90, "", "White", "Icons/Bed.png");
-
+			// Draw the NPC and the cage if needed
+			if (char.Cage) {
+				DrawImage("Screens/Room/Private/CageBack.png", X + charOffset * 470, 0);
+			}
+			DrawCharacter(char, X + charOffset * 470, 0, 1, { drawName: false, drawArousalMeter: true });
+			if (char.Cage) {
+				DrawImage("Screens/Room/Private/CageFront.png", X + charOffset * 470, 0);
+			}
+			if (LogQuery("Cage", "PrivateRoom") && !LogQuery("BlockCage", "Rule") && (!Player.Cage || char.IsPlayer()) && !char.IsOwner()) {
+				// Player owns cages, isn't blocked from using them, can't self-cage unless they've been caged, and can't cage their NPC owner
+				DrawButton(X + 205 + charOffset * 470, 900, 90, 90, "", "White", "Icons/Cage.png");
+			}
 		}
 
 		// Draw the profile and switch position buttons
-		DrawButton(X + 85 + (C - PrivateCharacterOffset) * 470, 900, 90, 90, "", "White", "Icons/Character.png");
-		if ((C > 0) && (C < PrivateCharacter.length - 1)) DrawButton(X + 325 + (C - PrivateCharacterOffset) * 470, 900, 90, 90, "", "White", "Icons/Next.png");
-
+		DrawButton(X + 85 + charOffset * 470, 900, 90, 90, "", "White", "Icons/Character.png");
+		if (C > 0 && C < PrivateCharacter.length - 1) {
+			DrawButton(X + 325 + charOffset * 470, 900, 90, 90, "", "White", "Icons/Next.png");
+		}
 	}
 
 }

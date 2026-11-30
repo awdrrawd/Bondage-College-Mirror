@@ -16,7 +16,7 @@ var AssetBuyGroupMap = new Map();
 /** @type {Pose[]} */
 var Pose = [];
 /** A record mapping pose names to their respective {@link Pose}. */
-var PoseRecord = /** @type {Record<AssetPoseName, Pose>} */({});
+var PoseRecord = /** @type {Record<AssetPoseName, Pose>} */ ({});
 /**
  * A record mapping pose categories to sorting priorities.
  *
@@ -43,10 +43,10 @@ var AssetActivityMirrorGroups = new Map();
  * A record mapping all {@link Asset.IsLock} asset names to their respective assets.
  * @type {Record<AssetLockType, Asset>}
  */
-const AssetLocks = /** @type {Record<AssetLockType, Asset>} */({});
+const AssetLocks = /** @type {Record<AssetLockType, Asset>} */ ({});
 
 /** Special values for {@link AssetDefinition.PoseMapping} for hiding or using pose-agnostic assets. */
-const PoseType = /** @type {const} */({
+const PoseType = /** @type {const} */ ({
 	/**
 	 * Ensures that the asset is hidden for a specific pose.
 	 * Supercedes the old `HideForPose` property.
@@ -66,9 +66,10 @@ const PoseType = /** @type {const} */({
  * @returns {AssetGroup}
  */
 function AssetGroupAdd(Family, GroupDef) {
-	const AllowNone = typeof GroupDef.AllowNone === "boolean" ? GroupDef.AllowNone : true;
+	const AllowNone =
+		typeof GroupDef.AllowNone === "boolean" ? GroupDef.AllowNone : true;
 	/** @type {BCColor[]} */
-	const ColorSchema = (GroupDef.Color == null) ? ["Default"] : GroupDef.Color;
+	const ColorSchema = GroupDef.Color == null ? ["Default"] : GroupDef.Color;
 
 	/** @type {AssetGroup} */
 	const A = {
@@ -76,19 +77,21 @@ function AssetGroupAdd(Family, GroupDef) {
 		Name: AssetParseName(GroupDef.Group, `Group name "${GroupDef.Group}"`),
 		Description: GroupDef.Group,
 		Asset: [],
-		Category: (GroupDef.Category == null) ? "Appearance" : GroupDef.Category,
-		IsDefault: (GroupDef.Default == null) ? true : GroupDef.Default,
-		IsRestraint: (GroupDef.IsRestraint == null) ? false : GroupDef.IsRestraint,
+		Category: GroupDef.Category == null ? "Appearance" : GroupDef.Category,
+		IsDefault: GroupDef.Default == null ? true : GroupDef.Default,
+		IsRestraint: GroupDef.IsRestraint == null ? false : GroupDef.IsRestraint,
 		AllowNone,
-		AllowColorize: (GroupDef.AllowColorize == null) ? true : GroupDef.AllowColorize,
-		AllowCustomize: (GroupDef.AllowCustomize == null) ? true : GroupDef.AllowCustomize,
-		Random: (GroupDef.Random == null) ? true : GroupDef.Random,
+		AllowColorize:
+			GroupDef.AllowColorize == null ? true : GroupDef.AllowColorize,
+		AllowCustomize:
+			GroupDef.AllowCustomize == null ? true : GroupDef.AllowCustomize,
+		Random: GroupDef.Random == null ? true : GroupDef.Random,
 		ColorSchema,
-		ParentSize: (GroupDef.ParentSize == null) ? "" : GroupDef.ParentSize,
-		ParentColor: (GroupDef.ParentColor == null) ? "" : GroupDef.ParentColor,
-		Clothing: (GroupDef.Clothing == null) ? false : GroupDef.Clothing,
-		Underwear: (GroupDef.Underwear == null) ? false : GroupDef.Underwear,
-		BodyCosplay: (GroupDef.BodyCosplay == null) ? false : GroupDef.BodyCosplay,
+		ParentSize: GroupDef.ParentSize == null ? "" : GroupDef.ParentSize,
+		ParentColor: GroupDef.ParentColor == null ? "" : GroupDef.ParentColor,
+		Clothing: GroupDef.Clothing == null ? false : GroupDef.Clothing,
+		Underwear: GroupDef.Underwear == null ? false : GroupDef.Underwear,
+		BodyCosplay: GroupDef.BodyCosplay == null ? false : GroupDef.BodyCosplay,
 		Hide: GroupDef.Hide,
 		Block: GroupDef.Block,
 		Zone: GroupDef.Zone,
@@ -97,27 +100,46 @@ function AssetGroupAdd(Family, GroupDef) {
 		PoseMapping: GroupDef.PoseMapping || {},
 		AllowExpression: GroupDef.AllowExpression,
 		Effect: Array.isArray(GroupDef.Effect) ? GroupDef.Effect : [],
-		MirrorGroup: (GroupDef.MirrorGroup == null) ? "" : GroupDef.MirrorGroup,
-		RemoveItemOnRemove: (GroupDef.RemoveItemOnRemove == null) ? [] : GroupDef.RemoveItemOnRemove,
-		DrawingPriority: (GroupDef.Priority == null) ? AssetGroup.length : GroupDef.Priority,
-		DrawingBlink: (GroupDef.Blink == null) ? false : GroupDef.Blink,
-		InheritColor: (typeof GroupDef.InheritColor === "string" ? GroupDef.InheritColor : null),
+		MirrorGroup: GroupDef.MirrorGroup == null ? "" : GroupDef.MirrorGroup,
+		RemoveItemOnRemove:
+			GroupDef.RemoveItemOnRemove == null ? [] : GroupDef.RemoveItemOnRemove,
+		DrawingPriority:
+			GroupDef.Priority == null ? AssetGroup.length : GroupDef.Priority,
+		DrawingBlink: GroupDef.Blink == null ? false : GroupDef.Blink,
+		InheritColor:
+			typeof GroupDef.InheritColor === "string" ? GroupDef.InheritColor : null,
 		PreviewZone: GroupDef.PreviewZone,
 		DynamicGroupName: GroupDef.DynamicGroupName || GroupDef.Group,
 		MirrorActivitiesFrom: GroupDef.MirrorActivitiesFrom || undefined,
-		ArousalZone: (typeof GroupDef.ArousalZone === "string" ? GroupDef.ArousalZone : undefined),
+		ArousalZone:
+			typeof GroupDef.ArousalZone === "string"
+				? GroupDef.ArousalZone
+				: undefined,
 		ExpressionPrerequisite: GroupDef.ExpressionPrerequisite || [],
-		HasPreviewImages: typeof GroupDef.HasPreviewImages === "boolean" ? GroupDef.HasPreviewImages : AllowNone,
+		HasPreviewImages:
+			typeof GroupDef.HasPreviewImages === "boolean"
+				? GroupDef.HasPreviewImages
+				: AllowNone,
 		/** @type {() => this is AssetAppearanceGroup} */
-		IsAppearance() { return this.Category === "Appearance"; },
+		IsAppearance() {
+			return this.Category === "Appearance";
+		},
 		/** @type {() => this is AssetItemGroup} */
-		IsItem() { return this.Category === "Item"; },
+		IsItem() {
+			return this.Category === "Item";
+		},
 		/** @type {() => this is AssetScriptGroup} */
-		IsScript() { return this.Category === "Script"; },
+		IsScript() {
+			return this.Category === "Script";
+		},
 		/** @type {() => this is AssetExpressionGroup} */
-		HasExpression() { return (this.AllowExpression?.length ?? 0) !== 0; },
+		HasExpression() {
+			return (this.AllowExpression?.length ?? 0) !== 0;
+		},
 		/** @type {() => this is AssetAppearanceGroup} */
-		IsBody() { return this.Category === "Appearance" && this.IsDefault && !this.Clothing; },
+		IsBody() {
+			return this.Category === "Appearance" && this.IsDefault && !this.Clothing;
+		},
 	};
 	AssetGroupMap.set(A.Name, A);
 	AssetActivityMirrorGroupSet(A);
@@ -132,7 +154,10 @@ function AssetGroupAdd(Family, GroupDef) {
  * @returns {TopLeft.Data}
  */
 function AssetParseTopLeft(value, fallback) {
-	fallback = typeof fallback === "number" ? { [PoseType.DEFAULT]: fallback } : { ...fallback };
+	fallback =
+		typeof fallback === "number"
+			? { [PoseType.DEFAULT]: fallback }
+			: { ...fallback };
 	if (value == null) {
 		return fallback;
 	} else if (typeof value === "number") {
@@ -152,23 +177,29 @@ function AssetParseTopLeft(value, fallback) {
  * @param {null | string} [propName] The name of the underlying property for the purpose of error reporting
  * @returns {undefined | TopLeft.ItemData}
  */
-function ItemParseTopLeft(value, propName=null) {
+function ItemParseTopLeft(value, propName = null) {
 	if (!CommonIsObject(value)) {
-		// eslint-disable-next-line @typescript-eslint/restrict-template-expressions
-		throw new TypeError(`Invalid ${propName ?? "DrawingTop or DrawingLeft"} property type: ${value}`);
+
+		throw new TypeError(
+			`Invalid ${propName ?? "DrawingTop or DrawingLeft"} property type: ${value}`,
+		);
 	}
-	return CommonFromEntries(CommonEntries(value).map(([layerName, protoConfig]) => {
-		/** @type {TopLeft.DataMutable} */
-		let config;
-		if (CommonIsInteger(protoConfig)) {
-			config = { [PoseType.DEFAULT]: protoConfig };
-		} else if (CommonIsObject(protoConfig)) {
-			config = protoConfig;
-		} else {
-			throw new TypeError(`Invalid ${propName ?? "Top or Left"} value for layer "${layerName}": ${protoConfig}`);
-		}
-		return [layerName, config];
-	}));
+	return CommonFromEntries(
+		CommonEntries(value).map(([layerName, protoConfig]) => {
+			/** @type {TopLeft.DataMutable} */
+			let config;
+			if (CommonIsInteger(protoConfig)) {
+				config = { [PoseType.DEFAULT]: protoConfig };
+			} else if (CommonIsObject(protoConfig)) {
+				config = protoConfig;
+			} else {
+				throw new TypeError(
+					`Invalid ${propName ?? "Top or Left"} value for layer "${layerName}": ${protoConfig}`,
+				);
+			}
+			return [layerName, config];
+		}),
+	);
 }
 
 /**
@@ -178,7 +209,9 @@ function ItemParseTopLeft(value, propName=null) {
  */
 function AssetActivityMirrorGroupSet(group) {
 	if (group.MirrorActivitiesFrom) {
-		const mirrorGroups = AssetActivityMirrorGroups.get(group.MirrorActivitiesFrom);
+		const mirrorGroups = AssetActivityMirrorGroups.get(
+			group.MirrorActivitiesFrom,
+		);
 		if (mirrorGroups) {
 			mirrorGroups.push(group);
 			AssetActivityMirrorGroups.set(group.Name, mirrorGroups);
@@ -214,17 +247,22 @@ function AssetParseName(name, errMsgSuffix) {
 function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 	if (!GroupDef) {
 		// Backward compat, and cast because the parameter doesn't allow undefined
-		GroupDef = /** @type {AssetGroupDefinition} */ (AssetFemale3DCG.find(g => g.Group === Group.Name));
+		GroupDef = /** @type {AssetGroupDefinition} */ (
+			AssetFemale3DCG.find((g) => g.Group === Group.Name)
+		);
 	}
 	if (!GroupDef) {
 		// Temporary until everyone catches up
 		throw new Error(`Missing group definition object for ${AssetDef.Name}`);
 	}
 
-	const allowLock = typeof AssetDef.AllowLock === "boolean" ? AssetDef.AllowLock : false;
+	const allowLock =
+		typeof AssetDef.AllowLock === "boolean" ? AssetDef.AllowLock : false;
 	const difficulty = AssetDef.Difficulty ?? 0;
 
-	let allowEffect = allowLock ? CommonArrayConcatDedupe(AssetDef.AllowEffect ?? [], ["Lock"]) : AssetDef.AllowEffect;
+	let allowEffect = allowLock
+		? CommonArrayConcatDedupe(AssetDef.AllowEffect ?? [], ["Lock"])
+		: AssetDef.AllowEffect;
 	if (AssetDef.Effect) {
 		allowEffect = CommonArrayConcatDedupe(allowEffect ?? [], AssetDef.Effect);
 	}
@@ -240,63 +278,95 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 
 	/** @type {Mutable<Asset>} */
 	const A = {
-		Name: AssetParseName(AssetDef.Name, `Asset name "${Group.Name}/${AssetDef.Name}"`),
+		Name: AssetParseName(
+			AssetDef.Name,
+			`Asset name "${Group.Name}/${AssetDef.Name}"`,
+		),
 		Description: AssetDef.Name,
 		Group: Group,
 		ParentItem: AssetDef.ParentItem,
-		Enable: (AssetDef.Enable == null) ? true : AssetDef.Enable,
-		Visible: (AssetDef.Visible == null) ? true : AssetDef.Visible,
+		Enable: AssetDef.Enable == null ? true : AssetDef.Enable,
+		Visible: AssetDef.Visible == null ? true : AssetDef.Visible,
 		DrawOffset: AssetDef.DrawOffset,
-		NotVisibleOnScreen: Array.isArray(AssetDef.NotVisibleOnScreen) ? AssetDef.NotVisibleOnScreen : [],
-		Wear: (AssetDef.Wear == null) ? true : AssetDef.Wear,
-		Activity: (typeof AssetDef.Activity === "string" ? AssetDef.Activity : null),
-		ActivityAudio: Array.isArray(AssetDef.ActivityAudio) ? AssetDef.ActivityAudio : [],
-		AllowActivity: Array.isArray(AssetDef.AllowActivity) ? AssetDef.AllowActivity : [],
-		AllowActivityOn: Array.isArray(AssetDef.AllowActivityOn) ? AssetDef.AllowActivityOn : [],
-		ActivityExpression: Array.isArray(AssetDef.ActivityExpression) ? AssetDef.ActivityExpression : {},
+		NotVisibleOnScreen: Array.isArray(AssetDef.NotVisibleOnScreen)
+			? AssetDef.NotVisibleOnScreen
+			: [],
+		Wear: AssetDef.Wear == null ? true : AssetDef.Wear,
+		Activity: typeof AssetDef.Activity === "string" ? AssetDef.Activity : null,
+		ActivityAudio: Array.isArray(AssetDef.ActivityAudio)
+			? AssetDef.ActivityAudio
+			: [],
+		AllowActivity: Array.isArray(AssetDef.AllowActivity)
+			? AssetDef.AllowActivity
+			: [],
+		AllowActivityOn: Array.isArray(AssetDef.AllowActivityOn)
+			? AssetDef.AllowActivityOn
+			: [],
+		ActivityExpression: Array.isArray(AssetDef.ActivityExpression)
+			? AssetDef.ActivityExpression
+			: {},
 		BuyGroup: AssetDef.BuyGroup,
 		InventoryID: AssetDef.InventoryID,
-		Effect: (AssetDef.Effect == null) ? Group.Effect : AssetDef.Effect,
+		Effect: AssetDef.Effect == null ? Group.Effect : AssetDef.Effect,
 		Bonus: AssetDef.Bonus,
-		Block: (AssetDef.Block == null) ? Group.Block : AssetDef.Block,
-		Expose: (AssetDef.Expose == null) ? [] : AssetDef.Expose,
-		Hide: (AssetDef.Hide == null) ? Group.Hide : AssetDef.Hide,
+		Block: AssetDef.Block == null ? Group.Block : AssetDef.Block,
+		Expose: AssetDef.Expose == null ? [] : AssetDef.Expose,
+		Hide: AssetDef.Hide == null ? Group.Hide : AssetDef.Hide,
 		HideItem: AssetDef.HideItem,
 		HideItemExclude: AssetDef.HideItemExclude || [],
 		HideItemAttribute: AssetDef.HideItemAttribute || [],
-		Require: (!Array.isArray(AssetDef.Require) ? [] : AssetDef.Require),
-		SetPose: (AssetDef.SetPose == null) ? Group.SetPose : AssetDef.SetPose,
+		Require: !Array.isArray(AssetDef.Require) ? [] : AssetDef.Require,
+		SetPose: AssetDef.SetPose == null ? Group.SetPose : AssetDef.SetPose,
 		AllowActivePose: AssetDef.AllowActivePose,
-		Value: (AssetDef.Value == null) ? 0 : AssetDef.Value,
+		Value: AssetDef.Value == null ? 0 : AssetDef.Value,
 		NeverSell: AssetDef.NeverSell ?? false,
 		Difficulty: difficulty,
-		SelfBondage: (AssetDef.SelfBondage == null) ? 0 : AssetDef.SelfBondage,
-		SelfUnlock: (AssetDef.SelfUnlock == null) ? true : AssetDef.SelfUnlock,
-		ExclusiveUnlock: (AssetDef.ExclusiveUnlock == null) ? false : AssetDef.ExclusiveUnlock,
-		Random: (AssetDef.Random == null) ? true : AssetDef.Random,
-		RemoveAtLogin: (AssetDef.RemoveAtLogin == null) ? false : AssetDef.RemoveAtLogin,
-		WearTime: (AssetDef.Time == null) ? 0 : AssetDef.Time,
-		RemoveTime: (AssetDef.RemoveTime == null) ? ((AssetDef.Time == null) ? 0 : AssetDef.Time) : AssetDef.RemoveTime,
-		RemoveTimer: (AssetDef.RemoveTimer == null) ? 0 : AssetDef.RemoveTimer,
-		MaxTimer: (AssetDef.MaxTimer == null) ? 0 : AssetDef.MaxTimer,
-		HeightModifier: (AssetDef.Height == null) ? 0 : AssetDef.Height,
+		SelfBondage: AssetDef.SelfBondage == null ? 0 : AssetDef.SelfBondage,
+		SelfUnlock: AssetDef.SelfUnlock == null ? true : AssetDef.SelfUnlock,
+		ExclusiveUnlock:
+			AssetDef.ExclusiveUnlock == null ? false : AssetDef.ExclusiveUnlock,
+		Random: AssetDef.Random == null ? true : AssetDef.Random,
+		RemoveAtLogin:
+			AssetDef.RemoveAtLogin == null ? false : AssetDef.RemoveAtLogin,
+		WearTime: AssetDef.Time == null ? 0 : AssetDef.Time,
+		RemoveTime:
+			AssetDef.RemoveTime == null
+				? AssetDef.Time == null
+					? 0
+					: AssetDef.Time
+				: AssetDef.RemoveTime,
+		RemoveTimer: AssetDef.RemoveTimer == null ? 0 : AssetDef.RemoveTimer,
+		MaxTimer: AssetDef.MaxTimer == null ? 0 : AssetDef.MaxTimer,
+		HeightModifier: AssetDef.Height == null ? 0 : AssetDef.Height,
 		ZoomModifier: CommonClamp(AssetDef.Zoom ?? 1, 0.9, 1.0),
-		Prerequisite: (typeof AssetDef.Prerequisite === "string" ? [AssetDef.Prerequisite] : Array.isArray(AssetDef.Prerequisite) ? AssetDef.Prerequisite : []),
-		Extended: (AssetDef.Extended == null) ? false : AssetDef.Extended,
-		AlwaysExtend: (AssetDef.AlwaysExtend == null) ? false : AssetDef.AlwaysExtend,
-		AlwaysInteract: (AssetDef.AlwaysInteract == null) ? false : AssetDef.AlwaysInteract,
+		Prerequisite:
+			typeof AssetDef.Prerequisite === "string"
+				? [AssetDef.Prerequisite]
+				: Array.isArray(AssetDef.Prerequisite)
+					? AssetDef.Prerequisite
+					: [],
+		Extended: AssetDef.Extended == null ? false : AssetDef.Extended,
+		AlwaysExtend: AssetDef.AlwaysExtend == null ? false : AssetDef.AlwaysExtend,
+		AlwaysInteract:
+			AssetDef.AlwaysInteract == null ? false : AssetDef.AlwaysInteract,
 		AllowLock: allowLock,
-		LayerVisibility: (AssetDef.LayerVisibility == null) ? false : AssetDef.LayerVisibility,
-		IsLock: (AssetDef.IsLock == null) ? false : AssetDef.IsLock,
-		PickDifficulty: (AssetDef.PickDifficulty == null) ? 0 : AssetDef.PickDifficulty,
-		OwnerOnly: (AssetDef.OwnerOnly == null) ? false : AssetDef.OwnerOnly,
-		LoverOnly: (AssetDef.LoverOnly == null) ? false : AssetDef.LoverOnly,
-		FamilyOnly: (AssetDef.FamilyOnly == null) ? false : AssetDef.FamilyOnly,
+		LayerVisibility:
+			AssetDef.LayerVisibility == null ? false : AssetDef.LayerVisibility,
+		IsLock: AssetDef.IsLock == null ? false : AssetDef.IsLock,
+		PickDifficulty:
+			AssetDef.PickDifficulty == null ? 0 : AssetDef.PickDifficulty,
+		OwnerOnly: AssetDef.OwnerOnly == null ? false : AssetDef.OwnerOnly,
+		LoverOnly: AssetDef.LoverOnly == null ? false : AssetDef.LoverOnly,
+		FamilyOnly: AssetDef.FamilyOnly == null ? false : AssetDef.FamilyOnly,
 		ExpressionTrigger: AssetDef.ExpressionTrigger,
-		RemoveItemOnRemove: (AssetDef.RemoveItemOnRemove == null) ? Group.RemoveItemOnRemove : Group.RemoveItemOnRemove.concat(AssetDef.RemoveItemOnRemove),
+		RemoveItemOnRemove:
+			AssetDef.RemoveItemOnRemove == null
+				? Group.RemoveItemOnRemove
+				: Group.RemoveItemOnRemove.concat(AssetDef.RemoveItemOnRemove),
 		AllowEffect: allowEffect,
 		AllowBlock: AssetDef.AllowBlock,
-		AllowTighten: AssetDef.AllowTighten ?? (AssetDef.IsRestraint || difficulty > 0),
+		AllowTighten:
+			AssetDef.AllowTighten ?? (AssetDef.IsRestraint || difficulty > 0),
 		AllowHide: AssetDef.AllowHide,
 		AllowHideItem: AssetDef.AllowHideItem,
 		DefaultColor: [],
@@ -304,43 +374,116 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 		Audio: AssetDef.Audio,
 		Category: AssetDef.Category,
 		Fetish: AssetDef.Fetish,
-		ArousalZone: typeof AssetDef.ArousalZone === "string" ? AssetDef.ArousalZone : (Group.ArousalZone ? Group.ArousalZone : /** @type {AssetGroupItemName} */ (Group.Name)),
-		IsRestraint: (AssetDef.IsRestraint == null) ? ((Group.IsRestraint == null) ? false : Group.IsRestraint) : AssetDef.IsRestraint,
-		BodyCosplay: (AssetDef.BodyCosplay == null) ? Group.BodyCosplay : AssetDef.BodyCosplay,
-		OverrideBlinking: (AssetDef.OverrideBlinking == null) ? false : AssetDef.OverrideBlinking,
+		ArousalZone:
+			typeof AssetDef.ArousalZone === "string"
+				? AssetDef.ArousalZone
+				: Group.ArousalZone
+					? Group.ArousalZone
+					: /** @type {AssetGroupItemName} */ (Group.Name),
+		IsRestraint:
+			AssetDef.IsRestraint == null
+				? Group.IsRestraint == null
+					? false
+					: Group.IsRestraint
+				: AssetDef.IsRestraint,
+		BodyCosplay:
+			AssetDef.BodyCosplay == null ? Group.BodyCosplay : AssetDef.BodyCosplay,
+		OverrideBlinking:
+			AssetDef.OverrideBlinking == null ? false : AssetDef.OverrideBlinking,
 		DialogSortOverride: AssetDef.DialogSortOverride,
-		DynamicDescription: (typeof AssetDef.DynamicDescription === 'function') ? AssetDef.DynamicDescription : function () { return this.Description; },
-		DynamicPreviewImage: (typeof AssetDef.DynamicPreviewImage === 'function') ? AssetDef.DynamicPreviewImage : function () { return ""; },
-		DynamicAllowInventoryAdd: (typeof AssetDef.DynamicAllowInventoryAdd === 'function') ? AssetDef.DynamicAllowInventoryAdd : function () { return true; },
-		DynamicName: (typeof AssetDef.DynamicName === 'function') ? AssetDef.DynamicName : function () { return this.Name; },
-		DynamicGroupName: (AssetDef.DynamicGroupName || Group.DynamicGroupName),
-		DynamicActivity: (typeof AssetDef.DynamicActivity === 'function') ? AssetDef.DynamicActivity : function () { return AssetDef.Activity; },
-		DynamicAudio: (typeof AssetDef.DynamicAudio === 'function') ? AssetDef.DynamicAudio : null,
-		AllowRemoveExclusive: typeof AssetDef.AllowRemoveExclusive === 'boolean' ? AssetDef.AllowRemoveExclusive : false,
+		DynamicDescription:
+			typeof AssetDef.DynamicDescription === "function"
+				? AssetDef.DynamicDescription
+				: function () {
+					return this.Description;
+				},
+		DynamicPreviewImage:
+			typeof AssetDef.DynamicPreviewImage === "function"
+				? AssetDef.DynamicPreviewImage
+				: function () {
+					return "";
+				},
+		DynamicAllowInventoryAdd:
+			typeof AssetDef.DynamicAllowInventoryAdd === "function"
+				? AssetDef.DynamicAllowInventoryAdd
+				: function () {
+					return true;
+				},
+		DynamicName:
+			typeof AssetDef.DynamicName === "function"
+				? AssetDef.DynamicName
+				: function () {
+					return this.Name;
+				},
+		DynamicGroupName: AssetDef.DynamicGroupName || Group.DynamicGroupName,
+		DynamicActivity:
+			typeof AssetDef.DynamicActivity === "function"
+				? AssetDef.DynamicActivity
+				: function () {
+					return AssetDef.Activity;
+				},
+		DynamicAudio:
+			typeof AssetDef.DynamicAudio === "function"
+				? AssetDef.DynamicAudio
+				: null,
+		AllowRemoveExclusive:
+			typeof AssetDef.AllowRemoveExclusive === "boolean"
+				? AssetDef.AllowRemoveExclusive
+				: false,
 		InheritColor: AssetDef.InheritColor || Group.InheritColor,
-		DynamicBeforeDraw: (typeof AssetDef.DynamicBeforeDraw === 'boolean') ? AssetDef.DynamicBeforeDraw : false,
-		DynamicAfterDraw: (typeof AssetDef.DynamicAfterDraw === 'boolean') ? AssetDef.DynamicAfterDraw : false,
-		DynamicScriptDraw: (typeof AssetDef.DynamicScriptDraw === 'boolean') ? AssetDef.DynamicScriptDraw : false,
-		CreateLayerTypes: Array.isArray(AssetDef.CreateLayerTypes) ? AssetDef.CreateLayerTypes : [],
+		DynamicBeforeDraw:
+			typeof AssetDef.DynamicBeforeDraw === "boolean"
+				? AssetDef.DynamicBeforeDraw
+				: false,
+		DynamicAfterDraw:
+			typeof AssetDef.DynamicAfterDraw === "boolean"
+				? AssetDef.DynamicAfterDraw
+				: false,
+		DynamicScriptDraw:
+			typeof AssetDef.DynamicScriptDraw === "boolean"
+				? AssetDef.DynamicScriptDraw
+				: false,
+		CreateLayerTypes: Array.isArray(AssetDef.CreateLayerTypes)
+			? AssetDef.CreateLayerTypes
+			: [],
 		AllowLockType: null,
 		AvailableLocations: AssetDef.AvailableLocations || [],
 		OverrideHeight: AssetDef.OverrideHeight,
-		DrawLocks: allowLock && (typeof AssetDef.DrawLocks === "boolean" ? AssetDef.DrawLocks : true),
+		DrawLocks:
+			allowLock &&
+			(typeof AssetDef.DrawLocks === "boolean" ? AssetDef.DrawLocks : true),
 		AllowExpression: allowExpression,
 		MirrorExpression: AssetDef.MirrorExpression,
-		FixedPosition: typeof AssetDef.FixedPosition === "boolean" ? AssetDef.FixedPosition : false,
+		FixedPosition:
+			typeof AssetDef.FixedPosition === "boolean"
+				? AssetDef.FixedPosition
+				: false,
 		Layer: [],
 		ColorableLayerCount: 0,
-		CustomBlindBackground: typeof AssetDef.CustomBlindBackground === 'string' ? AssetDef.CustomBlindBackground : undefined,
+		CustomBlindBackground:
+			typeof AssetDef.CustomBlindBackground === "string"
+				? AssetDef.CustomBlindBackground
+				: undefined,
 		Attribute: AssetDef.Attribute || [],
 		PreviewIcons: AssetDef.PreviewIcons || [],
 		Tint: Array.isArray(AssetDef.Tint) ? AssetDef.Tint : [],
 		AllowTint: Array.isArray(AssetDef.Tint) && AssetDef.Tint.length > 0,
-		DefaultTint: typeof AssetDef.DefaultTint === "string" ? AssetDef.DefaultTint : undefined,
+		DefaultTint:
+			typeof AssetDef.DefaultTint === "string"
+				? AssetDef.DefaultTint
+				: undefined,
 		Gender: AssetDef.Gender,
-		CraftGroup: typeof AssetDef.CraftGroup === "string" ? AssetDef.CraftGroup : AssetDef.Name,
-		ExpressionPrerequisite: Array.isArray(AssetDef.ExpressionPrerequisite) ? AssetDef.ExpressionPrerequisite : Group.ExpressionPrerequisite,
-		AllowColorize: typeof AssetDef.AllowColorize === "boolean" ? AssetDef.AllowColorize : Group.AllowColorize,
+		CraftGroup:
+			typeof AssetDef.CraftGroup === "string"
+				? AssetDef.CraftGroup
+				: AssetDef.Name,
+		ExpressionPrerequisite: Array.isArray(AssetDef.ExpressionPrerequisite)
+			? AssetDef.ExpressionPrerequisite
+			: Group.ExpressionPrerequisite,
+		AllowColorize:
+			typeof AssetDef.AllowColorize === "boolean"
+				? AssetDef.AllowColorize
+				: Group.AllowColorize,
 	};
 
 	if (A.SetPose || A.AllowActivePose) {
@@ -349,7 +492,12 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 
 	const layers = AssetDef.Layer ? [...AssetDef.Layer] : [{}];
 	if (A.DrawLocks) {
-		layers.push({ Name: "Lock", LockLayer: true, AllowColorize: false, ParentGroup: {} });
+		layers.push({
+			Name: "Lock",
+			LockLayer: true,
+			AllowColorize: false,
+			ParentGroup: {},
+		});
 	}
 	A.Layer = layers.map((Layer, I) => {
 		Layer.InheritPoseMappingFields ??= AssetDef.InheritPoseMappingFields;
@@ -362,14 +510,21 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 		}
 
 		const layerDef = layers[i];
-		const copiedLayer = A.Layer.find(l => l.Name === layerDef.CopyLayerPoseMapping);
+		const copiedLayer = A.Layer.find(
+			(l) => l.Name === layerDef.CopyLayerPoseMapping,
+		);
 		if (copiedLayer) {
 			if (!copiedLayer.PoseMapping) {
-				throw new Error(`${A.Group.Name}:${A.Name}:${layer.Name}: Trying to copy a null-valued pose mapping from layer "${copiedLayer.Name}"`);
+				throw new Error(
+					`${A.Group.Name}:${A.Name}:${layer.Name}: Trying to copy a null-valued pose mapping from layer "${copiedLayer.Name}"`,
+				);
 			}
-			/** @type {Mutable<AssetLayer>} */(layer).PoseMapping = AssetParsePoseMapping(
-				layerDef.PoseMapping, copiedLayer.PoseMapping, layerDef.InheritPoseMappingFields,
-			);
+			/** @type {Mutable<AssetLayer>} */ (layer).PoseMapping =
+				AssetParsePoseMapping(
+					layerDef.PoseMapping,
+					copiedLayer.PoseMapping,
+					layerDef.InheritPoseMappingFields,
+				);
 		}
 	});
 
@@ -378,16 +533,20 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 
 	// Unwearable assets are not visible but can be overwritten
 	if (!A.Wear && AssetDef.Visible != true) A.Visible = false;
-	/** @type {Asset[]} */(Group.Asset).push(A);
+	/** @type {Asset[]} */ (Group.Asset).push(A);
 	AssetMap.set(`${Group.Name}/${A.Name}`, A);
 	Asset.push(A);
 	if (A.IsLock) {
-		AssetLocks[/** @type {AssetLockType} */(A.Name)] = A;
+		AssetLocks[/** @type {AssetLockType} */ (A.Name)] = A;
 	}
 
 	// Initialize the extended item data of archetypical items
 	if (ExtendedConfig) {
-		let assetBaseConfig = AssetFindExtendedConfig(ExtendedConfig, A.Group.Name, A.Name);
+		let assetBaseConfig = AssetFindExtendedConfig(
+			ExtendedConfig,
+			A.Group.Name,
+			A.Name,
+		);
 		if (A.Group.HasExpression()) {
 			// Automatically convert expression groups to extended items, utilizing its baseline properties for `Expression`
 			A.Extended = true;
@@ -398,7 +557,10 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 			try {
 				AssetBuildExtended(A, assetBaseConfig, ExtendedConfig);
 			} catch (e) {
-				throw new Error(`${A.Group.Name}:${A.Name}: Failed to load extended config`, { cause: e });
+				throw new Error(
+					`${A.Group.Name}:${A.Name}: Failed to load extended config`,
+					{ cause: e },
+				);
 			}
 		}
 	}
@@ -406,8 +568,11 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 	// Ensure that restraints do not have clothing-exclusive properties and vice versa
 	/** @type {AssetAppearancePrerequisite[]} */
 	const appearancePreqs = [
-		"HasBreasts", "HasFlatChest", "HasVagina", "HasPenis",
-		...Pose.map(i => /** @type {const} */(`Can${i.Name}`)),
+		"HasBreasts",
+		"HasFlatChest",
+		"HasVagina",
+		"HasPenis",
+		...Pose.map((i) => /** @type {const} */ (`Can${i.Name}`)),
 	];
 	switch (Group.Category) {
 		case "Item":
@@ -434,7 +599,9 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 			A.MaxTimer = 0;
 			A.OwnerOnly = false;
 			A.PickDifficulty = 0;
-			A.Prerequisite = A.Prerequisite.filter(i => appearancePreqs.includes(i));
+			A.Prerequisite = A.Prerequisite.filter((i) =>
+				appearancePreqs.includes(i),
+			);
 			A.RemoveTime = 0;
 			A.RemoveTimer = 0;
 			A.SelfBondage = 0;
@@ -456,7 +623,12 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
  * @param {Partial<Pick<Asset, "AllowActivePose" | "SetPose" | "Prerequisite" | "Effect">>} asset The asset or any other object with the expected asset interface subset
  * @returns {{ Prerequisite?: AssetPrerequisite[], AllowActivePose?: AssetPoseName[], SetPose?: AssetPoseName[] }} The newly generated prerequisites
  */
-function AssetParsePosePrerequisite({ SetPose, AllowActivePose, Effect, Prerequisite }) {
+function AssetParsePosePrerequisite({
+	SetPose,
+	AllowActivePose,
+	Effect,
+	Prerequisite,
+}) {
 	if (SetPose == null) {
 		if (AllowActivePose?.length) {
 			SetPose = AllowActivePose.slice(0, 1);
@@ -465,31 +637,38 @@ function AssetParsePosePrerequisite({ SetPose, AllowActivePose, Effect, Prerequi
 		}
 	}
 
-	const allowActivePose = CommonArrayConcatDedupe([...SetPose], AllowActivePose || []);
+	const allowActivePose = CommonArrayConcatDedupe(
+		[...SetPose],
+		AllowActivePose || [],
+	);
 	const poseMapping = PoseToMapping.Array(allowActivePose);
 
 	// Automatically add support for `BodyFull` poses, which are a bit weird in the sense that
 	// they're sort of a combination of (hypothetical) `BodyUpper` and `BodyLower` poses
 	if (
-		(poseMapping.BodyUpper || poseMapping.BodyLower)
-		&& (!poseMapping.BodyUpper || poseMapping.BodyUpper.includes("BackElbowTouch"))
-		&& (!poseMapping.BodyLower || poseMapping.BodyLower.includes("Kneel"))
+		(poseMapping.BodyUpper || poseMapping.BodyLower) &&
+		(!poseMapping.BodyUpper ||
+			poseMapping.BodyUpper.includes("BackElbowTouch")) &&
+		(!poseMapping.BodyLower || poseMapping.BodyLower.includes("Kneel"))
 	) {
 		// Add explicit Hogtied support if `Kneel` and/or `BackElbowTouch` are set
 		CommonArrayConcatDedupe(allowActivePose, ["Hogtied"]);
 	}
 	if (
-		!poseMapping.BodyUpper
-		&& poseMapping.BodyLower
-		&& poseMapping.BodyLower.includes("Kneel")
+		!poseMapping.BodyUpper &&
+		poseMapping.BodyLower &&
+		poseMapping.BodyLower.includes("Kneel")
 	) {
 		// Add explicit AllFours support if `Kneel` is set and no `BodyUpper` poses are set
 		CommonArrayConcatDedupe(allowActivePose, ["AllFours"]);
 	}
 
 	/** @type {AssetPrerequisite[]} */
-	const posePrerequisite = SetPose.map(i => /** @type {const} */(`Can${i}`));
-	if (PoseAllStanding.some(p => SetPose.includes(p)) && !allowActivePose.includes("Kneel")) {
+	const posePrerequisite = SetPose.map((i) => /** @type {const} */ (`Can${i}`));
+	if (
+		PoseAllStanding.some((p) => SetPose.includes(p)) &&
+		!allowActivePose.includes("Kneel")
+	) {
 		posePrerequisite.push("NotKneeling");
 	}
 
@@ -498,7 +677,10 @@ function AssetParsePosePrerequisite({ SetPose, AllowActivePose, Effect, Prerequi
 	}
 
 	return {
-		Prerequisite: CommonArrayConcatDedupe([...(Prerequisite || [])], posePrerequisite),
+		Prerequisite: CommonArrayConcatDedupe(
+			[...(Prerequisite || [])],
+			posePrerequisite,
+		),
 		AllowActivePose: allowActivePose,
 		SetPose: [...SetPose],
 	};
@@ -531,14 +713,15 @@ var AssetResolveCopyConfig = {
 		// Check if a buygroup is already present in one of the super configs
 		/** @type {number | undefined} */
 		let stop = undefined;
-		const buyGroup = configList.find((cfg, i) => {
-			if (cfg.BuyGroup) {
-				stop = Math.max(1, i);
-				return true;
-			} else {
-				return false;
-			}
-		})?.BuyGroup ?? topConfig.Name;
+		const buyGroup =
+			configList.find((cfg, i) => {
+				if (cfg.BuyGroup) {
+					stop = Math.max(1, i);
+					return true;
+				} else {
+					return false;
+				}
+			})?.BuyGroup ?? topConfig.Name;
 		if (buyGroup == null) {
 			// Only relevant if an extended config (instead of a normal one) somehow gets passed
 			return;
@@ -564,7 +747,15 @@ var AssetResolveCopyConfig = {
 	 * @param {boolean} setBuyGroup - Whether to automatically assign a buygroup to the config and, if required, all `CopyConfig`-referenced super configs
 	 * @returns {null | T} - The original config merged with its to-be copied super configs. Returns `null` if an error is encountered.
 	 */
-	_Resolve: function _Resolve(config, assetName, groupName, configRecord, configType, configValidator=null, setBuyGroup=false) {
+	_Resolve: function _Resolve(
+		config,
+		assetName,
+		groupName,
+		configRecord,
+		configType,
+		configValidator = null,
+		setBuyGroup = false,
+	) {
 		const key = `${groupName}:${assetName}`;
 		const visitedKeys = new Set([key]);
 		const visitedConfigs = [config];
@@ -573,13 +764,18 @@ var AssetResolveCopyConfig = {
 			const superKey = `${GroupName ?? groupName}:${AssetName}`;
 
 			if (visitedKeys.has(superKey)) {
-				console.error(`Found cyclic ${configType} CopyConfig reference ${superKey} in ${key}:`, visitedKeys);
+				console.error(
+					`Found cyclic ${configType} CopyConfig reference ${superKey} in ${key}:`,
+					visitedKeys,
+				);
 				return null;
 			}
 
 			const superConfig = configRecord[GroupName ?? groupName]?.[AssetName];
 			if (!superConfig) {
-				console.error(`${superKey} ${configType} CopyConfig not found for ${key}`);
+				console.error(
+					`${superKey} ${configType} CopyConfig not found for ${key}`,
+				);
 				return null;
 			} else if (configValidator?.(config, superConfig, key, superKey)) {
 				return null;
@@ -606,9 +802,16 @@ var AssetResolveCopyConfig = {
 	 * Validator for extended item configs
 	 * @type {AssetCopyConfigValidator<AssetArchetypeConfig>}
 	 */
-	_ExtendedValidator: function _ExtendedValidator(config, superConfig, key, superKey) {
+	_ExtendedValidator: function _ExtendedValidator(
+		config,
+		superConfig,
+		key,
+		superKey,
+	) {
 		if (config.Archetype !== superConfig.Archetype) {
-			console.error(`Archetype for ${superKey} (${superConfig.Archetype}) doesn't match archetype for ${key} (${config.Archetype})`);
+			console.error(
+				`Archetype for ${superKey} (${superConfig.Archetype}) doesn't match archetype for ${key} (${config.Archetype})`,
+			);
 			return true;
 		} else {
 			return false;
@@ -625,8 +828,13 @@ var AssetResolveCopyConfig = {
 	 */
 	AssetDefinition: function AssetDefinition(assetDef, groupName, assetRecord) {
 		return AssetResolveCopyConfig._Resolve(
-			assetDef, assetDef.Name, groupName, assetRecord,
-			"AssetDefinition", undefined, assetDef.CopyConfig?.BuyGroup,
+			assetDef,
+			assetDef.Name,
+			groupName,
+			assetRecord,
+			"AssetDefinition",
+			undefined,
+			assetDef.CopyConfig?.BuyGroup,
 		);
 	},
 
@@ -638,9 +846,17 @@ var AssetResolveCopyConfig = {
 	 * @returns {null | AssetArchetypeConfig} - The oiginally passed base item configuration.
 	 * Returns `null` instead if an error was encountered.
 	 */
-	ExtendedItemConfig: function ExtendedItemConfig(asset, config, extendedConfig) {
+	ExtendedItemConfig: function ExtendedItemConfig(
+		asset,
+		config,
+		extendedConfig,
+	) {
 		return AssetResolveCopyConfig._Resolve(
-			config, asset.Name, asset.Group.Name, extendedConfig, "ExtendedItemConfig",
+			config,
+			asset.Name,
+			asset.Group.Name,
+			extendedConfig,
+			"ExtendedItemConfig",
 			AssetResolveCopyConfig._ExtendedValidator,
 		);
 	},
@@ -656,8 +872,18 @@ var AssetResolveCopyConfig = {
  * @param {boolean} createCallbacks
  * @returns {null | AssetArchetypeData} - The extended itemdata or `null` if an error was encoutered
  */
-function AssetBuildExtended(A, baseConfig, extendedConfig, parentOption=null, createCallbacks=true) {
-	const config = AssetResolveCopyConfig.ExtendedItemConfig(A, baseConfig, extendedConfig);
+function AssetBuildExtended(
+	A,
+	baseConfig,
+	extendedConfig,
+	parentOption = null,
+	createCallbacks = true,
+) {
+	const config = AssetResolveCopyConfig.ExtendedItemConfig(
+		A,
+		baseConfig,
+		extendedConfig,
+	);
 	if (config === null) {
 		return null;
 	}
@@ -686,7 +912,7 @@ function AssetBuildExtended(A, baseConfig, extendedConfig, parentOption=null, cr
 	}
 
 	if (!A.Archetype && parentOption == null) {
-		/** @type {Mutable<Asset>} */(A).Archetype = config.Archetype;
+		/** @type {Mutable<Asset>} */ (A).Archetype = config.Archetype;
 	}
 	return data;
 }
@@ -714,32 +940,78 @@ function AssetFindExtendedConfig(ExtendedConfig, GroupName, AssetName) {
  * @returns {AssetLayer} - A Layer object representing the drawable properties of the given layer
  */
 function AssetMapLayer(Layer, A, I, AssetDef, GroupDef) {
-	const minOpacity = A.EditOpacity ? AssetParseOpacity(Layer.MinOpacity ?? AssetDef.MinOpacity ?? GroupDef.MinOpacity ?? 1, 0, 1) : 1;
-	const maxOpacity = A.EditOpacity ? AssetParseOpacity(Layer.MaxOpacity ?? AssetDef.MaxOpacity ?? GroupDef.MaxOpacity ?? 1, 0, 1) : 1;
-	const opacity = AssetParseOpacity(Layer.Opacity ?? AssetDef.Opacity, minOpacity, maxOpacity);
-	const allowColorize = !Layer.TextureMask && (typeof Layer.AllowColorize === "boolean" ? Layer.AllowColorize : A.AllowColorize);
+	const minOpacity = A.EditOpacity
+		? AssetParseOpacity(
+			Layer.MinOpacity ?? AssetDef.MinOpacity ?? GroupDef.MinOpacity ?? 1,
+			0,
+			1,
+		)
+		: 1;
+	const maxOpacity = A.EditOpacity
+		? AssetParseOpacity(
+			Layer.MaxOpacity ?? AssetDef.MaxOpacity ?? GroupDef.MaxOpacity ?? 1,
+			0,
+			1,
+		)
+		: 1;
+	const opacity = AssetParseOpacity(
+		Layer.Opacity ?? AssetDef.Opacity,
+		minOpacity,
+		maxOpacity,
+	);
+	const allowColorize =
+		!Layer.TextureMask &&
+		(typeof Layer.AllowColorize === "boolean"
+			? Layer.AllowColorize
+			: A.AllowColorize);
 
 	/** @type {AssetLayer} */
 	const L = {
-		Name: AssetParseName(Layer.Name || null, `Layer name "${A.Group.Name}/${A.Name}/${Layer.Name || null}"`),
+		Name: AssetParseName(
+			Layer.Name || null,
+			`Layer name "${A.Group.Name}/${A.Name}/${Layer.Name || null}"`,
+		),
 		AllowColorize: allowColorize,
-		Color: allowColorize ? AssetParseLayerColor(A.Group.ColorSchema[0], Layer.Color) : [],
-		CopyLayerColor: typeof Layer.CopyLayerColor === "string" ? Layer.CopyLayerColor : null,
+		Color: allowColorize
+			? AssetParseLayerColor(A.Group.ColorSchema[0], Layer.Color)
+			: [],
+		CopyLayerColor:
+			typeof Layer.CopyLayerColor === "string" ? Layer.CopyLayerColor : null,
 		ColorGroup: typeof Layer.ColorGroup === "string" ? Layer.ColorGroup : null,
-		HideColoring: typeof Layer.HideColoring === "boolean" ? Layer.HideColoring : false,
-		AllowTypes: Layer.AllowTypes != null ? AssetParseAllowTypes(Layer.AllowTypes) : null,
-		CreateLayerTypes: Array.isArray(Layer.CreateLayerTypes) ? Layer.CreateLayerTypes : A.CreateLayerTypes,
+		HideColoring:
+			typeof Layer.HideColoring === "boolean" ? Layer.HideColoring : false,
+		AllowTypes:
+			Layer.AllowTypes != null ? AssetParseAllowTypes(Layer.AllowTypes) : null,
+		CreateLayerTypes: Array.isArray(Layer.CreateLayerTypes)
+			? Layer.CreateLayerTypes
+			: A.CreateLayerTypes,
 		Visibility: typeof Layer.Visibility === "string" ? Layer.Visibility : null,
-		ParentGroup: AssetParseParentGroup(Layer.ParentGroup, AssetParseParentGroup(AssetDef.ParentGroup, AssetParseParentGroup(GroupDef.ParentGroup, {}))),
+		ParentGroup: AssetParseParentGroup(
+			Layer.ParentGroup,
+			AssetParseParentGroup(
+				AssetDef.ParentGroup,
+				AssetParseParentGroup(GroupDef.ParentGroup, {}),
+			),
+		),
 		Priority: Layer.Priority ?? AssetDef.Priority ?? A.Group.DrawingPriority,
-		InheritColor: typeof Layer.InheritColor === "string" ? Layer.InheritColor : A.InheritColor,
+		InheritColor:
+			typeof Layer.InheritColor === "string"
+				? Layer.InheritColor
+				: A.InheritColor,
 		Alpha: AssetParseLayerAlpha(Layer, AssetDef, I),
 		FullAlpha: AssetDef.FullAlpha == null ? true : AssetDef.FullAlpha,
 		Asset: A,
-		DrawingLeft: AssetParseTopLeft(Layer.Left, AssetParseTopLeft(AssetDef.Left, AssetParseTopLeft(GroupDef.Left, 0))),
-		DrawingTop: AssetParseTopLeft(Layer.Top, AssetParseTopLeft(AssetDef.Top, AssetParseTopLeft(GroupDef.Top, 0))),
+		DrawingLeft: AssetParseTopLeft(
+			Layer.Left,
+			AssetParseTopLeft(AssetDef.Left, AssetParseTopLeft(GroupDef.Left, 0)),
+		),
+		DrawingTop: AssetParseTopLeft(
+			Layer.Top,
+			AssetParseTopLeft(AssetDef.Top, AssetParseTopLeft(GroupDef.Top, 0)),
+		),
 		HideAs: Layer.HideAs,
-		FixedPosition: typeof Layer.FixedPosition === "boolean" ? Layer.FixedPosition : false,
+		FixedPosition:
+			typeof Layer.FixedPosition === "boolean" ? Layer.FixedPosition : false,
 		HasImage: Layer.HasImage ?? A.Visible,
 		Opacity: opacity,
 		MinOpacity: minOpacity,
@@ -749,13 +1021,37 @@ function AssetMapLayer(Layer, A, I, AssetDef, GroupDef) {
 		LockLayer: typeof Layer.LockLayer === "boolean" ? Layer.LockLayer : false,
 		MirrorExpression: Layer.MirrorExpression,
 		ColorIndex: 0,
-		StyleOverride: Array.isArray(Layer.StyleOverride) ? Layer.StyleOverride : Array.isArray(AssetDef.StyleOverride) ? AssetDef.StyleOverride : [],
-		CreateLayerTypesOverride: Array.isArray(Layer.CreateLayerTypesOverride) ? Layer.CreateLayerTypesOverride : Array.isArray(AssetDef.CreateLayerTypesOverride) ? AssetDef.CreateLayerTypesOverride : [],
+		StyleOverride: Array.isArray(Layer.StyleOverride)
+			? Layer.StyleOverride
+			: Array.isArray(AssetDef.StyleOverride)
+				? AssetDef.StyleOverride
+				: [],
+		CreateLayerTypesOverride: Array.isArray(Layer.CreateLayerTypesOverride)
+			? Layer.CreateLayerTypesOverride
+			: Array.isArray(AssetDef.CreateLayerTypesOverride)
+				? AssetDef.CreateLayerTypesOverride
+				: [],
 		// If `null`, initialized in the second asset layer loop in `AssetAdd()`
-		PoseMapping: Layer.CopyLayerPoseMapping != null ? /** @type {never} */(null) : AssetParsePoseMapping(Layer.PoseMapping, AssetParsePoseMapping(AssetDef.PoseMapping, A.Group.PoseMapping, AssetDef.InheritPoseMappingFields), Layer.InheritPoseMappingFields),
-		HideForAttribute: Array.isArray(Layer.HideForAttribute) ? Layer.HideForAttribute : null,
-		ShowForAttribute: Array.isArray(Layer.ShowForAttribute) ? Layer.ShowForAttribute : null,
-		ColorSuffix: Layer.ColorSuffix ?? AssetDef.ColorSuffix ?? GroupDef.ColorSuffix ?? {},
+		PoseMapping:
+			Layer.CopyLayerPoseMapping != null
+				? /** @type {never} */ (null)
+				: AssetParsePoseMapping(
+					Layer.PoseMapping,
+					AssetParsePoseMapping(
+						AssetDef.PoseMapping,
+						A.Group.PoseMapping,
+						AssetDef.InheritPoseMappingFields,
+					),
+					Layer.InheritPoseMappingFields,
+				),
+		HideForAttribute: Array.isArray(Layer.HideForAttribute)
+			? Layer.HideForAttribute
+			: null,
+		ShowForAttribute: Array.isArray(Layer.ShowForAttribute)
+			? Layer.ShowForAttribute
+			: null,
+		ColorSuffix:
+			Layer.ColorSuffix ?? AssetDef.ColorSuffix ?? GroupDef.ColorSuffix ?? {},
 	};
 	return L;
 }
@@ -767,7 +1063,11 @@ function AssetMapLayer(Layer, A, I, AssetDef, GroupDef) {
  * @param {boolean} inheritFields
  * @returns {AssetPoseMapping}
  */
-function AssetParsePoseMapping(poseMapping, superPoseMapping, inheritFields=false) {
+function AssetParsePoseMapping(
+	poseMapping,
+	superPoseMapping,
+	inheritFields = false,
+) {
 	if (inheritFields) {
 		return { ...superPoseMapping, ...(poseMapping ?? {}) };
 	} else {
@@ -817,7 +1117,7 @@ function AssetParseAllowTypes(allowTypes) {
 
 			const idToTypeList = ret.IDToTypeKey[id];
 			if (idToTypeList) {
-				/** @type {Mutable<typeof idToTypeList>} */(idToTypeList).push(name);
+				/** @type {Mutable<typeof idToTypeList>} */ (idToTypeList).push(name);
 			} else {
 				ret.IDToTypeKey[id] = [name];
 			}
@@ -851,7 +1151,7 @@ function AssetParseParentGroup(parentGroup, superParentGroup) {
  * @param {number} max - The maximum opacity
  * @returns {number}
  */
-function AssetParseOpacity(opacity, min=0, max=1) {
+function AssetParseOpacity(opacity, min = 0, max = 1) {
 	if (CommonIsNumeric(opacity)) {
 		return CommonClamp(opacity, min, max);
 	}
@@ -864,16 +1164,18 @@ function AssetParseOpacity(opacity, min=0, max=1) {
  * @param {null | string} warningPrefix - A prefix to-be prepended to any warning messages
  * @returns {null | Alpha.Data[]} The parsed alpha mask data
  */
-function AssetParseAlpha(alphaDef, warningPrefix=null) {
-	return (alphaDef == null) ? null : alphaDef.map(a => {
-		/** @type {Mutable<Alpha.Data>} */
-		const data = {
-			...a,
-			Pose: a.Pose ? PoseToMapping.Array(a.Pose, warningPrefix) : null,
-			AllowTypes: a.AllowTypes ? AssetParseAllowTypes(a.AllowTypes) : null,
-		};
-		return data;
-	});
+function AssetParseAlpha(alphaDef, warningPrefix = null) {
+	return alphaDef == null
+		? null
+		: alphaDef.map((a) => {
+			/** @type {Mutable<Alpha.Data>} */
+			const data = {
+				...a,
+				Pose: a.Pose ? PoseToMapping.Array(a.Pose, warningPrefix) : null,
+				AllowTypes: a.AllowTypes ? AssetParseAllowTypes(a.AllowTypes) : null,
+			};
+			return data;
+		});
 }
 
 /**
@@ -902,21 +1204,19 @@ function AssetAssignColorIndices(A) {
 	let colorIndex = 0;
 	/** @type {Record<string, number>} */
 	const colorMap = {};
-	A.Layer.forEach(Layer => {
+	A.Layer.forEach((Layer) => {
 		// If the layer can't be colored, we don't need to set a color index
 		if (!Layer.AllowColorize) return;
 
 		let LayerKey = Layer.CopyLayerColor || Layer.Name;
-		if (LayerKey === undefined)
-			LayerKey = "undefined";
-		if (LayerKey === null)
-			LayerKey = "null";
+		if (LayerKey === undefined) LayerKey = "undefined";
+		if (LayerKey === null) LayerKey = "null";
 
 		if (typeof colorMap[LayerKey] !== "number") {
 			colorMap[LayerKey] = colorIndex;
 			colorIndex++;
 		}
-		/** @type {Mutable<AssetLayer>} */(Layer).ColorIndex = colorMap[LayerKey];
+		/** @type {Mutable<AssetLayer>} */ (Layer).ColorIndex = colorMap[LayerKey];
 	});
 	A.ColorableLayerCount = colorIndex;
 }
@@ -948,7 +1248,9 @@ function AssetAssignDefaultColor(A) {
 	}
 	for (const layer of A.Layer) {
 		if (!layer.AllowColorize || !layer.CopyLayerColor) continue;
-		/** @type {Mutable<AssetLayer>} */(layer).Color = presets.get(layer.CopyLayerColor) ?? [fill];
+		/** @type {Mutable<AssetLayer>} */ (layer).Color = presets.get(
+			layer.CopyLayerColor,
+		) ?? [fill];
 	}
 
 	/** @type {BCColor[]} */
@@ -969,7 +1271,6 @@ function AssetAssignDefaultColor(A) {
  * @param {string[][]} CSV
  */
 function AssetBuildDescription(Family, CSV) {
-
 	/** @type {Map<string, string>} */
 	const map = new Map();
 
@@ -986,25 +1287,26 @@ function AssetBuildDescription(Family, CSV) {
 
 	// For each asset group in family
 	for (const G of AssetGroup) {
-		if (G.Family !== Family)
-			continue;
+		if (G.Family !== Family) continue;
 
 		const res = map.get(`${G.Name}:`);
-		/** @type {Mutable<AssetGroup>} */(G).Description = (res !== undefined) ? res : `MISSING ASSETGROUP DESCRIPTION: ${G.Name}`;
+		/** @type {Mutable<AssetGroup>} */ (G).Description =
+			res !== undefined ? res : `MISSING ASSETGROUP DESCRIPTION: ${G.Name}`;
 	}
 
 	// For each asset in the family
 	for (const A of Asset) {
-		if (A.Group.Family !== Family)
-			continue;
+		if (A.Group.Family !== Family) continue;
 
 		const res = map.get(`${A.DynamicGroupName}:${A.Name}`);
-		/** @type {Mutable<Asset>} */(A).Description = (res !== undefined) ? res : `MISSING ASSET DESCRIPTION: ${A.DynamicGroupName}:${A.Name}`;
+		/** @type {Mutable<Asset>} */ (A).Description =
+			res !== undefined
+				? res
+				: `MISSING ASSET DESCRIPTION: ${A.DynamicGroupName}:${A.Name}`;
 	}
 
 	// Translates the descriptions to a foreign language
 	TranslationAsset(Family);
-
 }
 
 /**
@@ -1015,7 +1317,9 @@ async function AssetLoadDescription(Family) {
 	// Finds the full path of the CSV file to use cache
 	const path = "Assets/" + Family + ".csv";
 	if (!CommonCSVCache[path]) {
-		const response = await CommonFetch(path, { headers: [["accept", "text/csv"]] });
+		const response = await CommonFetch(path, {
+			headers: [["accept", "text/csv"]],
+		});
 		if (response.status !== 200) {
 			console.error(`Failed to load asset descriptions`);
 		} else {
@@ -1038,21 +1342,29 @@ function AssetLoad(Groups, Family, ExtendedConfig) {
 	 * nested record mapping group names, to asset names, to asset definitions.
 	 * @type {Record<AssetGroupName, Record<AssetName, AssetDefinition>>}
 	 */
-	const assetDefsParsed = CommonFromEntries(Groups.map(g => {
-		return [
-			g.Group,
-			CommonFromEntries(g.Asset.map(a => {
-				/** @type {[name: AssetName, config: AssetDefinition]} */
-				const ret = typeof a === "string" ? [a, { Name: a }] : [a.Name, a];
-				return ret;
-			})),
-		];
-	}));
+	const assetDefsParsed = CommonFromEntries(
+		Groups.map((g) => {
+			return [
+				g.Group,
+				CommonFromEntries(
+					g.Asset.map((a) => {
+						/** @type {[name: AssetName, config: AssetDefinition]} */
+						const ret = typeof a === "string" ? [a, { Name: a }] : [a.Name, a];
+						return ret;
+					}),
+				),
+			];
+		}),
+	);
 
 	// Pass two: handle all copy configs
 	for (const [groupName, assetDefs] of CommonEntries(assetDefsParsed)) {
 		for (const [assetName, assetDef] of Object.entries(assetDefs)) {
-			const assetDefNew = AssetResolveCopyConfig.AssetDefinition(assetDef, groupName, assetDefsParsed);
+			const assetDefNew = AssetResolveCopyConfig.AssetDefinition(
+				assetDef,
+				groupName,
+				assetDefsParsed,
+			);
 			if (assetDefNew == null) {
 				delete assetDefs[assetName];
 			} else {
@@ -1082,7 +1394,7 @@ function AssetLoadAll() {
 	Asset = [];
 	AssetGroup = [];
 	Pose = PoseFemale3DCG;
-	Pose.forEach(p => PoseRecord[p.Name] = p);
+	Pose.forEach((p) => (PoseRecord[p.Name] = p));
 	AssetLoad(AssetFemale3DCG, "Female3DCG", AssetFemale3DCGExtended);
 	CraftingAssets = CraftingAssetsPopulate();
 	ExtendedItemManualRegister();
@@ -1110,8 +1422,7 @@ function AssetGet(Family, Group, Name) {
  * @returns {Activity[]}
  */
 function AssetAllActivities(family) {
-	if (family == "Female3DCG")
-		return ActivityFemale3DCG;
+	if (family == "Female3DCG") return ActivityFemale3DCG;
 	return [];
 }
 
@@ -1122,7 +1433,7 @@ function AssetAllActivities(family) {
  * @returns {Activity | null}
  */
 function AssetGetActivity(family, name) {
-	return AssetAllActivities(family).find(a => (a.Name === name)) ?? null;
+	return AssetAllActivities(family).find((a) => a.Name === name) ?? null;
 }
 
 /**
@@ -1140,21 +1451,19 @@ function AssetActivitiesForGroup(family, groupname, onSelf = "other") {
 	const activities = AssetAllActivities(family);
 	/** @type {Activity[]} */
 	const defined = [];
-	activities.forEach(a => {
+	activities.forEach((a) => {
 		/** @type {string[] | undefined} */
 		let targets;
 		// Get the correct target list
 		if (onSelf === "self") {
-			targets = (typeof a.TargetSelf === "boolean" ? a.Target : a.TargetSelf);
+			targets = typeof a.TargetSelf === "boolean" ? a.Target : a.TargetSelf;
 		} else if (onSelf === "any") {
 			targets = a.Target;
-			if (Array.isArray(a.TargetSelf))
-				targets = targets.concat(a.TargetSelf);
+			if (Array.isArray(a.TargetSelf)) targets = targets.concat(a.TargetSelf);
 		} else {
 			targets = a.Target;
 		}
-		if (targets && targets.includes(groupname))
-			defined.push(a);
+		if (targets && targets.includes(groupname)) defined.push(a);
 	});
 	return defined;
 }
@@ -1165,8 +1474,7 @@ function AssetActivitiesForGroup(family, groupname, onSelf = "other") {
  * @returns {Fetish[]}
  */
 function AssetAllFetishes(family) {
-	if (family == "Female3DCG")
-		return FetishFemale3DCG;
+	if (family == "Female3DCG") return FetishFemale3DCG;
 	return [];
 }
 
@@ -1177,7 +1485,7 @@ function AssetAllFetishes(family) {
  * @returns {Fetish|null}
  */
 function AssetGetFetish(family, name) {
-	return AssetAllFetishes(family).find(a => (a.Name === name)) ?? null;
+	return AssetAllFetishes(family).find((a) => a.Name === name) ?? null;
 }
 
 /**
@@ -1188,7 +1496,7 @@ function AssetGetFetish(family, name) {
  * @returns {AssetGroupMapping[T] | null} - The asset group matching the provided family and group name
  */
 function AssetGroupGet(Family, Group) {
-	return /** @type {AssetGroupMapping[T]} */(AssetGroupMap.get(Group)) ?? null;
+	return /** @type {AssetGroupMapping[T]} */ (AssetGroupMap.get(Group)) ?? null;
 }
 
 /**
@@ -1199,7 +1507,10 @@ function AssetGroupGet(Family, Group) {
  * @returns {Asset[]} - Empty until the `Decals` group has loaded
  */
 function AssetGetDecals(family = "Female3DCG") {
-	return (AssetGroupGet(family, "Decals")?.Asset ?? []).filter(asset => asset.Layer.length === 1 && !asset.Layer[0].Name && !asset.Extended);
+	return (AssetGroupGet(family, "Decals")?.Asset ?? []).filter(
+		(asset) =>
+			asset.Layer.length === 1 && !asset.Layer[0].Name && !asset.Extended,
+	);
 }
 
 /**
@@ -1207,7 +1518,7 @@ function AssetGetDecals(family = "Female3DCG") {
  * @param {AssetGroup} group
  */
 function AssetGroupIsHideable(group) {
-	return group.IsItem() || group.IsAppearance() && group.AllowNone;
+	return group.IsItem() || (group.IsAppearance() && group.AllowNone);
 }
 
 /**
@@ -1240,9 +1551,11 @@ function AssetLayerSort(layers) {
 		// If priorities are different, sort by priority
 		if (l1.Priority !== l2.Priority) return l1.Priority - l2.Priority;
 		// If the priorities are identical and the layers belong to the same Asset, ensure layer order is preserved
-		if (l1.Asset === l2.Asset) return l1.Asset.Layer.indexOf(l1) - l1.Asset.Layer.indexOf(l2);
+		if (l1.Asset === l2.Asset)
+			return l1.Asset.Layer.indexOf(l1) - l1.Asset.Layer.indexOf(l2);
 		// If priorities are identical, first try to sort by group name
-		if (l1.Asset.Group !== l2.Asset.Group) return l1.Asset.Group.Name.localeCompare(l2.Asset.Group.Name);
+		if (l1.Asset.Group !== l2.Asset.Group)
+			return l1.Asset.Group.Name.localeCompare(l2.Asset.Group.Name);
 		// If the groups are identical, then sort by asset name - this shouldn't actually be possible unless you've
 		// somehow equipped two different assets from the same group, but use it as an if-the-unexpected-happens
 		// fallback.
@@ -1269,13 +1582,15 @@ function AssetTextGet(msg) {
  * @param {boolean} [debugHoles] When set, also compare unused IDs from 100 through the highest allocated InventoryID against the known gaps. Defaults to false.
  * @returns {string[]} Messages describing each problem. Empty when every ID is valid.
  */
-function AssetInventoryIDValidate(debugHoles=false) {
+function AssetInventoryIDValidate(debugHoles = false) {
 	const allAssets = AssetFemale3DCG.reduce((assets, group) => {
-		const objAssets = /** @type {AssetDefinition[]} */ (group.Asset.filter(a => CommonIsObject(a)));
+		const objAssets = /** @type {AssetDefinition[]} */ (
+			group.Asset.filter((a) => CommonIsObject(a))
+		);
 		return assets.concat(objAssets);
 	}, /** @type {(AssetDefinition)[]} */ ([]));
 
-	const realLastID = Math.max(...allAssets.map(a => a.InventoryID ?? 0 ));
+	const realLastID = Math.max(...allAssets.map((a) => a.InventoryID ?? 0));
 	let lastId = realLastID;
 
 	/** @type {string[]} */
@@ -1286,25 +1601,46 @@ function AssetInventoryIDValidate(debugHoles=false) {
 	// A bit cursed; this is a sparse array because we want to track the holes
 	const inventoryIDs = [];
 	for (const A of allAssets) {
-		const isFreeOrUnbuyableAsset = (A.Value == null || A.Value === 0 || A.Enable === false);
+		const isFreeOrUnbuyableAsset =
+			A.Value == null || A.Value === 0 || A.Enable === false;
 
 		if (A.InventoryID && isFreeOrUnbuyableAsset) {
 			errors.push(`Unnecessary InventoryID on asset "${A.Name}", remove it`);
-		} else if (!A.InventoryID && !isFreeOrUnbuyableAsset && !A.BuyGroup && A.Value !== -1 && !A.RemoveAtLogin) {
+		} else if (
+			!A.InventoryID &&
+			!isFreeOrUnbuyableAsset &&
+			!A.BuyGroup &&
+			A.Value !== -1 &&
+			!A.RemoveAtLogin
+		) {
 			// Additional checks are for scenario-only items
 			lastId++;
-			errors.push(`Missing InventoryID on asset "${A.Name}", suggesting ${lastId}`);
+			errors.push(
+				`Missing InventoryID on asset "${A.Name}", suggesting ${lastId}`,
+			);
 		}
 
 		// Warn for all Inventory IDs that are duplicated out of a buy group
 		if (A.BuyGroup && !isFreeOrUnbuyableAsset) {
 			const buyAssets = buyGroups.get(A.BuyGroup) ?? [];
 			let match;
-			if ((match = buyAssets.find(asset => asset.InventoryID !== A.InventoryID))) {
+			if (
+				(match = buyAssets.find((asset) => asset.InventoryID !== A.InventoryID))
+			) {
 				lastId++;
-				errors.push(`InventoryID should be the same within BuyGroup ${A.BuyGroup}, ${A.Name} (${A.InventoryID}) is different: ${match.Name} (${match.InventoryID}), suggesting ${lastId}`);
-			} else if ((match = allAssets.find(asset => asset.InventoryID === A.InventoryID && asset.BuyGroup !== A.BuyGroup))) {
-				errors.push(`InventoryID matching without being in the same BuyGroup ${A.BuyGroup}, ${A.Name} (${A.InventoryID}) is different: ${match.Name} (${match.InventoryID})`);
+				errors.push(
+					`InventoryID should be the same within BuyGroup ${A.BuyGroup}, ${A.Name} (${A.InventoryID}) is different: ${match.Name} (${match.InventoryID}), suggesting ${lastId}`,
+				);
+			} else if (
+				(match = allAssets.find(
+					(asset) =>
+						asset.InventoryID === A.InventoryID &&
+						asset.BuyGroup !== A.BuyGroup,
+				))
+			) {
+				errors.push(
+					`InventoryID matching without being in the same BuyGroup ${A.BuyGroup}, ${A.Name} (${A.InventoryID}) is different: ${match.Name} (${match.InventoryID})`,
+				);
 			}
 			buyAssets.push(A);
 			buyGroups.set(A.BuyGroup, buyAssets);
@@ -1315,9 +1651,17 @@ function AssetInventoryIDValidate(debugHoles=false) {
 			const inventoryAssets = inventoryIDs[A.InventoryID] ?? [];
 			let match;
 			// Find matches with different names that either have no buygroup or aren't part of the same buygroup
-			if ((match = inventoryAssets.find(asset => (!asset.BuyGroup || !A.BuyGroup || asset.BuyGroup !== A.BuyGroup) && asset.Name !== A.Name))) {
+			if (
+				(match = inventoryAssets.find(
+					(asset) =>
+						(!asset.BuyGroup || !A.BuyGroup || asset.BuyGroup !== A.BuyGroup) &&
+						asset.Name !== A.Name,
+				))
+			) {
 				lastId++;
-				errors.push(`InventoryID should be different between different BuyGroups: asset "${A.Name}", buyGroup: ${A.BuyGroup}, ID ${A.InventoryID}, doesn't match: "${match.Name}", buyGroup: ${match.BuyGroup}, ID: ${match.InventoryID}, suggesting ${lastId}`);
+				errors.push(
+					`InventoryID should be different between different BuyGroups: asset "${A.Name}", buyGroup: ${A.BuyGroup}, ID ${A.InventoryID}, doesn't match: "${match.Name}", buyGroup: ${match.BuyGroup}, ID: ${match.InventoryID}, suggesting ${lastId}`,
+				);
 			}
 			inventoryAssets.push(A);
 			inventoryIDs[A.InventoryID] = inventoryAssets;
@@ -1327,19 +1671,7 @@ function AssetInventoryIDValidate(debugHoles=false) {
 	if (debugHoles) {
 		// Inventory saves compress contiguous IDs, so a new gap has to be recorded here on purpose.
 		const knownInventoryIDHoles = new Set([
-			165,
-			204,
-			343,
-			512,
-			641,
-			732,
-			1202,
-			1247,
-			1281,
-			1294,
-			1295,
-			1296,
-			1435,
+			165, 641, 1131, 1202, 1247, 1281, 1294, 1295, 1296, 1435,
 		]);
 		/** @type {Set<number>} */
 		const holes = new Set();
@@ -1352,12 +1684,14 @@ function AssetInventoryIDValidate(debugHoles=false) {
 		const filled = knownInventoryIDHoles.difference(holes);
 		if (introduced.size) {
 			errors.push(
-				`Introduced InventoryID holes: ${Array.from(introduced).join(", ")}. `
-				+ "Fill them before allocating a higher ID, or add them to knownInventoryIDHoles if the gap is intentional."
+				`Introduced InventoryID holes: ${Array.from(introduced).join(", ")}. ` +
+					"Fill them before allocating a higher ID, or add them to knownInventoryIDHoles if the gap is intentional.",
 			);
 		}
 		if (filled.size) {
-			errors.push(`InventoryID holes ${Array.from(filled).join(", ")} are no longer holes. Remove them from knownInventoryIDHoles.`);
+			errors.push(
+				`InventoryID holes ${Array.from(filled).join(", ")} are no longer holes. Remove them from knownInventoryIDHoles.`,
+			);
 		}
 	}
 	return errors;
@@ -1378,7 +1712,9 @@ function AssetLoadCheckActivities() {
 		}
 	}
 	if (report) {
-		console.info(`Next available activity ID is ${Math.max(...ids.keys()) + 1}`);
+		console.info(
+			`Next available activity ID is ${Math.max(...ids.keys()) + 1}`,
+		);
 	}
 }
 
@@ -1391,10 +1727,12 @@ function AssetGetAllAppearanceForCharacter(char) {
 	const map = new Map();
 	// Adds all items with 0 value and from the appearance category
 	for (const a of Asset) {
-		if (a.Group.Family === char.AssetFamily
-			&& a.Group.IsAppearance()
-			&& CharacterAppearanceGenderAllowed(a)
-			&& InventoryAvailable(char, a.Name, a.Group.Name)) {
+		if (
+			a.Group.Family === char.AssetFamily &&
+			a.Group.IsAppearance() &&
+			CharacterAppearanceGenderAllowed(a) &&
+			InventoryAvailable(char, a.Name, a.Group.Name)
+		) {
 			CommonMapGetOrInsert(map, a.Group.Name, []).push(a);
 		}
 	}
@@ -1408,7 +1746,14 @@ function AssetGetAllAppearanceForCharacter(char) {
  * @returns {RemoveOnItemRemove[]}
  */
 function AssetGetRemoveOnItemRemoveDiff(list, referenceList) {
-	return list.filter(rec => !referenceList.some(referenceRec => {
-		return rec.Name == referenceRec.Name && rec.Group == referenceRec.Group && CommonDeepEqual(rec.TypeRecord, referenceRec.TypeRecord);
-	}));
+	return list.filter(
+		(rec) =>
+			!referenceList.some((referenceRec) => {
+				return (
+					rec.Name == referenceRec.Name &&
+					rec.Group == referenceRec.Group &&
+					CommonDeepEqual(rec.TypeRecord, referenceRec.TypeRecord)
+				);
+			}),
+	);
 }

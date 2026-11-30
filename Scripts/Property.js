@@ -2079,8 +2079,8 @@ var PropertyData = {
 	RemoveTimer: new PropertyDataEntry("RemoveTimer",
 		{ min: 0.0, isInteger: false },
 		{
-			validate(prop, { asset, C }, defaults) {
-				const maxTime = C?.GetLockTimerLimit() ?? asset.MaxTimer;
+			validate(prop, { lockAsset, C }, defaults) {
+				const maxTime = C?.GetLockTimerLimit() ?? lockAsset?.MaxTimer ?? 0;
 				const metadata = {
 					...this.metaData,
 					name: this.name,

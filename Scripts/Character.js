@@ -1347,7 +1347,6 @@ function CharacterOnlineRefresh(Char, data, SourceMemberNumber) {
 		// Don't reload in initialization (when oldPronouns is undefined), which breaks translation
 		CommonPromiseCatch(CharacterLoadCSVDialog(Char, { module: "Online", screen: "ChatRoom", name: "Online" }));
 	}
-	CharacterLoadEffect(Char);
 	CharacterRefresh(Char);
 }
 

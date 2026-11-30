@@ -2582,8 +2582,6 @@ interface GraphicsSettingsType {
 	CenterChatrooms: boolean;
 	AllowBlur: boolean;
 	ShowFPS: boolean;
-	/** Show the player nickname or name in the browser tab title */
-	ShowNameInTitle: boolean;
 	ShowFullscreenButton: GraphicsShowFullscreenButton;
 	/** 0 means unlimited */
 	MaxFPS: number;
@@ -2646,6 +2644,8 @@ interface GameplaySettingsType {
 	EnableSafeword: boolean;
 	DisableAutoMaid: boolean;
 	OfflineLockedRestrained: boolean;
+	/** Show the player nickname or name in the browser tab title */
+	ShowNameInTitle: boolean;
 }
 
 interface AudioSettingsType {
@@ -4521,6 +4521,26 @@ interface AudioChatAction {
 // #endregion
 
 // #region Character drawing
+
+/** What {@link DrawCharacter} draws, besides the position and zoom */
+interface DrawCharacterOptions {
+	/** Whether the character's height modifier is applied. Default: true */
+	respectHeightRatio?: boolean;
+	/** Canvas to draw the avatar to. Defaults to `MainCanvas` */
+	destCanvas?: CanvasRenderingContext2D;
+	/** Whether to draw the character avatar. Default: true */
+	drawAvatar?: boolean;
+	/** Whether to draw the character name. Sensory deprivation can still hide it. Default: true */
+	drawName?: boolean;
+	/** Whether to draw the arousal meter. Default: false */
+	drawArousalMeter?: boolean;
+	/** Whether to draw the chat-game overlay and the hidden-item icon. Default: true */
+	drawOverlay?: boolean;
+	/** Whether to draw the status bubble. Default: false */
+	drawStatusBubble?: boolean;
+	/** Whether to draw the item group zones. Default: false */
+	drawZones?: boolean;
+}
 
 interface TextureAlphaMask {
 	X: number;

@@ -60,7 +60,8 @@ var KeyGUI = {
 		const contextsString = contextIds.map(ctx => KeyManager.getContextLabel(ctx)).join(', ');
 		const contextsTooltipString = contextIds.map(ctx => `· ${KeyManager.getContextLabel(ctx)}`).join('\\n');
 		const keybindElm = document.getElementById(KeyGUI.selec.keyId(keybinding.id));
-		const conflicts = KeyManager.getConflictingKeybindings(keybinding.id);
+		const conflicts = KeyManager.getConflictingKeybindings(keybinding.id)
+			.sort((a, b) => KeyManager.getKeybindingActionLabel(a.id).localeCompare(KeyManager.getKeybindingActionLabel(b.id)));
 		const conflictNames = conflicts.map(kb => `· ${KeyManager.getCategoryLabel(kb.categoryId)} > ${KeyManager.getKeybindingActionLabel(kb.id)}`).join('\\n');
 
 		/** @type {(string | Node)[]} */
@@ -213,7 +214,8 @@ var KeyGUI = {
 		categoryElm?.replaceChildren();
 
 		const allKeybindings = KeyManager.getAllKeybindings()
-			.filter(kb => kb.categoryId === categoryObject.id);
+			.filter(kb => kb.categoryId === categoryObject.id)
+			.sort((a, b) => KeyManager.getKeybindingActionLabel(a.id).localeCompare(KeyManager.getKeybindingActionLabel(b.id)));
 
 		if (allKeybindings.length === 0) {
 			return;
@@ -260,11 +262,16 @@ var KeyGUI = {
 		const searchInput = ElementCreateSearchInput(
 			KeyGUI.selec.searchInput,
 			() => {
+				/**
+				 * @param {string} a
+				 * @param {string} b
+				 */
+				const byLabel = (a, b) => a.localeCompare(b);
 				switch (KeyGUI.currentSearchingMode) {
 					case 'action':
-						return [...new Set(KeyManager.getAllKeybindings().map(kb => KeyManager.getKeybindingActionLabel(kb.id)))];
+						return [...new Set(KeyManager.getAllKeybindings().map(kb => KeyManager.getKeybindingActionLabel(kb.id)))].sort(byLabel);
 					case 'category':
-						return [...new Set(KeyManager.getAllCategories().map(cat => KeyManager.getCategoryLabel(cat.id)))];
+						return [...new Set(KeyManager.getAllCategories().map(cat => KeyManager.getCategoryLabel(cat.id)))].sort(byLabel);
 					case 'keyCombo':
 						return [...new Set(KeyManager.getAllKeybindings().map(kb => {
 							const keyCombo = kb.keyCombo;
@@ -276,7 +283,7 @@ var KeyGUI = {
 							else if (keyString) keyComboString = keyString;
 
 							return keyComboString;
-						}))];
+						}))].sort(byLabel);
 				}
 			},
 			{ placeholder: TextGet("KeybindSearchPlaceholder"), onInput: () => KeyGUI.searchFilteredAll() },
@@ -382,6 +389,7 @@ var KeyGUI = {
 	},
 	buildSubscreen() {
 		const categories = KeyManager.getAllCategories()
+			.sort((a, b) => KeyManager.getCategoryLabel(a.id).localeCompare(KeyManager.getCategoryLabel(b.id)))
 			.map((category) => KeyGUI.buildCategory(category));
 
 		ElementCreate({
@@ -542,7 +550,6 @@ var KeyGUI = {
 			},
 			parent: document.body
 		});
-		ElementSetFontSize(modal, 28);
 
 		modal.showModal();
 		modal.focus();
@@ -565,8 +572,6 @@ function PreferenceSubscreenKeybindingsRun() {
 /** @type {ScreenResizeHandler} */
 function PreferenceSubscreenKeybindingsResize() {
 	ElementPositionFixed(KeyGUI.selec.mainContent, 100, 175, 1800, 775);
-	const modal = ElementWrap(KeyGUI.selec.keybindModal);
-	if (modal) ElementSetFontSize(modal, 28);
 }
 
 function PreferenceSubscreenKeybindingsClick() {

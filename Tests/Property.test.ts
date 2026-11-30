@@ -271,3 +271,20 @@ describe("Verify extended item option property validity", () => {
 		expect(failures).toEqual({});
 	});
 });
+
+describe("Disallow illegal item property values", () => {
+	const names: (keyof Item)[] = ["Asset", "Property", "Color", "Difficulty"];
+	const param = names.map(i => ({ name: i }));
+	it.each(param)("$name", ({ name }) => {
+		const item: Unknown<Item> = Game.AppearanceItem.fromName("ItemMouth", "BallGag");
+		expect(item).not.toBe(null);
+		expect(() => item[name] = null).toThrow();
+		expect(() => item[name] = undefined).toThrow();
+		expect(() => delete item[name]).toThrow();
+
+		// eslint-disable-next-line no-self-assign
+		expect(() => item[name] = item[name]).not.toThrow();
+		// Also an invalid assignment, but not one we're checking against
+		expect(() => item[name] = "foo").not.toThrow();
+	});
+});

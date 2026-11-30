@@ -445,11 +445,7 @@ async function FriendListLoad() {
 
 /** @type {ScreenResizeHandler} */
 function FriendListResize() {
-	ElementPositionFix(FriendListIDs.root, 36, 0, 0, 2000, 1000);
-	if (FriendListBeepTarget !== -1) {
-		if (ElementWrap(FriendListIDs.beepList))
-			ElementSetFontSize(FriendListIDs.beepList, "auto");
-	}
+	ElementPositionFixed(FriendListIDs.root, 0, 0, 2000, 1000);
 	FriendListRepositionActionsMenu();
 }
 
@@ -2535,7 +2531,6 @@ function FriendListPositionActionsMenu(wrapper, menu) {
 		bottom: "auto",
 		margin: "0",
 	});
-	ElementSetFontSize(menu, "auto");
 }
 
 function FriendListRepositionActionsMenu() {

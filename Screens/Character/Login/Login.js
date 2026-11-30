@@ -8,65 +8,12 @@ var LoginBackground = "Dressing";
 var LoginCredits;
 var LoginCreditsPosition = 0;
 var LoginThankYou = "";
-/* eslint-disable */
-var LoginThankYouList = [
-"_20_05", 
-"AlexG", 
-"Alpha", 
-"asd1520456080", 
-"Aybes", 
-"Brad", 
-"bryce", 
-"Canti", 
-"Cerberus", 
-"Christian", 
-"Cm382714", 
-"Cool", 
-"Desch", 
-"Dragokahn", 
-"dynilath", 
-"Exe", 
-"Exusiai", 
-"fumoffu", 
-"George", 
-"Greendragon", 
-"ItsTheHutch", 
-"jazzybanana", 
-"Jerry", 
-"John", 
-"Jonas", 
-"Kim", 
-"Laurie", 
-"Megumin", 
-"Michel", 
-"micr0", 
-"Mindtie", 
-"Misa", 
-"MrUniver", 
-"NeReFox", 
-"NEWTYPUFF", 
-"SaiZaro", 
-"Salix", 
-"Schrödingers", 
-"Signal_Flare", 
-"Soulcollar", 
-"Sticks", 
-"Tam", 
-"Taraly", 
-"Tarram1010", 
-"Teli", 
-"Thkdt", 
-"Troubadix", 
-"UltimateDespair", 
-"Verena", 
-"walnus", 
-"WhiteSniper", 
-"XDWolfie", 
-"Xepherio", 
-"云雪", 
-];
-
-/* eslint-enable */
+/**
+ * Contents of the ThankYou.csv file
+ * Initialized once on screen load
+ * @type {string[]}
+ */
+var LoginThankYouList;
 var LoginThankYouNext = 0;
 var LoginSubmitted = false;
 var LoginQueuePosition = -1;
@@ -204,11 +151,14 @@ async function LoginLoad() {
 
 	// Resets the player and other characters
 	LoginCharacter = CharacterLoadNPC("NPC_Login");
-	LoginDoNextThankYou();
 	LoginStatusReset();
 	if (LoginCredits == null) {
 		LoginCredits = await CommonReadCSV(ScreenFileGetPath("GameCredits.csv"));
 	}
+	if (LoginThankYouList == null) {
+		LoginThankYouList = (await CommonReadCSV(ScreenFileGetPath("ThankYou.csv"))).flat().filter(name => name.trim());
+	}
+	LoginDoNextThankYou();
 	ActivityDictionaryLoad();
 	OnlneGameDictionaryLoad();
 	const form = ElementCreateForm("Login");
@@ -417,7 +367,7 @@ function LoginRun() {
 	if (cheatElem) cheatElem.style.display = CheatAllow ? "" : "none";
 
 	// Draw the character and thank you bubble
-	DrawCharacter(/** @type {NPCCharacter} */ (LoginCharacter), 1400, 100, 0.9);
+	DrawCharacter(/** @type {NPCCharacter} */ (LoginCharacter), 1400, 100, 0.9, { drawName: false });
 	if (LoginThankYouNext < CommonTime()) LoginDoNextThankYou();
 	DrawImage("Screens/" + CurrentModule + "/" + CurrentScreen + "/Bubble.png", 1400, 16);
 	DrawText(TextGet("ThankYou") + " " + LoginThankYou, 1625, 53, "Black", "Gray");
@@ -436,7 +386,9 @@ function LoginClick() {
  * @type {KeyboardEventListener}
  */
 function LoginKeyDown(ev) {
-	if (CommonKey.IsPressed(ev, "Enter")) {
+	if (document.activeElement !== null) {
+		return false;
+	} else if (CommonKey.IsPressed(ev, "Enter")) {
 		const Name = ElementValue(LoginIDs.name);
 		const Password = ElementValue(LoginIDs.password);
 		LoginDoLogin(Name, Password);
@@ -481,7 +433,6 @@ function LoginResize(load) {
 	ElementPositionFixed(LoginIDs.password, 750, 390, 500);
 
 	ElementSetPosition(LoginIDs.login, 1000, 490);
-	ElementSetFontSize(LoginIDs.login, "auto");
 
 	ElementPositionFixed(LoginIDs.footer, 500, 670, 1000, 320);
 	ElementSetSize(LoginIDs.register, 400);

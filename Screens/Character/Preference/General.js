@@ -57,6 +57,14 @@ const PreferenceSubscreenGeneralCheckboxes = [
 		label: "ItemsAffectExpressions",
 		check: () => Player.OnlineSharedSettings.ItemsAffectExpressions,
 		click: (value) => Player.OnlineSharedSettings.ItemsAffectExpressions = value,
+	},
+	{
+		label: "ShowNameInTitle",
+		check: () => Player.GameplaySettings.ShowNameInTitle,
+		click: (value) => {
+			Player.GameplaySettings.ShowNameInTitle = value;
+			CommonSetDocumentTitle();
+		},
 	}
 ];
 

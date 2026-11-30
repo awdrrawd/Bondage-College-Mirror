@@ -337,7 +337,6 @@ function CreationUnload() {
 function CreationResize() {
 	ElementSetPosition(CreationIDs.screen, 800, 0);
 	ElementSetSize(CreationIDs.screen, 1000, 1000);
-	ElementSetFontSize(CreationIDs.screen, "auto");
 }
 
 

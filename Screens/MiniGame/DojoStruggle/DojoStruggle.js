@@ -29,7 +29,7 @@ function DojoStruggleReset() {
 function DojoStruggleRun() {
 
 	// Draw the character
-	DrawCharacter(Player, 850, -400, 3, false);
+	DrawCharacter(Player, 850, -400, 3, { respectHeightRatio: false });
 	if (MiniGameStarted)
 		MiniGameTimer += Math.round(TimerRunInterval);
 

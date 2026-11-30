@@ -145,19 +145,13 @@ class KeybindManager {
 	 * Initializes with default categories, contexts, and keybindings.
 	 */
 	constructor() {
-		const cache = TextPrefetchFile(ScreenFileGetTranslation("Character", "Preference", "Keybindings"));
-		CommonPromiseCatch(
-			cache.loadedPromise.then(() => {
-				KeybindingDefaults.DefaultCategories.forEach(c => this.registerCategory(c));
-				KeybindingDefaults.DefaultContexts.forEach(c => this.registerContext(c));
-				KeybindingDefaults.DefaultKeybindings.forEach(kb => this.registerKeybinding(kb));
-			})
-		);
+		KeybindingDefaults.DefaultCategories.forEach(c => this.registerCategory(c));
+		KeybindingDefaults.DefaultContexts.forEach(c => this.registerContext(c));
+		KeybindingDefaults.DefaultKeybindings.forEach(kb => this.registerKeybinding(kb));
 	}
 
 	/**
 	 * Registers a new keybinding category.
-	 * Categories are sorted alphabetically by name after insertion.
 	 * Logs errors if invalid or already exists.
 	 *
 	 * @param {Keybindings.Category} category
@@ -171,8 +165,6 @@ class KeybindManager {
 		if (cat) return console.error(`Keybinding category '${category.id}' already registered.`);
 
 		this.categories.set(category.id, category);
-		this.categories = new Map([...this.categories.entries()]
-			.sort((a, b) => this.getCategoryLabel(a[1].id).localeCompare(this.getCategoryLabel(b[1].id))));
 	}
 
 	/**
@@ -210,7 +202,6 @@ class KeybindManager {
 
 	/**
 	 * Registers a new context with its prerequisite.
-	 * Contexts are sorted alphabetically by name after insertion.
 	 * Logs errors if invalid or already exists.
 	 *
 	 * @param {Keybindings.Context} context
@@ -224,9 +215,6 @@ class KeybindManager {
 		if (ctx) return console.error(`Keybinding context '${context.id}' already registered.`);
 
 		this.contexts.set(context.id, context);
-		this.contexts = new Map([...this.contexts.entries()]
-			.sort((a, b) => this.getContextLabel(a[1].id).localeCompare(this.getContextLabel(b[1].id))));
-
 	}
 
 	/**
@@ -322,8 +310,6 @@ class KeybindManager {
 		}
 
 		this.keybindings.set(keybinding.id, keybinding);
-		this.keybindings = new Map([...this.keybindings.entries()]
-			.sort((a, b) => this.getKeybindingActionLabel(a[1].id).localeCompare(this.getKeybindingActionLabel(b[1].id))));
 	}
 
 	/**

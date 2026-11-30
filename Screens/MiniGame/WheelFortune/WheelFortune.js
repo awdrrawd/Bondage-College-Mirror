@@ -854,7 +854,7 @@ function WheelFortuneRun() {
 	// Draw the character and buttons
 	const isInvalidWheel = WheelFortuneList.length === 0;
 	DrawRect(0, 0, 2000, 1000, "#00000080");
-	DrawCharacter(Player, 100, 0, 1, true);
+	DrawCharacter(Player, 100, 0, 1);
 	let BackColor = (WheelFortuneVelocity == 0) ? "White" : "Silver";
 	DrawButton(1830, 60, 90, 90, "", (WheelFortuneForced ? "Pink" : BackColor), "Icons/Exit.png", TextGet("Exit"));
 	DrawButton(1720, 60, 90, 90, "", (WheelFortuneVelocity == 0 && !isInvalidWheel) ? "White" : "Silver", "Icons/Random.png", TextGet("Random"), isInvalidWheel);

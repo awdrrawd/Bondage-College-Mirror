@@ -441,7 +441,7 @@ function PreferenceInitPlayer(C, data) {
 
 	for (const [prop, stringPrefBefore] of CommonEntries(PrefBefore))
 		if (JSON.stringify(C[prop]) !== stringPrefBefore)
-			/** @type {Unknown<typeof toUpdate>} */(toUpdate)[prop] = data[prop];
+			/** @type {Unknown<typeof toUpdate>} */(toUpdate)[prop] = C[prop];
 
 	if (CommonVersionUpdated && (toUpdate != null) && (toUpdate.OnlineSharedSettings != null))
 		toUpdate.OnlineSharedSettings.GameVersion = GameVersion;
@@ -450,6 +450,14 @@ function PreferenceInitPlayer(C, data) {
 		ServerAccountUpdate.QueueData(toUpdate);
 
 	Fullscreen.UpdateButton();
+
+	if (C.IsPlayer()) {
+		if (C.GraphicsSettings.Font === "Arial") {
+			document.body.style.removeProperty("font-family");
+		} else {
+			document.body.style.setProperty("font-family", CommonGetFontName());
+		}
+	}
 }
 
 /**
@@ -926,6 +934,7 @@ var PreferenceGameplaySettingsDefault = {
 	EnableSafeword: true,
 	DisableAutoMaid: false,
 	OfflineLockedRestrained: false,
+	ShowNameInTitle: true,
 };
 
 /**
@@ -941,6 +950,7 @@ var PreferenceGameplaySettingsValidate = {
 	EnableSafeword: ServerValidation.isBool(PreferenceGameplaySettingsDefault.EnableSafeword),
 	DisableAutoMaid: ServerValidation.isBool(PreferenceGameplaySettingsDefault.DisableAutoMaid),
 	OfflineLockedRestrained: ServerValidation.isBool(PreferenceGameplaySettingsDefault.OfflineLockedRestrained),
+	ShowNameInTitle: ServerValidation.isBool(PreferenceGameplaySettingsDefault.ShowNameInTitle),
 };
 
 /**
@@ -1066,7 +1076,6 @@ var PreferenceGraphicsSettingsDefault = {
 	MaxFPS: DEFAULT_FRAMERATE,
 	MaxUnfocusedFPS: 0,
 	ShowFPS: false,
-	ShowNameInTitle: true,
 	ShowFullscreenButton: "on_when_mobile",
 };
 
@@ -1087,7 +1096,6 @@ var PreferenceGraphicsSettingsValidate = {
 	MaxFPS: ServerValidation.isItem(PreferenceGraphicsFrameLimit, PreferenceGraphicsSettingsDefault.MaxFPS),
 	MaxUnfocusedFPS: ServerValidation.isItem(PreferenceGraphicsFrameLimit, PreferenceGraphicsSettingsDefault.MaxUnfocusedFPS),
 	ShowFPS: ServerValidation.isBool(PreferenceGraphicsSettingsDefault.ShowFPS),
-	ShowNameInTitle: ServerValidation.isBool(PreferenceGraphicsSettingsDefault.ShowNameInTitle),
 	ShowFullscreenButton: ServerValidation.isItem(PreferenceGraphicsFullscreenButtonList, PreferenceGraphicsSettingsDefault.ShowFullscreenButton),
 };
 

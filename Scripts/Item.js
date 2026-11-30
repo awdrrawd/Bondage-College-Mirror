@@ -121,6 +121,28 @@ function ItemModulePunishCheck(C, item, shockCooldown, tamperZones) {
  */
 var AppearanceItem = {
 	/**
+	 * @private
+	 * @type {Readonly<ProxyHandler<Item>>}
+	 */
+	_proxyHandler: (() => {
+		const watchedKeys = new Set(/** @type {const} */(["Asset", "Color", "Difficulty", "Property"]));
+		return {
+			set(target, propName, newValue, receiver) {
+				if (newValue == null && CommonHas(watchedKeys, propName)) {
+					throw new TypeError(`Cannot assign nullish values to the '${propName}' item property of '${target.Asset.Group.Name}/${target.Asset.Name}'`);
+				}
+				return Reflect.set(target, propName, newValue, receiver);
+			},
+			deleteProperty(target, propName) {
+				if (CommonHas(watchedKeys, propName)) {
+					throw new TypeError(`Cannot delete '${propName}' item property of '${target.Asset.Group.Name}/${target.Asset.Name}'`);
+				}
+				return Reflect.deleteProperty(target, propName);
+			},
+		};
+	})(),
+
+	/**
 	 * Construct an item from the passed asset
 	 * @param {Asset} asset The asset in question
 	 * @param {null | Item.Options} options Further options
@@ -128,13 +150,16 @@ var AppearanceItem = {
 	 */
 	fromAsset: function fromAsset(asset, options=null) {
 		options ??= {};
-		return {
-			Asset: asset,
-			Color: ServerParseColor(asset, options.color, asset.Group.ColorSchema),
-			Difficulty: options.difficulty ?? 0,
-			Property: options.property ? CommonCloneDeep(options.property) : {},
-			Craft: options.craft ? CommonCloneDeep(options.craft) : undefined,
-		};
+		return new Proxy(
+			{
+				Asset: asset,
+				Color: ServerParseColor(asset, options.color, asset.Group.ColorSchema),
+				Difficulty: options.difficulty ?? 0,
+				Property: options.property ? CommonCloneDeep(options.property) : {},
+				Craft: options.craft ? CommonCloneDeep(options.craft) : undefined,
+			},
+			AppearanceItem._proxyHandler,
+		);
 	},
 
 	/**
@@ -386,6 +411,12 @@ function ItemPropertiesValidate(properties, asset, options=undefined) {
 		CommonAssign(defaults, option.Property, option.ParentData.baselineProperty);
 	}
 
+	const lockAsset = (
+		properties.LockedBy && AssetLocks[properties.LockedBy]
+		? AssetGet("Female3DCG", "ItemMisc", properties.LockedBy) ?? undefined
+		: undefined
+	);
+
 	/** @type {Omit<ItemProperty.ValidationMultiOutput, "status"> & { status: 0 | 1 | 2 }} */
 	const ret = {
 		value: {},
@@ -400,7 +431,7 @@ function ItemPropertiesValidate(properties, asset, options=undefined) {
 			continue;
 		}
 
-		const output = entry.validate(propValue, { asset, C: options.C }, defaults[propName]);
+		const output = entry.validate(propValue, { lockAsset, asset, C: options.C }, defaults[propName]);
 		switch (output.status) {
 			case "ok":
 				/** @type {Unknown<ItemProperties>} */(ret.value)[propName] = output.value;

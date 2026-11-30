@@ -9538,6 +9538,13 @@ ItemHandheldPlushieOptionSnep0,None
 ItemHandheldPlushieSetSnep0,SourceCharacter removes a plushie from DestinationCharacter hands.
 ItemHandheldPlushieOptionSnep1,Haphi
 ItemHandheldPlushieSetSnep1,SourceCharacter places a cute Haphi plushie in DestinationCharacter hands.
+ItemHandheldPlushieModuleDataRoom,Data Room
+ItemHandheldPlushieSelectDataRoom,Data Room
+ItemHandheldPlushieDataRoomSelect,Choose the plushie:
+ItemHandheldPlushieOptionDataRoom0,None
+ItemHandheldPlushieSetDataRoom0,SourceCharacter removes a plushie from DestinationCharacter hands.
+ItemHandheldPlushieOptionDataRoom1,Skye
+ItemHandheldPlushieSetDataRoom1,SourceCharacter places a cute Skye plushie in DestinationCharacter hands.
 ItemHandheldPlushieModulePosition,Position
 ItemHandheldPlushieSelectPosition,Where the plushie is:
 ItemHandheldPlushieOptionPosition0,In hands
@@ -10205,6 +10212,46 @@ ItemMouthBallGag2Sets1,SourceCharacter changes the strap to a harness on Destina
 ItemMouthBallGag2Setb0,SourceCharacter changes the ball to a regular sized one on DestinationCharacter gag.
 ItemMouthBallGag2Setb1,SourceCharacter changes the ball to a large sized one on DestinationCharacter gag.
 ItemMouthBallGag2Setb2,SourceCharacter changes the ball to a XL sized one on DestinationCharacter gag.
+ItemMouthHeartRingGagSelect,Choose the tighness:
+ItemMouthHeartRingGagLoose,Loose
+ItemMouthHeartRingGagSetLoose,SourceCharacter loosens DestinationCharacter gag.
+ItemMouthHeartRingGagTight,Tight
+ItemMouthHeartRingGagSetTight,SourceCharacter tightens DestinationCharacter gag.
+ItemMouthHeartGagSelect,Select the type of gag
+ItemMouthHeartGagShiny,Shiny
+ItemMouthHeartGagSetShiny,SourceCharacter uses a shiny AssetName on DestinationCharacter mouth.
+ItemMouthHeartGagMatt,Matt
+ItemMouthHeartGagSetMatt,SourceCharacter uses a matt AssetName on DestinationCharacter mouth.
+ItemMouthHeartGagTightShiny,Tight Shiny
+ItemMouthHeartGagSetTightShiny,SourceCharacter uses a tight shiny AssetName on DestinationCharacter mouth.
+ItemMouthHeartGagTightMatt,Tight Matt
+ItemMouthHeartGagSetTightMatt,SourceCharacter uses a tight matt AssetName on DestinationCharacter mouth.
+ItemMouthButterflyGagSelect,Choose the filling
+ItemMouthButterflyGagEmpty,Empty
+ItemMouthButterflyGagSmallBall,Small Ball
+ItemMouthButterflyGagMediumBall,Medium Ball
+ItemMouthButterflyGagLargeBall,Large Ball
+ItemMouthButterflyGagDildo,Dildo
+ItemMouthButterflyGagSetEmptyToSmallBall,SourceCharacter inflates DestinationCharacter AssetName from emptiness to a small ball.
+ItemMouthButterflyGagSetEmptyToMediumBall,SourceCharacter inflates DestinationCharacter AssetName from emptiness to a medium ball.
+ItemMouthButterflyGagSetEmptyToLargeBall,SourceCharacter inflates DestinationCharacter AssetName from emptiness to a large ball.
+ItemMouthButterflyGagSetEmptyToDildo,SourceCharacter inflates DestinationCharacter AssetName from emptiness to a dildo.
+ItemMouthButterflyGagSetSmallBallToEmpty,SourceCharacter deflates DestinationCharacter AssetName from a small ball to emptiness.
+ItemMouthButterflyGagSetSmallBallToMediumBall,SourceCharacter inflates DestinationCharacter AssetName from a small ball to a medium ball.
+ItemMouthButterflyGagSetSmallBallToLargeBall,SourceCharacter inflates DestinationCharacter AssetName from a small ball to a large ball.
+ItemMouthButterflyGagSetSmallBallToDildo,SourceCharacter inflates DestinationCharacter AssetName from a small ball to a dildo.
+ItemMouthButterflyGagSetMediumBallToEmpty,SourceCharacter deflates DestinationCharacter AssetName from a medium ball to emptiness.
+ItemMouthButterflyGagSetMediumBallToSmallBall,SourceCharacter deflates DestinationCharacter AssetName from a medium ball to a small ball.
+ItemMouthButterflyGagSetMediumBallToLargeBall,SourceCharacter inflates DestinationCharacter AssetName from a medium ball to a large ball.
+ItemMouthButterflyGagSetMediumBallToDildo,SourceCharacter inflates DestinationCharacter AssetName from a medium ball to a dildo.
+ItemMouthButterflyGagSetLargeBallToEmpty,SourceCharacter deflates DestinationCharacter AssetName from a large ball to emptiness.
+ItemMouthButterflyGagSetLargeBallToSmallBall,SourceCharacter deflates DestinationCharacter AssetName from a large ball to a small ball.
+ItemMouthButterflyGagSetLargeBallToMediumBall,SourceCharacter deflates DestinationCharacter AssetName from a large ball to a medium ball.
+ItemMouthButterflyGagSetLargeBallToDildo,SourceCharacter inflates DestinationCharacter AssetName from a large ball to a dildo.
+ItemMouthButterflyGagSetDildoToEmpty,SourceCharacter deflates DestinationCharacter AssetName from a dildo to emptiness.
+ItemMouthButterflyGagSetDildoToSmallBall,SourceCharacter deflates DestinationCharacter AssetName from a dildo to a small ball.
+ItemMouthButterflyGagSetDildoToMediumBall,SourceCharacter deflates DestinationCharacter AssetName from a dildo to a medium ball.
+ItemMouthButterflyGagSetDildoToLargeBall,SourceCharacter deflates DestinationCharacter AssetName from a dildo to a large ball.
 ItemNoseExpandingNoseHookA,Single
 ItemNoseExpandingNoseHookB,Single Exp.
 ItemNoseExpandingNoseHookC,Double

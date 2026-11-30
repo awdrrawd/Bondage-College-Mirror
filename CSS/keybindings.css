@@ -26,6 +26,7 @@
 	width: min(50dvh, 25dvw);
 	height: min(20vh, 10vw);
 	height: min(20dvh, 10dvw);
+	font-size: 0.7em;
 
 	border: var(--border-width) solid black;
 	border-radius: var(--gap);

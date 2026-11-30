@@ -171,22 +171,11 @@ var AudioActions = [
 		GetSoundEffect: () => "CageOpen"
 	},
 	{
-		IsAction: (data) => [
-			"pumps",
-			"Suctightens",
-			"InflatableBodyBagSet",
-			"ItemButtInflVibeButtPlugIncreaseTof",
-			"InflatableVibratingPantiesIncreaseTof"
-		].some(A => data.Content.includes(A)),
+		IsAction: (data) => ["pumps", "Suctightens", "InflatableBodyBagSet", "ItemButtInflVibeButtPlugIncreaseTof", "InflatableVibratingPantiesIncreaseTof", "ItemMouthButterflyGagSetDildoToLargeBall", "ItemMouthButterflyGagSetDildoToMediumBall", "ItemMouthButterflyGagSetDildoToSmallBall", "ItemMouthButterflyGagSetEmptyToDildo", "ItemMouthButterflyGagSetEmptyToLargeBall", "ItemMouthButterflyGagSetEmptyToMediumBall", "ItemMouthButterflyGagSetEmptyToSmallBall", "ItemMouthButterflyGagSetLargeBallToDildo", "ItemMouthButterflyGagSetLargeBallToMediumBall", "ItemMouthButterflyGagSetLargeBallToSmallBall", "ItemMouthButterflyGagSetMediumBallToDildo", "ItemMouthButterflyGagSetMediumBallToLargeBall", "ItemMouthButterflyGagSetMediumBallToSmallBall", "ItemMouthButterflyGagSetSmallBallToDildo", "ItemMouthButterflyGagSetSmallBallToLargeBall", "ItemMouthButterflyGagSetSmallBallToMediumBall"].some(A => data.Content.includes(A)),
 		GetSoundEffect: () => "Inflation"
 	},
 	{
-		IsAction: (data) => [
-			"deflates",
-			"Sucloosens",
-			"ItemButtInflVibeButtPlugDecreaseTof",
-			"InflatableVibratingPantiesDecreaseTof"
-		].some(A => data.Content.includes(A)),
+		IsAction: (data) => ["deflates", "Sucloosens", "ItemButtInflVibeButtPlugDecreaseTof", "InflatableVibratingPantiesDecreaseTof", "ItemMouthButterflyGagSetDildoToEmpty", "ItemMouthButterflyGagSetLargeBallToEmpty", "ItemMouthButterflyGagSetMediumBallToEmpty", "ItemMouthButterflyGagSetSmallBallToEmpty"].some(A => data.Content.includes(A)),
 		GetSoundEffect: () => "Deflation"
 	},
 	{

@@ -242,7 +242,11 @@ function GameKeyDown(event) {
 		}
 
 		if (CommonKey.IsPressed(event, "Escape")) {
-			if (document.activeElement instanceof HTMLElement && document.activeElement !== document.body) {
+			const dialogs = Array.from(document.querySelectorAll("dialog"));
+			if (dialogs.some(dialog => dialog.open)) {
+				// Abort, lest this will break `<dialog>`'s own Esc handling
+				break handleKeyDown;
+			} else if (document.activeElement instanceof HTMLElement && document.activeElement !== document.body) {
 				document.activeElement.blur();
 				handled = true;
 				break handleKeyDown;

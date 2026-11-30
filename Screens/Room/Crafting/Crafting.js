@@ -31,6 +31,13 @@ let CraftingPreview = null;
 
 /** Whether the crafting character preview should be naked or not. */
 let CraftingNakedPreview = false;
+/** Where the preview is drawn: beside the open side list, or further left while none is open. */
+let CraftingPreviewX = 470;
+/**
+ * The asset the preview last wore the craft as, so picking a body area only redraws the preview when that changes
+ * @type {null | Asset}
+ */
+let CraftingPreviewWorn = null;
 
 /** Whether exiting the crafting menu should return you to the chatroom or, otherwise, the main hall. */
 let CraftingReturnToChatroom = false;
@@ -789,6 +796,8 @@ var CraftingEventListeners = {
 	 * @type {(this: HTMLButtonElement, ev: Event) => void}
 	 */
 	_ClickExpand: function _ClickExpand() {
+		// The preview and its body area grid move left while no side list is open (see Crafting.css)
+		CraftingPreviewX = document.querySelector(`#${CraftingID.leftPanel} > [aria-checked="true"]`) ? 775 : 470;
 		if (this.getAttribute("aria-expanded") !== "true") {
 			return;
 		}
@@ -1095,7 +1104,7 @@ var CraftingEventListeners = {
 		if (this.getAttribute("aria-checked") === "true") {
 			// Apply the filtering
 			for (const button of assetList.children) {
-				button.toggleAttribute("data-hidden-group", button.getAttribute("data-group") !== groupName);
+				button.toggleAttribute("data-hidden-group", button.id !== "crafting-clear-asset" && !CraftingItemFitsGroup(button.getAttribute("name") ?? "", groupName));
 			}
 
 			// Update the label of the asset panel
@@ -1118,6 +1127,11 @@ var CraftingEventListeners = {
 			} else {
 				assetList.scrollTo({ top: 0 });
 			}
+		}
+
+		// Show the craft on the picked area if it fits there; skip the redraw when the preview would wear the same asset
+		if (CraftingPreviewAsset(CraftingSelectedItem, CraftingPickedGroup()) !== CraftingPreviewWorn) {
+			CraftingUpdatePreview();
 		}
 	},
 
@@ -1361,8 +1375,13 @@ async function CraftingLoad() {
 		}
 	}
 
-	// Abort if we're loading an already-loaded screen
+	// The screen can still be loaded, for example after a disconnect skipped leaving it properly.
+	// Show the slot list again instead of the editor left over from before.
 	if (CraftingPreview) {
+		if (CommonHas(CraftingSlots.modeKeys, CraftingMode)) {
+			document.getElementById(CraftingID.root)?.toggleAttribute("hidden", true);
+			await CraftingSlots.Load();
+		}
 		return;
 	}
 
@@ -1500,17 +1519,20 @@ async function CraftingLoad() {
 								tag: "div",
 								classList: ["crafting-grid", "scroll-box"],
 								attributes: { id: CraftingID.assetGrid, role: "radiogroup", "aria-required": "true" },
-								children: CraftingItemListBuild().map((a, i) => {
-									return CraftingElements._RadioButton(
-										CraftingID.assetButton,
-										CraftingEventListeners._ClickAsset,
-										a,
-										null,
-										null,
-										null,
-										i === 0,
-									);
-								}),
+								children: [
+									ElementButton.Create("crafting-clear-asset", () => CraftingClearAsset(), { role: "radio", image: "./Icons/NoCraft.png", label: TextGet("NoItem"), labelPosition: "bottom" }),
+									...CraftingItemListBuild().map((a, i) => {
+										return CraftingElements._RadioButton(
+											CraftingID.assetButton,
+											CraftingEventListeners._ClickAsset,
+											a,
+											null,
+											null,
+											null,
+											i === 0,
+										);
+									}),
+								],
 							},
 						],
 					},
@@ -1678,7 +1700,46 @@ async function CraftingLoad() {
 }
 
 /**
- * Update the crafting character preview image, applies the item on all possible body parts
+ * All body areas a craft can be used on, since one craft can fit several assets (gags, ropes...)
+ * @param {null | CraftingItemSelected} craft - The craft being edited
+ * @returns {Set<AssetGroupName>} - The dynamic group names of every eligible asset
+ */
+function CraftingEligibleGroups(craft) {
+	return new Set((craft?.Assets ?? []).map(asset => asset.DynamicGroupName));
+}
+
+/**
+ * Whether an item in the item list can be crafted for a body area, checking all of its assets and not just the first,
+ * so a hemp rope also shows for the mouth (rope gag) or the bed (bed ropes)
+ * @param {string} itemName - The item's name in {@link CraftingAssets}
+ * @param {string} groupName - The dynamic group name of the picked body area
+ * @returns {boolean}
+ */
+function CraftingItemFitsGroup(itemName, groupName) {
+	return (CraftingAssets[itemName] ?? []).some(asset => asset.DynamicGroupName === groupName);
+}
+
+/**
+ * The one asset the preview wears, so a craft that fits many areas (ropes...) isn't drawn on all of them at once
+ * @param {null | CraftingItemSelected} craft - The craft being edited
+ * @param {null | string} pickedGroup - The dynamic group name of the body area picked on the preview, if any
+ * @returns {null | Asset} - The asset for the picked area if the craft fits there, else the craft's first asset
+ */
+function CraftingPreviewAsset(craft, pickedGroup) {
+	const assets = craft?.Assets ?? [];
+	return assets.find(asset => asset.DynamicGroupName === pickedGroup) ?? assets[0] ?? null;
+}
+
+/**
+ * The body area picked on the preview's grid, if any
+ * @returns {null | string} - Its dynamic group name
+ */
+function CraftingPickedGroup() {
+	return document.querySelector(`#${CraftingID.centerPanel} [role="radio"][aria-checked="true"]`)?.getAttribute("name") ?? null;
+}
+
+/**
+ * Update the crafting character preview image, applies the item on the picked body area or its first one
  */
 function CraftingUpdatePreview() {
 	if (!CraftingPreview) {
@@ -1687,29 +1748,24 @@ function CraftingUpdatePreview() {
 	CraftingPreview.Appearance = Player.Appearance.slice();
 	CharacterReleaseTotal(CraftingPreview, false);
 	if (CraftingNakedPreview) CharacterNaked(CraftingPreview, false);
+	DialogFocusGroup.MarkEquipped(CraftingID.centerPanel, CraftingEligibleGroups(CraftingSelectedItem));
+	// "Nothing equipped" shows as selected whenever the craft has no item yet, or had it removed
+	document.getElementById("crafting-clear-asset")?.setAttribute("aria-checked", String(!CraftingSelectedItem?.Assets.length));
+	CraftingPreviewWorn = null;
 	if (!CraftingSelectedItem) return;
 	CraftingPropertyUpdateButtons(CraftingSelectedItem);
 	const Craft = CraftingConvertSelectedToItem(CraftingSelectedItem);
-	const FoundGroups = new Set();
-	const RelevantAssets = (CraftingAssets[Craft.Item] ?? []).filter(a => {
-		if (FoundGroups.has(a.DynamicGroupName)) {
-			return false;
-		} else {
-			FoundGroups.add(a.DynamicGroupName);
-			return true;
-		}
-	});
-
-	for (const RelevantAsset of RelevantAssets) {
+	const RelevantAsset = CraftingPreviewAsset(CraftingSelectedItem, CraftingPickedGroup());
+	CraftingPreviewWorn = RelevantAsset;
+	if (RelevantAsset) {
 		InventoryWear(CraftingPreview, RelevantAsset.Name, RelevantAsset.DynamicGroupName, null, null, Player.MemberNumber, Craft, false);
 		// Hack for the stuff in ItemAddons, since there's no way to resolve their prerequisites
-		if (!RelevantAsset.Prerequisite.includes("OnBed")) {
-			continue;
-		}
-		const bedType = RelevantAsset.Name.includes("Medical") ? "MedicalBed" : "Bed";
-		const bed = AssetGet(CraftingPreview.AssetFamily, "ItemDevices", bedType);
-		if (bed) {
-			InventoryWear(CraftingPreview, bed.Name, bed.DynamicGroupName, null, null, Player.MemberNumber, null, false);
+		if (RelevantAsset.Prerequisite.includes("OnBed")) {
+			const bedType = RelevantAsset.Name.includes("Medical") ? "MedicalBed" : "Bed";
+			const bed = AssetGet(CraftingPreview.AssetFamily, "ItemDevices", bedType);
+			if (bed) {
+				InventoryWear(CraftingPreview, bed.Name, bed.DynamicGroupName, null, null, Player.MemberNumber, null, false);
+			}
 		}
 	}
 	CharacterRefresh(CraftingPreview, false, false);
@@ -1725,7 +1781,7 @@ function CraftingRun() {
 	}
 
 	if (CraftingMode == "Name") {
-		DrawCharacter(CraftingPreview, 775, 100, 0.9, false);
+		DrawCharacter(CraftingPreview, CraftingPreviewX, 100, 0.9, { respectHeightRatio: false });
 	}
 
 	// In color mode, the player can change the color of each parts of the item
@@ -1734,8 +1790,8 @@ function CraftingRun() {
 			return;
 		}
 		DrawText(TextGet("SelectColor"), 600, 60, "White", "Black");
-		DrawCharacter(CraftingPreview, -100, 100, 2, false);
-		DrawCharacter(CraftingPreview, 700, 100, 0.9, false);
+		DrawCharacter(CraftingPreview, -100, 100, 2, { respectHeightRatio: false });
+		DrawCharacter(CraftingPreview, 700, 100, 0.9, { respectHeightRatio: false });
 		DrawButton(880, 900, 90, 90, "", "white", `Icons/${CraftingNakedPreview ? "Dress" : "Naked"}.png`);
 		ItemColorDraw(CraftingPreview, CraftingSelectedItem.Asset.DynamicGroupName, 1100, 15, 875, 970);
 	}
@@ -1744,27 +1800,22 @@ function CraftingRun() {
 	if (CraftingMode == "Extended" && DialogFocusItem) {
 		CommonCallFunctionByNameWarn(`Inventory${DialogFocusItem.Asset.Group.Name}${DialogFocusItem.Asset.Name}Draw`);
 		DrawButton(1885, 25, 90, 90, "", "White", "Icons/Exit.png");
-		DrawCharacter(CraftingPreview, 500, 100, 0.9, false);
+		DrawCharacter(CraftingPreview, 500, 100, 0.9, { respectHeightRatio: false });
 	}
 
 	if (CraftingMode == "Tighten" && DialogTightenLoosenItem) {
 		TightenLoosenItemDraw(DialogTightenLoosenItem);
 		DrawButton(1885, 25, 90, 90, "", "White", "Icons/Exit.png");
-		DrawCharacter(CraftingPreview, 500, 100, 0.9, false);
+		DrawCharacter(CraftingPreview, 500, 100, 0.9, { respectHeightRatio: false });
 	}
 
 	if (CraftingMode == "OverridePriority") {
-		DrawCharacter(CraftingPreview, 500, 100, 0.9, false);
+		DrawCharacter(CraftingPreview, 500, 100, 0.9, { respectHeightRatio: false });
 	}
 }
 
 /** @type {ScreenResizeHandler} */
 function CraftingResize(load) {
-	const dialog = document.getElementById("crafting-import-dialog");
-	if (dialog) {
-		ElementSetFontSize(dialog);
-	}
-
 	switch (CraftingMode) {
 		case "OverridePriority":
 			Layering.Resize(load);
@@ -1842,6 +1893,41 @@ function CraftingUnload() {
 		CraftingSlots.Unload();
 		return;
 	}
+}
+
+/**
+ * Clear the craft's item while keeping its name and description, so it can be moved to a different item.
+ * The craft can't be saved again until a new item is picked.
+ * @param {null | CraftingItemSelected} craft - The craft being edited
+ */
+function CraftingClearAsset(craft = CraftingSelectedItem) {
+	if (!craft) return;
+	craft.Assets = [];
+	craft.ItemProperty = {};
+	craft.TypeRecord = null;
+	craft.Lock = null;
+	document.querySelectorAll(`#${CraftingID.assetGrid} [aria-checked="true"]`).forEach(button => button.setAttribute("aria-checked", "false"));
+	document.querySelectorAll(`#${CraftingID.padlockGrid} [name]`).forEach(button => button.setAttribute("aria-disabled", "true"));
+	for (const id of [CraftingID.extendedButton, CraftingID.colorsButton, CraftingID.layeringButton, CraftingID.tightenButton, CraftingID.colorsInput, CraftingID.layeringInput]) {
+		document.getElementById(id)?.setAttribute("disabled", "");
+	}
+	document.getElementById(CraftingID.acceptButton)?.setAttribute("aria-disabled", "true");
+	// Forget the removed item's defaults; the typed name stays
+	const [nameInput, colorsInput, priorityInput] = /** @type {(null | HTMLInputElement)[]} */([
+		document.getElementById(CraftingID.nameInput),
+		document.getElementById(CraftingID.colorsInput),
+		document.getElementById(CraftingID.layeringInput),
+	]);
+	if (nameInput) nameInput.placeholder = "";
+	if (colorsInput) colorsInput.value = colorsInput.defaultValue = colorsInput.placeholder = "";
+	if (priorityInput) priorityInput.value = priorityInput.defaultValue = priorityInput.placeholder = "0";
+	const control = document.getElementById(CraftingID.assetButton);
+	if (control) {
+		control.replaceChildren();
+		ElementButton._ParseLabel(control.id, TextGet("SelectItem"), "bottom", { parent: control });
+		ElementButton._ParseImage(control.id, "./Icons/NoCraft.png", null, { parent: control });
+	}
+	CraftingUpdatePreview();
 }
 
 /**

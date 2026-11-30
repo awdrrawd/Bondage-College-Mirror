@@ -8,6 +8,7 @@
 
 #online-profile-screen {
 	gap: var(--half-gap);
+	font-size: 0.9em;
 }
 
 #online-profile-description-input,

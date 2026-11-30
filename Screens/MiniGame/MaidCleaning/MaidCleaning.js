@@ -78,7 +78,7 @@ function MaidCleaningRun() {
 
 	// Draw the player character, progress bar and text
 	MaidCleaningDoMove();
-	DrawCharacter(Player, MaidCleaningPlayerX, MaidCleaningPlayerY, 2, false);
+	DrawCharacter(Player, MaidCleaningPlayerX, MaidCleaningPlayerY, 2, { respectHeightRatio: false });
 	MaidCleaningDrawSpots();
 
 	const BlindLevel = Player.GetBlindLevel();

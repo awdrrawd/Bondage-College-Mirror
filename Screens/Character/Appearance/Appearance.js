@@ -1006,7 +1006,7 @@ function AppearanceRun() {
 		if (C.IsPlayer()) CharacterAppearanceHeaderText = TextGet("SelectYourAppearance");
 		else CharacterAppearanceHeaderText = TextGet("SelectSomeoneAppearance").replace("TargetCharacterName", CharacterNickname(C));
 	}
-	DrawCharacter(C, -600, -100 + 4 * C.HeightModifier, 4, false);
+	DrawCharacter(C, -600, -100 + 4 * C.HeightModifier, 4, { respectHeightRatio: false });
 	if (C.IsPlayer()) DrawCharacter(C, 660, 90, 0.95);
 	else DrawCharacter(C, 660, 0, 1);
 	DrawText(CharacterAppearanceHeaderText, 400, 40, "White", "Black");
@@ -1196,7 +1196,7 @@ function AppearanceMenuDraw() {
 		const InputWidth = 600;
 		// this makes it so search input doesnt jump left and right when Next, Prev buttons dissapear
 		const offset = AppearanceMenu.includes("Prev") || AppearanceMenu.includes("Next") ? X - InputWidth - 25 : X - InputWidth - AppearanceMenuButtonWidth*2 - 25;
-		ElementPositionFix(Appearance.IDs.searchButton, 40, offset, 35, 600, 60);
+		ElementPositionFixed(Appearance.IDs.searchButton, offset, 35, 600, 60);
 	}
 }
 

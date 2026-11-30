@@ -1,4 +1,5 @@
 .contextual-menu {
+	font-size: 0.6em;
 	position: fixed;
 	z-index: 10000;
 	width: max-content;

@@ -276,12 +276,15 @@ var ChatRoomMenuButtons = [];
  * @type {string}
  */
 let ChatRoomTopMenuBuiltSig = "";
-let ChatRoomFontSize = 30;
+
+/** @deprecated */
 const ChatRoomFontSizes = {
 	Small: 28,
 	Medium: 36,
 	Large: 44,
 };
+/** @deprecated */
+let ChatRoomFontSize = ChatRoomFontSizes.Medium;
 
 /** Sets whether an add/remove for one list automatically triggers an add/remove for another list */
 const ChatRoomListOperationTriggers = () => [
@@ -615,7 +618,7 @@ function ChatRoomCanTakeSuitcaseOpened() {
  * @returns {boolean} - Returns TRUE if the player can start searching a player
  */
 function ChatRoomCarryingBounty(C) {
-	return (ReputationGet("Kidnap") > 0 && Player.CanInteract() && C.AllowItem != false && InventoryIsWorn(C, "ItemMisc", "BountySuitcase"));
+	return (ReputationGet("Kidnap") > 0 && Player.CanInteract() && C.AllowItem && InventoryIsWorn(C, "ItemMisc", "BountySuitcase"));
 }
 /**
  * Checks if the player carries an opened bounty
@@ -623,7 +626,7 @@ function ChatRoomCarryingBounty(C) {
  * @returns {boolean} - Returns TRUE if the player can start searching a player
  */
 function ChatRoomCarryingBountyOpened(C) {
-	return (ReputationGet("Kidnap") > 0 && Player.CanInteract() && C.AllowItem != false && InventoryIsWorn(C, "ItemMisc", "BountySuitcaseEmpty"));
+	return (ReputationGet("Kidnap") > 0 && Player.CanInteract() && C.AllowItem && InventoryIsWorn(C, "ItemMisc", "BountySuitcaseEmpty"));
 }
 /**
  * Checks if the player can start searching a player but the player is unbound
@@ -1780,7 +1783,7 @@ function ChatRoomUpdateDisplay() {
  * @returns {void} - Nothing.
  */
 function DrawStatus(C, X, Y, Zoom) {
-	if ((Player.OnlineSettings != null) && (Player.OnlineSettings.ShowStatus != null) && (Player.OnlineSettings.ShowStatus == false)) return;
+	if (!Player.OnlineSettings.ShowStatus) return;
 	if (ChatRoomHideIconState >= ChatRoomHideIconStateType.NO_AROUSAL_BAR) return;
 	if (C.ArousalSettings.OrgasmTimer > 0) {
 		DrawImageResize("Icons/Status/Orgasm" + (Math.floor(CommonTime() / 1000) % 3).toString() + ".png", X + 225 * Zoom, Y + 920 * Zoom, 50 * Zoom, 30 * Zoom);
@@ -1791,8 +1794,9 @@ function DrawStatus(C, X, Y, Zoom) {
 		C.Status = undefined;
 		return;
 	}
-	if ((C.Status == null) || (C.Status == "")) return;
-	DrawImageResize("Icons/Status/" + C.Status + (Math.floor(CommonTime() / 1000) % 3).toString() + ".png", X + 225 * Zoom, Y + 920 * Zoom, 50 * Zoom, 30 * Zoom);
+	if (C.Status) {
+		DrawImageResize("Icons/Status/" + C.Status + (Math.floor(CommonTime() / 1000) % 3).toString() + ".png", X + 225 * Zoom, Y + 920 * Zoom, 50 * Zoom, 30 * Zoom);
+	}
 }
 
 /**
@@ -2063,8 +2067,8 @@ function ChatRoomStimulationMessage(Action) {
 	const group = event.item.Asset.ArousalZone ? AssetGroupGet(Player.AssetFamily, event.item.Asset.ArousalZone) ?? itemGroup : itemGroup;
 
 	// Increase player arousal to the zone
-	if (!Player.IsEdged() && arousal < 70 - event.arousal && event.event != "Talk")
-		ActivityEffectFlat(Player, Player, event.arousal, group.Name, 1);
+	if (!Player.IsEdged() && arousal < 70 - event.arousal && event.event != "Talk" && group.IsItem())
+		ActivityEffect(Player, Player, event.arousal, group.Name, 1);
 	const duration = (Math.random() + event.arousal / 2.4) * 500;
 	DrawFlashScreen("#FFB0B0", duration, 140);
 	if (Player.ArousalSettings.AffectExpression) {
@@ -2083,11 +2087,7 @@ function ChatRoomStimulationMessage(Action) {
  * @type {ScreenResizeHandler}
  */
 function ChatRoomResize(load) {
-	const chatInput = document.getElementById("InputChat");
-	if (chatInput) {
-		ElementPositionFix("chat-room-wrapper", ChatRoomFontSize, 0, 0, 2000, 1000);
-		chatInput.dispatchEvent(new InputEvent("input"));
-	}
+	ElementPositionFixed("chat-room-wrapper", 0, 0, 2000, 1000);
 	ChatRoomActiveView?.Resize?.(false);
 	ChatRoomMapViewSetSplitPosition(ChatRoomMapViewSplitPosition);
 }
@@ -5158,39 +5158,27 @@ function ChatRoomHideIdentity(C) {
 /**
  * Adds a character into the chat room.
  * @param {OnlineCharacter} newCharacter - The new character to be added to the chat room.
- * @param {ServerChatRoomSyncCharacterResponse["Character"]} newRawCharacter - The raw character data of the new character as it was received from the server.
+ * @param {ServerAccountDataSynced} newRawCharacter - The raw character data of the new character as it was received from the server.
  * @returns {void} - Nothing
  */
-function ChatRoomAddCharacterToChatRoom(newCharacter, newRawCharacter)
-{
-	if (ChatRoomData == null || newCharacter == null || newRawCharacter == null) { return; }
+function ChatRoomAddCharacterToChatRoom(newCharacter, newRawCharacter) {
+	if (ChatRoomData == null || newCharacter == null || newRawCharacter == null) return;
 
 	// Update the chat room characters
 	let characterIndex = ChatRoomCharacter.findIndex(x => x.MemberNumber == newCharacter.MemberNumber);
-	if (characterIndex >= 0) // If we found an existing entry...
-	{
-		// Update it
+	if (characterIndex >= 0) {
 		ChatRoomCharacter[characterIndex] = newCharacter;
-	}
-	else // If we didn't update existing data...
-	{
-		// Push a new entry
+	} else {
 		ChatRoomCharacter.push(newCharacter);
 	}
 
-	// Update chat room data backup
+	// Update raw chat room character data
 	characterIndex = ChatRoomData.Character.findIndex(x => x.MemberNumber == newRawCharacter.MemberNumber);
-	if (characterIndex >= 0) // If we found an existing entry...
-	{
-		// Update it
+	if (characterIndex >= 0) {
 		ChatRoomData.Character[characterIndex] = newRawCharacter;
-	}
-	else // If we didn't update existing data...
-	{
-		// Push a new entry
+	} else {
 		ChatRoomData.Character.push(newRawCharacter);
 	}
-
 }
 
 /**
@@ -5317,13 +5305,11 @@ async function ChatRoomSync(data) {
  * @returns {void} - Nothing.
  */
 function ChatRoomSyncCharacter(data) {
-	if (ChatRoomData == null || data == null || (typeof data !== "object")) {
-		return;
-	}
+	if (!ChatRoomData || !CommonIsObject(data) || typeof data.SourceMemberNumber !== "number" || !CommonIsObject(data.Character)) return;
 
+	// Load the character to the chat room
 	const newCharacter = CharacterLoadOnline(data.Character, data.SourceMemberNumber);
 	ChatRoomAddCharacterToChatRoom(newCharacter, data.Character);
-
 }
 
 /**
@@ -5332,11 +5318,10 @@ function ChatRoomSyncCharacter(data) {
  * @returns {void} - Nothing.
  */
 function ChatRoomSyncMemberJoin(data) {
-	if (ChatRoomData == null || data == null || (typeof data !== "object")) {
-		return;
-	}
+	if (!ChatRoomData || !CommonIsObject(data) || typeof data.SourceMemberNumber !== "number" || !CommonIsObject(data.Character)) return;
+	if (!Array.isArray(data.WhiteListedBy) || !Array.isArray(data.BlackListedBy)) return;
 
-	//Load the character to the chat room
+	// Load the character to the chat room
 	const newCharacter = CharacterLoadOnline(data.Character, data.SourceMemberNumber);
 	ChatRoomAddCharacterToChatRoom(newCharacter, data.Character);
 
@@ -5507,23 +5492,10 @@ function ChatRoomSyncReorderPlayers(data) {
 /**
  * Updates a single character in the chatroom
  * @param {ServerChatRoomSyncCharacterResponse} data - Data object containing the new character data.
+ * @deprecated Wired to {@link ChatRoomSyncCharacter}
  * @returns {void} - Nothing.
  */
-function ChatRoomSyncSingle(data) {
-
-	// Sets the chat room character data
-	if (ChatRoomData == null || data == null || typeof data !== "object") return;
-	if ((data.Character == null) || (typeof data.Character !== "object")) return;
-	for (const [C, char] of ChatRoomCharacter.entries())
-		if (char.MemberNumber == data.Character.MemberNumber)
-			ChatRoomCharacter[C] = CharacterLoadOnline(data.Character, data.SourceMemberNumber);
-
-	// Keeps a copy of the previous version
-	for (const [C, char] of ChatRoomData.Character.entries())
-		if (char.MemberNumber == data.Character.MemberNumber)
-			ChatRoomData.Character[C] = data.Character;
-
-}
+function ChatRoomSyncSingle(data) {}
 
 /**
  * Updates a single character's expression in the chatroom.
@@ -7101,7 +7073,7 @@ function ChatRoomDataChanged() {
 }
 
 function ChatRoomRefreshFontSize() {
-	ChatRoomFontSize = ChatRoomFontSizes[Player.ChatSettings.FontSize || "Medium"];
+	ChatRoomFontSize = ChatRoomFontSizes[Player.ChatSettings.FontSize] ?? ChatRoomFontSizes.Medium;
 }
 
 /**

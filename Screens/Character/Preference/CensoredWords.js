@@ -118,7 +118,7 @@ function PreferenceSubscreenCensoredWordsUnload() {
 /** @type {ScreenResizeHandler} */
 function PreferenceSubscreenCensoredWordsResize() {
 	ElementSetPosition(PreferenceCensoredWordsIDs.grid, 500, 400);
-	ElementPositionFix(PreferenceCensoredWordsIDs.subtitle, 26, 500, 160, 1300, 60);
+	ElementPositionFixed(PreferenceCensoredWordsIDs.subtitle, 500, 160, 1300, 60);
 	ElementPositionFixed(PreferenceCensoredWordsIDs.censorshipOption, 500, 210, 1000, 60);
 	ElementPositionFixed(PreferenceCensoredWordsIDs.wordInputGroup, 500, 290, 1000, 60);
 	ElementPositionFixed(PreferenceCensoredWordsIDs.add, 1520, 235, 90, 90);
