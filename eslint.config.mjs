@@ -58,7 +58,7 @@ const customRules = {
 		argsIgnorePattern: "^_",
 		caughtErrorsIgnorePattern: "^_",
 	}],
-	
+
 	// This set can go once we're TS-strict
 	"@typescript-eslint/no-explicit-any": "off",
 	"@typescript-eslint/no-empty-object-type": "off",
@@ -120,7 +120,10 @@ const customRules = {
 
 /** Rules that need `parserOptions.projectService` — only use on `typedFiles`. */
 const typedOnlyRules = {
-	"@typescript-eslint/restrict-template-expressions": ["error", { allowArray: true }],
+	"@typescript-eslint/restrict-template-expressions": ["error", {
+		allowArray: true,
+		allowNever: true,
+	}],
 
 	"@typescript-eslint/no-floating-promises": ["error", {
 		"allowForKnownSafePromises": [

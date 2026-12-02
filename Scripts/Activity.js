@@ -389,10 +389,13 @@ function ActivityCanBeDone(C, Activity, Group) {
  */
 function ActivityIsItemActivity(data) {
 	const obj = /** @type {ItemActivity} */ (data);
-	return "Activity" in obj
+	return (
+		CommonIsObject(obj)
+		&& "Activity" in obj
 		&& CommonIsObject(obj.Activity)
 		&& "Group" in obj
-		&& typeof obj.Group === "string";
+		&& typeof obj.Group === "string"
+	);
 }
 
 /**
