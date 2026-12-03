@@ -1262,13 +1262,13 @@ function ChatSearchCreateGridRoom(room, index) {
 				{
 					tag: "span",
 					classList: ["chat-search-room-name"],
-					children: [room.Name]
+					children: [ChatSearchMuffle(room.DisplayName)]
 				},
 				"-",
 				{
 					tag: "span",
 					classList: ["chat-search-room-creator"],
-					children: [room.Creator]
+					children: [ChatSearchMuffle(room.Creator)]
 				},
 				{
 					tag: "span",
@@ -1280,7 +1280,7 @@ function ChatSearchCreateGridRoom(room, index) {
 		{
 			tag: "p",
 			classList: ["chat-search-room-description"],
-			children: [room.Description]
+			children: [ChatSearchMuffle(room.Description)]
 		},
 		ElementButton.Create(`chat-search-room-page-button-${room.Order}`, () => {
 			ChatSearchShowRoomPage(room);
@@ -1345,7 +1345,7 @@ function ChatSearchCreateGridRoomTooltip(room, index) {
 			tag: "span",
 			classList: ["chat-search-room-tooltip-entry", "chat-search-room-tooltip-friends"],
 			children: [
-				TextGet("FriendsInRoom") + " " + room.Friends.map(f => `${f.MemberName} (${f.MemberNumber})`).join(", "),
+				TextGet("FriendsInRoom") + " " + room.Friends.map(f => `${ChatSearchMuffle(f.MemberName)} (${f.MemberNumber})`).join(", "),
 			]
 		});
 	}
@@ -1480,21 +1480,21 @@ function ChatSearchShowRoomPage(room) {
 			tag: "h2",
 			classList: ["chat-search-room-page-title"],
 			children: [
-				room.Name,
+				ChatSearchMuffle(room.DisplayName),
 			],
 		}),
 		ElementCreate({
 			tag: "p",
 			classList: ["chat-search-room-page-creator"],
 			children: [
-				`By ${room.Creator}`
+				`By ${ChatSearchMuffle(room.Creator)}`
 			],
 		}),
 		ElementCreate({
 			tag: "p",
 			classList: ["chat-search-room-page-description"],
 			children: [
-				room.Description === "" ? "No description" : room.Description,
+				room.Description === "" ? "No description" : ChatSearchMuffle(room.Description),
 			],
 		}),
 		ElementCreate({

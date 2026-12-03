@@ -177,13 +177,14 @@ async function WardrobeLoad() {
 		children: [WardrobeGetStatusText(), search],
 	});
 
-	const screen = ElementDOMScreen.getTemplate(WardrobeID.screen, {
+	ElementDOMScreen.getTemplate(WardrobeID.screen, {
 		hgroupInHeader: true,
 		header: status,
 		menubarButtons: WardrobeCreateMenuButtons(),
 		parent: document.body,
+	}, {
+		hgroup: { children: [search] },
 	});
-	screen.querySelector(".screen-hgroup")?.appendChild(search);
 	WardrobeLoadCharacters();
 	WardrobeCreateElements();
 	WardrobeUpdateElements();

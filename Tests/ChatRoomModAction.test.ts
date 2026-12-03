@@ -29,6 +29,7 @@ Game.ChatRoomMapViewActivate = () => {};
 Game.ChatRoomMapViewDeactivate = () => {};
 Game.ChatRoomMapViewResize = () => {};
 Game.ChatRoomMapViewRightClick = () => {};
+Game.CommonNoop = () => undefined;
 
 Game.load("../Screens/Online/ChatRoom/ChatRoom.js");
 

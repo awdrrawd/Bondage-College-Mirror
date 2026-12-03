@@ -312,7 +312,7 @@ function PreferenceKeyUp(event) {
  */
 function PreferenceSubscreenCreateSubscreen(subscreenName) {
 	const subscreenTitle = subscreenName === "Main" ? "Preferences" : `${subscreenName}Preferences`;
-	const subscreen = ElementDOMScreen.getTemplate(
+	return ElementDOMScreen.getTemplate(
 		PreferenceIDs.subscreen,
 		{
 			menubarButtons: [ElementButton.Create(PreferenceIDs.exit, PreferenceSubscreenExit, { image: "Icons/Exit.png" })],
@@ -320,10 +320,8 @@ function PreferenceSubscreenCreateSubscreen(subscreenName) {
 			parent: document.body,
 			hgroupInHeader: true,
 		},
+		{ screen: { dataAttributes: { subscreen: subscreenName } } },
 	);
-	subscreen.setAttribute("data-subscreen", subscreenName);
-
-	return subscreen;
 }
 
 /** @type {ScreenResizeHandler} */

@@ -54,20 +54,20 @@ async function InformationSheetLoad() {
 
 	InformationSheetSkillWatches = [];
 
-	const screen = ElementDOMScreen.getTemplate(InformationSheetIDs.screen, {
+	ElementDOMScreen.getTemplate(InformationSheetIDs.screen, {
 		menubarButtons: InformationSheetMenuButtons(C),
 		mainContent: [InformationSheetContent(C)],
 		parent: document.body,
-	});
-
-	const menu = ElementWrap(`${InformationSheetIDs.screen}-menu`);
-	menu?.setAttribute("aria-orientation", "vertical");
-	menu?.setAttribute("data-direction", "ltr");
-
-	ElementCreate({
-		tag: "div",
-		attributes: { id: InformationSheetIDs.tooltip, role: "tooltip", hidden: true },
-		parent: screen,
+	}, {
+		menubar: {
+			attributes: { "aria-orientation": "vertical", "data-direction": "ltr" },
+		},
+		screen: {
+			children: [{
+				tag: "div",
+				attributes: { id: InformationSheetIDs.tooltip, role: "tooltip", hidden: true },
+			}],
+		}
 	});
 	InformationSheetSkillRefreshAt = CurrentTime + 1000;
 }

@@ -831,9 +831,12 @@ var CraftingSlots = {
 					],
 				},
 			],
+		}, {
+			screen: {
+				eventListeners: { dragend: CraftingSlots.eventListeners.dragend },
+				dataAttributes: { mode: options.mode ?? "Slot" },
+			}
 		});
-		screen.addEventListener("dragend", CraftingSlots.eventListeners.dragend);
-		screen.setAttribute("data-mode", options.mode ?? "Slot");
 
 		const screenMain = screen.querySelector(".screen-main");
 		const screenHeader = screen.querySelector(".screen-header");

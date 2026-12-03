@@ -32552,37 +32552,80 @@ var AssetFemale3DCG = [
 		Asset: [
 			"HairFront1",
 			"HairFront1b",
+			"HairFront1c",
+			"HairFront1d",
 			"HairFront2",
 			"HairFront2b",
+			"HairFront2c",
+			"HairFront2d",
 			"HairFront3",
 			"HairFront3b",
+			"HairFront3c",
+			"HairFront3d",
 			"HairFront4",
 			"HairFront4b",
+			"HairFront4c",
+			"HairFront4d",
 			"HairFront5",
 			"HairFront5b",
+			"HairFront5c",
+			"HairFront5d",
 			"HairFront6",
 			"HairFront6b",
+			"HairFront6c",
+			"HairFront6d",
 			"HairFront7",
 			"HairFront7b",
+			"HairFront7c",
+			"HairFront7d",
 			"HairFront8",
 			"HairFront8b",
+			"HairFront8c",
+			"HairFront8d",
 			"HairFront9",
 			"HairFront9b",
+			"HairFront9c",
+			"HairFront9d",
 			"HairFront10",
 			"HairFront10b",
+			"HairFront10c",
+			"HairFront10d",
 			"HairFront11",
 			"HairFront11b",
 			"HairFront12",
 			"HairFront12b",
+			"HairFront12c",
+			"HairFront12d",
 			"HairFront13",
 			"HairFront13b",
 			"HairFront14",
 			"HairFront14b",
+			"HairFront14c",
+			"HairFront14d",
 			"HairFront15",
+			"HairFront15b",
 			"HairFront16",
+			"HairFront16b",
 			"HairFront17",
 			{
 				Name: "HairFront17b",
+				Layer: [
+					{ Name: "Main", HideForAttribute: ["SmallEars", "NoEars"] },
+					{
+						Name: "SmallEars",
+						CopyLayerColor: "Main",
+						ShowForAttribute: ["SmallEars"],
+					},
+					{
+						Name: "NoEars",
+						CopyLayerColor: "Main",
+						ShowForAttribute: ["NoEars"],
+					},
+				],
+			},
+			"HairFront17c",
+			{
+				Name: "HairFront17d",
 				Layer: [
 					{ Name: "Main", HideForAttribute: ["SmallEars", "NoEars"] },
 					{
@@ -32613,7 +32656,24 @@ var AssetFemale3DCG = [
 					},
 				],
 			},
+			{
+				Name: "HairFront18b",
+				Layer: [
+					{ Name: "Main", HideForAttribute: ["SmallEars", "NoEars"] },
+					{
+						Name: "SmallEars",
+						CopyLayerColor: "Main",
+						ShowForAttribute: ["SmallEars"],
+					},
+					{
+						Name: "NoEars",
+						CopyLayerColor: "Main",
+						ShowForAttribute: ["NoEars"],
+					},
+				],
+			},
 			"HairFront19",
+			"HairFront19b",
 			{
 				Name: "HairFront20",
 				Layer: [
@@ -32779,8 +32839,11 @@ var AssetFemale3DCG = [
 				Layer: [{ Name: "Left", Priority: 53 }, { Name: "Right" }],
 			}, //HairFront29b
 			{ Name: "HairFront30" },
+			{ Name: "HairFront30b" },
 			{ Name: "HairFront31" },
+			{ Name: "HairFront31b" },
 			{ Name: "HairFront32" },
+			{ Name: "HairFront32b" },
 			{
 				Name: "HairFront33",
 				Layer: [
@@ -32929,6 +32992,20 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "HairFront41b",
+				Random: false,
+				Attribute: ["ShortHair"],
+				Top: 33,
+				Left: 150,
+			},
+			{
+				Name: "HairFront41c",
+				Random: false,
+				Attribute: ["ShortHair"],
+				Top: 33,
+				Left: 150,
+			},
+			{
+				Name: "HairFront41d",
 				Random: false,
 				Attribute: ["ShortHair"],
 				Top: 33,
@@ -33166,6 +33243,19 @@ var AssetFemale3DCG = [
 				],
 			},
 			{
+				Name: "HairFront55b",
+				Layer: [
+					{
+						Name: "Front",
+					},
+					{
+						Name: "Back",
+						CopyLayerColor: "Front",
+						Priority: 5,
+					},
+				],
+			},
+			{
 				Name: "HairFront56",
 				Top: 30,
 				Extended: true,
@@ -33326,6 +33416,21 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "HairFront58",
+				Top: 30,
+				Layer: [
+					{
+						Name: "Main",
+					},
+					{
+						Name: "Tone1",
+					},
+					{
+						Name: "Tone2",
+					},
+				],
+			},
+			{
+				Name: "HairFront58b",
 				Top: 30,
 				Layer: [
 					{
@@ -55466,6 +55571,10 @@ var AssetFemale3DCG = [
 					{
 						Name: "Felix2",
 						AllowTypes: { FoxDen: 3 },
+					},
+					{
+						Name: "Lilith",
+						AllowTypes: { FoxDen: 4 },
 					},
 					{
 						Name: "Shari",

@@ -8009,13 +8009,13 @@ WingsMothWingsSelectWings,Set Wings
 WingsMothWingsModuleEffects,Effects
 WingsMothWingsSelectEffects,Set the Effects
 WingsMothWingsOptionb0,No Effect
-WingsMothWingsOptiona0,Dust & Spiral
+WingsMothWingsOptiona0,Folded Wings
 WingsMothWingsOptiona1,Ring Wings
 WingsMothWingsOptiona2,Ray Wings
 WingsMothWingsOptiona3,Spiral Wings
-WingsMothWingsOptionb1,Folded Wings
-WingsMothWingsOptionb2,Dust & Spiral
-WingsMothWingsOptionb3,MothWings4
+WingsMothWingsOptionb1,Dust
+WingsMothWingsOptionb2,Spiral
+WingsMothWingsOptionb3,Dust & Spiral
 ZipBondageZipFeetFull,Full Binding
 ZipBondageZipFeetLight,Light Binding
 ZipBondageZipFeetMedium,Medium Binding
@@ -9490,6 +9490,8 @@ ItemHandheldPlushieOptionFoxDen2,Tifa
 ItemHandheldPlushieSetFoxDen2,SourceCharacter places a cute Tifa plushie in DestinationCharacter hands.
 ItemHandheldPlushieOptionFoxDen3,Felix
 ItemHandheldPlushieSetFoxDen3,SourceCharacter places a cute Felix plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionFoxDen4,Lilith
+ItemHandheldPlushieSetFoxDen4,SourceCharacter places a cute Lilith plushie in DestinationCharacter hands.
 ItemHandheldPlushieModuleLMF,LMF
 ItemHandheldPlushieSelectLMF,LMF
 ItemHandheldPlushieLMFSelect,Choose the plushie:

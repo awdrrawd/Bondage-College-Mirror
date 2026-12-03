@@ -1061,9 +1061,10 @@ var Layering = {
 				],
 				mainContent: [mainContentFieldset],
 			},
+			{
+				screen: { attributes: { "aria-busy": true } },
+			}
 		);
-
-		root.setAttribute("aria-busy", "true");
 		document.body.append(root);
 
 		// Manually set translated text for headers

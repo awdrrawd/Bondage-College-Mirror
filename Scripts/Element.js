@@ -3111,55 +3111,91 @@ var ElementDOMScreen = {
 	 * </div>
 	 * @param {string} id - The ID of the screen
 	 * @param {null | ElementDOMScreen.TemplateOptions} options - Further customization options
+	 * @param {null | Partial<Record<"shadowRoot" | "screen" | "mainContainer" | "center" | "left" | "right" | "header" | "heading" | "hgroup" | "menubar", Omit<HTMLOptions<any>, "tag">>>} [htmlOptions] - Additional low-level {@link ElementCreate} options to-be applied to the either the button or tooltip
 	 * @returns {HTMLDivElement} - The newly created DOM screen
 	 */
-	getTemplate(id, options=null) {
+	getTemplate(id, options=null, htmlOptions=null) {
+		htmlOptions ??= {};
+		htmlOptions.shadowRoot ??= {};
+		htmlOptions.screen ??= {};
+		htmlOptions.mainContainer ??= {};
+		htmlOptions.left ??= {};
+		htmlOptions.center ??= {};
+		htmlOptions.right ??= {};
+		htmlOptions.header ??= {};
+		htmlOptions.heading ??= {};
+		htmlOptions.hgroup ??= {};
+		htmlOptions.menubar ??= {};
+
 		options ??= {};
+
 		const header = CommonIsArray(options.header) ? options.header : [options.header];
 		const hgroup = ElementCreate({
+			...htmlOptions.hgroup,
 			tag: "hgroup",
-			classList: ["scroll-box", "screen-hgroup"],
-			attributes: { id: `${id}-hgroup` },
+			classList: ["scroll-box", "screen-hgroup", ...(htmlOptions.hgroup.classList ?? [])],
+			attributes: { id: `${id}-hgroup`, ...(htmlOptions.hgroup.attributes ?? {}) },
 			children: [
 				{ tag: "h1", attributes: { id: `${id}-h1` }, children: header },
 				{ tag: "p", attributes: { id: `${id}-status`, role: "status" } },
+				...(htmlOptions.hgroup.children ?? []),
 			],
 		});
 		const mainSection = options.mainSection ?? "center";
 
 		const children = [
 			ElementCreate({
+				...htmlOptions.header,
 				tag: "header",
-				classList: ["screen-header"],
-				attributes: { "aria-owns": options.hgroupInHeader ? undefined : `${id}-hgroup`, id: `${id}-header` },
+				classList: ["screen-header", ...(htmlOptions.header.classList ?? [])],
+				attributes: {
+					"aria-owns": options.hgroupInHeader ? undefined : `${id}-hgroup`,
+					id: `${id}-header`,
+					...(htmlOptions.header.attributes ?? {}),
+				},
 				children: [
 					ElementMenu.Create(`${id}-menu`, options.menubarButtons ?? [], { direction: "rtl" }),
 					options.hgroupInHeader ? hgroup : null,
+					...(htmlOptions.header.children ?? []),
 				],
 			}),
 			options.hgroupInHeader ? null : hgroup,
 			ElementCreate({
+				...htmlOptions.mainContainer,
 				tag: "div",
-				classList: ["screen-main-container"],
+				classList: ["screen-main-container", ...(htmlOptions.mainContainer.classList ?? [])],
 				children: [
 					ElementCreate({
+						...htmlOptions.left,
 						tag: mainSection === "left" ? "main" : "aside",
-						classList: ["screen-aside-l", mainSection === "left" ? "scroll-box" : null],
-						attributes: { id: `${id}-aside-l` },
-						children: options.leftContent,
+						classList: ["screen-aside-l", mainSection === "left" ? "scroll-box" : null, ...(htmlOptions.left.classList ?? [])],
+						attributes: { id: `${id}-aside-l`, ...(htmlOptions.left.attributes ?? {}) },
+						children: [
+							...(options.leftContent ?? []),
+							...(htmlOptions.header.children ?? []),
+						],
 					}),
 					ElementCreate({
+						...htmlOptions.center,
 						tag: mainSection === "center" ? "main" : "aside",
-						classList: ["screen-main", mainSection === "center" ? "scroll-box" : null],
-						attributes: { id: `${id}-main` },
-						children: options.mainContent,
+						classList: ["screen-main", mainSection === "center" ? "scroll-box" : null, ...(htmlOptions.center.classList ?? [])],
+						attributes: { id: `${id}-main`, ...(htmlOptions.center.attributes ?? {}) },
+						children: [
+							...(options.mainContent ?? []),
+							...(htmlOptions.center.children ?? []),
+						],
 					}),
 					ElementCreate({
+						...htmlOptions.right,
 						tag: mainSection === "right" ? "main" : "aside",
-						classList: ["screen-aside-r", mainSection === "right" ? "scroll-box" : null],
-						attributes: { id: `${id}-aside-r` },
-						children: options.rightContent,
+						classList: ["screen-aside-r", mainSection === "right" ? "scroll-box" : null, ...(htmlOptions.right.classList ?? [])],
+						attributes: { id: `${id}-aside-r`, ...(htmlOptions.right.attributes ?? {}) },
+						children: [
+							...(options.rightContent ?? []),
+							...(htmlOptions.right.children ?? []),
+						],
 					}),
+					...(htmlOptions.mainContainer.children ?? []),
 				],
 			}),
 		];
@@ -3174,30 +3210,42 @@ var ElementDOMScreen = {
 				...(options.cssFiles ?? []),
 			]);
 			const root = ElementCreate({
+				...htmlOptions.shadowRoot,
 				tag: "div",
-				attributes: { id, "screen-generated": CurrentScreen },
+				attributes: { id, "screen-generated": CurrentScreen, ...(htmlOptions.shadowRoot.attributes ?? {}) },
 				parent: options.parent,
-				classList: ["HideOnPopup"],
+				classList: ["HideOnPopup", ...(htmlOptions.shadowRoot.classList ?? [])],
 			});
 			const shadowRoot = root.attachShadow({ mode: "open", delegatesFocus: true });
 			shadowRoot.append(
 				ElementCreate({
+					...htmlOptions.screen,
 					tag: "div",
-					classList: ["screen"],
+					classList: ["screen", ...(htmlOptions.screen.classList ?? [])],
 					children: [
 						...Array.from(cssFiles).map(href => ElementCreate({ tag: "link", attributes: { href, rel: "stylesheet" } })),
 						...children,
+						...(htmlOptions.screen.children ?? []),
 					],
 				}),
 			);
 			return root;
 		} else {
 			return ElementCreate({
+				...htmlOptions.screen,
 				tag: "div",
-				attributes: { id, "screen-generated": CurrentScreen },
+				attributes: { id, "screen-generated": CurrentScreen, ...(htmlOptions.screen.attributes ?? {}) },
 				parent: options.parent,
-				classList: ["HideOnPopup", "screen", options.hgroupInHeader ? "screen-hgroup-in-header" : null],
-				children,
+				classList: [
+					"HideOnPopup",
+					"screen",
+					options.hgroupInHeader ? "screen-hgroup-in-header" : null,
+					...(htmlOptions.screen.classList ?? []),
+				],
+				children: [
+					...children,
+					...(htmlOptions.screen.children ?? []),
+				],
 			});
 		}
 	},

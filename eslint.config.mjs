@@ -216,7 +216,7 @@ export default defineConfig([
 		},
 	},
 	{
-		files: ["Tools/Node/**/*.js"],
+		files: ["Tools/Node/**/*.{js,d.ts}"],
 
 		extends: [
 			compat.configs["flat/recommended"],

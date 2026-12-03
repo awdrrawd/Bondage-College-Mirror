@@ -103,6 +103,10 @@ var ChatRoomDrawFocusList = [];
  * @type {Character[]}
  */
 var ChatRoomImpactedBySenseDep = [];
+/**
+ * Whether sensory deprivation is selective; when so, only characters listed in {@link ChatRoomImpactedBySenseDep} are affected.
+ * @type {boolean}
+ */
 var ChatRoomSenseDepBypass = false;
 var ChatRoomGetUpTimer = 0;
 /**
@@ -150,7 +154,13 @@ var ChatRoomViews = {
 		RightClick: ChatRoomCharacterViewRightClick,
 		KeyDown: ChatRoomCharacterViewKeyDown,
 		CanLeave: ChatRoomCharacterViewCanLeave,
-		Screenshot: ChatRoomCharacterViewScreenshot
+		Screenshot: ChatRoomCharacterViewScreenshot,
+		MouseDown: CommonNoop,
+		Resize: CommonNoop,
+		MouseUp: CommonNoop,
+		MouseMove: CommonNoop,
+		MouseWheel: CommonNoop,
+		KeyUp: () => false,
 	},
 	Map: {
 		Activate: ChatRoomMapViewActivate,
@@ -1713,6 +1723,11 @@ function ChatRoomOwnerInside() {
 function ChatRoomUpdateDisplay() {
 	// The number of characters to show in the room
 	const RenderSingle = Player.GameplaySettings.SensDepChatLog == "SensDepExtreme" && Player.GetBlindLevel() >= 3 && !Player.Effect.includes("VRAvatars");
+	let visionRange = undefined;
+	if (Player.ImmersionSettings?.BlindAdjacent) {
+		visionRange = Player.GetBlindLevel() - 1;
+		if (visionRange <= 0) visionRange = undefined;
+	}
 	ChatRoomCharacterDrawlist = ChatRoomCharacter;
 	ChatRoomSenseDepBypass = false;
 	if (Player.Effect.includes("VRAvatars")) {
@@ -1725,9 +1740,9 @@ function ChatRoomUpdateDisplay() {
 				ChatRoomImpactedBySenseDep.splice(ChatRoomImpactedBySenseDep.indexOf(char), 1);
 			}
 		}
-	} else if (Player.GetBlindLevel() > 0 && Player.GetBlindLevel() < 3 && Player.ImmersionSettings.BlindAdjacent) {
+	} else if (visionRange !== undefined) {
 		ChatRoomImpactedBySenseDep = ChatRoomCharacterDrawlist.slice();
-		// We hide all players except those who are adjacent
+		// We hide all players not in vision range
 		ChatRoomCharacterDrawlist = [];
 		ChatRoomSenseDepBypass = true;
 		let PlayerIndex = -1;
@@ -1740,7 +1755,7 @@ function ChatRoomUpdateDisplay() {
 		}
 		// Then filter the characters
 		for (const [CC, char] of ChatRoomCharacter.entries()) {
-			if (Math.abs(CC - PlayerIndex) <= 1) {
+			if (Math.abs(CC - PlayerIndex) <= visionRange) {
 				ChatRoomCharacterDrawlist.push(char);
 				ChatRoomImpactedBySenseDep.splice(ChatRoomImpactedBySenseDep.indexOf(char), 1);
 			}
@@ -2088,7 +2103,7 @@ function ChatRoomStimulationMessage(Action) {
  */
 function ChatRoomResize(load) {
 	ElementPositionFixed("chat-room-wrapper", 0, 0, 2000, 1000);
-	ChatRoomActiveView?.Resize?.(false);
+	ChatRoomActiveView?.Resize(false);
 	ChatRoomMapViewSetSplitPosition(ChatRoomMapViewSplitPosition);
 }
 
@@ -2860,7 +2875,7 @@ function ChatRoomTopMenuSync() {
  * @returns {void} - Nothing
  */
 function ChatRoomMouseDown(event) {
-	if (ChatRoomActiveView?.MouseDown) return ChatRoomActiveView.MouseDown(event);
+	ChatRoomActiveView?.MouseDown(event);
 }
 
 /**
@@ -2869,7 +2884,7 @@ function ChatRoomMouseDown(event) {
  * @returns {void} - Nothing
  */
 function ChatRoomMouseUp(event) {
-	if (ChatRoomActiveView?.MouseUp) return ChatRoomActiveView.MouseUp(event);
+	ChatRoomActiveView?.MouseUp(event);
 }
 
 /**
@@ -2878,7 +2893,7 @@ function ChatRoomMouseUp(event) {
  * @returns {void} - Nothing
  */
 function ChatRoomMouseMove(event) {
-	if (ChatRoomActiveView?.MouseMove) return ChatRoomActiveView.MouseMove(event);
+	ChatRoomActiveView?.MouseMove(event);
 }
 
 /**
@@ -2886,7 +2901,7 @@ function ChatRoomMouseMove(event) {
  * @type {MouseWheelEventListener}
  */
 function ChatRoomMouseWheel(event) {
-	if (ChatRoomActiveView?.MouseWheel) return ChatRoomActiveView.MouseWheel(event);
+	ChatRoomActiveView?.MouseWheel(event);
 }
 
 /**
@@ -2907,10 +2922,9 @@ function ChatRoomClick(event) {
 	}
 
 	// In the left part of the screen
-	if (MouseIn(0, 0, ChatRoomMapViewSplitPosition, 1000))
-		if (ChatRoomActiveView?.Click)
-			return ChatRoomActiveView.Click(event);
-
+	if (MouseIn(0, 0, ChatRoomMapViewSplitPosition, 1000)) {
+		ChatRoomActiveView?.Click(event);
+	}
 }
 
 /**
@@ -3408,7 +3422,7 @@ function ChatRoomCommonKeyDown(event) {
 function ChatRoomKeyDown(event) {
 	if (ChatRoomCommonKeyDown(event)) {
 		return true;
-	} else if (ChatRoomActiveView?.KeyDown && ChatRoomActiveView.KeyDown(event)) {
+	} else if (ChatRoomActiveView?.KeyDown(event)) {
 		return true;
 	}
 
@@ -3445,7 +3459,7 @@ function ChatRoomPaste(event) {
  * @type {KeyboardEventListener}
  */
 function ChatRoomKeyUp(event) {
-	if (ChatRoomActiveView?.KeyUp?.(event)) {
+	if (ChatRoomActiveView?.KeyUp(event)) {
 		return true;
 	}
 	return false;
@@ -6990,7 +7004,7 @@ function ChatRoomNotificationRaiseChatJoin(C) {
 	if (!document.hasFocus()) {
 		const settings = Player.NotificationSettings.ChatJoin;
 		if (settings.AlertType === NotificationAlertType.NONE) raise = false;
-		else if (PreferenceIsPlayerInSensDep()) raise = false;
+		else if (ChatRoomIsCharacterImpactedBySensoryDeprivation(C)) raise = false;
 		else if (!settings.Owner && !settings.Lovers && !settings.Friendlist && !settings.Subs) raise = true;
 		else if (settings.Owner && Player.IsOwnedByMemberNumber(C.MemberNumber)) raise = true;
 		else if (settings.Lovers && C.IsLoverOfPlayer()) raise = true;

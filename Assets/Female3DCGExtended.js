@@ -26417,6 +26417,7 @@ var AssetFemale3DCGExtended = {
 						{}, // Nicole
 						{}, // Tifa
 						{}, // Felix
+						{}, // Lilith
 					],
 					DrawData: {
 						elementData: [
@@ -26429,6 +26430,9 @@ var AssetFemale3DCGExtended = {
 							},
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Felix2.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Lilith.png",
 							},
 						],
 					},

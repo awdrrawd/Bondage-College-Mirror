@@ -1782,7 +1782,7 @@ interface ScreenFunctions {
 	 * Called each frame
 	 * @param {number} time - The current time for frame
 	 */
-	Run: ScreenRunHandler;
+	Run?: ScreenRunHandler;
 	/**
 	 * Called if the user presses the mouse button or touches the touchscreen on the canvas
 	 * @param {PointerEvent} event - The event that triggered this
@@ -1807,7 +1807,7 @@ interface ScreenFunctions {
 	 * Called if the user clicks on the canvas
 	 * @param {PointerEvent} event - The event that triggered this
 	 */
-	Click: MouseEventListener;
+	Click?: MouseEventListener;
 	/**
 	 * Called on a canvas right-click
 	 * @param {PointerEvent} event - The event that triggered this
@@ -5458,10 +5458,9 @@ interface PreviewDrawOptions {
 
 // #region Chat Room Maps
 
-interface ChatRoomView extends Pick<ScreenFunctions,"Resize" | "Run" | "MouseDown" | "MouseUp" | "MouseMove" | "MouseWheel" | "Click" | "Draw" | "KeyDown" | "KeyUp"> {
+interface ChatRoomView extends Required<Pick<ScreenFunctions,"Resize" | "Run" | "MouseDown" | "MouseUp" | "MouseMove" | "MouseWheel" | "Click" | "Draw" | "KeyDown" | "KeyUp">> {
 	Activate?: () => void;
 	Deactivate?: () => void;
-	Draw: () => void;
 	DrawUi: () => void;
 	RoomUpdated?: () => void;
 	RightClick?: (event: PointerEvent) => void;

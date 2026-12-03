@@ -1401,7 +1401,7 @@ async function CraftingLoad() {
 	};
 	CharacterReleaseTotal(CraftingPreview);
 
-	const itemScreen = ElementDOMScreen.getTemplate(CraftingID.root, {
+	ElementDOMScreen.getTemplate(CraftingID.root, {
 		header: TextGet("SelectName"),
 		parent: document.body,
 		hgroupInHeader: true,
@@ -1693,8 +1693,9 @@ async function CraftingLoad() {
 				],
 			},
 		],
+	}, {
+		screen: { attributes: { hidden: true } },
 	});
-	itemScreen.hidden = true;
 
 	CommonPromiseCatch(CraftingSlots.Load());
 }

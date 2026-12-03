@@ -654,20 +654,13 @@ async function CommonSetScreenWrapped(...spec) {
 	const namespace = /** @type {typeof window} */(globalThis);
 	const [NewModule, NewScreen] = spec;
 	const [OldModule, OldScreen] = [CurrentModule, CurrentScreen];
-	// Check for required functions
-	if (typeof namespace[`${NewScreen}Run`] !== "function") {
-		throw Error(`Screen "${NewScreen}": Missing required Run function`);
-	}
-	if (typeof namespace[`${NewScreen}Click`] !== "function") {
-		throw Error(`Screen "${NewScreen}": Missing required Click function`);
-	}
 
 	ScreenIsLoading = true;
 	CurrentModule = NewModule;
 	CurrentScreen = NewScreen;
 	CurrentScreenFunctions = {
-		Run: (time) => namespace[`${NewScreen}Run`](time),
-		Click: (e) => namespace[`${NewScreen}Click`](e),
+		Run: (time) => namespace[`${NewScreen}Run`]?.(time),
+		Click: (e) => namespace[`${NewScreen}Click`]?.(e),
 		MouseDown: (e) => namespace[`${NewScreen}MouseDown`]?.(e),
 		MouseUp: (e) => namespace[`${NewScreen}MouseUp`]?.(e),
 		MouseMove: (e) => namespace[`${NewScreen}MouseMove`]?.(e),

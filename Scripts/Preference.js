@@ -452,6 +452,7 @@ function PreferenceInitPlayer(C, data) {
 	Fullscreen.UpdateButton();
 
 	if (C.IsPlayer()) {
+		CommonGetFontName.clearCache();
 		if (C.GraphicsSettings.Font === "Arial") {
 			document.body.style.removeProperty("font-family");
 		} else {
