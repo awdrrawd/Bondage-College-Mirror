@@ -1350,12 +1350,7 @@ function CommonPadlockUnlock(C, Item) {
 		return;
 	}
 
-	for (let A = 0; A < C.Appearance.length; A++) {
-		if (C.Appearance[A].Asset.Group.Name === C.FocusGroup.Name) {
-			C.Appearance[A] = Item;
-			break;
-		}
-	}
+	InventoryWearItems(C, Item);
 	InventoryUnlock(C, C.FocusGroup.Name);
 	if (ChatRoomPublishAction(C, "ActionUnlock", Item, null))
 		DialogLeave();

@@ -1152,7 +1152,7 @@ function KinkyDungeonRun() {
 				} catch (e) {
 					console.log("Trying BCX code...");
 					// If we fail, it might be a BCX code. try it!
-					KinkyDungeonPlayer.Appearance = origAppearance;
+					InventoryReplaceAppearance(KinkyDungeonPlayer, origAppearance);
 					try {
 						let parsed = JSON.parse(decompressed);
 						if (CommonIsArray(parsed) && parsed.length > 0) {
@@ -2432,7 +2432,7 @@ function KinkyDungeonHandleClick() {
 						KDInitProtectedGroups();
 					} catch (e) {
 						// If we fail, it might be a BCX code. try it!
-						KinkyDungeonPlayer.Appearance = origAppearance;
+						InventoryReplaceAppearance(KinkyDungeonPlayer, origAppearance);
 						try {
 							let parsed = JSON.parse(decompressed);
 							if (CommonIsArray(parsed)) {

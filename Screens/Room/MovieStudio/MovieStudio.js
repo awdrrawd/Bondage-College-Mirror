@@ -289,7 +289,7 @@ function MovieStudioClick() {
  * @returns {void} - Nothing
  */
 function MovieStudioPlayerDressBack() {
-	Player.Appearance = MovieStudioOriginalClothes.slice(0);
+	InventoryReplaceAppearance(Player, MovieStudioOriginalClothes);
 	CharacterRelease(Player);
 	PoseSetActive(Player, null, true);
 }

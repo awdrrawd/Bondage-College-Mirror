@@ -1639,13 +1639,34 @@ type ItemColor = BCColor | BCColor[];
 /**
  * An item is a pair of asset and its dynamic properties that define a worn asset.
  *
- * See the {@link InventoryItem} namespace for item construction helpers.
+ * See the {@link AppearanceItem} namespace for item construction helpers.
  */
 interface Item {
-	Asset: Asset;
+	/** The underlying asset */
+	readonly Asset: Asset;
+	/**
+	 * The item's color of length {@link Asset.ColorableLayerCount}.
+	 *
+	 * See {@link Asset.DefaultColor} for the default value.
+	 */
 	Color: BCColor[];
+	/**
+	 * The item's struggle difficulty.
+	 *
+	 * See {@link Asset.Difficulty} for the default value.
+	 */
 	Difficulty: number;
+	/**
+	 * Optional crafting data.
+	 *
+	 * Absent by default.
+	 */
 	Craft?: CraftingPartialItem;
+	/**
+	 * Any other miscellaneous item data.
+	 *
+	 * Defaults to {@link ExtendedItemInit}-specific properties for extended items and is empty otherwise.
+	 */
 	Property: ItemProperties;
 }
 
@@ -1993,7 +2014,21 @@ interface Character {
 	Money: number;
 	Inventory: InventoryItem[];
 	InventoryData?: string;
-	Appearance: Item[];
+	/**
+	 * @private
+	 * @see {@link Character.Appearance}
+	 */
+	_Appearance: readonly Item[];
+	/**
+	 * The items worn by the character.
+	 *
+	 * Should not be assigned or mutated directly; use one of the following four functions instead:
+	 * * {@link InventoryRemove} for item deletion
+	 * * {@link InventoryWear} for the construction and equipping of new items (via {@link CharacterAppearanceSetItem})
+	 * * {@link InventoryWearItems} for the equipping of pre-constructed items
+	 * * {@link InventoryReplaceAppearance} for replacing the entire character appearance with something new
+	 */
+	readonly Appearance: readonly Item[];
 	/**
 	 * @private
 	 * @see {@link Character.Stage}
@@ -2216,7 +2251,7 @@ interface Character {
 	HasTints: () => boolean;
 	GetTints: () => RGBAColor[];
 	HasAttribute: (attribute: AssetAttribute) => boolean;
-	DrawAppearance: Item[];
+	DrawAppearance: readonly Item[];
 	AppearanceLayers?: Mutable<AssetLayer>[];
 	AppearanceMasks?: AssetLayer[];
 	Hooks: Map<CharacterHook, Map<string, () => void>> | null;
@@ -2284,7 +2319,7 @@ interface Character {
 
 	// Properties created in other places
 	ArousalSettings: ArousalSettingsType;
-	AppearanceFull?: Item[]; // Private NPCs only
+	AppearanceFull?: readonly Item[]; // Private NPCs only
 	// Online character properties
 	Title?: TitleName;
 	LabelColor?: "" | HexColor;

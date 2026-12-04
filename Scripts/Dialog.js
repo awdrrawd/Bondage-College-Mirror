@@ -1812,13 +1812,15 @@ function DialogBuildSavedExpressionsMenu() {
 	return Player.SavedExpressions.map((expression, i) => {
 		if (expression) {
 			const PreviewCharacter = CharacterLoadSimple("SavedExpressionPreview-" + i);
-			PreviewCharacter.Appearance = [
-				...BaseAppearance,
-				...ExpressionGroups.map(item => {
-					return { Asset: item.Asset, ...CommonCloneDeep(CommonOmit(item, ["Asset"])) };
-				}),
-			];
-
+			InventoryReplaceAppearance(
+				PreviewCharacter,
+				[
+					...BaseAppearance,
+					...ExpressionGroups.map(item => {
+						return { Asset: item.Asset, ...CommonCloneDeep(CommonOmit(item, ["Asset"])) };
+					}),
+				],
+			);
 			for (let x = 0; x < expression.length; x++) {
 				CharacterSetFacialExpression(PreviewCharacter, expression[x].Group, expression[x].CurrentExpression ?? null);
 			}

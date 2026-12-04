@@ -1435,8 +1435,8 @@ function PrivateLoadCharacter(data) {
 function PrivateAddCharacter(Template, Archetype, incomplete=false) {
 	const C = CharacterLoadNPC("NPC_Private_Custom_" + PrivateCharacter.length.toString(), "NPC_Private_Custom", "Room", "Private");
 	C.Name = Template.Name;
-	C.Appearance = Template.Appearance.slice();
-	C.AppearanceFull = Template.Appearance.slice();
+	InventoryReplaceAppearance(C, Template.Appearance);
+	C.AppearanceFull = C.Appearance;
 	if (Archetype && Archetype != "Submissive") C.Title = Archetype;
 	NPCTraitGenerate(C);
 	if (Archetype === "Mistress") NPCTraitSet(C, "Dominant", 60 + Math.floor(Math.random() * 41));

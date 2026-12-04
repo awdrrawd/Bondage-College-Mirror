@@ -299,9 +299,7 @@ function PreferenceSubscreenScriptsUnload() {
 		if (!valid) {
 			console.info("Cleaning script item after permissions modification");
 			if (item) {
-				Player.Appearance = Player.Appearance.map((playerItem) => {
-					return playerItem.Asset.Group.Name === "ItemScript" ? item : playerItem;
-				});
+				InventoryWearItems(Player, item);
 			} else {
 				InventoryRemove(Player, "ItemScript", false);
 			}

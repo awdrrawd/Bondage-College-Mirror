@@ -620,7 +620,10 @@ function InventoryDisallow(C, asset, prerequisites = asset.Prerequisite, allowAc
 
 	// Create/load a simple character for prerequisite checking
 	const checkCharacter = CharacterLoadSimple("InventoryAllow");
-	checkCharacter.Appearance = C.Appearance.filter((item) => item.Asset.Group.Name !== asset.Group.Name);
+	InventoryReplaceAppearance(
+		checkCharacter,
+		C.Appearance.filter((item) => item.Asset.Group.Name !== asset.Group.Name),
+	);
 	CharacterLoadEffect(checkCharacter);
 	PoseRefresh(checkCharacter);
 
@@ -785,7 +788,9 @@ function InventoryCraftCount(C, Property, Stacking = false) {
 function InventoryCraftPropertyIs() {}
 
 /**
- * Makes the character wear an item on a body area
+ * Construct a new item and makes the character wear it on a body area
+ *
+ * @see {@link InventoryWearItems} for the equipping of pre-constructed items
  * @param {Character} C - The character that must wear the item
  * @param {AssetName} AssetName - The name of the asset to wear
  * @param {AssetGroupName} AssetGroup - The name of the asset group to wear
@@ -840,6 +845,106 @@ function InventoryWear(C, AssetName, AssetGroup, ItemColor=null, Difficulty=null
 		CharacterRefresh(C, true);
 	}
 	return item;
+}
+
+/**
+ * Make a character wear one or more pre-constructed items
+ *
+ * @see {@link InventoryWear} for the construction and equipping of new items from scratch
+ * @param {Character} C The character that must wear the item
+ * @param {Item | readonly Item[]} items One or more to be worn items
+ * @param {{}} [options] Placeholder
+ * @returns {Item[]} The newly equipped items
+ */
+function InventoryWearItems(C, items, options=undefined) {
+	items = CommonIsArray(items) ? items : [items];
+	if (!items.length) {
+		return [];
+	}
+
+	/** @type {Map<AssetGroup, Item>} */
+	const itemsDeduplicated = new Map(items.filter(item => CommonIsObject(item)).map(item => [item.Asset?.Group, item]));
+	/** @type {Item[]} */
+	const itemsInvalidated = items.filter(i => i != null && itemsDeduplicated.get(i.Asset?.Group) !== i);
+	/** @type {Item[]} */
+	const itemsValidated = [];
+	for (const item of itemsDeduplicated.values()) {
+		// Some very basic validation;
+		if (!Asset.includes(item.Asset) ) {
+			itemsInvalidated.push(item);
+			continue;
+		}
+
+		if (!CommonIsObject(item.Property)) {
+			item.Property = {};
+		}
+		if (!CommonIsArray(item.Color)) {
+			item.Color = [...item.Asset.DefaultColor];
+		}
+		if (!CommonIsFinite(item.Difficulty)) {
+			item.Difficulty = item.Asset.Difficulty;
+		}
+		if (!(item.Craft === undefined || CommonIsObject(item.Craft))) {
+			delete item.Craft;
+		}
+		itemsValidated.push(item);
+	}
+	if (itemsInvalidated.length) {
+		console.error(
+			`Skipping ${itemsInvalidated.length} invalid items:`,
+			itemsInvalidated.map(item => `${item.Asset?.Group?.Name}/${item.Asset?.Name}`).sort(),
+		);
+	}
+
+	if (!itemsValidated.length) {
+		return [];
+	}
+
+	InventoryRemove(C, itemsValidated.map(item => item.Asset.Group.Name), { refresh: false });
+	/** @type {Mutable<Character["Appearance"]>} */(C.Appearance).push(...itemsValidated);
+	return itemsValidated;
+}
+
+/**
+ * Clear the character's appearance and replace it with the passed items.
+ *
+ * Any missing mandatory groups (see {@link AssetGroup.AllowNone}) are filled in with whatever was previously equipped,
+ * or, if absent, filled in with a freshly constructed default item.
+ * @param {Character} C The character that must wear the item
+ * @param {readonly Item[]} items One or more to be worn items
+ * @param {object} [options]
+ * @param {boolean} [options.neverFallback] Whenever a mandatory group is missing, never fall back to what was previously equipped and,
+ * instead, always construct as new one from scratch. Defaults to `false`.
+ */
+function InventoryReplaceAppearance(C, items, options=undefined) {
+	const { neverFallback = false } = options ?? {};
+
+	/** @type {Item[]} */
+	const mandatoryItems = [];
+	const newGroups = items.map(item => item.Asset.Group.Name);
+	for (const group of AssetGroup) {
+		// Pad the new item set with any and all missing required items (per Group.AllowNone)
+		if (group.AllowNone || newGroups.includes(group.Name)) {
+			continue;
+		}
+
+		let fallbackCandidate = !neverFallback ? C.Appearance.find(i => i.Asset.Group.Name === group.Name) : undefined;
+		if (!fallbackCandidate) {
+			const asset = group.Asset.find(a => {
+				return (
+					CharacterAppearanceGenderAllowed(a)
+					&& InventoryAvailable(C, a.Name, a.Group.Name)
+					&& !InventoryIsPermissionBlocked(C, a.Name, a.Group.Name)
+				);
+			});
+			// Things are already FUBAR if `asset` ever ends up as `undefined` here
+			fallbackCandidate = AppearanceItem.fromAsset(asset ?? group.Asset[0]);
+		}
+		mandatoryItems.push(fallbackCandidate);
+	}
+
+	C._Appearance = [];
+	InventoryWearItems(C, [...mandatoryItems, ...items], options);
 }
 
 /**
@@ -1093,7 +1198,7 @@ function InventoryRemoveItems(C, items, options=null) {
 	for (const index of removalsSorted) {
 		// NOTE: This is the _only_ place in the codebase where entries should be removed from the Appearance array
 		// TODO: Review `Appearance.filter` usage throughout the code base
-		C.Appearance.splice(index, 1);
+		/** @type {Mutable<Character["Appearance"]>} */(C.Appearance).splice(index, 1);
 	}
 	if (C.IsPlayer()) {
 		BlindFlashQueue = true;

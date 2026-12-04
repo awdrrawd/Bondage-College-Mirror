@@ -1386,7 +1386,7 @@ async function CraftingLoad() {
 	}
 
 	CraftingPreview = CharacterLoadSimple(`CraftingPreview-${Player.MemberNumber}`);
-	CraftingPreview.Appearance = [...Player.Appearance];
+	InventoryReplaceAppearance(CraftingPreview, Player.Appearance);
 	CraftingPreview.Crafting = CommonCloneDeep(Player.Crafting);
 
 	// Declare the preview character as being owned/loved by the player so any owner-/lover-related validation checks pass
@@ -1746,7 +1746,7 @@ function CraftingUpdatePreview() {
 	if (!CraftingPreview) {
 		return;
 	}
-	CraftingPreview.Appearance = Player.Appearance.slice();
+	InventoryReplaceAppearance(CraftingPreview, Player.Appearance);
 	CharacterReleaseTotal(CraftingPreview, false);
 	if (CraftingNakedPreview) CharacterNaked(CraftingPreview, false);
 	DialogFocusGroup.MarkEquipped(CraftingID.centerPanel, CraftingEligibleGroups(CraftingSelectedItem));

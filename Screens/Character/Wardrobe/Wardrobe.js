@@ -783,8 +783,8 @@ function WardrobeFastLoad(C, W, Update = false, Options = {}) {
 		? bodySource.Appearance.filter(a => a.Asset.Group.IsBody())
 		: null;
 
-	C.Appearance = C.Appearance
-		.filter(a => !a.Asset.Group.IsAppearance() || !WardrobeGroupAccessible(C, a.Asset.Group, { ExcludeNonCloth: true }));
+	const itemsRemove = C.Appearance.filter(a => a.Asset.Group.IsAppearance() && WardrobeGroupAccessible(C, a.Asset.Group, { ExcludeNonCloth: true }));
+	InventoryRemoveItems(C, itemsRemove, { refresh: false });
 
 	const safeWardrobe = wardrobe
 		.filter(w => w.Name != null && w.Group != null)
@@ -795,15 +795,9 @@ function WardrobeFastLoad(C, W, Update = false, Options = {}) {
 		if (!InventoryAvailable(Player, A.Name, A.Group.Name)) continue;
 		if (!WardrobeGroupAccessible(C, A.Group, { ExcludeNonCloth: true })) continue;
 
-		const item = CharacterAppearanceSetItem(C, w.Group, A, w.Color, 0);
+		const item = CharacterAppearanceSetItem(C, w.Group, A, { color: w.Color, initExtendedItem: false });
 		if (item && w.Property) {
-			// TODO: Add a property blacklist to `ItemPropertiesDecompress()`
-			const expression = item.Property.Expression;
-			// `CharacterAppearanceSetItem` initializes extended items to their default option.
-			// Property union keeps that first value, so a default `TypeRecord` of 0 blocks the saved option.
-			item.Property = {};
-			item.Property = ItemPropertiesDecompress(item, w.Property, { C });
-			item.Property.Expression = expression;
+			item.Property = ItemPropertiesDecompress(item, w.Property, { C, omit: ["Expression"] });
 		}
 	}
 
@@ -832,7 +826,7 @@ function WardrobeFastLoad(C, W, Update = false, Options = {}) {
 		}
 	}
 	if (base) {
-		C.Appearance = [...base, ...C.Appearance.filter(a => !a.Asset.Group.IsBody())];
+		InventoryReplaceAppearance(C, [...base, ...C.Appearance.filter(a => !a.Asset.Group.IsBody())]);
 	}
 	if (expressionSource) {
 		for (const item of C.Appearance) {
@@ -1046,7 +1040,7 @@ function WardrobeDrawToCanvas(canvasId, character, zoom = 1) {
 
 	const { ctx, canvas } = entry;
 	ctx.clearRect(0, 0, canvas.width, canvas.height);
-	DrawCharacter(character, 0, 0, zoom, { respectHeightRatio: true, destCanvas: ctx });
+	DrawCharacter(character, 0, 0, zoom, { respectHeightRatio: true, destCanvas: ctx, drawName: false, drawOverlay: false });
 	entry.signature = signature;
 }
 

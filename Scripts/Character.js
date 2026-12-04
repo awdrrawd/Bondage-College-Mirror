@@ -116,7 +116,15 @@ function CharacterCreate(CharacterAssetFamily, Type, CharacterID) {
 		Lover: "",
 		Money: 0,
 		Inventory: [],
-		Appearance: [],
+		// No touching; use one of the `Character.Appearance`-documented helpers
+		// The getter and setter are only here to provide some measure of backwards compatibility
+		_Appearance: [],
+		get Appearance() {
+			return this._Appearance;
+		},
+		set Appearance(value) {
+			InventoryReplaceAppearance(this, value);
+		},
 		ExpressionQueue: [],
 		_Stage: "0",
 		get Stage() {
@@ -1977,10 +1985,10 @@ function CharacterRandomUnderwear(C) {
  */
 function CharacterUnderwear(C, Appearance) {
 	CharacterAppearanceNaked(C);
-	for (let A = 0; A < Appearance.length; A++)
-		if ((Appearance[A].Asset != null) && Appearance[A].Asset.Group.Underwear && (Appearance[A].Asset.Group.Category == "Appearance"))
-			C.Appearance.push(Appearance[A]);
-	CharacterRefresh(C);
+	const items = Appearance.filter(item => item.Asset.Group.Underwear && item.Asset.Group.IsAppearance());
+	if (InventoryWearItems(C, items).length) {
+		CharacterRefresh(C);
+	}
 }
 
 /**
@@ -1990,11 +1998,8 @@ function CharacterUnderwear(C, Appearance) {
  * @returns {void} - Nothing
  */
 function CharacterDress(C, Appearance) {
-	if ((Appearance != null) && (Appearance.length > 0)) {
-		for (let A = 0; A < Appearance.length; A++)
-			if ((Appearance[A].Asset != null) && (Appearance[A].Asset.Group.Category == "Appearance"))
-				if (InventoryGet(C, Appearance[A].Asset.Group.Name) == null)
-					C.Appearance.push(Appearance[A]);
+	const items = Appearance.filter(item => item.Asset.Group.IsAppearance() && !InventoryGet(C, item.Asset.Group.Name));
+	if (InventoryWearItems(C, items).length) {
 		CharacterRefresh(C);
 	}
 }
@@ -2604,7 +2609,7 @@ function CharacterClearOwnership(C, push=true) {
 		LogDelete(null, "OwnerRule");
 	}
 
-	C.Appearance = C.Appearance.filter(item => !item.Asset.OwnerOnly);
+	InventoryRemoveItems(C, C.Appearance.filter(item => item.Asset.OwnerOnly), { refresh: false });
 	C.Appearance.forEach(item => ValidationSanitizeProperties(C, item));
 	CharacterRefresh(C);
 }

@@ -70,7 +70,7 @@ BraSatinCorsetUpper,Body
 BraSatinCorsetUpperLaceEdge,Side Pattern
 BraSatinCorsetUpperLace,Lace Bra
 BraSatinCorsetUpperCrossStraps,Middle Lace
-BraSatinCorsetUpperCenterLine,Lining  
+BraSatinCorsetUpperCenterLine,Lining
 BraMaidBraBra,Bra
 BraMaidBraLace,Lace
 BraBandageUpper_Body,Body
@@ -165,7 +165,7 @@ ClothAccessoryWitchShawlBack,Back
 ClothAccessoryWitchShawlLowerHalfBase,Lower
 ClothAccessoryWitchShawlUpperHalfBase,Upper
 ClothAccessoryWitchShawlLowerHalfPattern,Pattern
-ClothAccessoryWitchShawlLowerHalfShadow,Lower 
+ClothAccessoryWitchShawlLowerHalfShadow,Lower
 ClothAccessoryWitchShawlUpperHalfShadow,Upper
 ClothAccessoryWitchShawlRing,Ring
 ClothAccessoryXmasShortShawlClothesLeft,Left
@@ -1338,6 +1338,9 @@ HairFrontHairFront57Tone,Tips
 HairFrontHairFront58Main,Main
 HairFrontHairFront58Tone1,Tone1
 HairFrontHairFront58Tone2,Tone2
+HairFrontHairFront58bMain,Main
+HairFrontHairFront58bTone1,Tone1
+HairFrontHairFront58bTone2,Tone2
 HairFrontHairFront60Main,Main
 HairFrontHairFront60BandMain,Color1
 HairFrontHairFront60BandX,Color2
@@ -1750,8 +1753,10 @@ ItemBootsHoofBootsSBuckles,Straps buckles
 ItemBootsHoofBootsLock,Padlocks
 ItemBootsLeatherFootMitts1Mitts,Mittens
 ItemBootsLeatherFootMitts1Straps,Straps
+ItemBootsLeatherFootMitts1Lock,Padlocks
 ItemBootsLockingBoots1Boots,Boots
 ItemBootsLockingBoots1Straps,Straps
+ItemBootsLockingBoots1Lock,Padlocks
 ItemBootsMonoHeelBinder,Binder
 ItemBootsMonoHeelTrim,Trim
 ItemBootsMonoHeelVamp,Vamp
@@ -1759,6 +1764,7 @@ ItemBootsShortPonyBootsAnkle,Ankles
 ItemBootsShortPonyBootsFoot,Feet
 ItemBootsShortPonyBootsToe,Toes
 ItemBootsShortPonyBootsU,Horseshoes
+ItemBootsShortPonyBootsLock,Padlocks
 ItemBootsSlimeOne,Color 1
 ItemBootsSlimeTwo,Color 2
 ItemBootsSingleBalletBootBoot,Single boot
@@ -1781,6 +1787,7 @@ ItemBootsStrictPonyBootsHooves,Hooves
 ItemBootsStrictPonyBootsStraps,Straps
 ItemBootsStrictPonyBootsStrapsLower,Straps Base
 ItemBootsStrictPonyBootsOutlineBoots,Outline
+ItemBootsStrictPonyBootsLocks,Padlocks
 ItemBootsZipperBBootsBoots,Boots
 ItemBootsZipperBBootsBShine,Shine
 ItemBootsZipperBBootsBStraps,Straps
@@ -1804,6 +1811,10 @@ ItemBootsLockingHeels,Heels
 ItemBootsLockingHeelsLock,Padlocks
 ItemBootsLockingHeels2,Heels
 ItemBootsLockingHeels2Lock,Padlocks
+ItemBootsLockingShoes1,Heels
+ItemBootsLockingShoes1Lock,Padlocks
+ItemBootsLockingShoes2,Heels
+ItemBootsLockingShoes2Lock,Padlocks
 ItemBreastForbiddenChastityBraBra,Bra
 ItemBreastForbiddenChastityBraDetail,Detail
 ItemBreastForbiddenChastityBraMetal,Metal
@@ -2218,28 +2229,28 @@ ItemDevicesPottyText,Text
 ItemDevicesEnemaBag,Plastic Bag
 ItemDevicesEnemaRack,Fixture
 ItemDevicesEnemaLiquid,Liquid
-ItemDevicesGiftBoxBox,Box 
-ItemDevicesGiftBoxBoxReflection,Box Reflection 
+ItemDevicesGiftBoxBox,Box
+ItemDevicesGiftBoxBoxReflection,Box Reflection
 ItemDevicesGiftBoxRibbon,Ribbon
 ItemDevicesGiftBoxRibbonReflection,Ribbon Reflection
 ItemDevicesGiftBoxInner,Padding
-ItemDevicesGiftBoxInnerReflection,Padding Reflection  
+ItemDevicesGiftBoxInnerReflection,Padding Reflection
 ItemDevicesGiftBoxFrontBox,Box (edit Alpha)
 ItemDevicesGiftBoxFrontBoxReflection,Box Reflection (edit Alpha)
 ItemDevicesGiftBoxFrontRibbon,Ribbon (edit Alpha)
 ItemDevicesGiftBoxFrontRibbonReflection,Ribbon Reflection (edit Alpha)
 ItemDevicesGiftBoxFrontInner,Padding (edit Alpha)
 ItemDevicesGiftBoxFrontInnerReflection,Padding Reflection (edit Alpha)
-ItemDevicesGiftBoxHindBox,Backside Box 
-ItemDevicesGiftBoxHindBoxReflection,Backside Box Reflection 
+ItemDevicesGiftBoxHindBox,Backside Box
+ItemDevicesGiftBoxHindBoxReflection,Backside Box Reflection
 ItemDevicesGiftBoxHindRibbon,Backside Ribbon
 ItemDevicesGiftBoxHindRibbonReflection,Backside Ribbon Reflection
 ItemDevicesGiftBoxHindInner,BacksidePadding
-ItemDevicesGiftBoxHindInnerReflection,Backside Padding Reflection  
-ItemDevicesGiftBoxTopBox,Lid Box 
-ItemDevicesGiftBoxTopBoxReflection,Lid Box Reflection 
+ItemDevicesGiftBoxHindInnerReflection,Backside Padding Reflection
+ItemDevicesGiftBoxTopBox,Lid Box
+ItemDevicesGiftBoxTopBoxReflection,Lid Box Reflection
 ItemDevicesGiftBoxTopRibbon,Lid Ribbon
-ItemDevicesGiftBoxTopRibbonReflection,Lid Ribbon Reflection 
+ItemDevicesGiftBoxTopRibbonReflection,Lid Ribbon Reflection
 ItemDevicesXFrameFrameBaseFloor,Floor
 ItemDevicesXFrameFrameBaseBack,Frame
 ItemDevicesXFrameTopCuffLoops,Cuff Loops
@@ -2434,6 +2445,11 @@ ItemHandheldKyosensuDetail,Fan detail
 ItemHandheldKyosensuFanSurface,Fan folding
 ItemHandheldLaptopDot,Dot
 ItemHandheldLaptopMain,Main
+ItemHandheldLaptopSticker1,Middle Sticker
+ItemHandheldLaptopSticker2,Top Left Sticker
+ItemHandheldLaptopSticker3,Top Right Sticker
+ItemHandheldLaptopSticker4,Bottom Left Sticker
+ItemHandheldLaptopSticker5,Bottom Right Sticker
 ItemHandheldMugFluids,Fluids
 ItemHandheldMugMug,Mug
 ItemHandheldOilpaperumbrellaUmbrellaBamboo,Umbrella Bamboo

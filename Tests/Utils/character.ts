@@ -63,6 +63,13 @@ export function inventoryWear(C: Character, itemBundle: ItemBundle): Item {
 }
 
 /**
+ * Gets the current item / cloth worn a specific area (AssetGroup)
+ */
+export function inventoryGet(C: Character, group: AssetGroupName): Item | null {
+	return Game.InventoryGet(C, group);
+}
+
+/**
  * Convert the passed item list into item bundles, removing any undefined item properties
  */
 export function appearancePack(items: readonly Item[]): ItemBundle[] {

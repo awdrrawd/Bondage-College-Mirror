@@ -161,9 +161,9 @@ async function CollegeChessGameEnd() {
  * @returns {void} - Nothing
  */
 function CollegeChessRestoreAppearance() {
-	CollegeChessOpponent.Appearance = CollegeChessOpponentAppearance?.slice(0) ?? [];
+	InventoryReplaceAppearance(CollegeChessOpponent, CollegeChessOpponentAppearance ?? []);
 	CharacterRefresh(CollegeChessOpponent);
-	Player.Appearance = CollegeChessPlayerAppearance?.slice(0) ?? [];
+	InventoryReplaceAppearance(Player, CollegeChessPlayerAppearance ?? []);
 	CharacterRefresh(Player, true);
 	CollegeChessOpponent.AllowItem = false;
 }

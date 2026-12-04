@@ -815,8 +815,8 @@ function CommonDrawResolveLayerTransforms(item, layer) {
  * @returns {DrawCanvasCallback}
  */
 function CommonDrawWithLayerTransforms(drawCanvas, transforms) {
-	return (Img, x, y, alphaMasks, maskLayers) => drawCanvas(
-		Img, x + transforms.TranslationX, y + transforms.TranslationY, alphaMasks, maskLayers, transforms,
+	return (Img, x, y, alphaMasks, maskLayers, layerTransforms = transforms) => drawCanvas(
+		Img, x + layerTransforms.TranslationX, y + layerTransforms.TranslationY, alphaMasks, maskLayers, layerTransforms,
 	);
 }
 

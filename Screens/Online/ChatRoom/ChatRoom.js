@@ -1795,13 +1795,14 @@ function ChatRoomUpdateDisplay() {
  * @param {number} X - Screen X position
  * @param {number} Y - Screen Y position
  * @param {number} Zoom - Screen zoom
+ * @param {CanvasRenderingContext2D} [Canvas] - Canvas to draw onto. Defaults to `MainCanvas`
  * @returns {void} - Nothing.
  */
-function DrawStatus(C, X, Y, Zoom) {
+function DrawStatus(C, X, Y, Zoom, Canvas = MainCanvas) {
 	if (!Player.OnlineSettings.ShowStatus) return;
 	if (ChatRoomHideIconState >= ChatRoomHideIconStateType.NO_AROUSAL_BAR) return;
 	if (C.ArousalSettings.OrgasmTimer > 0) {
-		DrawImageResize("Icons/Status/Orgasm" + (Math.floor(CommonTime() / 1000) % 3).toString() + ".png", X + 225 * Zoom, Y + 920 * Zoom, 50 * Zoom, 30 * Zoom);
+		DrawImageEx("Icons/Status/Orgasm" + (Math.floor(CommonTime() / 1000) % 3).toString() + ".png", Canvas, X + 225 * Zoom, Y + 920 * Zoom, { Width: 50 * Zoom, Height: 30 * Zoom });
 		return;
 	}
 	if ((C.StatusTimer !== undefined) && (C.StatusTimer < CommonTime())) {
@@ -1810,7 +1811,7 @@ function DrawStatus(C, X, Y, Zoom) {
 		return;
 	}
 	if (C.Status) {
-		DrawImageResize("Icons/Status/" + C.Status + (Math.floor(CommonTime() / 1000) % 3).toString() + ".png", X + 225 * Zoom, Y + 920 * Zoom, 50 * Zoom, 30 * Zoom);
+		DrawImageEx("Icons/Status/" + C.Status + (Math.floor(CommonTime() / 1000) % 3).toString() + ".png", Canvas, X + 225 * Zoom, Y + 920 * Zoom, { Width: 50 * Zoom, Height: 30 * Zoom });
 	}
 }
 
@@ -5655,7 +5656,7 @@ function ChatRoomSyncItem(data) {
 		}
 
 		const cyclicBlockSanitizationResult = ValidationResolveCyclicBlocks(targetChar.Appearance, diffMap);
-		targetChar.Appearance = cyclicBlockSanitizationResult.appearance;
+		InventoryReplaceAppearance(targetChar, cyclicBlockSanitizationResult.appearance);
 		valid = valid && cyclicBlockSanitizationResult.valid;
 	}
 
@@ -6771,7 +6772,7 @@ function ChatRoomSafewordChatCommand() {
  */
 function ChatRoomSafewordRevert() {
 	if (ChatSearchSafewordAppearance != null) {
-		Player.Appearance = ChatSearchSafewordAppearance.slice(0);
+		InventoryReplaceAppearance(Player, ChatSearchSafewordAppearance);
 		Player.ActivePoseMapping = ChatSearchSafewordPose ?? {};
 		CharacterRefresh(Player);
 		ChatRoomCharacterUpdate(Player);
@@ -7252,8 +7253,8 @@ function ChatRoomGetSettings(room) {
  * @returns {OnlineCharacter|null}
  */
 function ChatRoomGetCharacter(spec) {
-	/** @type {number} */
-	const numSpec = CommonIsInteger(spec) ? spec : CommonParseInt(spec) ?? 0;
+	/** @type {number | null} */
+	const numSpec = CommonIsInteger(spec) ? spec : CommonParseInt(spec);
 	if (numSpec !== null) {
 		return ChatRoomCharacter.find((character) => character.MemberNumber === numSpec) ?? null;
 	}

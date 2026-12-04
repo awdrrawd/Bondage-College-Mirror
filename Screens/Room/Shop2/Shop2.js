@@ -214,19 +214,19 @@ const Shop2Consts = {
 	ClothesCycleOrder: [
 		{
 			Mode: "Clothes",
-			Callback: (C, items) => C.Appearance = items,
+			Callback: (C, items) => InventoryReplaceAppearance(C, items),
 		},
 		{
 			Mode: "Underwear",
-			Callback: (C, items) => C.Appearance = items.filter(i => !i.Asset.Group.AllowNone || i.Asset.BodyCosplay || i.Asset.Group.Underwear),
+			Callback: (C, items) => InventoryReplaceAppearance(C, items.filter(i => !i.Asset.Group.AllowNone || i.Asset.BodyCosplay || i.Asset.Group.Underwear)),
 		},
 		{
 			Mode: "Cosplay",
-			Callback: (C, items) => C.Appearance = items.filter(i => !i.Asset.Group.AllowNone || i.Asset.BodyCosplay),
+			Callback: (C, items) => InventoryReplaceAppearance(C, items.filter(i => !i.Asset.Group.AllowNone || i.Asset.BodyCosplay)),
 		},
 		{
 			Mode: "Nude",
-			Callback: (C, items) => C.Appearance = items.filter(i => !i.Asset.Group.AllowNone),
+			Callback: (C, items) => InventoryReplaceAppearance(C, items.filter(i => !i.Asset.Group.AllowNone)),
 		},
 	],
 
@@ -676,7 +676,7 @@ var Shop2 = {
 					return;
 				}
 				Shop2InitVars.Preview = CharacterLoadSimple("Shop2Preview");
-				Shop2InitVars.Preview.Appearance = Player.Appearance.filter(i => i.Asset.Group.IsAppearance());
+				InventoryReplaceAppearance(Shop2InitVars.Preview, Player.Appearance.filter(i => i.Asset.Group.IsAppearance()));
 				Shop2InitVars.Preview.HeightRatio = 1;
 				// @ts-expect-error: partially initialized shared settings
 				Shop2InitVars.Preview.OnlineSharedSettings = { ItemsAffectExpressions: false };

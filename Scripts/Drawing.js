@@ -200,9 +200,10 @@ function DrawGetImage(url) {
  * @param {boolean} Animated - Whether or not animations should be played
  * @param {number} AnimFactor
  * @param {boolean} Orgasm - Whether or not the meter is in recover from orgasm mode
+ * @param {CanvasRenderingContext2D} [Canvas] - Canvas to draw onto. Defaults to `MainCanvas`
  * @returns {void} - Nothing
  */
-function DrawArousalGlow(X, Y, Zoom, Level, Animated, AnimFactor, Orgasm) {
+function DrawArousalGlow(X, Y, Zoom, Level, Animated, AnimFactor, Orgasm, Canvas = MainCanvas) {
 	if (!Orgasm) {
 		let Rx = 0;
 		let Ry = 0;
@@ -212,7 +213,7 @@ function DrawArousalGlow(X, Y, Zoom, Level, Animated, AnimFactor, Orgasm) {
 			Ry = -(1 + AnimFactor * Level / 2) + (2 + AnimFactor * Level) * Math.random();
 		}
 		if (!Animated || (Level > 0 || CommonTime() % 1000 > 500))
-			DrawImageZoomCanvas("Screens/Character/Player/ArousalMeter_Glow_" + Math.max(0, Math.min(Math.floor(Level), 4)) + ".png", MainCanvas, 0, 0, 300, 700, X - 100 * Zoom + Rx, Y - 100 * Zoom + Ry, 300 * Zoom, 700 * Zoom);
+			DrawImageZoomCanvas("Screens/Character/Player/ArousalMeter_Glow_" + Math.max(0, Math.min(Math.floor(Level), 4)) + ".png", Canvas, 0, 0, 300, 700, X - 100 * Zoom + Rx, Y - 100 * Zoom + Ry, 300 * Zoom, 700 * Zoom);
 	}
 }
 
@@ -225,11 +226,12 @@ function DrawArousalGlow(X, Y, Zoom, Level, Animated, AnimFactor, Orgasm) {
  * @param {number} Progress - Current progress of the arousal meter
  * @param {boolean} Automatic - Wheter or not the arousal is in automatic mode
  * @param {boolean} Orgasm - Whether or not the meter is in recover from orgasm mode
+ * @param {CanvasRenderingContext2D} [Canvas] - Canvas to draw onto. Defaults to `MainCanvas`
  * @returns {void} - Nothing
  */
-function DrawArousalThermometer(X, Y, Zoom, Progress, Automatic, Orgasm) {
-	DrawImageZoomCanvas("Screens/Character/Player/ArousalMeter" + (Orgasm ? "Orgasm" : "") + (Automatic ? "Automatic" : "") + ".png", MainCanvas, 0, 0, 100, 500, X, Y, 100 * Zoom, 500 * Zoom);
-	if ((Progress > 0) && !Orgasm) DrawRect(X + (30 * Zoom), Y + (15 * Zoom) + (Math.round((100 - Progress) * 4 * Zoom)), (40 * Zoom), (Math.round(Progress * 4 * Zoom)), "#FF0000");
+function DrawArousalThermometer(X, Y, Zoom, Progress, Automatic, Orgasm, Canvas = MainCanvas) {
+	DrawImageZoomCanvas("Screens/Character/Player/ArousalMeter" + (Orgasm ? "Orgasm" : "") + (Automatic ? "Automatic" : "") + ".png", Canvas, 0, 0, 100, 500, X, Y, 100 * Zoom, 500 * Zoom);
+	if ((Progress > 0) && !Orgasm) DrawRect(X + (30 * Zoom), Y + (15 * Zoom) + (Math.round((100 - Progress) * 4 * Zoom)), (40 * Zoom), (Math.round(Progress * 4 * Zoom)), "#FF0000", Canvas);
 }
 
 /**
@@ -238,9 +240,10 @@ function DrawArousalThermometer(X, Y, Zoom, Progress, Automatic, Orgasm) {
  * @param {number} X - Position of the meter on the X axis
  * @param {number} Y - Position of the meter on the Y axis
  * @param {number} Zoom - Zoom factor
+ * @param {CanvasRenderingContext2D} [canvas] - Canvas to draw onto. Defaults to `MainCanvas`
  * @returns {void} - Nothing
  */
-function DrawArousalMeter(C, X, Y, Zoom) {
+function DrawArousalMeter(C, X, Y, Zoom, canvas = MainCanvas) {
 	if (!ActivityAllowed() || !PreferenceArousalAtLeast(C, "Manual")) return;
 	// Other characters only draw when the player wants their meter and that character allows it
 	if (!C.IsPlayer() && !Player.ArousalSettings.ShowOtherMeter) return;
@@ -266,7 +269,8 @@ function DrawArousalMeter(C, X, Y, Zoom) {
 			vibratorLevel,
 			animated,
 			Math.max(0, animationTimeLeft / animationTimeMax),
-			orgasm);
+			orgasm,
+			canvas);
 	}
 
 	DrawArousalThermometer(
@@ -275,12 +279,20 @@ function DrawArousalMeter(C, X, Y, Zoom) {
 		C.ArousalZoom ? Zoom : Zoom * 0.2,
 		C.ArousalSettings.Progress,
 		PreferenceArousalAtLeast(C, "Automatic"),
-		orgasm);
+		orgasm,
+		canvas);
 
 	if (C.ArousalZoom && C.ArousalSettings.OrgasmCount <= 9999) {
-		MainCanvas.font = CommonGetFont(Math.round(36 * Zoom).toString());
-		DrawText(C.ArousalSettings.OrgasmCount.toString(), X + 100 * Zoom, Y + 655 * Zoom, "Black", "Gray");
-		MainCanvas.font = CommonGetFont(36);
+		const currentFont = canvas.font;
+		const currentAlign = canvas.textAlign;
+		const currentBaseline = canvas.textBaseline;
+		canvas.font = CommonGetFont(Math.round(36 * Zoom).toString());
+		canvas.textAlign = "center";
+		canvas.textBaseline = "middle";
+		DrawText(C.ArousalSettings.OrgasmCount.toString(), X + 100 * Zoom, Y + 655 * Zoom, "Black", "Gray", canvas);
+		canvas.font = currentFont;
+		canvas.textAlign = currentAlign;
+		canvas.textBaseline = currentBaseline;
 	}
 }
 
@@ -326,8 +338,6 @@ function DrawCharacter(C, X, Y, Zoom, options, legacyCanvas) {
 		};
 	}
 
-	// FIXME: The destCanvas parameter is dangerous, as there's a bunch of calls in here that blindly draw directly onto MainCanvas.
-	// Since it's only ever used by KD, please keep it that way ❤️
 	let {
 		respectHeightRatio = true,
 		destCanvas = MainCanvas,
@@ -439,7 +449,7 @@ function DrawCharacter(C, X, Y, Zoom, options, legacyCanvas) {
 		// Apply blur filter if needed
 		const needsBlur = !C.IsPlayer() && !OverrideDark && BlurLevel > 0;
 		if (needsBlur) {
-			MainCanvas.filter = `blur(${BlurLevel}px)`;
+			destCanvas.filter = `blur(${BlurLevel}px)`;
 		}
 		// Draw the character
 		DrawImageEx(Canvas, destCanvas, X + XOffset * Zoom, Y + DestY * Zoom, {
@@ -451,22 +461,23 @@ function DrawCharacter(C, X, Y, Zoom, options, legacyCanvas) {
 		});
 		// Resetting the filter is expensive, even if there's no change. Only change the filter if we need to.
 		if (needsBlur) {
-			MainCanvas.filter = 'none';
+			destCanvas.filter = 'none';
 		}
 	}
 
 	if (drawArousalMeter) {
-		DrawArousalMeter(C, X, Y, Zoom);
+		DrawArousalMeter(C, X, Y, Zoom, destCanvas);
 	}
 
 	if (drawOverlay) {
-		OnlineGameDrawCharacter(C, X, Y, Zoom);
+		// Chat-game overlays stay on MainCanvas: their buttons use screen coordinates.
+		if (destCanvas === MainCanvas) OnlineGameDrawCharacter(C, X, Y, Zoom);
 		// XXX: this should move
 		if (C.HasHiddenItems) DrawImageZoomCanvas("Screens/Character/Player/HiddenItem.png", destCanvas, 0, 0, 86, 86, X + 54 * Zoom, Y + 880 * Zoom, 70 * Zoom, 70 * Zoom);
 	}
 
 	if (drawStatusBubble) {
-		DrawStatus(C, X, Y, Zoom);
+		DrawStatus(C, X, Y, Zoom, destCanvas);
 	}
 
 	// Draws the character focus zones if we need too
@@ -483,14 +494,14 @@ function DrawCharacter(C, X, Y, Zoom, options, legacyCanvas) {
 			} else if (InventoryGet(C, group.Name) != null) {
 				Color = "#D5A30080";
 			}
-			DrawAssetGroupZone(C, group.Zone, Zoom, X, Y, HeightRatio, Color, isSelected ? 5 : 3);
+			DrawAssetGroupZone(C, group.Zone, Zoom, X, Y, HeightRatio, Color, isSelected ? 5 : 3, undefined, destCanvas);
 		}
 	}
 
 	// Draw the character name below herself
 	if (C.Name != "" && drawName) {
 		if ((!Player.IsBlind() && BlurLevel <= 10) || Player.GameplaySettings.SensDepChatLog == "SensDepLight") {
-			DrawCharacterName(C, X, Y, Zoom, { destCanvas: destCanvas });
+			DrawCharacterName(C, X, Y, Zoom, { canvas: destCanvas });
 		}
 	}
 }
@@ -503,16 +514,22 @@ function DrawCharacter(C, X, Y, Zoom, options, legacyCanvas) {
  * @param {number} Y
  * @param {number} Zoom
  * @param {object} [options]
- * @param {CanvasRenderingContext2D} [options.destCanvas]
+ * @param {CanvasRenderingContext2D} [options.canvas]
  * @param {number} [options.fontSizeZoom]
  */
 function DrawCharacterName(C, X, Y, Zoom, options) {
-	let { destCanvas = MainCanvas, fontSizeZoom = Zoom } = options ?? {};
-	const currentFont = destCanvas.font;
-	destCanvas.font = CommonGetFont(Math.floor(30 * fontSizeZoom));
+	let { canvas = MainCanvas, fontSizeZoom = Zoom } = options ?? {};
+	const currentFont = canvas.font;
+	const currentAlign = canvas.textAlign;
+	const currentBaseline = canvas.textBaseline;
+	canvas.font = CommonGetFont(Math.floor(30 * fontSizeZoom));
+	canvas.textAlign = "center";
+	canvas.textBaseline = "middle";
 	const NameOffset = ServerPlayerIsInChatRoom() && (ChatRoomCharacter.length > 5 || (ChatRoomCharacter.length == 5 && CommonPhotoMode)) && !CurrentCharacter ? -4 : 0;
-	DrawText(CharacterNickname(C), X + 255 * Zoom, Y + 980 * Zoom + NameOffset, (CommonIsColor(C.LabelColor)) ? C.LabelColor : "White", "Black");
-	destCanvas.font = currentFont;
+	DrawText(CharacterNickname(C), X + 255 * Zoom, Y + 980 * Zoom + NameOffset, (CommonIsColor(C.LabelColor)) ? C.LabelColor : "White", "Black", canvas);
+	canvas.font = currentFont;
+	canvas.textAlign = currentAlign;
+	canvas.textBaseline = currentBaseline;
 }
 
 /**
@@ -526,14 +543,15 @@ function DrawCharacterName(C, X, Y, Zoom, options) {
  * @param {string} Color - Color of the zone outline
  * @param {number} [Thickness] - Thickness of the outline
  * @param {string} [FillColor] - If non-empty, the color to fill the rectangle with
+ * @param {CanvasRenderingContext2D} [canvas] - Canvas to draw onto. Defaults to `MainCanvas`
  * @returns {void} - Nothing
  */
-function DrawAssetGroupZone(C, Zone, Zoom, X, Y, HeightRatio, Color, Thickness = 3, FillColor = undefined) {
+function DrawAssetGroupZone(C, Zone, Zoom, X, Y, HeightRatio, Color, Thickness = 3, FillColor = undefined, canvas = MainCanvas) {
 	for (let Z = 0; Z < Zone.length; Z++) {
 		let CZ = DialogGetCharacterZone(C, Zone[Z], X, Y, Zoom, HeightRatio);
 
-		if (FillColor != null) DrawRect(CZ[0], CZ[1], CZ[2], CZ[3], FillColor);
-		DrawEmptyRect(CZ[0], CZ[1], CZ[2], CZ[3], Color, Thickness);
+		if (FillColor != null) DrawRect(CZ[0], CZ[1], CZ[2], CZ[3], FillColor, canvas);
+		DrawEmptyRect(CZ[0], CZ[1], CZ[2], CZ[3], Color, Thickness, canvas);
 
 	}
 }
@@ -1095,20 +1113,21 @@ const DrawingGetTextSize = CommonMemoize(
  * @param {number} Y - Position of the text on the Y axis
  * @param {string} Color - Color of the text
  * @param {string} [BackColor] - Color of the background
+ * @param {CanvasRenderingContext2D} [canvas] - Canvas to draw onto. Defaults to `MainCanvas`
  * @returns {void} - Nothing
  */
-function DrawText(Text, X, Y, Color, BackColor) {
+function DrawText(Text, X, Y, Color, BackColor, canvas = MainCanvas) {
 	if (!Text) return;
 
 	// Draw a back color relief text if needed
 	if ((BackColor != null) && (BackColor != "")) {
-		MainCanvas.fillStyle = BackColor;
-		MainCanvas.fillText(Text, X + 1, Y + 1);
+		canvas.fillStyle = BackColor;
+		canvas.fillText(Text, X + 1, Y + 1);
 	}
 
 	// Split the text on two lines if there's a |
-	MainCanvas.fillStyle = Color;
-	MainCanvas.fillText(Text, X, Y);
+	canvas.fillStyle = Color;
+	canvas.fillText(Text, X, Y);
 
 }
 
@@ -1306,14 +1325,15 @@ function DrawButtonHover(Left, Top, Width, Height, HoveringText) {
  * @param {number} Height - Height of the rectangle
  * @param {string} Color - Color of the rectangle outline
  * @param {number} [Thickness] - Thickness of the rectangle line
+ * @param {CanvasRenderingContext2D} [canvas] - Canvas to draw onto. Defaults to `MainCanvas`
  * @returns {void} - Nothing
  */
-function DrawEmptyRect(Left, Top, Width, Height, Color, Thickness = 3) {
-	MainCanvas.beginPath();
-	MainCanvas.rect(Left, Top, Width, Height);
-	MainCanvas.lineWidth = Thickness;
-	MainCanvas.strokeStyle = Color;
-	MainCanvas.stroke();
+function DrawEmptyRect(Left, Top, Width, Height, Color, Thickness = 3, canvas = MainCanvas) {
+	canvas.beginPath();
+	canvas.rect(Left, Top, Width, Height);
+	canvas.lineWidth = Thickness;
+	canvas.strokeStyle = Color;
+	canvas.stroke();
 }
 
 /**
@@ -1323,13 +1343,14 @@ function DrawEmptyRect(Left, Top, Width, Height, Color, Thickness = 3) {
  * @param {number} Width - Width of the rectangle
  * @param {number} Height - Height of the rectangle
  * @param {string} Color - Color of the rectangle
+ * @param {CanvasRenderingContext2D} [canvas] - Canvas to draw onto. Defaults to `MainCanvas`
  * @returns {void} - Nothing
  */
-function DrawRect(Left, Top, Width, Height, Color) {
-	MainCanvas.beginPath();
-	MainCanvas.fillStyle = Color;
-	MainCanvas.fillRect(Left, Top, Width, Height);
-	MainCanvas.fill();
+function DrawRect(Left, Top, Width, Height, Color, canvas = MainCanvas) {
+	canvas.beginPath();
+	canvas.fillStyle = Color;
+	canvas.fillRect(Left, Top, Width, Height);
+	canvas.fill();
 }
 
 /**

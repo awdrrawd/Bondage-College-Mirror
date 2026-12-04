@@ -185,27 +185,8 @@ function CharacterAppearanceSetDefault(C) {
 
 	// Resets the current appearance and prepares the assets
 	if (!AppearanceGroupAllowed(C, "ALL")) return;
-	C.Appearance = [];
 	C.PoseMapping = {};
-	const assetGroups = AssetGetAllAppearanceForCharacter(C);
-
-	// For each items in the character appearance assets
-	for (const group of assetGroups.keys()) {
-		const assets = assetGroups.get(group) ?? [];
-		if (!assets[0].Group.IsDefault) continue;
-
-		// If there's no item in a slot, the first one becomes the default
-		const MustWear = InventoryGet(C, group) === null;
-
-		// No item, we wear it with the default color
-		if (MustWear) {
-			CharacterAppearanceSetItem(
-				C,
-				group,
-				assets[0],
-			);
-		}
-	}
+	InventoryReplaceAppearance(C, [], { neverFallback: true });
 
 	// Loads the new character canvas and just refresh the entire thing
 	CharacterRefresh(C, false, false);
@@ -304,8 +285,7 @@ function CharacterAppearanceFullRandom(C, ClothOnly=false, refresh=true) {
 					}
 				}
 				if (SelectedColor == "Default") SelectedColor = SelectedAsset.DefaultColor;
-				const NA = AppearanceItem.fromAsset(SelectedAsset, { color: SelectedColor });
-				C.Appearance.push(NA);
+				InventoryWear(C, SelectedAsset.Name, SelectedAsset.Group.Name, SelectedColor, undefined, undefined, undefined, false);
 			}
 		}
 	}
@@ -332,17 +312,16 @@ function CharacterAppearanceFullRandom(C, ClothOnly=false, refresh=true) {
  */
 function CharacterAppearanceNaked(C) {
 	const keepCosplay = (C.IsPlayer() || C.IsOnline()) && C.OnlineSharedSettings?.BlockBodyCosplay;
-	C.Appearance = C.Appearance.filter(({ Asset: { Group } }) => {
-		// Appearance or mandatory groups stay
-		if (!Group.IsAppearance() || !Group.AllowNone)
-			return true;
+	const removalItems = C.Appearance.filter(({ Asset: { Group } }) => {
+		// non-Appearance and mandatory groups stay
+		if (!Group.IsAppearance() || !Group.AllowNone) {
+			return false;
+		}
 
 		// If it's cosplay, it stays on
-		if (keepCosplay && Group.BodyCosplay)
-			return true;
-
-		return false;
+		return keepCosplay ? !Group.BodyCosplay : true;
 	});
+	InventoryRemoveItems(C, removalItems, { refresh: false });
 
 	// Loads the new character canvas
 	CharacterLoadCanvas(C);
@@ -1226,7 +1205,7 @@ function AppearancePreviewBuild(C, focusGroup, buildCanvases) {
 		inventory.slice(DialogInventoryOffset, DialogInventoryOffset + CharacterAppearanceNumClothPerPage).forEach(item => {
 			let PreviewChar = CharacterLoadSimple("AppearancePreview-" + item.Asset.Name);
 			if (buildCanvases && baseAppearance) {
-				PreviewChar.Appearance = Array.from(baseAppearance);
+				InventoryReplaceAppearance(PreviewChar, baseAppearance);
 				CharacterAppearanceSetItem(PreviewChar, item.Asset.Group.Name, item.Asset);
 				CharacterRefresh(PreviewChar, false);
 			}
@@ -1323,7 +1302,7 @@ function CharacterAppearanceSetItem(C, group, asset, color=null, difficultyFacto
 	if (initExtendedItem) {
 		ExtendedItemInit(C, NA, false, false);
 	}
-	C.Appearance.push(NA);
+	/** @type {Mutable<Character["Appearance"]>} */(C.Appearance).push(NA);
 	return NA;
 }
 
@@ -1817,13 +1796,12 @@ function CharacterAppearanceReady(C) {
 function CharacterAppearanceCopy(FromC, ToC) {
 
 	// Removes any previous appearance asset
-	const items = ToC.Appearance.filter(item => item.Asset.Group.IsAppearance());
-	InventoryRemoveItems(ToC, items, { refresh: false });
+	const removeItems = ToC.Appearance.filter(item => item.Asset.Group.IsAppearance());
+	InventoryRemoveItems(ToC, removeItems, { refresh: false });
 
 	// Adds all appearance assets from the first character to the second
-	for (const A of FromC.Appearance)
-		if (A.Asset != null && A.Asset.Group.Category == "Appearance")
-			ToC.Appearance.push(A);
+	const addItems = FromC.Appearance.filter(item => item.Asset.Group.IsAppearance());
+	InventoryWearItems(ToC, addItems);
 
 	// Refreshes the second character and saves it if it's the player
 	CharacterRefresh(ToC);
@@ -1895,7 +1873,7 @@ function AppearanceItemStringify(Item) {
  */
 function CharacterAppearanceRestore(C, backup) {
 	if (typeof backup !== "string") return;
-	C.Appearance = AppearanceItemParse(backup);
+	InventoryReplaceAppearance(C, AppearanceItemParse(backup));
 }
 
 /**
@@ -1944,27 +1922,28 @@ function AppearanceItemColor(C, Item, AssetGroup, CurrentMode) {
 /**
  * Combine two sets of appearance changes from the same base, favouring the newer changes where conflicting
  * @param {readonly Item[]} BaseAppearance - The previous appearance before either of the other two sets of changes were made
- * @param {Item[]} PrevAppearance - The first set of appearance changes
+ * @param {readonly Item[]} PrevAppearance - The first set of appearance changes
  * @param {readonly Item[]} NewAppearance - The second set of appearance changes, overriding any conflicts with the first
  * @returns {Item[]} - The final merged appearance
  */
 function CharacterAppearanceResolveAppearance(BaseAppearance, PrevAppearance, NewAppearance) {
+	let ret = [...PrevAppearance];
 	for (const group of AssetGroup) {
 		if (group.Category == "Appearance") {
 			const baseItem = BaseAppearance.find(A => A.Asset.Group.Name == group.Name);
-			const prevItem = PrevAppearance.find(A => A.Asset.Group.Name == group.Name);
+			const prevItem = ret.find(A => A.Asset.Group.Name == group.Name);
 			const newItem = NewAppearance.find(A => A.Asset.Group.Name == group.Name);
 			const resolvedItem = CharacterAppearanceResolveItem(baseItem, prevItem, newItem);
 
 			// Remove and replace the group's item
-			PrevAppearance = PrevAppearance.filter(A => A.Asset.Group.Name !== group.Name);
+			ret = ret.filter(A => A.Asset.Group.Name !== group.Name);
 			if (resolvedItem) {
-				PrevAppearance = PrevAppearance.concat(resolvedItem);
+				ret = ret.concat(resolvedItem);
 			}
 		}
 	}
 
-	return PrevAppearance;
+	return ret;
 }
 
 /**
@@ -2011,7 +1990,7 @@ function CharacterAppearanceResolveSync(C, currentAppearance) {
 		// Update the appearance backup to use the synced version
 		CharacterAppearanceBackup = AppearanceItemStringify(C.Appearance);
 		// Merge the synced appearance with the ongoing appearance edits
-		C.Appearance = CharacterAppearanceResolveAppearance(baseAppearance, C.Appearance, currentAppearance);
+		InventoryReplaceAppearance(C, CharacterAppearanceResolveAppearance(baseAppearance, C.Appearance, currentAppearance));
 	}
 }
 

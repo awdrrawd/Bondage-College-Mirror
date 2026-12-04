@@ -201,7 +201,10 @@ async function SlaveMarketPlayerAuctionEnd() {
 	CharacterChangeMoney(Player, (PlayerAuctionBidAmount / 2) + 5);
 	await CommonSetScreen("Room", "SlaveMarket");
 	SlaveMarketBuyer.AllowItem = false;
-	SlaveMarketBuyer.Appearance = PlayerAuctionCustomer[PlayerAuctionBidCurrent].Appearance.slice(0);
+	InventoryReplaceAppearance(
+		SlaveMarketBuyer,
+		PlayerAuctionCustomer[PlayerAuctionBidCurrent].Appearance,
+	);
 	SlaveMarketBuyer.Archetype = PlayerAuctionCustomer[PlayerAuctionBidCurrent].Archetype;
 	CharacterRefresh(SlaveMarketBuyer);
 	if (SlaveMarketBuyer.Archetype === "Succubus") SlaveMarketBuyer.CurrentDialog = DialogFind(SlaveMarketBuyer, "IntroSuccubus");

@@ -154,7 +154,7 @@ var AppearanceItem = {
 			{
 				Asset: asset,
 				Color: ServerParseColor(asset, options.color, asset.Group.ColorSchema),
-				Difficulty: options.difficulty ?? 0,
+				Difficulty: options.difficulty ?? asset.Difficulty,
 				Property: options.property ? CommonCloneDeep(options.property) : {},
 				Craft: options.craft ? CommonCloneDeep(options.craft) : undefined,
 			},
@@ -598,6 +598,7 @@ function ItemPropertiesIsSubset(subProperties, superProperties, asset, options=u
  * @param {object} [options]
  * @param {boolean} [options.initExtendedItem] Whether to re-initialize any extended item options (including locks)
  * @param {Character} [options.C] The character (if any)
+ * @param {Iterable<keyof ItemProperties>} [options.omit] Properties to be ignored during the comparison process
  * @returns {ItemProperties} The maximized item properties
  */
 function ItemPropertiesDecompress(item, properties, options=undefined) {
@@ -608,10 +609,13 @@ function ItemPropertiesDecompress(item, properties, options=undefined) {
 		return item.Property;
 	}
 
+	const omit = new Set(options.omit ?? []);
 	const propertyList = CommonEntries(properties).map(([propName, propValue]) => {
 		/** @type {undefined | PropertyDataEntry<any>} */
 		const entry = PropertyData[propName];
-		if (entry) {
+		if (omit.has(propName)) {
+			return {};
+		} else if (entry) {
 			return entry.decompress(propValue, { asset: item.Asset });
 		} else if (propValue !== undefined) {
 			return { [propName]: propValue };
@@ -642,7 +646,7 @@ function ItemPropertiesDecompress(item, properties, options=undefined) {
 		item.Property = newProperties;
 		if (status !== "ok") {
 			console.error(
-				`Sanitizing invalid '${item.Asset.Group.Name}/${item.Asset.Name}' item properties: error status '${status}'`,
+				`Sanitizing invalid '${C.Name}' (${C.MemberNumber ?? C.Type}) '${item.Asset.Group.Name}/${item.Asset.Name}' item properties: error status '${status}'`,
 				`\n${JSON.stringify(errorDescriptions, undefined, 4)}`,
 			);
 		}

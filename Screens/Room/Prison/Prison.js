@@ -270,7 +270,7 @@ function PrisonCellRelease(C) {
 	} else {
 		PrisonMaid.Stage = "22";
 		PrisonMaid.CurrentDialog = DialogFind(PrisonMaid, "PrisonMaidReleaseIsNotAngry");
-		Player.Appearance = PrisonPlayerAppearance;
+		InventoryReplaceAppearance(Player, PrisonPlayerAppearance);
 		CharacterRelease(C);
 		PrisonCellPlayerOut();
 		CharacterRefresh(C);
@@ -569,7 +569,7 @@ function PrisonCellSubOut() {
 	CharacterRelease(PrisonSub);
 	PrisonSub.AllowItem = false;
 	PrisonSubSelfCuffed = false;
-	PrisonSub.Appearance = PrisonSubAppearance;
+	InventoryReplaceAppearance(PrisonSub, PrisonSubAppearance);
 	CharacterRefresh(PrisonSub);
 }
 

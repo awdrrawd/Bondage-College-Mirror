@@ -1,0 +1,159 @@
+{
+	"InventoryReplaceAppearance": [
+		{
+			"Group": "Bra",
+			"Name": "HeartTop",
+			"Color": "#0C0C0C"
+		},
+		{
+			"Group": "Panties",
+			"Name": "SunstripePanties1"
+		},
+		{
+			"Group": "Socks",
+			"Name": "Stockings4",
+			"Color": "#0D0D0D"
+		},
+		{
+			"Group": "Height",
+			"Name": "H0950"
+		},
+		{
+			"Group": "BodyUpper",
+			"Name": "Normal"
+		},
+		{
+			"Group": "BodyLower",
+			"Name": "Normal"
+		},
+		{
+			"Group": "HairFront",
+			"Name": "HairFront25",
+			"Color": "#843326"
+		},
+		{
+			"Group": "HairBack",
+			"Name": "HairBack55"
+		},
+		{
+			"Group": "Eyebrows",
+			"Name": "Eyebrows1",
+			"Color": "#5E241B"
+		},
+		{
+			"Group": "Eyes",
+			"Name": "Eyes1"
+		},
+		{
+			"Group": "Eyes2",
+			"Name": "Eyes1"
+		},
+		{
+			"Group": "Mouth",
+			"Name": "Regular"
+		},
+		{
+			"Group": "Nipples",
+			"Name": "Nipples3"
+		},
+		{
+			"Group": "Pussy",
+			"Name": "Pussy1"
+		},
+		{
+			"Group": "Pronouns",
+			"Name": "SheHer"
+		},
+		{
+			"Group": "Head",
+			"Name": "Default"
+		},
+		{
+			"Group": "Blush",
+			"Name": "Blush"
+		},
+		{
+			"Group": "Fluids",
+			"Name": "Fluids"
+		},
+		{
+			"Group": "Emoticon",
+			"Name": "Emoticon"
+		},
+		{
+			"Group": "Hat",
+			"Name": "Bandana"
+		},
+		{
+			"Group": "SuitLower",
+			"Name": "ReverseBunnySuit",
+			"Color": "#A5A5A5"
+		},
+		{
+			"Group": "Mask",
+			"Name": "FaceVeil",
+			"Color": [
+				"#1C1C1C",
+				"#FFFFFF"
+			]
+		},
+		{
+			"Group": "ClothAccessory",
+			"Name": "CatsuitCollar",
+			"Color": "#030303"
+		},
+		{
+			"Group": "BodyStyle",
+			"Name": "Original"
+		},
+		{
+			"Group": "ArmsLeft",
+			"Name": ""
+		},
+		{
+			"Group": "ArmsRight",
+			"Name": ""
+		},
+		{
+			"Group": "HandsLeft",
+			"Name": ""
+		},
+		{
+			"Group": "HandsRight",
+			"Name": ""
+		},
+		{
+			"Group": "Cloth",
+			"Name": "Hoodie",
+			"Color": [
+				"#1F1F1F",
+				"#FFFFFF",
+				"#1F1F1F",
+				"#1F1F1F",
+				"#FFFFFF",
+				"#FFFFFF"
+			],
+			"Property": {
+				"TypeRecord": {
+					"l": 1
+				}
+			}
+		},
+		{
+			"Group": "Shoes",
+			"Name": "FuturisticHeels2",
+			"Color": [
+				"#101010",
+				"#50913C",
+				"#F8F8F8",
+				"Default",
+				"Default"
+			],
+			"Property": {
+				"TypeRecord": {
+					"typed": 1
+				}
+			}
+		}
+	]
+}

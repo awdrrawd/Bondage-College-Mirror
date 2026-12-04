@@ -178,7 +178,7 @@ var Layering = {
 
 	/**
 	 * Return whether the layering sub screen has currently been initialized (be it either active or unloaded)
-	 * @returns {this is Pick<Required<typeof Layering>, "Character" | "Display" | "Item">}
+	 * @returns {this is { Character: Character, Item: Item, Display: LayeringDisplay }}
 	 */
 	IsActive() { return !!document.getElementById(this.ID.root); },
 

@@ -7,6 +7,7 @@ const fooAsset = {
 	Name: "Foo",
 	get ColorableLayerCount() { return this.DefaultColor.length; },
 	DefaultColor: ["Default", "Default"],
+	Difficulty: 0,
 	Group: {
 		Name: "ItemArms",
 		HasExpression(): this is AssetExpressionGroup { return false; },

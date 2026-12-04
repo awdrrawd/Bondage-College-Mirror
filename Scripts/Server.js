@@ -719,7 +719,7 @@ function ServerAppearanceLoadFromBundle(C, AssetFamily, Bundle, SourceMemberNumb
 	if (AppearanceFull) {
 		C.AppearanceFull = appearance;
 	} else {
-		C.Appearance = appearance;
+		InventoryReplaceAppearance(C, appearance);
 	}
 
 	// If the appearance update was invalid, send another update to correct any issues
@@ -746,13 +746,23 @@ function ServerBuildAppearanceDiff(assetFamily, appearance, bundle, options=unde
 	appearance.forEach((item) => {
 		diffMap[item.Asset.Group.Name] = [item, null];
 	});
+	/** @type {string[]} */
+	const invalidBundles = [];
 	bundle.forEach((item) => {
 		const appearanceItem = ServerBundledItemToAppearanceItem(assetFamily, item, options);
 		if (appearanceItem) {
 			const diff = diffMap[item.Group] = (diffMap[item.Group] || [null, null]);
 			diff[1] = appearanceItem;
+		} else {
+			invalidBundles.push(item == null ? "undefined" : `${item.Group}/${item.Name}`);
 		}
 	});
+	if (invalidBundles.length && options?.C?.IsPlayer()) {
+		console.error(
+			`Dropping ${invalidBundles.length} invalid item bundles:\n`,
+			JSON.stringify(invalidBundles.sort(), undefined, 4),
+		);
+	}
 	return diffMap;
 }
 
@@ -808,7 +818,7 @@ function ServerBundledItemFromAppearanceItem(item) {
 	return {
 		Group: item.Asset.Group.Name,
 		Name: item.Asset.Name,
-		Difficulty: !item.Difficulty ? undefined : item.Difficulty,
+		Difficulty: !CommonIsFinite(item.Difficulty) || item.Difficulty === item.Asset.Difficulty ? undefined : item.Difficulty,
 		Color: outputColor,
 		Property: Object.keys(property ?? {}).length > 0 ? property : undefined,
 		Craft: craft,

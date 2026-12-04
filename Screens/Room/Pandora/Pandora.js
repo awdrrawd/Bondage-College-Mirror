@@ -203,7 +203,7 @@ function PandoraSetMode(NewMode) {
 
 	// Exit from a previous mode if needed
 	if (PandoraMode == "Rest" && NewMode == "" && PandoraModeAppearance !== null) {
-		Player.Appearance = PandoraModeAppearance.slice(0);
+		InventoryReplaceAppearance(Player, PandoraModeAppearance);
 		PandoraModeAppearance = null;
 		CharacterRefresh(Player, true);
 	}
@@ -777,7 +777,7 @@ function PandoraBuildMainHall() {
 			if (InfiltrationMissionState.Mission == "Rescue") {
 				let Victim = PandoraGenerateNPC("Rescue", "Victim", InfiltrationMissionState.Name, true);
 				if (InfiltrationMissionState.PrivateRoom && PrivateRansomCharacter) {
-					Victim.Appearance = PrivateRansomCharacter.Appearance.slice(0);
+					InventoryReplaceAppearance(Victim, PrivateRansomCharacter.Appearance);
 					CharacterRefresh(Victim);
 				} else {
 					if (Math.random() >= 0.333) CharacterRandomUnderwear(Victim);

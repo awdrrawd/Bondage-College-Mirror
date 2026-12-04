@@ -18686,19 +18686,12 @@ var AssetFemale3DCG = [
 				NeverSell: true, // Futuristic items rewarded by GGTS
 				Left: 75,
 				Random: false,
-				AllowLock: false,
-				DrawLocks: false,
-				Audio: "FuturisticApply",
 				BuyGroup: "FuturisticHeels",
 				DynamicGroupName: "ItemBoots",
 				Extended: true,
-				Effect: [],
 				Attribute: ["FuturisticRecolor", "FuturisticLock"],
 				PoseMapping: {
-					AllFours: PoseType.HIDE,
-					Hogtied: "Hogtied",
-					LegsClosed: "LegsClosed",
-					Spread: "Spread",
+					...AssetPoseMapping.Shoes,
 					Kneel: PoseType.HIDE,
 					KneelingSpread: PoseType.HIDE,
 				},
@@ -19853,13 +19846,13 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "HeellessHoof",
-				Fetish: ["Leather", "Metal"],
 				InventoryID: 1213,
+				StyleOverride: ["EchoV2"],
+				Fetish: ["Leather", "Metal"],
 				Left: 0,
 				Top: 458,
 				Height: 19,
-				Value: -1,
-				BuyGroup: "HeellessHoof",
+				Value: 52,
 				DynamicGroupName: "ItemBoots",
 				Extended: true,
 				Alpha: [
@@ -19914,9 +19907,7 @@ var AssetFemale3DCG = [
 						Color: ["#454545"],
 						StyleOverride: ["EchoV2"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -19929,7 +19920,7 @@ var AssetFemale3DCG = [
 						Left: 120,
 						PoseMapping: {
 							...AssetPoseMapping.ItemBoots,
-							Hogtied: "Hogtied",
+							BaseLower: PoseType.HIDE,
 							LegsClosed: PoseType.HIDE,
 							Spread: PoseType.HIDE,
 							Kneel: PoseType.HIDE,
@@ -19941,9 +19932,7 @@ var AssetFemale3DCG = [
 						Name: "Lock",
 						Color: ["#877C66"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -19955,15 +19944,13 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "HoofBoots",
-				Audio: "LeatherCreakWithMetal",
-				Fetish: ["Leather"],
 				InventoryID: 1226,
+				Fetish: ["Leather"],
 				Left: 60,
 				Top: 755,
 				Height: 31,
-				BuyGroup: "HoofBoots",
 				DynamicGroupName: "ItemBoots",
-				Value: -1,
+				Value: 30,
 				Extended: true,
 				Alpha: [
 					{
@@ -20004,9 +19991,7 @@ var AssetFemale3DCG = [
 						Name: "Boots",
 						Color: ["#413A2B"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -20016,9 +20001,7 @@ var AssetFemale3DCG = [
 						Name: "Straps",
 						Color: ["#252525"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -20030,9 +20013,7 @@ var AssetFemale3DCG = [
 						Name: "SBuckles",
 						Color: ["#A18F55"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -20047,7 +20028,6 @@ var AssetFemale3DCG = [
 						Left: 120,
 						PoseMapping: {
 							...AssetPoseMapping.ItemBoots,
-							Hogtied: "Hogtied",
 							LegsClosed: PoseType.HIDE,
 							Spread: PoseType.HIDE,
 							Kneel: PoseType.HIDE,
@@ -20059,9 +20039,7 @@ var AssetFemale3DCG = [
 						Name: "Lock",
 						Color: ["#877C66"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -20169,9 +20147,7 @@ var AssetFemale3DCG = [
 						Name: "Boots",
 						Color: ["#252525"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -20181,9 +20157,7 @@ var AssetFemale3DCG = [
 						Name: "BShine",
 						Color: ["#505050"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -20192,11 +20166,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "TBoots",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
-							Kneel: "Kneel",
-							KneelingSpread: "KneelingSpread",
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
 						},
 						CreateLayerTypes: ["typed"],
@@ -20206,11 +20176,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "TShine",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
-							Kneel: "Kneel",
-							KneelingSpread: "KneelingSpread",
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
 						},
 						CreateLayerTypes: ["typed"],
@@ -20220,9 +20186,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "BStraps",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -20232,8 +20196,6 @@ var AssetFemale3DCG = [
 						Name: "BMetal",
 						PoseMapping: {
 							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -20242,11 +20204,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "TStraps",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
-							Kneel: "Kneel",
-							KneelingSpread: "KneelingSpread",
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
 						},
 						CreateLayerTypes: ["typed"],
@@ -20256,11 +20214,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "TMetal",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
-							Kneel: "Kneel",
-							KneelingSpread: "KneelingSpread",
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
 						},
 						CreateLayerTypes: ["typed"],
@@ -20278,7 +20232,6 @@ var AssetFemale3DCG = [
 							Spread: PoseType.HIDE,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
-							Hogtied: "Hogtied",
 						},
 						CopyLayerColor: "Boots",
 					},
@@ -56229,6 +56182,11 @@ var AssetFemale3DCG = [
 				Layer: [
 					{ Name: "Main", CreateLayerTypes: ["typed"] },
 					{ Name: "Dot", CreateLayerTypes: ["typed"] },
+					{ Name: "Sticker1", HasImage: false },
+					{ Name: "Sticker2", HasImage: false },
+					{ Name: "Sticker3", HasImage: false },
+					{ Name: "Sticker4", HasImage: false },
+					{ Name: "Sticker5", HasImage: false },
 				],
 				Attribution: {
 					Author: "Echo (SugarChain)",
@@ -77949,12 +77907,28 @@ var AssetFemale3DCG = [
 				Time: 5,
 				RemoveTime: 8,
 				AllowLock: true,
+				DrawLocks: false,
 				Height: 6,
+				Left: {
+					Spread: 115,
+				},
 				PoseMapping: {
-					...AssetPoseMapping.ItemBoots,
+					...AssetPoseMapping.Shoes,
 					Kneel: PoseType.HIDE,
 					KneelingSpread: PoseType.HIDE,
 				},
+				Layer: [
+					{ Name: "" },
+					{
+						...AssetDefaultLockLayer,
+						PoseMapping: {
+							...AssetPoseMapping.Shoes,
+							KneelingSpread: PoseType.HIDE,
+							Kneel: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+						},
+					},
+				],
 			},
 			{
 				Name: "LockingShoes2",
@@ -77965,12 +77939,28 @@ var AssetFemale3DCG = [
 				Time: 5,
 				RemoveTime: 8,
 				AllowLock: true,
+				DrawLocks: false,
 				Height: 6,
+				Left: {
+					Spread: 115,
+				},
 				PoseMapping: {
-					...AssetPoseMapping.ItemBoots,
+					...AssetPoseMapping.Shoes,
 					Kneel: PoseType.HIDE,
 					KneelingSpread: PoseType.HIDE,
 				},
+				Layer: [
+					{ Name: "" },
+					{
+						...AssetDefaultLockLayer,
+						PoseMapping: {
+							...AssetPoseMapping.Shoes,
+							KneelingSpread: PoseType.HIDE,
+							Kneel: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+						},
+					},
+				],
 			},
 			{
 				Name: "FuturisticHeels",
@@ -78009,28 +77999,19 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "FuturisticHeels2",
-				InventoryID: 370,
-				Value: 50,
-				NeverSell: true, // Futuristic items rewarded by GGTS
 				Difficulty: 7,
 				Time: 10,
 				RemoveTime: 20,
-				Left: 75,
-				Random: false,
 				AllowLock: true,
 				DrawLocks: false,
 				Audio: "FuturisticApply",
 				BuyGroup: "FuturisticHeels",
 				Extended: true,
 				Attribute: ["FuturisticRecolor", "FuturisticLock"],
-				Effect: [],
-				PoseMapping: {
-					...AssetPoseMapping.ItemBoots,
-					Hogtied: "Hogtied",
-					Kneel: PoseType.HIDE,
-					KneelingSpread: PoseType.HIDE,
-					LegsClosed: "LegsClosed",
-					Spread: "Spread",
+				CopyConfig: {
+					GroupName: "Shoes",
+					AssetName: "FuturisticHeels2",
+					BuyGroup: true,
 				},
 				Layer: [
 					{ Name: "Mesh", ParentGroup: "" },
@@ -78043,34 +78024,7 @@ var AssetFemale3DCG = [
 					{ Name: "Cuffs", ParentGroup: "" },
 					{ Name: "Trim", ParentGroup: "" },
 					{ Name: "Soles", Color: ["#aaaaaa"], ParentGroup: "" },
-					{
-						Name: "Lock",
-						LockLayer: true,
-						ParentGroup: "",
-					},
-				],
-				Alpha: [
-					{
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Masks: [[75, 860, 350, 120]],
-					},
-					{
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Pose: ["LegsClosed"],
-						Masks: [[75, 870, 350, 150]],
-					},
+					AssetDefaultLockLayer,
 				],
 				Height: 30,
 			},
@@ -78084,9 +78038,10 @@ var AssetFemale3DCG = [
 				Time: 7,
 				RemoveTime: 14,
 				AllowLock: true,
+				DrawLocks: false,
 				Height: 9,
 				PoseMapping: {
-					...AssetPoseMapping.ItemBoots,
+					...AssetPoseMapping.Shoes,
 					Kneel: PoseType.HIDE,
 					KneelingSpread: PoseType.HIDE,
 				},
@@ -78095,9 +78050,18 @@ var AssetFemale3DCG = [
 					{
 						Name: "Straps",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+						},
+					},
+					{
+						...AssetDefaultLockLayer,
+						PoseMapping: {
+							...AssetPoseMapping.Shoes,
+							KneelingSpread: PoseType.HIDE,
+							Kneel: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
 						},
 					},
@@ -78114,12 +78078,14 @@ var AssetFemale3DCG = [
 				Time: 6,
 				RemoveTime: 7,
 				AllowLock: true,
+				DrawLocks: false,
 				AllowTighten: true,
 				Hide: ["Shoes"],
 				PoseMapping: {
 					...AssetPoseMapping.ItemBoots,
 					Kneel: PoseType.HIDE,
 					KneelingSpread: PoseType.HIDE,
+					Spread: PoseType.HIDE,
 				},
 				Layer: [
 					{ Name: "Mitts" },
@@ -78130,6 +78096,17 @@ var AssetFemale3DCG = [
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
+							Spread: PoseType.HIDE,
+						},
+					},
+					{
+						...AssetDefaultLockLayer,
+						PoseMapping: {
+							...AssetPoseMapping.ItemBoots,
+							KneelingSpread: PoseType.HIDE,
+							Kneel: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+							Spread: PoseType.HIDE,
 						},
 					},
 				],
@@ -78269,6 +78246,7 @@ var AssetFemale3DCG = [
 				Time: 10,
 				RemoveTime: 10,
 				AllowLock: true,
+				DrawLocks: false,
 				AllowTighten: true,
 				Alpha: [
 					{
@@ -78284,11 +78262,10 @@ var AssetFemale3DCG = [
 				],
 				Height: 35,
 				PoseMapping: {
+					...AssetPoseMapping.Shoes,
 					AllFours: PoseType.HIDE,
-					Hogtied: "Hogtied",
-					LegsClosed: "LegsClosed",
-					Spread: "Spread",
 					KneelingSpread: PoseType.HIDE,
+					Kneel: PoseType.HIDE,
 				},
 				Layer: [
 					{ Name: "Toe" },
@@ -78304,6 +78281,15 @@ var AssetFemale3DCG = [
 						},
 					},
 					{ Name: "U" },
+					{
+						...AssetDefaultLockLayer,
+						PoseMapping: {
+							...AssetPoseMapping.Shoes,
+							KneelingSpread: PoseType.HIDE,
+							Kneel: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+						},
+					},
 				],
 			},
 			{
@@ -78421,8 +78407,8 @@ var AssetFemale3DCG = [
 					},
 					{
 						Name: "Locks",
-						AllowColorize: false,
 						LockLayer: true,
+						Priority: 24,
 						PoseMapping: {
 							...AssetPoseMapping.ItemBoots,
 							LegsClosed: PoseType.HIDE,
@@ -78434,7 +78420,8 @@ var AssetFemale3DCG = [
 					},
 					{
 						Name: "LocksBoots",
-						AllowColorize: false,
+						CopyLayerColor: "Locks",
+						Priority: 24,
 						LockLayer: true,
 						PoseMapping: {
 							...AssetPoseMapping.ItemBoots,
@@ -78469,10 +78456,8 @@ var AssetFemale3DCG = [
 						Name: "Feet",
 						Color: ["#505050"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 						},
@@ -78515,10 +78500,8 @@ var AssetFemale3DCG = [
 						Name: "Straps",
 						Color: ["#606060"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 						},
@@ -78527,10 +78510,8 @@ var AssetFemale3DCG = [
 						Name: "FShine",
 						Color: ["#404040"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 						},
@@ -78538,10 +78519,8 @@ var AssetFemale3DCG = [
 					{
 						Name: "Lock",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 						},
@@ -78552,7 +78531,6 @@ var AssetFemale3DCG = [
 						ParentGroup: "",
 						PoseMapping: {
 							...AssetPoseMapping.ItemBoots,
-							Hogtied: "Hogtied",
 							LegsClosed: PoseType.HIDE,
 							Spread: PoseType.HIDE,
 							Kneel: PoseType.HIDE,
@@ -78565,7 +78543,6 @@ var AssetFemale3DCG = [
 						ParentGroup: "",
 						PoseMapping: {
 							...AssetPoseMapping.ItemBoots,
-							Hogtied: "Hogtied",
 							LegsClosed: PoseType.HIDE,
 							Spread: PoseType.HIDE,
 							Kneel: PoseType.HIDE,
@@ -78578,7 +78555,6 @@ var AssetFemale3DCG = [
 						ParentGroup: "",
 						PoseMapping: {
 							...AssetPoseMapping.ItemBoots,
-							Hogtied: "Hogtied",
 							LegsClosed: PoseType.HIDE,
 							Spread: PoseType.HIDE,
 							Kneel: PoseType.HIDE,
@@ -78714,13 +78690,7 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "HeellessHoof",
-				InventoryID: 1213,
-				Fetish: ["Leather", "Metal"],
-				BuyGroup: "HeellessHoof",
-				Left: 0,
-				Top: 458,
 				Height: 19,
-				Value: 52,
 				Difficulty: 5,
 				Time: 15,
 				RemoveTime: 20,
@@ -78729,60 +78699,17 @@ var AssetFemale3DCG = [
 				DrawLocks: false,
 				Extended: true,
 				Audio: "Buckle",
-				Alpha: [
-					{
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Masks: [
-							[40, 925, 380, 100],
-							[184, 914, 20, 50],
-							[303, 914, 20, 50],
-						],
-					},
-					{
-						Pose: ["LegsClosed"],
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Masks: [
-							[40, 982, 380, 100],
-							[168, 982, 10, 50],
-							[332, 982, 10, 50],
-						],
-					},
-					{
-						Pose: ["Spread"],
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Masks: [
-							[40, 925, 380, 100],
-							[168, 880, 10, 50],
-							[332, 880, 10, 50],
-						],
-					},
-				],
+				CopyConfig: {
+					GroupName: "Shoes",
+					AssetName: "HeellessHoof",
+					BuyGroup: true,
+				},
 				Layer: [
 					{
 						Name: "Hoof",
 						Color: ["#454545"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -78794,9 +78721,7 @@ var AssetFemale3DCG = [
 						Priority: 22,
 						LockLayer: true,
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -78809,7 +78734,7 @@ var AssetFemale3DCG = [
 						ParentGroup: "",
 						PoseMapping: {
 							...AssetPoseMapping.ItemBoots,
-							Hogtied: "Hogtied",
+							BaseLower: PoseType.HIDE,
 							LegsClosed: PoseType.HIDE,
 							Spread: PoseType.HIDE,
 							Kneel: PoseType.HIDE,
@@ -78821,9 +78746,7 @@ var AssetFemale3DCG = [
 						Name: "IronBallet",
 						Color: ["#909090"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -78836,9 +78759,7 @@ var AssetFemale3DCG = [
 						Color: ["#707070"],
 						LockLayer: true,
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -78851,13 +78772,7 @@ var AssetFemale3DCG = [
 			{
 				Name: "HoofBoots",
 				Audio: "LeatherCreakWithMetal",
-				Fetish: ["Leather"],
-				InventoryID: 1226,
-				Left: 60,
-				Top: 755,
 				Height: 31,
-				BuyGroup: "HoofBoots",
-				Value: 30,
 				Difficulty: 5,
 				Time: 15,
 				RemoveTime: 10,
@@ -78865,48 +78780,17 @@ var AssetFemale3DCG = [
 				AllowTighten: true,
 				DrawLocks: false,
 				Extended: true,
-				Alpha: [
-					{
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Masks: [[40, 791, 380, 249]],
-					},
-					{
-						Pose: ["LegsClosed"],
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Masks: [[40, 797, 380, 243]],
-					},
-					{
-						Pose: ["Spread"],
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Masks: [[40, 785, 380, 215]],
-					},
-				],
+				CopyConfig: {
+					GroupName: "Shoes",
+					AssetName: "HoofBoots",
+					BuyGroup: true,
+				},
 				Layer: [
 					{
 						Name: "Boots",
 						Color: ["#413A2B"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -78916,9 +78800,7 @@ var AssetFemale3DCG = [
 						Name: "Straps",
 						Color: ["#252525"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -78930,9 +78812,7 @@ var AssetFemale3DCG = [
 						Name: "SBuckles",
 						Color: ["#A18F55"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -78947,7 +78827,6 @@ var AssetFemale3DCG = [
 						Left: 120,
 						PoseMapping: {
 							...AssetPoseMapping.ItemBoots,
-							Hogtied: "Hogtied",
 							LegsClosed: PoseType.HIDE,
 							Spread: PoseType.HIDE,
 							Kneel: PoseType.HIDE,
@@ -78959,9 +78838,7 @@ var AssetFemale3DCG = [
 						Name: "Lock",
 						Color: ["#877C66"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -78974,19 +78851,13 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "ZipperBBoots",
-				Fetish: ["Leather"],
-				InventoryID: 1263,
-				Left: {
-					[PoseType.DEFAULT]: 0,
-					KneelingSpread: 65,
-				},
-				Top: {
-					[PoseType.DEFAULT]: 470,
-					KneelingSpread: 505,
+				CopyConfig: {
+					GroupName: "Shoes",
+					AssetName: "ZipperBBoots",
+					BuyGroup: true,
 				},
 				Height: 35,
 				BuyGroup: "SingleBalletBoot",
-				Value: -1,
 				Difficulty: 5,
 				Time: 15,
 				RemoveTime: 10,
@@ -78995,49 +78866,12 @@ var AssetFemale3DCG = [
 				DrawLocks: false,
 				Extended: true,
 				Audio: "Zipper1",
-				Effect: [E.Slow],
-				Alpha: [
-					{
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Masks: [[40, 791, 380, 249]],
-					},
-					{
-						Pose: ["LegsClosed"],
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Masks: [[40, 797, 380, 243]],
-					},
-					{
-						Pose: ["Spread"],
-						Group: [
-							"BodyLower",
-							"Socks",
-							"SocksRight",
-							"SocksLeft",
-							"SuitLower",
-						],
-						Masks: [[40, 785, 380, 215]],
-					},
-				],
 				Layer: [
 					{
 						Name: "Boots",
 						Color: ["#252525"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -79047,9 +78881,7 @@ var AssetFemale3DCG = [
 						Name: "BShine",
 						Color: ["#505050"],
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -79058,11 +78890,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "TBoots",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
-							Kneel: "Kneel",
-							KneelingSpread: "KneelingSpread",
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
 						},
 						CreateLayerTypes: ["typed"],
@@ -79072,11 +78900,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "TShine",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
-							Kneel: "Kneel",
-							KneelingSpread: "KneelingSpread",
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
 						},
 						CreateLayerTypes: ["typed"],
@@ -79086,9 +78910,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "BStraps",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -79097,9 +78919,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "BMetal",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -79109,9 +78929,7 @@ var AssetFemale3DCG = [
 						Name: "BLocks",
 						LockLayer: true,
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
+							...AssetPoseMapping.Shoes,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
 							Hogtied: PoseType.HIDE,
@@ -79120,11 +78938,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "TStraps",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
-							Kneel: "Kneel",
-							KneelingSpread: "KneelingSpread",
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
 						},
 						CreateLayerTypes: ["typed"],
@@ -79134,11 +78948,7 @@ var AssetFemale3DCG = [
 					{
 						Name: "TMetal",
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
-							Kneel: "Kneel",
-							KneelingSpread: "KneelingSpread",
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
 						},
 						CreateLayerTypes: ["typed"],
@@ -79149,11 +78959,7 @@ var AssetFemale3DCG = [
 						Name: "TLocks",
 						LockLayer: true,
 						PoseMapping: {
-							...AssetPoseMapping.ItemBoots,
-							LegsClosed: "LegsClosed",
-							Spread: "Spread",
-							Kneel: "Kneel",
-							KneelingSpread: "KneelingSpread",
+							...AssetPoseMapping.Shoes,
 							Hogtied: PoseType.HIDE,
 						},
 						CreateLayerTypes: ["typed"],
@@ -79171,7 +78977,6 @@ var AssetFemale3DCG = [
 							Spread: PoseType.HIDE,
 							Kneel: PoseType.HIDE,
 							KneelingSpread: PoseType.HIDE,
-							Hogtied: "Hogtied",
 						},
 						CopyLayerColor: "Boots",
 					},

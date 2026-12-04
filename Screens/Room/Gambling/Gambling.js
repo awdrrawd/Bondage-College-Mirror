@@ -456,8 +456,8 @@ function GamblingTwentyOneController(TwentyOneState) {
 
 	if (TwentyOneState == "new") {
 		// Start a New Game
-		Player.Appearance = GamblingAppearancePlayer.slice();
-		GamblingFirstSub.Appearance = GamblingAppearanceFirst.slice();
+		InventoryReplaceAppearance(Player, GamblingAppearancePlayer);
+		InventoryReplaceAppearance(GamblingFirstSub, GamblingAppearanceFirst);
 		GamblingPlayerDiceStack = [];
 		GamblingNpcDiceStack = [];
 		CharacterRelease(Player);
@@ -497,7 +497,7 @@ function GamblingTwentyOneController(TwentyOneState) {
 		//the next turn started automaticly
 		if (GamblingStripTied(GamblingFirstSub, GamblingDressingLevel(GamblingFirstSub))) {
 			CharacterRelease(Player);
-			Player.Appearance = GamblingAppearancePlayer.slice();
+			InventoryReplaceAppearance(Player, GamblingAppearancePlayer);
 			CharacterRefresh(Player);
 			GamblingFirstSub.AllowItem = true;
 			GamblingFirstSub.Stage = "0";
@@ -518,7 +518,7 @@ function GamblingTwentyOneController(TwentyOneState) {
 		//the next turn started automaticly
 		if (GamblingStripTied(Player, GamblingDressingLevel(Player))) {
 			CharacterRelease(GamblingFirstSub);
-			GamblingFirstSub.Appearance = GamblingAppearanceFirst.slice();
+			InventoryReplaceAppearance(GamblingFirstSub, GamblingAppearanceFirst);
 			CharacterRefresh(GamblingFirstSub);
 			GamblingFirstSub.Stage = "0";
 		}
@@ -632,8 +632,8 @@ function GamblingStreetRoissyController(StreetRoissyState) {
 		GamblingShowDiceSum = false;
 		GamblingShowMoney = true;
 		GamblingMoneyBet = 0;
-		Player.Appearance = GamblingAppearancePlayer.slice();
-		GamblingSecondSub.Appearance = GamblingAppearanceSecond.slice();
+		InventoryReplaceAppearance(Player, GamblingAppearancePlayer);
+		InventoryReplaceAppearance(GamblingSecondSub, GamblingAppearanceSecond);
 		GamblingPlayerSubState = 1;
 		GamblingNpcSubState = GamblingDressingLevel(Player) + 1;
 		GamblingPlayerDiceStack = [];
@@ -684,7 +684,7 @@ function GamblingStreetRoissyController(StreetRoissyState) {
 		if (GamblingStripTied(GamblingSecondSub, GamblingPlayerSubState)) {
 			ReputationProgress("Gambling", 2);
 			CharacterRelease(Player);
-			Player.Appearance = GamblingAppearancePlayer.slice();
+			InventoryReplaceAppearance(Player, GamblingAppearancePlayer);
 			CharacterRefresh(Player);
 			GamblingSecondSub.AllowItem = true;
 			GamblingSecondSub.CurrentDialog = GamblingSecondSub.CurrentDialog.replace("REPLACEMONEY", CharacterMoneyFormat(GamblingMoneyBet));
@@ -699,7 +699,7 @@ function GamblingStreetRoissyController(StreetRoissyState) {
 		if (GamblingStripTied(Player, GamblingNpcSubState)) {
 			CharacterRelease(GamblingSecondSub);
 			GamblingSecondSub.CurrentDialog = GamblingSecondSub.CurrentDialog.replace("REPLACEMONEY", CharacterMoneyFormat(-GamblingMoneyBet));
-			GamblingSecondSub.Appearance = GamblingAppearanceSecond.slice();
+			InventoryReplaceAppearance(GamblingSecondSub, GamblingAppearanceSecond);
 			CharacterRefresh(GamblingSecondSub);
 			GamblingSecondSub.AllowItem = false;
 			GamblingStreetRoissyController ("end");
@@ -727,8 +727,8 @@ function GamblingDaredSixController(DaredSixState) {
 	if (DaredSixState == "new") {
 		GamblingShowMoney = true;
 		GamblingMoneyBet = 0;
-		Player.Appearance = GamblingAppearancePlayer.slice();
-		GamblingSecondSub.Appearance = GamblingAppearanceSecond.slice();
+		InventoryReplaceAppearance(Player, GamblingAppearancePlayer);
+		InventoryReplaceAppearance(GamblingSecondSub, GamblingAppearanceSecond);
 		GamblingPlayerSubState = GamblingDressingLevel(Player) + 1;
 		GamblingNpcSubState = 1;
 		GamblingPlayerDiceStack = [];
@@ -764,7 +764,7 @@ function GamblingDaredSixController(DaredSixState) {
 		if (GamblingStripTied(GamblingSecondSub, GamblingNpcSubState)) {
 			CharacterChangeMoney(Player, GamblingMoneyBet);
 			CharacterRelease(Player);
-			Player.Appearance = GamblingAppearancePlayer.slice();
+			InventoryReplaceAppearance(Player, GamblingAppearancePlayer);
 			CharacterRefresh(Player);
 			GamblingSecondSub.AllowItem = true;
 			GamblingSecondSub.Stage = "330";
@@ -781,7 +781,7 @@ function GamblingDaredSixController(DaredSixState) {
 		GamblingNpcDiceStack = [];
 		if (GamblingStripTied(Player, GamblingPlayerSubState)) {
 			CharacterRelease(GamblingSecondSub);
-			GamblingSecondSub.Appearance = GamblingAppearanceSecond.slice();
+			InventoryReplaceAppearance(GamblingSecondSub, GamblingAppearanceSecond);
 			CharacterRefresh(GamblingSecondSub);
 			GamblingSecondSub.AllowItem = false;
 			GamblingSecondSub.Stage = "340";
@@ -953,7 +953,7 @@ function GamblingPayForFreedom() {
  * @returns {void} - Nothing
  */
 function GamblingDressBackPlayer() {
-	Player.Appearance = GamblingAppearancePlayer.slice();
+	InventoryReplaceAppearance(Player, GamblingAppearancePlayer);
 	CharacterRefresh(Player);
 }
 
@@ -966,8 +966,8 @@ function GamblingCompleteRescue() {
 	GamblingSecondSub.AllowItem = false;
 	CharacterRelease(GamblingFirstSub);
 	CharacterRelease(GamblingSecondSub);
-	GamblingFirstSub.Appearance = GamblingAppearanceFirst.slice();
-	GamblingSecondSub.Appearance = GamblingAppearanceSecond.slice();
+	InventoryReplaceAppearance(GamblingFirstSub, GamblingAppearanceFirst);
+	InventoryReplaceAppearance(GamblingSecondSub, GamblingAppearanceSecond);
 	CharacterRefresh(GamblingFirstSub);
 	CharacterRefresh(GamblingSecondSub);
 	GamblingFirstSub.Stage = "0";

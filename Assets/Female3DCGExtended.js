@@ -26718,11 +26718,40 @@ var AssetFemale3DCGExtended = {
 			],
 		}, // Chocolate
 		Laptop: {
-			Archetype: ExtendedArchetype.TYPED,
+			Archetype: ExtendedArchetype.MODULAR,
 			DrawImages: false,
-			Options: [
-				{ Name: "Closed" },
-				{ Name: "Open", Property: { OverridePriority: 35 } },
+			ScriptHooks: {
+				PublishAction: InventoryItemHandheldLaptopPublishActionHook,
+				AfterDraw: AssetsItemHandheldLaptopAfterDrawHook,
+			},
+			Modules: [
+				{
+					Name: "State",
+					Key: "typed",
+					DrawImages: false,
+					Options: [{}, { Property: { OverridePriority: 35 } }],
+					DrawData: {
+						elementData: [
+							{ label: () => AssetTextGet("ItemHandheldLaptopClosed") },
+							{ label: () => AssetTextGet("ItemHandheldLaptopOpen") },
+						],
+					},
+				},
+				...LaptopStickerSlots.map(({ name, key }) => ({
+					Name: name,
+					Key: key,
+					DrawImages: true,
+					Options: Array.from({ length: LaptopDecalCount }, () => ({})),
+					DrawData: {
+						elementData: Array.from(
+							{ length: LaptopDecalCount },
+							(_, decal) => ({
+								imagePath: LaptopStickerPreviewPath(decal),
+								label: () => LaptopStickerLabel(decal),
+							}),
+						),
+					},
+				})),
 			],
 			ChatTags: [
 				CommonChatTags.SOURCE_CHAR,

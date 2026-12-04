@@ -187,7 +187,7 @@ function KinkyDungeonDressPlayer(Character, NoRestraints) {
 
 			}
 
-			KinkyDungeonPlayer.Appearance = Object.values(newAppearance);
+			InventoryReplaceAppearance(KinkyDungeonPlayer, Object.values(newAppearance));
 
 			//KinkyDungeonPlayer.Appearance = [];
 

@@ -3980,7 +3980,7 @@ function KDAddAppearance(C, Group, ItemAsset, NewColor, DifficultyFactor, ItemMe
 			color: data.color,
 			difficulty: (ItemAsset.Difficulty ?? 0) + DifficultyFactor,
 		});
-		C.Appearance.push(NA);
+		InventoryWearItems(C, NA);
 		return NA;
 	}
 	return null;
@@ -4010,7 +4010,7 @@ function KDAddModel(C, Group, ItemModel, NewColor, filters, item) {
 	// Add the new item to the character appearance
 	if (ItemModel != null) {
 		/** @type {Item} */
-		// @ts-expect-error
+		// @ts-expect-error: Abandon all hope, ye who enter here
 		const NA = {
 			Model: CommonCloneDeep(ItemModel),
 			Difficulty: 0,//parseInt((ItemModel.Difficulty == null) ? 0 : ItemModel.Difficulty) + parseInt(DifficultyFactor),
@@ -4021,10 +4021,12 @@ function KDAddModel(C, Group, ItemModel, NewColor, filters, item) {
 		NA.Model.Filters = NA.Filters || NA.Model.Filters;
 		for (let i = 0; i < C.Appearance.length; i++) {
 			if (C.Appearance[i]?.Model?.Name == NA.Model.Name) {
+				// @ts-expect-error
 				C.Appearance[i] = NA;
 				return NA;
 			}
 		}
+		// @ts-expect-error
 		C.Appearance.push(NA);
 		return NA;
 	}

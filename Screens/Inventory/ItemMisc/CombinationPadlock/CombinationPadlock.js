@@ -186,10 +186,7 @@ function InventoryItemMiscCombinationPadlockClickHook(data, originalFunction) {
 			// We only accept code made of digits and of 4 numbers
 			if (ValidationCombinationNumberRegex.test(NewCode)) {
 				DialogFocusSourceItem.Property.CombinationNumber = NewCode;
-				for (const [i, A] of C.Appearance.entries()) {
-					if (A.Asset.Group.Name == C.FocusGroup.Name)
-						C.Appearance[i] = DialogFocusSourceItem;
-				}
+				InventoryWearItems(C, DialogFocusSourceItem);
 				if (ServerPlayerIsInChatRoom()) {
 					const Dictionary = new DictionaryBuilder()
 						.sourceCharacter(Player)

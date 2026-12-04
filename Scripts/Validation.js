@@ -486,17 +486,16 @@ function ValidationIsLockChangePermitted(lock, { C, fromOwner, fromLover, fromFa
  */
 function ValidationRollbackInvalidLockProperties(sourceProperty, targetProperty, hasLockPermissions) {
 	let changed = false;
-	for (const key of ValidationNonModifiableLockProperties) {
-		changed = ValidationCopyProperty(sourceProperty, targetProperty, key) || changed;
-	}
-	if (!hasLockPermissions) {
-		for (const key of ValidationRestrictedLockProperties) {
-			changed = ValidationCopyProperty(sourceProperty, targetProperty, key) || changed;
-		}
-		if (!targetProperty.EnableRandomInput) {
-			for (const key of ValidationTimerLockProperties) {
-				changed = ValidationCopyProperty(sourceProperty, targetProperty, key) || changed;
-			}
+	/** @type {Record<string, (keyof ItemProperties)[]>} */
+	const validation = {
+		"non-modifiable": ValidationNonModifiableLockProperties.filter(key => ValidationCopyProperty(sourceProperty, targetProperty, key)),
+		restricted: !hasLockPermissions ? ValidationRestrictedLockProperties.filter(key => ValidationCopyProperty(sourceProperty, targetProperty, key)) : [],
+		"timer-only": !hasLockPermissions && !targetProperty.EnableRandomInput ? ValidationTimerLockProperties.filter(key => ValidationCopyProperty(sourceProperty, targetProperty, key)) : [],
+	};
+	for (const [name, propNames] of Object.entries(validation)) {
+		if (propNames.length) {
+			changed = true;
+			console.error(`Invalid lock modification; reverting ${name} lock property alterations: ${JSON.stringify(propNames.sort())}`);
 		}
 	}
 	return changed;
@@ -875,19 +874,20 @@ function ValidationDeleteLock(property, verbose = true) {
  * Fixes any cyclic blocks in the provided appearance array. The given diff map is used to determine the order in which
  * items should be rolled back or removed if block cycles are found (a block cycle being a series of items that block
  * each other in a cyclic fashion).
- * @param {Item[]} appearance - The appearance to sanitize
+ * @param {readonly Item[]} appearance - The appearance to sanitize
  * @param {AppearanceDiffMap} diffMap - The appearance diff map which indicates the items that were changed as part of
  * the appearance update that triggered this validation
  * @returns {AppearanceValidationWrapper} - A wrapper containing the final appearance, with any block cycles removed,
  * plus a valid flag indicating whether or not the appearance had to be modified.
  */
 function ValidationResolveCyclicBlocks(appearance, diffMap) {
-	let cycles = ValidationFindBlockCycles(appearance);
+	let ret = [...appearance];
+	let cycles = ValidationFindBlockCycles(ret);
 	let valid = true;
 
 	// Keep rolling items back until there are no block cycles left
 	while (cycles.length > 0) {
-		const groups = appearance.map((item) => item.Asset.Group.Name);
+		const groups = ret.map((item) => item.Asset.Group.Name);
 
 		/** @type {Map<AssetGroupName, number>} */
 		const groupCounts = new Map();
@@ -935,7 +935,7 @@ function ValidationResolveCyclicBlocks(appearance, diffMap) {
 			console.error(`Rolling back group ${groupToRollback} due to block cycles`);
 			valid = false;
 			// Modify the appearance by rolling back or removing the item in the current group
-			appearance = appearance
+			ret = ret
 				.map((item) => {
 					const groupName = item.Asset.Group.Name;
 					if (groupName === groupToRollback) {
@@ -961,9 +961,9 @@ function ValidationResolveCyclicBlocks(appearance, diffMap) {
 		}
 
 		// Finally, do one more cycle check to verify that the rollbacks didn't reveal more cycles
-		cycles = ValidationFindBlockCycles(appearance);
+		cycles = ValidationFindBlockCycles(ret);
 	}
-	return { appearance, valid };
+	return { appearance: ret, valid };
 }
 
 /**
@@ -974,7 +974,7 @@ function ValidationResolveCyclicBlocks(appearance, diffMap) {
  * function returns an array of such block cycles, or an empty array if none were found.
  * Be advised that cyclic block checking is relatively expensive, so should only be run when needed - don't run it every
  * frame!
- * @param {Item[]} appearance - The appearance array to check
+ * @param {readonly Item[]} appearance - The appearance array to check
  * @returns {AssetGroupName[][]} - A list of block cycles, each cycle being represented as an array of group names.
  */
 function ValidationFindBlockCycles(appearance) {
@@ -1033,7 +1033,7 @@ function ValidationGetBlockedGroups(item, groupNames) {
  * Finds the groups from the provided appearance array that block a given item due to prerequisites. In this situation,
  * an item is considered to be blocking if the target item can't be added with it, but can without it.
  * @param {Item} item - The item to check
- * @param {Item[]} appearance - The appearance array to check
+ * @param {readonly Item[]} appearance - The appearance array to check
  * @returns {AssetGroupName[]} - A list of group names corresponding to items from the appearance array that block the given
  * item due to prerequisites
  */
@@ -1046,12 +1046,12 @@ function ValidationGetPrerequisiteBlockingGroups(item, appearance) {
 	const blockingGroups = [];
 
 	for (const checkItem of appearance) {
-		char.Appearance = appearance;
+		InventoryReplaceAppearance(char, appearance);
 		CharacterLoadEffect(char);
 		PoseRefresh(char);
 		const allowedWithCheckItem = InventoryAllow(char, item.Asset, undefined, false);
 		if (!allowedWithCheckItem) {
-			char.Appearance = appearance.filter((appearanceItem) => appearanceItem.Asset !== checkItem.Asset);
+			InventoryRemove(char, checkItem.Asset.Group.Name, { refresh: false });
 			CharacterLoadEffect(char);
 			PoseRefresh(char);
 			const allowedWithoutCheckItem = InventoryAllow(char, item.Asset, undefined, false);
