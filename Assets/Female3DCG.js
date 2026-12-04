@@ -1639,6 +1639,71 @@ var AssetFemale3DCG = [
 		PoseMapping: { ...AssetPoseMapping.Cloth },
 		PreviewZone: [0, 150, 500, 500],
 		Asset: [
+			{
+				Name: "RavenLeatherTop",
+				Gender: "F",
+				Prerequisite: ["HasBreasts"],
+				InventoryID: 1445,
+				Value: 60,
+				Random: false,
+				Hide: ["ItemNipples", "ItemNipplesPiercings"],
+				HideItem: ["ItemNipplesLactationPump"],
+				Expose: ["ItemTorso", "ItemTorso2"],
+				PoseMapping: {
+					...AssetPoseMapping.Cloth,
+					Hogtied: PoseType.HIDE,
+					BackBoxTie: PoseType.DEFAULT,
+					BackCuffs: PoseType.DEFAULT,
+					BackElbowTouch: PoseType.DEFAULT,
+					TapedHands: PoseType.DEFAULT,
+				},
+				Layer: [
+					{
+						Name: "Base",
+						StyleOverride: ["EchoV2"],
+						InheritPoseMappingFields: true,
+						PoseMapping: {
+							AllFours: PoseType.HIDE,
+							OverTheHead: PoseType.HIDE,
+						},
+					},
+					{
+						Name: "AllFoursBase",
+						CopyLayerColor: "Base",
+						PoseMapping: {
+							AllFours: "AllFours",
+							BaseUpper: PoseType.HIDE,
+							BackBoxTie: PoseType.HIDE,
+							BackCuffs: PoseType.HIDE,
+							BackElbowTouch: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+							OverTheHead: PoseType.HIDE,
+							TapedHands: PoseType.HIDE,
+							Yoked: PoseType.HIDE,
+						},
+					},
+					{
+						Name: "OverTheHeadBase",
+						CopyLayerColor: "Base",
+						PoseMapping: {
+							OverTheHead: "OverTheHead",
+							AllFours: PoseType.HIDE,
+							BaseUpper: PoseType.HIDE,
+							BackBoxTie: PoseType.HIDE,
+							BackCuffs: PoseType.HIDE,
+							BackElbowTouch: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+							TapedHands: PoseType.HIDE,
+							Yoked: PoseType.HIDE,
+						},
+					},
+					{
+						Name: "Ornaments",
+						InheritPoseMappingFields: true,
+						PoseMapping: { Yoked: PoseType.DEFAULT },
+					},
+				],
+			},
 			//Breast Compatible Clothing
 			{
 				Name: "CollegeOutfit1",
@@ -6488,6 +6553,7 @@ var AssetFemale3DCG = [
 			{ Name: "VelvetBunny", Left: 183, Top: 270 },
 			{ Name: "LMF", Left: 195, Top: 255 },
 			{ Name: "BFPin", Left: 274, Top: 264 },
+			{ Name: "PWO", Left: 203, Top: 264 },
 			{
 				Name: "DisciplineCorner",
 				Left: 205,
@@ -10362,6 +10428,102 @@ var AssetFemale3DCG = [
 		PoseMapping: { ...AssetPoseMapping.ClothLower },
 		PreviewZone: [0, 380, 500, 500],
 		Asset: [
+			{
+				Name: "RavenWrapSkirt",
+				InventoryID: 1446,
+				Value: 65,
+				Random: false,
+				Left: { [PoseType.DEFAULT]: 0, KneelingSpread: 90 },
+				Top: 0,
+				Attribute: ["Skirt"],
+				Expose: ["ItemVulva", "ItemVulvaPiercings", "ItemButt"],
+				HideItem: ["ItemDevicesStrapOnSmooth", "ItemDevicesStrapOnStuds"],
+				ParentGroup: {
+					[PoseType.DEFAULT]: "BodyLower",
+					AllFours: "BodyUpper",
+				},
+				PoseMapping: {
+					...AssetPoseMapping.ClothLower,
+					AllFours: "AllFours",
+				},
+				Layer: [
+					{ Name: "Lining", CopyLayerColor: "Wrap", Priority: 6 },
+					{
+						Name: "Wrap",
+						PoseMapping: { ...AssetPoseMapping.ClothLower },
+					},
+					{
+						Name: "AllFoursWrap",
+						CopyLayerColor: "Wrap",
+						// Draw over BodyUpper and let Head occlude the skirt in AllFours.
+						Priority: 7,
+						PoseMapping: {
+							AllFours: "AllFours",
+							BaseLower: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+							Kneel: PoseType.HIDE,
+							KneelingSpread: PoseType.HIDE,
+							LegsClosed: PoseType.HIDE,
+							Spread: PoseType.HIDE,
+						},
+					},
+					{
+						Name: "Seam",
+						PoseMapping: { ...AssetPoseMapping.ClothLower },
+					},
+					{
+						Name: "AllFoursSeam",
+						CopyLayerColor: "Seam",
+						Priority: 7,
+						PoseMapping: {
+							AllFours: "AllFours",
+							BaseLower: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+							Kneel: PoseType.HIDE,
+							KneelingSpread: PoseType.HIDE,
+							LegsClosed: PoseType.HIDE,
+							Spread: PoseType.HIDE,
+						},
+					},
+					{
+						Name: "Belt",
+						PoseMapping: { AllFours: PoseType.HIDE, Hogtied: PoseType.HIDE },
+					},
+					{
+						Name: "AllFoursBelt",
+						CopyLayerColor: "Belt",
+						Priority: 7,
+						PoseMapping: {
+							AllFours: "AllFours",
+							BaseLower: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+							Kneel: PoseType.HIDE,
+							KneelingSpread: PoseType.HIDE,
+							LegsClosed: PoseType.HIDE,
+							Spread: PoseType.HIDE,
+						},
+					},
+					{
+						Name: "BeltOrnaments",
+						ParentGroup: "",
+						PoseMapping: { AllFours: PoseType.HIDE, Hogtied: PoseType.HIDE },
+					},
+					{
+						Name: "AllFoursBeltOrnaments",
+						CopyLayerColor: "BeltOrnaments",
+						Priority: 7,
+						PoseMapping: {
+							AllFours: "AllFours",
+							BaseLower: PoseType.HIDE,
+							Hogtied: PoseType.HIDE,
+							Kneel: PoseType.HIDE,
+							KneelingSpread: PoseType.HIDE,
+							LegsClosed: PoseType.HIDE,
+							Spread: PoseType.HIDE,
+						},
+					},
+				],
+			},
 			// Vagina Compatible Clothing
 			{
 				Name: "Skirt1",
@@ -18181,6 +18343,38 @@ var AssetFemale3DCG = [
 		PoseMapping: { ...AssetPoseMapping.Shoes },
 		PreviewZone: [100, 700, 300, 300],
 		Asset: [
+			{
+				Name: "NordicGoddessBoots",
+				InventoryID: 1448,
+				Value: 90,
+				Random: false,
+				Height: 7,
+				Left: 0,
+				Top: 462,
+				StyleOverride: ["EchoV2"],
+				PoseMapping: {
+					...AssetPoseMapping.Shoes,
+					Kneel: PoseType.HIDE,
+					KneelingSpread: PoseType.HIDE,
+					Hogtied: PoseType.HIDE,
+				},
+				HideItem: ["AnkletLeftRibbon1", "AnkletRightRibbon1"],
+				Alpha: [
+					{
+						Group: ["BodyLower"],
+						RequireOpaqueLayer: true,
+						Pose: ["BaseLower", "LegsClosed"],
+						Masks: [[100, 673, 300, 327]],
+					},
+					{
+						Group: ["BodyLower"],
+						RequireOpaqueLayer: true,
+						Pose: ["Spread"],
+						Masks: [[100, 665, 300, 335]],
+					},
+				],
+				Layer: [{ Name: "Leather" }, { Name: "Trim" }, { Name: "Ornaments" }],
+			},
 			{
 				Name: "Shoes1",
 				StyleOverride: ["EchoV2"],
@@ -26237,6 +26431,80 @@ var AssetFemale3DCG = [
 		PoseMapping: { ...AssetPoseMapping.Bracelet },
 		PreviewZone: [125, 265, 250, 250],
 		Asset: [
+			{
+				Name: "RavenArmOrnaments",
+				InventoryID: 1447,
+				Value: 45,
+				Random: false,
+				StyleOverride: ["EchoV2"],
+				Extended: true,
+				PoseMapping: {
+					...AssetPoseMapping.Bracelet,
+					BackElbowTouch: PoseType.HIDE,
+				},
+				Layer: [
+					{
+						Name: "LeftGlove",
+						AllowTypes: { l: 0 },
+						InheritPoseMappingFields: true,
+						ParentGroup: {
+							[PoseType.DEFAULT]: "BodyUpper",
+							OverTheHead: "",
+							Yoked: "",
+						},
+						PoseMapping: { BackBoxTie: PoseType.HIDE },
+					},
+					{
+						Name: "LeftArm",
+						AllowTypes: { a: 0 },
+						InheritPoseMappingFields: true,
+						ParentGroup: {
+							[PoseType.DEFAULT]: "BodyUpper",
+							OverTheHead: "",
+							Yoked: "",
+						},
+						PoseMapping: {
+							BackCuffs: PoseType.HIDE,
+							BackBoxTie: PoseType.DEFAULT,
+						},
+					},
+					{
+						Name: "RightGlove",
+						AllowTypes: { r: 0 },
+						InheritPoseMappingFields: true,
+						ParentGroup: "",
+						PoseMapping: { BackBoxTie: PoseType.HIDE },
+					},
+					{
+						Name: "RightArm",
+						AllowTypes: { b: 0 },
+						InheritPoseMappingFields: true,
+						ParentGroup: {
+							[PoseType.DEFAULT]: "BodyUpper",
+							OverTheHead: "",
+							Yoked: "",
+							BackCuffs: "",
+						},
+						PoseMapping: {
+							BackElbowTouch: PoseType.HIDE,
+							BackBoxTie: PoseType.DEFAULT,
+						},
+					},
+					{
+						Name: "BackCuffsLeftArm",
+						AllowTypes: { a: 0 },
+						CopyLayerColor: "LeftArm",
+						StyleOverride: ["EchoV1", "EchoV2"],
+						PoseMapping: {
+							...AssetPoseMapping.Bracelet,
+							BaseUpper: PoseType.HIDE,
+							BackBoxTie: PoseType.HIDE,
+							OverTheHead: PoseType.HIDE,
+							Yoked: PoseType.HIDE,
+						},
+					},
+				],
+			},
 			// Breast Compatible Clothing
 			{
 				Name: "BowBand",
@@ -55568,6 +55836,10 @@ var AssetFemale3DCG = [
 					{
 						Name: "John",
 						AllowTypes: { LMF: 10 },
+					},
+					{
+						Name: "Wendle",
+						AllowTypes: { LMF: 11 },
 					},
 					{
 						Name: "Amelia",

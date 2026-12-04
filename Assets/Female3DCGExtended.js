@@ -23419,6 +23419,16 @@ var AssetFemale3DCGExtended = {
 		},
 	}, // Glasses
 	Bracelet: {
+		RavenArmOrnaments: {
+			Archetype: ExtendedArchetype.MODULAR,
+			DrawImages: false,
+			Modules: [
+				{ Name: "LeftGlove", Key: "l", Options: [{}, {}] },
+				{ Name: "LeftArm", Key: "a", Options: [{}, {}] },
+				{ Name: "RightGlove", Key: "r", Options: [{}, {}] },
+				{ Name: "RightArm", Key: "b", Options: [{}, {}] },
+			],
+		},
 		Band1: {
 			Archetype: ExtendedArchetype.TYPED,
 			Options: [
@@ -26453,6 +26463,7 @@ var AssetFemale3DCGExtended = {
 						{}, // Alicia
 						{}, // Andrea
 						{}, // John
+						{}, // Wendle
 					],
 					DrawData: {
 						elementData: [
@@ -26486,6 +26497,9 @@ var AssetFemale3DCGExtended = {
 							},
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_John.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Wendle.png",
 							},
 						],
 					},

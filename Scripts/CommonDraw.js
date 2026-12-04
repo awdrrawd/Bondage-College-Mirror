@@ -285,26 +285,8 @@ function CommonDrawAppearanceBuild(
 		}
 		if (layer.Name) layerSegment = layer.Name;
 
-		let opacity =
-			item.Property && typeof item.Property.Opacity === "number"
-				? item.Property.Opacity
-				: layer.Opacity;
-		if (item.Property && CommonIsArray(item.Property.Opacity)) {
-			let Pos = 0;
-			if (CommonIsArray(item.Asset.Layer)) {
-				for (
-					let P = 0;
-					P < item.Asset.Layer.length && P < item.Property.Opacity.length;
-					P++
-				)
-					if (layer.Name == item.Asset.Layer[P].Name) Pos = P;
-			}
-			if (CommonIsNumeric(item.Property.Opacity[Pos])) {
-				opacity = item.Property.Opacity[Pos];
-			}
-		}
+		let opacity = CommonDrawResolveLayerOpacity(item, layer);
 		let blendingMode = layer.BlendingMode;
-		opacity = Math.min(layer.MaxOpacity, Math.max(layer.MinOpacity, opacity));
 		let masks = layer.GroupAlpha?.filter(
 			({ Pose: P }) => !P || !!CommonDrawFindPose(C, P),
 		).reduce((Acc, { Masks }) => {
@@ -757,6 +739,26 @@ function CommonDrawResolveLayerColor(C, item, layer, groupName, initialColor) {
 	}
 
 	return layerColor;
+}
+
+/**
+ * Resolves an item layer's saved opacity within its allowed range.
+ * @param {Item} item
+ * @param {AssetLayer} layer
+ * @returns {number}
+ */
+function CommonDrawResolveLayerOpacity(item, layer) {
+	const propertyOpacity = item.Property?.Opacity;
+	let opacity = layer.Opacity;
+	if (CommonIsArray(propertyOpacity)) {
+		const Pos = item.Asset.Layer.findIndex((l) => l.Name === layer.Name);
+		if (Pos >= 0 && CommonIsNumeric(propertyOpacity[Pos])) {
+			opacity = propertyOpacity[Pos];
+		}
+	} else if (typeof propertyOpacity === "number") {
+		opacity = propertyOpacity;
+	}
+	return CommonClamp(opacity, layer.MinOpacity, layer.MaxOpacity);
 }
 
 /**

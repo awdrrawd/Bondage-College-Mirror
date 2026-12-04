@@ -30,8 +30,8 @@ Game.ChatRoomMapViewDeactivate = () => {};
 Game.ChatRoomMapViewResize = () => {};
 Game.ChatRoomMapViewRightClick = () => {};
 
-Game.load("../Screens/Online/ChatRoom/ChatRoom.js");
 Game.load("../Scripts/Common.js");
+Game.load("../Screens/Online/ChatRoom/ChatRoom.js");
 Game.load("../Scripts/Drawing.js"); // DrawingResizeMode
 Game.load("../Scripts/Server.js"); // ServerCharacterNameRegex, ServerCharacterNicknameRegex
 

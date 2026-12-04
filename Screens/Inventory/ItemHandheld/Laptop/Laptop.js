@@ -76,6 +76,7 @@ const LaptopClothingDecals = [
 	{ name: "DisciplineCorner", bounds: [21, 21, 176, 176] },
 	{ name: "TheOddRoom", bounds: [2, 66, 194, 62] },
 	{ name: "ACF", bounds: [0, 0, 95, 93] },
+	{ name: "PWO", bounds: [1, 0, 94, 90] },
 	{ name: "MissMariasManor", version: "Version2", bounds: [1, 47, 220, 130] },
 	{ name: "MissMariasManor", version: "Version3", bounds: [33, 91, 158, 41] },
 ];

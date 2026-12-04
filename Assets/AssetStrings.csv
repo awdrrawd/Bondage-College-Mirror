@@ -9532,6 +9532,8 @@ ItemHandheldPlushieOptionLMF9,Andrea
 ItemHandheldPlushieSetLMF9,SourceCharacter places a cute Andrea plushie in DestinationCharacter hands.
 ItemHandheldPlushieOptionLMF10,John
 ItemHandheldPlushieSetLMF10,SourceCharacter places a cute Andrea plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionLMF11,Wendle
+ItemHandheldPlushieSetLMF11,SourceCharacter places a cute Wendle plushie in DestinationCharacter hands.
 ItemHandheldPlushieModuleACF,ACF
 ItemHandheldPlushieSelectACF,ACF
 ItemHandheldPlushieACFSelect,Choose the plushie:
@@ -10371,3 +10373,20 @@ ItemDevicesGiantJarOptiond4,Diagonal Text Labels
 ItemDevicesGiantJarSetd4,SourceCharacter adds diagonal text labels to DestinationCharacter AssetName.
 ItemNipplesPiercingsPiercingNameBadgeSetRightNipple,SourceCharacter puts the AssetName on DestinationCharacter right nipple.
 ItemNipplesPiercingsPiercingNameBadgeSetLeftNipple,SourceCharacter puts the AssetName on DestinationCharacter left nipple.
+BraceletRavenArmOrnamentsSelectBase,Raven arm ornaments:
+BraceletRavenArmOrnamentsModuleLeftGlove,Left glove
+BraceletRavenArmOrnamentsSelectLeftGlove,Left glove:
+BraceletRavenArmOrnamentsOptionl0,Wear
+BraceletRavenArmOrnamentsOptionl1,Remove
+BraceletRavenArmOrnamentsModuleLeftArm,Left upper arm
+BraceletRavenArmOrnamentsSelectLeftArm,Left upper arm:
+BraceletRavenArmOrnamentsOptiona0,Wear
+BraceletRavenArmOrnamentsOptiona1,Remove
+BraceletRavenArmOrnamentsModuleRightGlove,Right glove
+BraceletRavenArmOrnamentsSelectRightGlove,Right glove:
+BraceletRavenArmOrnamentsOptionr0,Wear
+BraceletRavenArmOrnamentsOptionr1,Remove
+BraceletRavenArmOrnamentsModuleRightArm,Right upper arm
+BraceletRavenArmOrnamentsSelectRightArm,Right upper arm:
+BraceletRavenArmOrnamentsOptionb0,Wear
+BraceletRavenArmOrnamentsOptionb1,Remove

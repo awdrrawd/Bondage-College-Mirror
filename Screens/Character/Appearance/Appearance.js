@@ -473,6 +473,7 @@ function CharacterAppearanceSortLayers(C) {
 					if (layout.FixedPosition) drawLayer.FixedPosition = true;
 					// Store any group-level alpha mask definitions
 					drawLayer.Alpha.forEach(alpha => {
+						if (alpha.RequireOpaqueLayer && CommonDrawResolveLayerOpacity(item, drawLayer) !== 1) return;
 						if (alpha.Group && (!alpha.AllowTypes || !CharacterAppearanceAllowForTypes(alpha.AllowTypes, typeRecord))) {
 							alpha.Group.forEach(groupName => {
 								groupAlphas[groupName] = groupAlphas[groupName] || [];

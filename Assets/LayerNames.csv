@@ -33,6 +33,10 @@ BraceletMaidBraceletLeftBracelet,Left Bracelet
 BraceletMaidBraceletLeftFrill,Left Frill
 BraceletMaidBraceletRightBracelet,Right Bracelet
 BraceletMaidBraceletRightFrill,Right Frill
+BraceletRavenArmOrnamentsLeftArm,Left upper arm
+BraceletRavenArmOrnamentsLeftGlove,Left glove
+BraceletRavenArmOrnamentsRightArm,Right upper arm
+BraceletRavenArmOrnamentsRightGlove,Right glove
 BraceletSpikeBandsBands,Bands
 BraceletSpikeBandsSpikes,Spikes
 BraceletWristbandRBand,Right band
@@ -609,6 +613,10 @@ ClothLowerPleatedSkirtDress,Skirt
 ClothLowerPleatedSkirtStripe,Waistband
 ClothLowerPVCHobbleSkirtSkirt,Skirt
 ClothLowerPVCHobbleSkirtMermaid,Mermaid detail
+ClothLowerRavenWrapSkirtBelt,Belt
+ClothLowerRavenWrapSkirtBeltOrnaments,Belt Ornaments
+ClothLowerRavenWrapSkirtSeam,Seam
+ClothLowerRavenWrapSkirtWrap,Fabric
 ClothLowerSkirt2Color,Skirt
 ClothLowerSkirt2Stripe,Trim
 ClothLowerSkirt3Color,Skirt
@@ -655,6 +663,8 @@ ClothNurseUniformBase,Main
 ClothNurseUniformButtons,Buttons
 ClothNurseUniformTrim,Detail Trim
 ClothNurseUniformTrim2,Edge Trim
+ClothRavenLeatherTopBase,Base
+ClothRavenLeatherTopOrnaments,Ornaments
 ClothRetroGirdleBase,Dress
 ClothRetroGirdleDesign,Design
 ClothRetroGirdleLace,Lace
@@ -4304,6 +4314,9 @@ ShoesMaryJaneShoesShoes,Shoes
 ShoesMaryJaneShoesSole,Sole
 ShoesMaryShoesMain,Main
 ShoesMaryShoesRear,Rear
+ShoesNordicGoddessBootsLeather,Leather
+ShoesNordicGoddessBootsOrnaments,Ornaments
+ShoesNordicGoddessBootsTrim,Trim
 ShoesPeeptoeHeelsBuckle,Buckle
 ShoesPeeptoeHeelsHighlight,Highlight
 ShoesPeeptoeHeelsInsole,Insole
