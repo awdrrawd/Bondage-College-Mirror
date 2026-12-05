@@ -716,7 +716,7 @@ function SarahSlaveWithClampEggPlug(C) {
 		else if (SarahIsInside()) return SarahSlaveWithClampEggPlug(Sarah);
 		else return SarahSlaveWithClampEggPlug(Amanda);
 	} else {
-		if (!InventoryIsWorn(C, "ItemNipples", "NippleClamps")) return false;
+		if (!InventoryIsWorn(C, "ItemNipples", "NippleClamp")) return false;
 		if (!InventoryIsWorn(C, "ItemVulva", "VibratingEgg")) return false;
 		if (!InventoryIsWorn(C, "ItemButt", "BlackButtPlug")) return false;
 		return true;
@@ -734,7 +734,7 @@ function SarahSlaveChaste(C) {
 		else if (SarahIsInside()) return SarahSlaveChaste(Sarah);
 		else return SarahSlaveChaste(Amanda);
 	} else {
-		if (!InventoryIsWorn(C, "ItemNipples", "NippleClamps")) return false;
+		if (!InventoryIsWorn(C, "ItemNipples", "NippleClamp")) return false;
 		if (!InventoryIsWorn(C, "ItemVulva", "VibratingEgg")) return false;
 		if (!InventoryIsWorn(C, "ItemButt", "BlackButtPlug")) return false;
 		if (!InventoryIsWorn(C, "ItemPelvis", "MetalChastityBelt")) return false;
@@ -754,7 +754,7 @@ function SarahSlaveLockedCuffs(C) {
 		else if (SarahIsInside()) return SarahSlaveLockedCuffs(Sarah);
 		else return SarahSlaveLockedCuffs(Amanda);
 	} else {
-		if (!InventoryIsWorn(C, "ItemNipples", "NippleClamps")) return false;
+		if (!InventoryIsWorn(C, "ItemNipples", "NippleClamp")) return false;
 		if (!InventoryIsWorn(C, "ItemVulva", "VibratingEgg")) return false;
 		if (!InventoryIsWorn(C, "ItemButt", "BlackButtPlug")) return false;
 		if (!InventoryIsWorn(C, "ItemPelvis", "MetalChastityBelt")) return false;
