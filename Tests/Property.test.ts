@@ -276,7 +276,7 @@ describe("Disallow illegal item property values", () => {
 	const names: (keyof Item)[] = ["Asset", "Property", "Color", "Difficulty"];
 	const param = names.map(i => ({ name: i }));
 	it.each(param)("$name", ({ name }) => {
-		const item: Unknown<Item> = Game.AppearanceItem.fromName("ItemMouth", "BallGag");
+		const item: Mutable<Unknown<Item>> = Game.AppearanceItem.fromName("ItemMouth", "BallGag");
 		expect(item).not.toBe(null);
 		expect(() => item[name] = null).toThrow();
 		expect(() => item[name] = undefined).toThrow();

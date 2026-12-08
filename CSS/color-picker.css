@@ -83,8 +83,8 @@
 }
 
 .color-picker-dropdown > [role="combobox"] {
-	height: 1.5em;
-	width: 1.5em;
+	height: 1.5rem;
+	width: 1.5rem;
 }
 
 .color-picker-dropdown > [role="combobox"]::after {

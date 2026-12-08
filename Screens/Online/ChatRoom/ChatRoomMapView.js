@@ -1993,11 +1993,11 @@ function ChatRoomMapViewDrawGrid(Left, Top, Width, Height) {
 			const nextX =
 				Left +
 				(X + 1 - PlayerX) * TileSize +
-				ChatRoomMapViewPerceptionRange * TileSize;
+				OffsetX;
 			const nextY =
 				Top +
 				(Y + 1 - PlayerY) * TileSize +
-				ChatRoomMapViewPerceptionRange * TileSize;
+				OffsetY;
 
 			const drawX = Math.floor(currentX);
 			const drawY = Math.floor(currentY);
@@ -2425,6 +2425,8 @@ function ChatRoomMapViewShowTetherPointMenu(x, y) {
 			const label = C.IsPlayer() ? TextGet("MapViewTetherUntieSelf") : TextGet("MapViewTetherUntieOther").replace("TargetCharacterName", CharacterNickname(C));
 			buttons.push(button(label, () => ChatRoomMapViewSendTetherRequest(C, null)));
 		} else if (ChatRoomMapViewCanTetherTie(C, pos)) {
+			// Self-tie would slip with no keeper (other tyer/admin); hide the button instead
+			if (C.IsPlayer() && !ChatRoomMapViewTetherHasKeeper({ MemberNumber: Player.MemberNumber, Position: pos })) continue;
 			const label = C.IsPlayer() ? TextGet("MapViewTetherTieSelf") : TextGet("MapViewTetherTieOther").replace("TargetCharacterName", CharacterNickname(C));
 			buttons.push(button(label, () => ChatRoomMapViewSendTetherRequest(C, { Position: pos, MemberNumber: Player.MemberNumber })));
 		}
@@ -2606,6 +2608,41 @@ function ChatRoomMapViewTether() {
 }
 
 /**
+ * Returns the screen-space collar/neck point for map tethers using the worn ItemNeck draw origin
+ * (same placement math as DrawCharacter in chat rooms).
+ * @param {Character} C
+ * @param {number} drawX
+ * @param {number} drawY
+ * @param {number} zoom
+ * @returns {[number, number] | null}
+ */
+function ChatRoomMapViewGetTetherNeckPoint(C, drawX, drawY, zoom) {
+	const heightRatio = C.HeightRatio || 1;
+	// Prefer the ItemNeck zone center (game-defined collar hit box) over sprite top-left guesses
+	const neckZone = AssetGroupGet(C.AssetFamily, "ItemNeck")?.Zone?.[0];
+	if (neckZone) {
+		const [left, top, width, height] = DialogGetCharacterZone(C, neckZone, drawX, drawY, zoom, heightRatio);
+		return [left + width / 2, top + height * 0.45];
+	}
+
+	const item = InventoryGet(C, "ItemNeck");
+	const asset = item?.Asset ?? AssetGroupGet(C.AssetFamily, "ItemNeck")?.Asset?.[0];
+	const layer = asset?.Layer?.[0];
+	if (!asset || !layer) return null;
+
+	const { X, Y } = CommonDrawComputeDrawingCoordinates(C, asset, layer, "ItemNeck", item?.Property);
+	const xOffset = CharacterAppearanceXOffset(C, heightRatio);
+	const yOffset = CharacterAppearanceYOffset(C, heightRatio);
+	// Chat-room DrawCharacter always uses YCutOff, DestY = 0
+	const yStart = CanvasUpperOverflow - yOffset / heightRatio;
+	const scale = heightRatio * zoom;
+	return [
+		drawX + xOffset * zoom + (X + 65) * scale,
+		drawY + (Y + 70 - yStart) * scale,
+	];
+}
+
+/**
  * Draws the leashes tied to tether points, from the characters to the tether points
  * @param {(pos: ChatRoomMapPos) => [x: number, y: number]} toScreen - Gets the screen position of a tile's top left corner
  * @param {number} tileWidth
@@ -2614,18 +2651,61 @@ function ChatRoomMapViewTether() {
  */
 function ChatRoomMapViewDrawTethers(toScreen, tileWidth, tileHeight) {
 	MainCanvas.save();
+	MainCanvas.lineWidth = Math.max(1, tileWidth * 0.012);
+	MainCanvas.lineCap = "round";
+	MainCanvas.lineJoin = "round";
+	const maxLen = ChatRoomMapViewLeashRange * tileWidth;
 	for (const C of ChatRoomCharacter) {
 		const pos = C.MapData?.Pos;
 		const tether = C.MapData?.Tether;
 		if (!pos || !tether || !ChatRoomMapViewCharacterIsVisible(C)) continue;
+		const leashItem = C.Appearance.find(i => InventoryItemHasEffect(i, "Leash", true));
+		const leashColor = Array.isArray(leashItem?.Color) ? leashItem.Color[0] : leashItem?.Color ?? leashItem?.Asset.DefaultColor?.[0];
+		MainCanvas.strokeStyle = (typeof leashColor === "string" && leashColor.startsWith("#")) ? leashColor : "#563724";
 		const [charX, charY] = toScreen(pos);
 		const [pointX, pointY] = toScreen(tether.Position);
-		const neckX = charX + tileWidth / 2;
-		const neckY = charY - tileHeight * 0.45;
+		const characterZoom = tileHeight * 1.8 / 1000;
+		const characterDrawX = charX + (tileWidth * 0.05);
+		const characterDrawY = charY - (tileHeight * 0.85);
+		const neckPoint = ChatRoomMapViewGetTetherNeckPoint(C, characterDrawX, characterDrawY, characterZoom);
+		const neckX = neckPoint?.[0] ?? (charX + tileWidth / 2);
+		const neckY = neckPoint?.[1] ?? (charY - tileHeight * 0.28);
 		const ringX = pointX + tileWidth / 2;
 		const ringY = pointY - tileHeight * 0.1;
-		const sagY = Math.max(neckY, ringY) + tileHeight * 0.25;
-		DrawQuadraticCurve(neckX, neckY, (neckX + ringX) / 2, sagY, ringX, ringY, Math.max(2, tileWidth * 0.03), "#2b2b2b");
+		const dist = Math.hypot(ringX - neckX, ringY - neckY);
+		const slack = Math.max(0, maxLen - dist);
+		const floorY = charY + tileHeight * 0.95;
+		const side = ringX === neckX ? 1 : Math.sign(ringX - neckX);
+		const tetherAbove = ringY < neckY;
+		const faceClear = tileWidth * 0.28;
+		const horiz = Math.abs(ringX - neckX);
+		const southOverhead = tetherAbove && horiz < tileWidth * 0.95;
+		MainCanvas.beginPath();
+		MainCanvas.moveTo(neckX, neckY);
+		if (southOverhead) {
+			// South/overhead: more direct line; character is redrawn above so the leash sits behind them
+			const hangX = (neckX + ringX) / 2;
+			const hangY = Math.max(neckY, ringY) + slack * 0.35 + tileHeight * 0.04;
+			MainCanvas.quadraticCurveTo(hangX, hangY, ringX, ringY);
+		} else {
+			// Other directions: slack hang toward the floor
+			const hangX = (neckX + ringX) / 2 + side * faceClear * 0.25;
+			const hangY = Math.min(floorY, Math.max(neckY, ringY) + slack * 1.05 + tileHeight * 0.04);
+			const c1x = neckX + (hangX - neckX) * 0.45;
+			const c1y = neckY + (hangY - neckY) * 0.4;
+			const c2x = hangX + (ringX - hangX) * 0.35;
+			const c2y = hangY + (ringY - hangY) * 0.25;
+			MainCanvas.bezierCurveTo(c1x, c1y, c2x, c2y, ringX, ringY);
+		}
+		MainCanvas.stroke();
+		if (southOverhead) {
+			DrawCharacter(C, characterDrawX, characterDrawY, characterZoom, {
+				drawName: false,
+				drawStatusBubble: false,
+				drawArousalMeter: false,
+				drawOverlay: false,
+			});
+		}
 	}
 	MainCanvas.restore();
 }
@@ -3216,7 +3296,7 @@ const ChatRoomMapViewTools = {
 					if (effect == null || effect.ID === ChatRoomMapViewEffectStartID) {
 						MapManager.Map.setEffects(x, y, [], range);
 					} else {
-						MapManager.Map.addEffect(x, y, effect, range);
+						MapManager.Map.setEffects(x, y, [effect], range);
 					}
 					break;
 				}

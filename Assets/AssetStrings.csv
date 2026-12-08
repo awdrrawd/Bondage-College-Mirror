@@ -554,6 +554,8 @@ BraSportSwimsuitOptions2,Style 3
 BraSwimsuit1Dull,No shine
 BraSwimsuit1Select,Select an option.
 BraSwimsuit1Shiny,Shiny
+StubbleBeardLengthThin,Thin
+StubbleBeardLengthThick,Thick
 BunnyMaskTypeEarless,Earless
 BunnyMaskTypeEars,Ears
 BunnyTailVibePlugDecreaseTo-1,DestinationCharacterName vibrating bunny vibe stops vibrating.
@@ -2232,7 +2234,19 @@ HairAccessory1MothAntennaGlowingSidewaysAntenna,Glowing Sideways Antenna
 HairAccessory1MothAntennaGlowingHeartAntenna,Glowing Heart Antenna
 HairAccessory1MothAntennaGlowingBigHeartAntenna,Glowing Big Heart Antenna
 HairAccessory1MothAntennaGlowingWideFloppyAntenna,Glowing Wide Floppy Antenna
-HairAccessory1MothAntennaGlowingFloppyAntenna,Glowing Floppy Antenna
+HairAccessory1SeasonPinsSelectBase,Choose the hairpin models.
+HairAccessory1SeasonPinsModuleLeft,Left pin
+HairAccessory1SeasonPinsSelectLeft,Select the left pin.
+HairAccessory1SeasonPinsModuleRight,Right pin
+HairAccessory1SeasonPinsSelectRight,Select the right pin.
+HairAccessory1SeasonPinsOptionl0,Spring Flower
+HairAccessory1SeasonPinsOptionl1,Summer Sun
+HairAccessory1SeasonPinsOptionl2,Autumn Leaf
+HairAccessory1SeasonPinsOptionl3,Winter Flake
+HairAccessory1SeasonPinsOptionr0,Spring Flower
+HairAccessory1SeasonPinsOptionr1,Summer Sun
+HairAccessory1SeasonPinsOptionr2,Autumn Leaf
+HairAccessory1SeasonPinsOptionr3,Winter Flake
 HairAccessory2OnihornsModuleLeftHorn,Left Horn
 HairAccessory2OnihornsModuleRightHorn,Right Horn
 HairAccessory2OnihornsOptionl0,Short
@@ -5409,6 +5423,25 @@ ItemHoodZipperHoodZippersClosed,Closed
 ItemHoodZipperHoodZippersClosedEyes,Eyes Closed
 ItemHoodZipperHoodZippersClosedMouth,Mouth Closed
 ItemHoodZipperHoodZippersOpen,Open
+ItemHoodCT50MaskSelectBase,Configure the gas mask.
+ItemHoodCT50MaskModuleVisor,Visor
+ItemHoodCT50MaskModuleLeftAccessory,Left attachment
+ItemHoodCT50MaskModuleRightAccessory,Right attachment
+ItemHoodCT50MaskSelectVisor,Change the visor's opacity.
+ItemHoodCT50MaskSelectLeftAccessory,Change the left accessory.
+ItemHoodCT50MaskSelectRightAccessory,Change the right accessory.
+ItemHoodCT50MaskOptionv0,Opaque
+ItemHoodCT50MaskOptionv1,See-through
+ItemHoodCT50MaskOptionl0,None
+ItemHoodCT50MaskOptionl1,Filter
+ItemHoodCT50MaskOptionr0,None
+ItemHoodCT50MaskOptionr1,Filter
+ItemHoodCT50MaskSetv0,SourceCharacter switches DestinationCharacter visor out for an opaque one.
+ItemHoodCT50MaskSetv1,SourceCharacter switches DestinationCharacter visor out for a transparent one.
+ItemHoodCT50MaskSetl0,SourceCharacter removes DestinationCharacter left accessory.
+ItemHoodCT50MaskSetl1,SourceCharacter adds a filter to DestinationCharacter left mask port.
+ItemHoodCT50MaskSetr0,SourceCharacter removes DestinationCharacter right accessory.
+ItemHoodCT50MaskSetr1,SourceCharacter adds a filter to DestinationCharacter right mask port.
 ItemLegsLeatherDeluxeLegCuffsChained,Chain Attached
 ItemLegsLeatherDeluxeLegCuffsClosed,Chain Closed
 ItemLegsLeatherDeluxeLegCuffsNone,Detached
@@ -7629,6 +7662,7 @@ SelectBackShield,Selected chastity belt backing
 SelectBikiniType,Select a bikini style.
 SelectBlindType,Select the type of blindfold
 SelectBondagePosition,Select the bondage position
+SelectStubbleBeardLength,Select a beard thickness.
 SelectBunnyMaskStyle,Select a style.
 SelectCageType,Select the type of cage.
 SelectCeilingChainState,Select Bondage.
@@ -8109,6 +8143,9 @@ ClothLowerSatinSkirtMid,At knee height
 GlovesOperaGlovesSelect,Choose gloves lenght:
 GlovesOperaGlovesDefault,Elbow gloves
 GlovesOperaGlovesLong,Long gloves
+GlovesPuppeteerStringsSelect,Choose the length of the strings:
+GlovesPuppeteerStringsNone,Short
+GlovesPuppeteerStringsStrings,Long
 NecklacePearlNecklace1SelectBase,Customize your necklace:
 NecklacePearlNecklace1ModuleOption1,Normal
 NecklacePearlNecklace1SelectOption1,Normal necklace:
@@ -9572,6 +9609,24 @@ ItemHandheldPlushieOptionPosition1,On head
 ItemHandheldPlushieSetPosition1,SourceCharacter sits the plushie on top of DestinationCharacter head.
 ItemHandheldPlushieOptionPosition2,On the floor
 ItemHandheldPlushieSetPosition2,SourceCharacter sets the plushie down at DestinationCharacter feet.
+ItemHandheldPlushieSelectBellflowerConsortium,Bellflower Consortium:
+ItemHandheldPlushieModuleBellflowerConsortium,Bellflower Consortium
+ItemHandheldPlushieOptionBellflowerConsortium0,None
+ItemHandheldPlushieOptionBellflowerConsortium1,Byrne
+ItemHandheldPlushieOptionBellflowerConsortium2,Byrne (Kitty)
+ItemHandheldPlushieOptionBellflowerConsortium3,Rebeca Shifura
+ItemHandheldPlushieOptionBellflowerConsortium4,Sif
+ItemHandheldPlushieOptionBellflowerConsortium5,Celeste
+ItemHandheldPlushieOptionBellflowerConsortium6,River
+ItemHandheldPlushieOptionBellflowerConsortium7,Amethyst
+ItemHandheldPlushieSetBellflowerConsortium0,SourceCharacter removes a plushie from DestinationCharacter hands.
+ItemHandheldPlushieSetBellflowerConsortium1,SourceCharacter places a cute Byrne plushie in DestinationCharacter hands.
+ItemHandheldPlushieSetBellflowerConsortium2,SourceCharacter places a cute Byrne Kitty plushie in DestinationCharacter hands.
+ItemHandheldPlushieSetBellflowerConsortium3,SourceCharacter places a cute Rebeca plushie in DestinationCharacter hands.
+ItemHandheldPlushieSetBellflowerConsortium4,SourceCharacter places a cute Sif plushie in DestinationCharacter hands.
+ItemHandheldPlushieSetBellflowerConsortium5,SourceCharacter places a cute Celeste plushie in DestinationCharacter hands.
+ItemHandheldPlushieSetBellflowerConsortium6,SourceCharacter places a cute River plushie in DestinationCharacter hands.
+ItemHandheldPlushieSetBellflowerConsortium7,SourceCharacter places a cute Amethyst plushie in DestinationCharacter hands.
 ItemHandheldCigaretteSelect,Choose position of the cigarette:
 ItemHandheldCigaretteInMouth,In Mouth
 ItemHandheldCigaretteInHand,In Hand

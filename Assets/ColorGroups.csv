@@ -58,9 +58,13 @@ GartersLaceLegRingRing,Ring
 GartersLaceLegRingLace,Lace
 GartersLaceLegRingBow,Bow
 GartersLaceLegRingShadow,Shadow
+GlovesPuppeteerStringsHands,Hands
+GlovesPuppeteerStringsStrings,Strings
 HairAccessory1TongqianHairpinBead,Bead
 HairAccessory1TongqianHairpinCoin,Coin
 HairAccessory1TongqianHairpinChain,Chain
+HairAccessory1SeasonPinsLPin,Left
+HairAccessory1SeasonPinsRPin,Right
 ItemArmsArmbinderSuitSuit,Latex suit parts
 ItemArmsArmbinderSuitSuitShine,Latex shine
 ItemArmsArmbinderSuitBelts,Leather parts

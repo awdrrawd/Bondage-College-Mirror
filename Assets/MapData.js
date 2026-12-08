@@ -646,7 +646,7 @@ const AssetsMapDataObjects = [
 		],
 	},
 	{
-		ID: 191, Type: "LivingRoom", Style: "VelvetArmchair", Top: -0.26, Height: 1.11,
+		ID: 191, Type: "LivingRoom", Style: "VelvetArmchair", Top: -0.42, Height: 1.11,
 		Layers: [
 			{ Name: "Body", IsColorable: true, DefaultColor: "#78121E" },
 			{ Name: "Legs", IsColorable: true, DefaultColor: "#80442C" },
@@ -669,7 +669,7 @@ const AssetsMapDataObjects = [
 		],
 	},
 	{
-		ID: 194, Type: "LivingRoom", Style: "FaintingCouch", Top: 0.3, Height: 0.55,
+		ID: 194, Type: "LivingRoom", Style: "FaintingCouch", Top: 0.13, Height: 0.55,
 		Layers: [
 			{ Name: "Frame", IsColorable: true, DefaultColor: "#964C28" },
 			{ Name: "Cushion", IsColorable: true, DefaultColor: "#8D1022" },
@@ -841,6 +841,8 @@ const AssetsMapDataObjects = [
 	},
 	{
 		ID: 407, Type: "Bedroom", Style: "FoldingScreen", Top: -0.13, Height: 0.98,
+		Transparency: 1,
+		TransparencyCutoutHeight: 0,
 		Layers: [
 			{ Name: "Wood", IsColorable: true, DefaultColor: "#823B21" },
 			{ Name: "Panels", IsColorable: false },
@@ -952,6 +954,13 @@ const AssetsMapDataObjects = [
 		ID: 310, Type: "LivingRoom", Style: "JapaneseTable", Top: -0.1,
 		Layers: [
 			{ Name: "Wood", IsColorable: true, DefaultColor: "#958066" },
+		],
+	},
+	{
+		ID: 311, Type: "LivingRoom", Style: "Kotatsu", Transparency: 1, TransparencyCutoutHeight: 0, Top: 0.2, Height: 1.5,
+		Layers: [
+			{ Name: "TableTop", IsColorable: true, DefaultColor: "#958066" },
+			{ Name: "Blanket", IsColorable: true, DefaultColor: "#9B0021" },
 		],
 	},
 	{ ID: 320, Type: "FloorDecorationThemed", Style: "BanzaiTree", Top: -0.1 },
@@ -1170,6 +1179,8 @@ const AssetsMapDataObjects = [
 	{ ID: 598, Type: "FloorDecorationParty", Style: "ChampagneTower", Top: -0.45, Height: 1.3 },
 	{
 		ID: 599, Type: "FloorDecorationParty", Style: "DJBooth", Name: "DJ Booth", Top: 0.38, Height: 0.47, DecalArea: [55, 45, 90, 30],
+		Transparency: 1,
+		TransparencyCutoutHeight: 0,
 		Layers: [
 			{ Name: "Body", IsColorable: true, DefaultColor: "#808080" },
 			{ Name: "Lights", IsColorable: true, DefaultColor: "#8035A0" },

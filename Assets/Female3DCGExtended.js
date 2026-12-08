@@ -434,6 +434,17 @@ var AssetFemale3DCGExtended = {
 				},
 			],
 		},
+		PuppeteerStrings: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: {
+				GroupName: "Gloves",
+				AssetName: "PuppeteerStrings",
+			},
+			DialogPrefix: {
+				Header: "GlovesPuppeteerStringsSelect",
+				Option: "GlovesPuppeteerStrings",
+			},
+		},
 	},
 	HandAccessoryRight: {
 		Rings: {
@@ -475,6 +486,17 @@ var AssetFemale3DCGExtended = {
 					Options: [{}, {}, {}],
 				},
 			],
+		},
+		PuppeteerStrings: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: {
+				GroupName: "Gloves",
+				AssetName: "PuppeteerStrings",
+			},
+			DialogPrefix: {
+				Header: "GlovesPuppeteerStringsSelect",
+				Option: "GlovesPuppeteerStrings",
+			},
 		},
 	},
 	TailStraps: {
@@ -2122,6 +2144,18 @@ var AssetFemale3DCGExtended = {
 				Option: "GlassesEyeGlowOption",
 			},
 		}, //EyeGlow
+		FacePaints: {
+			Archetype: ExtendedArchetype.MODULAR,
+			CopyConfig: {
+				GroupName: "BodyMarkings",
+				AssetName: "FacePaints",
+			},
+			DialogPrefix: {
+				Header: "BodyMarkingsFacePaintsSelect",
+				Module: "BodyMarkingsFacePaintsModule",
+				Option: "BodyMarkingsFacePaintsOption",
+			},
+		}, //FacePaints
 	},
 	HairFront: {
 		HairFront56: {
@@ -11165,6 +11199,26 @@ var AssetFemale3DCGExtended = {
 				},
 			],
 		}, // LatexHood
+		CT50Mask: {
+			Archetype: ExtendedArchetype.MODULAR,
+			Modules: [
+				{
+					Name: "Visor",
+					Key: "v",
+					Options: [{},{}],
+				},
+				{
+					Name: "LeftAccessory",
+					Key: "l",
+					Options: [{},{}],
+				},
+				{
+					Name: "RightAccessory",
+					Key: "r",
+					Options: [{},{}],
+				}
+			],
+		},
 	}, // ItemHood
 	Jewelry: {
 		NavelBar1: {
@@ -17070,6 +17124,22 @@ var AssetFemale3DCGExtended = {
 			DrawImages: false,
 			Modules: [{ Name: "Position", Key: "m", Options: [{}, {}, {}] }],
 		}, // TongqianHairpin
+		SeasonPins: {
+			Archetype: ExtendedArchetype.MODULAR,
+			Modules: [
+				{
+					Name: "Left",
+					Key: "l",
+					Options: [{},{},{},{}],
+				},
+				{
+					Name: "Right",
+					Key: "r",
+					Options: [{},{},{},{}],
+				},
+
+			],
+		}, //Seasonal hairpins
 	}, // HairAccessory1
 	HairAccessory2: {
 		ElfEars: {
@@ -19240,6 +19310,16 @@ var AssetFemale3DCGExtended = {
 			},
 		},
 	}, // ItemMouth3
+	FacialHair: {
+		StubbleBeard: {
+			Archetype: ExtendedArchetype.TYPED,
+			Options: [{ Name: "Thin" }, { Name: "Thick" }],
+			DialogPrefix: {
+				Header: "SelectStubbleBeardLength",
+				Option: "StubbleBeardLength",
+			},
+		},
+	},
 	Mask: {
 		BunnyMask1: {
 			Archetype: ExtendedArchetype.TYPED,
@@ -23536,6 +23616,17 @@ var AssetFemale3DCGExtended = {
 				},
 			],
 		}, // WristWatch
+		PuppeteerStrings: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: {
+				GroupName: "Gloves",
+				AssetName: "PuppeteerStrings",
+			},
+			DialogPrefix: {
+				Header: "GlovesPuppeteerStringsSelect",
+				Option: "GlovesPuppeteerStrings",
+			},
+		},
 	}, //Bracelet
 	Garters: {
 		GarterBelt: {
@@ -23707,6 +23798,11 @@ var AssetFemale3DCGExtended = {
 			Options: [{ Name: "Long" }, { Name: "Default" }],
 			DrawImages: false,
 		}, // OperaGloves
+		PuppeteerStrings: {
+			Archetype: ExtendedArchetype.TYPED,
+			DrawImages: false,
+			Options: [{Name: "None"}, {Name: "Strings"}],
+		},
 	}, // Gloves
 	Necklace: {
 		InitialLocket: {
@@ -24930,6 +25026,19 @@ var AssetFemale3DCGExtended = {
 				},
 			],
 		}, // AsylumBlindfold
+		CT50Mask: {
+			Archetype: ExtendedArchetype.MODULAR,
+			CopyConfig: {
+				GroupName: "ItemHood",
+				AssetName: "CT50Mask",
+			},
+			DialogPrefix: {
+				Header: "ItemHoodCT50MaskSelect",
+				Module: "ItemHoodCT50MaskModule",
+				Option: "ItemHoodCT50MaskOption",
+				Chat: "ItemHoodCT50MaskSet",
+			},
+		}, // CT50Mask
 	}, // ItemHead
 	ItemHands: {
 		FuturisticMittens: {
@@ -26572,6 +26681,47 @@ var AssetFemale3DCGExtended = {
 							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Skye.png",
+							},
+						],
+					},
+				},
+				{
+					Name: "BellflowerConsortium",
+					Key: "BellflowerConsortium",
+					DrawImages: true,
+					Options: [
+						{}, //None PS: IF YOU'RE MAKING YOUR OWN PLUSHIES DON'T FORGET TO ADD ONE FOR "none". OTHERWISE YOU'LL BLACKSCREEN WITHOUT AN ERROR. Sincerely, Byrne
+						{}, //Byrne
+						{}, //Byrne Kitty
+						{}, //Rebeca Shifura
+						{}, //Sif
+						{}, //Celeste
+						{}, //River
+						{}, //Amethyst
+					],
+					DrawData: {
+						elementData: [
+							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Byrne.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_ByrneKitty.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Rebeca.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Sif.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Celeste.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_River.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Amethyst.png",
 							},
 						],
 					},

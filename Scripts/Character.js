@@ -2500,6 +2500,13 @@ function CharacterCheckHooks(C, IgnoreHooks) {
 		} else if (C.UnregisterHook("BeforeSortLayers", "HideRestraints"))
 			refresh = true;
 
+		// Hide worn leash sprites on map tether draw only (not in the character dialog/menu)
+		if (!IgnoreHooks && C.MapData?.Tether) {
+			if (C.RegisterHook("BeforeSortLayers", "MapHideLeash", () => {
+				C.DrawAppearance = C.DrawAppearance.filter(i => !InventoryItemHasEffect(i, "Leash", true));
+			})) refresh = true;
+		} else if (C.UnregisterHook("BeforeSortLayers", "MapHideLeash"))
+			refresh = true;
 
 		// We use Appearance there so that the hook's registration is stable.
 		// Otherwise it would get unregistered on a second draw pass as the asset has been correctly removed.

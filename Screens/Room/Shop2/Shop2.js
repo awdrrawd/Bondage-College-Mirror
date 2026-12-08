@@ -16,9 +16,9 @@ const Shop2Vars = CommonVariableContainer(
 	{
 		/**
 		 * The item (if any) currently equipped in preview mode
-		 * @type {null | Item}
+		 * @type {Item[]}
 		 */
-		EquippedItem: null,
+		EquippedItems: [],
 
 		/**
 		 * The current page
@@ -234,7 +234,7 @@ const Shop2Consts = {
 	/**
 	 * A record mapping {@link Asset.BuyGroup} names to the asset's value and all members of the buygroup.
 	 * Only includes buy groups with at least 2 members.
-	 * @type {Record<string, { Value: number, Assets: readonly ItemBundle[] }>}
+	 * @type {Record<string, { Value: number, Assets: readonly Asset[] }>}
 	 */
 	BuyGroups: {},
 
@@ -263,12 +263,12 @@ var Shop2 = {
 	 * @private
 	 */
 	_PopulateBuyGroups: function _PopulateBuyGroups() {
-		/** @type {Record<string, ({ Money: number } & ItemBundle)[]>} */
+		/** @type {Record<string, Asset[]>} */
 		const buyGroups = {};
 		for (const asset of Asset) {
 			if (asset.BuyGroup) {
 				buyGroups[asset.BuyGroup] ??= [];
-				buyGroups[asset.BuyGroup].push({ Group: asset.Group.Name, Name: asset.Name, Money: asset.Value });
+				buyGroups[asset.BuyGroup].push(asset);
 			}
 		}
 
@@ -277,13 +277,19 @@ var Shop2 = {
 				continue;
 			}
 
+			members.sort((a, b) => (
+				a.Group.Category.localeCompare(b.Group.Category)
+				|| a.Group.Name.localeCompare(b.Group.Name)
+				|| a.Name.localeCompare(b.Name)
+			));
+
 			// Find the smallest >0 money value; fall back to -1 | >0 if it cannot be found
-			const allMoney = members.map(i => i.Money);
+			const allMoney = members.map(i => i.Value);
 			let money = Math.min(...allMoney.filter(i => i > 0));
 			if (money === Infinity) {
 				money = -1;
 			}
-			Shop2Consts.BuyGroups[buyGroup] = { Value: money, Assets: members.map(i => CommonOmit(i, ["Money"])) };
+			Shop2Consts.BuyGroups[buyGroup] = { Value: money, Assets: members };
 		}
 	},
 
@@ -344,14 +350,16 @@ var Shop2 = {
 		if (!Asset || !C) {
 			return;
 		}
+		const assets = Shop2Consts.BuyGroups[Asset.BuyGroup ?? ""]?.Assets.filter(a => a.Name === Asset.Name) ?? [Asset];
 
 		if (MouseIn(x, y, w, h)) {
-			DrawHoverElements.push(() => DrawButtonHover(x, y, w, h, Asset.Group.Description));
+			const tooltip = Array.from(new Set(assets.map(a => a.Group.Description))).join(", ");
+			DrawHoverElements.push(() => DrawButtonHover(x, y, w, h, tooltip));
 		}
 
 		/** @type {InventoryIcon[]} */
 		const Icons = [];
-		if (Asset.Extended) {
+		if (assets.some(a => a.Extended)) {
 			Icons.push("Extended");
 		}
 
@@ -366,10 +374,10 @@ var Shop2 = {
 		let money = buyGroups?.Value ?? Asset.Value;
 		switch (Shop2Vars.Mode) {
 			case "Preview": {
-				const item = Shop2Vars.EquippedItem;
+				const items = Shop2Vars.EquippedItems;
 				if (hover) {
 					options.Background = "cyan";
-				} else if (item && item.Asset.Name === Asset.Name && item.Asset.Group.Name === Asset.Group.Name) {
+				} else if (items.some(item => assets.includes(item.Asset))) {
 					options.Background = "pink";
 				} else {
 					options.Background = "white";
@@ -423,10 +431,10 @@ var Shop2 = {
 			return;
 		}
 
-		const buyGroups = (asset.BuyGroup ? Shop2Consts.BuyGroups[asset.BuyGroup] : null) ?? { Value: asset.Value, Assets: [{ Group: asset.Group.Name, Name: asset.Name }] };
+		const buyGroups = (asset.BuyGroup ? Shop2Consts.BuyGroups[asset.BuyGroup] : null) ?? { Value: asset.Value, Assets: [asset] };
 		switch (Shop2Vars.Mode) {
 			case "Preview": {
-				const item = Shop2Vars.EquippedItem;
+				const items = Shop2Vars.EquippedItems;
 
 				const index = Shop2Consts.ClothesCycleOrder.findIndex(({ Mode }) => Mode === Shop2Vars.ClothesMode);
 				if (index === -1) {
@@ -435,10 +443,11 @@ var Shop2 = {
 				const { Callback } = Shop2Consts.ClothesCycleOrder[index];
 				Callback(C, Player.Appearance.filter(i => i.Asset.Group.IsAppearance()));
 
-				if (item && item.Asset.Name === asset.Name && item.Asset.Group.Name === asset.Group.Name) {
-					Shop2Vars.EquippedItem = null;
+				if (items.some(item => item.Asset.Name === asset.Name && item.Asset.Group.Name === asset.Group.Name)) {
+					Shop2Vars.EquippedItems = [];
 				} else {
-					Shop2Vars.EquippedItem = CharacterAppearanceSetItem(C, asset.Group.Name, asset, [...asset.DefaultColor]) ?? null;
+					const newAssets = Shop2Consts.BuyGroups[asset.BuyGroup ?? ""]?.Assets.filter(a => a.Name === asset.Name) ?? [asset];
+					Shop2Vars.EquippedItems = newAssets.map(a => CharacterAppearanceSetItem(C, a.Group.Name, a, [...a.DefaultColor])).filter(i => i !== null);
 				}
 				CharacterRefresh(C, false, false);
 				Shop2._UpdatePoseButtons();
@@ -474,11 +483,11 @@ var Shop2 = {
 
 				Shop2Vars.Push = true;
 				for (const { Group, Name } of buyGroups.Assets) {
-					modifyInventory(Player, Name, Group, false);
+					modifyInventory(Player, Name, Group.Name, false);
 
 					// An index -1 can be expected here in a few cases, namely for -1-valued buygroup members that cannot be directly bought and
 					// are thus absent from `Shop2Vars.BuyItems`/`.SellItems`
-					const indexOld = Shop2Vars[removalField].findIndex(({ Asset }) => Asset.Name === Name && Asset.Group.Name === Group);
+					const indexOld = Shop2Vars[removalField].findIndex(({ Asset }) => Asset.Name === Name && Asset.Group.Name === Group.Name);
 					if (indexOld === -1) {
 						continue;
 					}
@@ -978,8 +987,8 @@ var Shop2 = {
 			Coords: [1115, 25, 90, 90],
 			Mode: new Set(["Preview", "Buy", "Sell"]),
 			Draw: (...coords) => {
-				const item = Shop2Vars.EquippedItem;
-				if (!item || Shop2Vars.Mode !== "Preview") {
+				const items = Shop2Vars.EquippedItems;
+				if (!items.length || Shop2Vars.Mode !== "Preview") {
 					DrawButton(...coords, "", "Gray", "Icons/Layering.png", TextGet("LayeringButton"), true);
 				} else {
 					DrawButton(...coords, "", "White", "Icons/Layering.png", TextGet("LayeringButton"));
@@ -987,13 +996,13 @@ var Shop2 = {
 			},
 			Click: () => {
 				const C = Shop2InitVars.Preview;
-				const item = Shop2Vars.EquippedItem;
-				if (!item || Shop2Vars.Mode !== "Preview" || !C) {
+				const items = Shop2Vars.EquippedItems;
+				if (!items.length || Shop2Vars.Mode !== "Preview" || !C) {
 					return;
 				}
 
 				Shop2Unload();
-				CommonPromiseCatch(Layering.Init(item, C, { x: 1115, w: 2000 - 1115 - 25 }));
+				CommonPromiseCatch(Layering.Init(items[0], C, { x: 1115, w: 2000 - 1115 - 25 }));
 				Shop2Vars.Mode = "Layering";
 			},
 		},
@@ -1022,7 +1031,7 @@ var Shop2 = {
 			Coords: [1335, 25, 90, 90],
 			Mode: new Set(["Preview", "Buy", "Sell"]),
 			Draw: (...coords) => {
-				const asset = Shop2Vars.EquippedItem?.Asset;
+				const asset = Shop2Vars.EquippedItems[0]?.Asset;
 				const icon = (asset?.DefaultColor?.length ?? 1) <= 1 ? "ColorChange" : "ColorChangeMulti";
 				if (!asset || Shop2Vars.Mode !== "Preview") {
 					DrawButton(...coords, "", "Gray", `Icons/${icon}.png`, TextGet("Color"), true);
@@ -1032,8 +1041,9 @@ var Shop2 = {
 			},
 			Click: () => {
 				const C = Shop2InitVars.Preview;
-				if (Shop2Vars.EquippedItem && Shop2Vars.Mode === "Preview" && C) {
-					ItemColorLoad(C, Shop2Vars.EquippedItem, ...Shop2Consts.ItemColorCoords, true).then(() => {
+				const item = Shop2Vars.EquippedItems[0];
+				if (item && Shop2Vars.Mode === "Preview" && C) {
+					ItemColorLoad(C, item, ...Shop2Consts.ItemColorCoords, true).then(() => {
 						Shop2Unload();
 						ItemColorOnExit(() => {
 							Shop2Vars.Mode = "Preview";
@@ -1051,17 +1061,20 @@ var Shop2 = {
 			Coords: [1445, 25, 90, 90],
 			Mode: new Set(["Preview", "Buy", "Sell"]),
 			Draw: (...coords) => {
-				const asset = Shop2Vars.EquippedItem?.Asset;
-				if (!asset || !asset.Archetype || asset.IsLock || Shop2Vars.Mode !== "Preview") {
-					DrawButton(...coords, "", "Gray", "Icons/Use.png", TextGet("ExtendedItemButton"), true);
-				} else {
+				const items = Shop2Vars.EquippedItems;
+				if (items.some(item => item.Asset.Extended && !item.Asset.IsLock) && Shop2Vars.Mode === "Preview") {
 					DrawButton(...coords, "", "White", "Icons/Use.png", TextGet("ExtendedItemButton"));
+				} else {
+					DrawButton(...coords, "", "Gray", "Icons/Use.png", TextGet("ExtendedItemButton"), true);
 				}
 			},
 			Click: () => {
-				const item = Shop2Vars.EquippedItem;
-				const asset = item?.Asset;
-				if (!asset || !asset.Archetype || asset.IsLock || Shop2Vars.Mode !== "Preview") {
+				if (Shop2Vars.Mode !== "Preview") {
+					return;
+				}
+				const items = Shop2Vars.EquippedItems;
+				const item = items.find(i => i.Asset.Extended && !i.Asset.IsLock);
+				if (!item) {
 					return;
 				}
 				Shop2Unload();
@@ -1093,18 +1106,20 @@ var Shop2 = {
 				const clothesMode = Shop2Consts.ClothesCycleOrder[(index + 1) % Shop2Consts.ClothesCycleOrder.length];
 				Shop2Vars.ClothesMode = clothesMode.Mode;
 				clothesMode.Callback(C, Player.Appearance.filter(i => i.Asset.Group.IsAppearance()));
-				if (Shop2Vars.EquippedItem !== null) {
-					const item = CharacterAppearanceSetItem(
+				Shop2Vars.EquippedItems = Shop2Vars.EquippedItems.filter(oldItem => {
+					const newItem = CharacterAppearanceSetItem(
 						C,
-						Shop2Vars.EquippedItem.Asset.Group.Name,
-						Shop2Vars.EquippedItem.Asset,
-						Shop2Vars.EquippedItem.Color
+						oldItem.Asset.Group.Name,
+						oldItem.Asset,
+						oldItem.Color
 					);
-					if (item) {
-						item.Property = Shop2Vars.EquippedItem.Property;
+					if (newItem) {
+						newItem.Property = oldItem.Property;
+						return true;
+					} else {
+						return false;
 					}
-					Shop2Vars.EquippedItem = item ?? null;
-				}
+				});
 				CharacterRefresh(C, false, false);
 			},
 		},
@@ -1229,14 +1244,25 @@ var Shop2 = {
 /** @type {ScreenLoadHandler} */
 async function Shop2Load() {
 	if (Shop2InitVars.Items.length === 0) {
+		/** @type {Partial<Record<string, Set<AssetName>>>} */
+		const visitedAssetNames = {};
 		Shop2InitVars.Items = Shop2.ParseAssets(
 			Asset.filter(a => {
 				const value = (a.BuyGroup ? Shop2Consts.BuyGroups[a.BuyGroup]?.Value : null) ?? a.Value;
-				return (
-					a.Group.Name === a.DynamicGroupName
-					&& value > 0
-					&& !ShopHideGenderedAsset(a)
-				);
+				if (value <= 0 || ShopHideGenderedAsset(a)) {
+					return false;
+				}
+				if (a.BuyGroup) {
+					const visited = visitedAssetNames[a.BuyGroup] ??= new Set;
+					if (visited.has(a.Name)) {
+						// Within a given buy group an asset name may only appear once in the shop,
+						// with the assumption that those that share a name are equivalent-ish variants of the same item
+						return false;
+					} else {
+						visited.add(a.Name);
+					}
+				}
+				return true;
 			}).sort((a1, a2) => {
 				return (
 					a1.Group.Category.localeCompare(a2.Group.Category)

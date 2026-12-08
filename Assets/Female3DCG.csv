@@ -27,6 +27,7 @@ BodyMarkings,FacePaints,Face paints
 BodyMarkings,Splatters,Splatters
 BodyMarkings,BabyPowderDust,Baby Powder
 BodyMarkings,LowerBodyScars,Lower Body Scars
+BodyMarkings,ButterflyTattoo,Butterfly Tattoo
 BodyStyle,,Body Style
 BodyStyle,Original,Original
 BodyStyle,EchoV1,Echo V1
@@ -456,6 +457,7 @@ FaceMarkings,,Face Markings
 FaceMarkings,FaceWritings,Face Writings
 FaceMarkings,FaceCrests,Face Crests
 FacialHair,,Facial Hair
+FacialHair,StubbleBeard,Stubble Beard
 FacialHair,BigBeard,Big Beard
 FacialHair,ChinstrapBeard,Chinstrap Beard
 FacialHair,Goatee,Goatee
@@ -529,6 +531,7 @@ Gloves,MistressGloves,Mistress Gloves
 Gloves,OperaGloves,Opera Gloves
 Gloves,SeethroughSuit,See-through Gloves
 Gloves,WarmGloves,Short Leather Gloves
+Gloves,PuppeteerStrings,Puppeteer Strings
 HairAccessory1,,Hair Accessory (All)
 HairAccessory1,Antenna,Antenna
 HairAccessory1,Antennae,Antennae
@@ -590,6 +593,7 @@ HairAccessory1,Onihorns,Oni Horns
 HairAccessory1,SkunkEars,Skunk Ears
 HairAccessory1,AquaticEars,AquaticEars
 HairAccessory1,MothAntenna,Moth Antenna
+HairAccessory1,SeasonPins,Seasonal Pins
 HairAccessory2,,Ears
 HairAccessory3,,Hair Accessory
 HairBack,,Back Hair
@@ -875,11 +879,13 @@ HandAccessoryLeft,CatsuitGloves,Catsuit Gloves
 HandAccessoryLeft,Claws,Claws
 HandAccessoryLeft,Fingernails,Fingernails
 HandAccessoryLeft,Rings,Rings and Nails
+HandAccessoryLeft,PuppeteerStrings,Puppeteer Strings
 HandAccessoryRight,,Hand Accessory (Right)
 HandAccessoryRight,CatsuitGloves,Catsuit Gloves
 HandAccessoryRight,Claws,Claws
 HandAccessoryRight,Fingernails,Fingernails
 HandAccessoryRight,Rings,Rings and Nails
+HandAccessoryRight,PuppeteerStrings,Puppeteer Strings
 HandsLeft,,Hand (Left)
 HandsRight,,Hand (Right)
 Hat,,Hat
@@ -936,6 +942,7 @@ Hat,JesterHat, Jester Hat
 Hat,GIBeret,GI beret
 Hat,FrogHat,Frog Hat
 Hat,Sallet,Petal Sallet
+Hat,PropellerHat,Propeller Hat
 Head,,Body Ears
 Head,Default,Regular
 Head,NoEars,Subtle
@@ -1448,7 +1455,7 @@ ItemHood,LeatherHoodOpenMouth,Leather Hood Mouth
 ItemHood,LeatherHoodSealed,Sealed Leather Hood
 ItemHood,LeatherHoodSensDep,Sensory Deprivation Hood
 ItemHood,OldGasMask,Gas Mask
-ItemHood,CybertechMask,Cybertech Gas Mask
+ItemHood,CybertechMask,Cybertech CT-2 Mask
 ItemHood,OpenFaceHood,Open Face Hood
 ItemHood,OpenMouthPlugHood,Latex Open Mouth Plug Hood
 ItemHood,PantyHood,Panty Hood
@@ -1466,6 +1473,7 @@ ItemHood,TechnoHelmet1,Techno Helmet
 ItemHood,TransparentLatexHood,Transparent Latex Hood
 ItemHood,VacHood, Vac Hood
 ItemHood,ZipperHood,Zipper Hood
+ItemHood,CT50Mask,Cybertech CT-50 Mask
 ItemLegs,,Legs
 ItemLegs,Chains,Chains
 ItemLegs,DuctTape,Duct Tape

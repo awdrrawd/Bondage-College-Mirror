@@ -819,6 +819,10 @@ GlovesHaremGloveFabric,Fabric
 GlovesLatexShortGloves,Glove
 GlovesWarmGlovesMain,Gloves
 GlovesWarmGlovesFur,Fur
+GlovesPuppeteerStringsHandLeft,Left
+GlovesPuppeteerStringsHandRight,Right
+GlovesPuppeteerStringsStringsLeft,Left
+GlovesPuppeteerStringsStringsRight,Right
 HairAccessory1AntennaA1,Right Cushion
 HairAccessory1AntennaA2,Right Frame
 HairAccessory1AntennaA3,Right Pole
@@ -1078,6 +1082,14 @@ HairAccessory1MothAntennaAntenna,Antenna
 HairAccessory1MothAntennaAntennaReflection,Antenna Reflection
 HairAccessory1MothAntennaGlow,Glow
 HairAccessory1MothAntennaGlowFog,Glow Fog
+HairAccessory1SeasonPinsFlowerL,Spring Flower
+HairAccessory1SeasonPinsFlowerR,Spring Flower
+HairAccessory1SeasonPinsSunL,Summer Sun
+HairAccessory1SeasonPinsSunR,Summer Sun
+HairAccessory1SeasonPinsLeafL,Autumn Leaf
+HairAccessory1SeasonPinsLeafR,Autumn Leaf
+HairAccessory1SeasonPinsSnowflakeL,Winter Flake
+HairAccessory1SeasonPinsSnowflakeR,Winter Flake
 HairAccessory2BunnyEars2Inner,Inner
 HairAccessory2BunnyEars2Outer,Outer
 HairAccessory2FoxEars2Inner,Inner Ear
@@ -1520,6 +1532,10 @@ HatWitchHatHatTip,Hat Tip
 HatWitchHatHatTip2,Hat Tip 2
 HatWitchHatPendant,Stars
 HatWitchHatStrap,Strap
+HatPropellerHatLeft,Left
+HatPropellerHatRight,Right
+HatPropellerHatMiddle,Middle
+HatPropellerHatPropeller,Propeller
 ItemAddonCeilingNeckCuffCuff,Metal cuff
 ItemAddonCeilingNeckCuffLock,Padlock
 ItemAddonCoversInner,Inner
@@ -2948,6 +2964,14 @@ ItemHoodVacHoodTube,Breathing Tube
 ItemHoodVacHoodLock,Lock
 ItemHoodAccentHood,Hood
 ItemHoodAccentHoodLock,Lock
+ItemHoodCT50MaskBase,Base
+ItemHoodCT50MaskTop,Top
+ItemHoodCT50MaskGlassOpaque,Visor
+ItemHoodCT50MaskGoggles,Visor Frame
+ItemHoodCT50MaskAttachmentPorts,Attachment Points
+ItemHoodCT50MaskFront,Valve Cover
+ItemHoodCT50MaskFilterLeft,Left Filter
+ItemHoodCT50MaskFilterRight,Right Filter
 ItemLegsFrogtieMetalCuffsChain,Chain
 ItemLegsFrogtieMetalCuffsMarks,Marks
 ItemLegsFuturisticLegCuffsChain,Chain
@@ -4019,6 +4043,8 @@ HandAccessoryLeftRingsFingernailsColor,Nails Color
 HandAccessoryLeftRingsFingernailsOutline,Nails Outline
 HandAccessoryLeftRingsClawsColor,Claws Color
 HandAccessoryLeftRingsClawsOutline,Claws Outline
+HandAccessoryLeftPuppeteerStringsHands,Hand
+HandAccessoryLeftPuppeteerStringsStrings,Strings
 JewelryTriskelionNecklaceCollar,Collar
 JewelryTriskelionNecklaceChain,Chain
 JewelryTriskelionNecklaceTriskelion,Triskelion
@@ -4260,6 +4286,8 @@ HandAccessoryRightRingsFingernailsColor,Nails Color
 HandAccessoryRightRingsFingernailsOutline,Nails Outline
 HandAccessoryRightRingsClawsColor,Claws Color
 HandAccessoryRightRingsClawsOutline,Claws Outline
+HandAccessoryRightPuppeteerStringsHands,Hand
+HandAccessoryRightPuppeteerStringsStrings,Strings
 ShoesAnimeGirlBootsBoots,Boots
 ShoesAnimeGirlBootsDetail,Top Stripe
 ShoesAnkleBoots1Laces,Laces

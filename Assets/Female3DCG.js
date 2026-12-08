@@ -8089,6 +8089,15 @@ var AssetFemale3DCG = [
 				},
 				DynamicGroupName: "Glasses",
 			},
+			{
+				Name: "ButterflyTattoo",
+				CopyConfig: {
+					GroupName: "BodyMarkings",
+					AssetName: "ButterflyTattoo",
+					BuyGroup: true,
+				},
+				DynamicGroupName: "BodyMarkings",
+			},
 		],
 		Color: [
 			"Default",
@@ -13965,6 +13974,15 @@ var AssetFemale3DCG = [
 					GroupName: "Suit",
 					BuyGroup: true,
 				},
+			},
+			{
+				Name: "ButterflyTattoo",
+				CopyConfig: {
+					GroupName: "BodyMarkings",
+					AssetName: "ButterflyTattoo",
+					BuyGroup: true,
+				},
+				DynamicGroupName: "BodyMarkings",
 			},
 		],
 		Color: [
@@ -22906,6 +22924,32 @@ var AssetFemale3DCG = [
 					},
 				],
 			},
+			{
+				Name: "PropellerHat",
+				InventoryID: 1448,
+				Priority: 55,
+				Value: 10,
+				Top: 10,
+				Left: 200,
+				Layer: [
+					{
+						Name: "Left",
+						Color: ["#EC2700"],
+					},
+					{
+						Name: "Right",
+						Color: ["#005EEC"],
+					},
+					{
+						Name: "Middle",
+						Color: ["#FFD800"],
+					},
+					{
+						Name: "Propeller",
+						Color: ["#FFE6E6"],
+					},
+				]
+			},
 		],
 		Color: [
 			"Default",
@@ -25411,6 +25455,64 @@ var AssetFemale3DCG = [
 					BuyGroup: true,
 				},
 			},
+			{
+				Name: "SeasonPins",
+				InventoryID: 1445,
+				Value: 20,
+				Top: 80,
+				Left: 186,
+				Layer: [
+					{
+						Name: "FlowerL",
+						AllowTypes: { l: 0 },
+						ColorGroup: "LPin",
+						Color: ["#C13CD9"],
+					},
+					{
+						Name: "FlowerR",
+						AllowTypes: { r: 0 },
+						ColorGroup: "RPin",
+						Color: ["#C13CD9"],
+					},
+					{
+						Name: "SunL",
+						AllowTypes: { l: 1 },
+						ColorGroup: "LPin",
+						Color: ["#FDF25D"],
+					},
+					{
+						Name: "SunR",
+						AllowTypes: { r: 1 },
+						ColorGroup: "RPin",
+						Color: ["#FDF25D"],
+					},
+					{
+						Name: "LeafL",
+						AllowTypes: { l: 2 },
+						ColorGroup: "LPin",
+						Color: ["#893927"],
+					},
+					{
+						Name: "LeafR",
+						AllowTypes: { r: 2 },
+						ColorGroup: "RPin",
+						Color: ["#893927"],
+					},
+					{
+						Name: "SnowflakeL",
+						AllowTypes: { l: 3 },
+						ColorGroup: "LPin",
+						Color: ["#A8E0F5"],
+
+					},
+					{
+						Name: "SnowflakeR",
+						AllowTypes: { r: 3 },
+						ColorGroup: "RPin",
+						Color: ["#A8E0F5"],
+					},
+				],
+			}
 		],
 		Color: [
 			"Default",
@@ -26172,6 +26274,46 @@ var AssetFemale3DCG = [
 					"ItemHandheldMiniDolls",
 				],
 			},
+			{
+				Name: "PuppeteerStrings",
+				InventoryID: 1447,
+				BuyGroup: "PuppeteerStrings",
+				Priority: 30,
+				Top: 9,
+				Left: 75,
+				Value: 50,
+				Layer: [
+					{
+						Name: "HandLeft",
+						ColorGroup: "Hands",
+						Color: ["#D000FF"],
+					},
+					{
+						Name: "StringsLeft",
+						AllowTypes: { typed: 1 },
+						ColorGroup: "Strings",
+						Color: ["#D000FF"],
+					},
+					{
+						Name: "HandRight",
+						ColorGroup: "Hands",
+						Color: ["#D000FF"],
+					},
+					{
+						Name: "StringsRight",
+						AllowTypes: { typed: 1 },
+						ColorGroup: "Strings",
+						Color: ["#D000FF"],
+					},
+				],
+				PoseMapping: {
+					...AssetPoseMapping.Gloves,
+					BackElbowTouch: PoseType.HIDE,
+					BackBoxTie: PoseType.HIDE,
+					Hogtied: PoseType.HIDE,
+					TapedHands: PoseType.HIDE,
+				},
+			},
 		],
 		Color: [
 			"Default",
@@ -26304,6 +26446,33 @@ var AssetFemale3DCG = [
 						Priority: 28,
 					},
 				],
+			},
+			{
+				Name: "PuppeteerStrings",
+				BuyGroup: "PuppeteerStrings",
+				Priority: 30,
+				Top: 9,
+				Left: 75,
+				Layer: [
+					{
+						Name: "HandLeft",
+						ColorGroup: "Hands",
+						Color: ["#D000FF"],
+					},
+					{
+						Name: "StringsLeft",
+						AllowTypes: { typed: 1 },
+						ColorGroup: "Strings",
+						Color: ["#D000FF"],
+					},
+				],
+				PoseMapping: {
+					...AssetPoseMapping.Gloves,
+					BackElbowTouch: PoseType.HIDE,
+					BackBoxTie: PoseType.HIDE,
+					Hogtied: PoseType.HIDE,
+					TapedHands: PoseType.HIDE,
+				},
 			},
 		],
 		Color: [
@@ -26472,6 +26641,33 @@ var AssetFemale3DCG = [
 						},
 					},
 				],
+			},
+			{
+				Name: "PuppeteerStrings",
+				BuyGroup: "PuppeteerStrings",
+				Priority: 30,
+				Top: 9,
+				Left: 75,
+				Layer: [
+					{
+						Name: "HandRight",
+						ColorGroup: "Hands",
+						Color: ["#D000FF"],
+					},
+					{
+						Name: "StringsRight",
+						AllowTypes: { typed: 1 },
+						ColorGroup: "Strings",
+						Color: ["#D000FF"],
+					},
+				],
+				PoseMapping: {
+					...AssetPoseMapping.Gloves,
+					BackElbowTouch: PoseType.HIDE,
+					BackBoxTie: PoseType.HIDE,
+					Hogtied: PoseType.HIDE,
+					TapedHands: PoseType.HIDE,
+				},
 			},
 		],
 		Color: [
@@ -26859,6 +27055,15 @@ var AssetFemale3DCG = [
 					OriginalName: "女仆手镯",
 					License: "CC BY-SA-NC 4.0",
 				},
+			},
+			{
+				Name: "PuppeteerStrings",
+				CopyConfig: {
+					GroupName: "Gloves",
+					AssetName: "PuppeteerStrings",
+					BuyGroup: true,
+				},
+				DynamicGroupName: "Gloves",
 			},
 		],
 		Color: [
@@ -31967,6 +32172,15 @@ var AssetFemale3DCG = [
 					},
 				],
 			},
+			{
+				Name: "ButterflyTattoo",
+				Priority: 13,
+				Value: 80,
+				InventoryID: 1446,
+				Top: 250,
+				Left: 230,
+				Layer: [{ Color: ["#1A1A1Af4"] }],
+			},
 		],
 		Color: [
 			"Default",
@@ -32554,6 +32768,15 @@ var AssetFemale3DCG = [
 					BuyGroup: true,
 				},
 				DynamicGroupName: "Glasses",
+			},
+			{
+				Name: "FacePaints",
+				CopyConfig: {
+					GroupName: "BodyMarkings",
+					AssetName: "FacePaints",
+					BuyGroup: true,
+				},
+				DynamicGroupName: "BodyMarkings",
 			},
 		],
 		Color: [
@@ -35679,6 +35902,23 @@ var AssetFemale3DCG = [
 		Left: 150,
 		Top: 35,
 		Asset: [
+			{
+				Name: "StubbleBeard",
+				Random: false,
+				Left: 206,
+				Top: 164,
+				Extended: true,
+				Layer: [
+					{ Name: "Thin", AllowTypes: { typed: 0 } },
+					{
+						Name: "Thick",
+						AllowTypes: { typed: 1 },
+						CopyLayerColor: "Thin",
+						Left: 201,
+						Top: 159,
+					},
+				],
+			},
 			{ Name: "Goatee", Random: false },
 			{ Name: "BigBeard", Random: false },
 			{ Name: "MediumBeard", Random: false },
@@ -55940,6 +56180,34 @@ var AssetFemale3DCG = [
 						Name: "Skye",
 						AllowTypes: { DataRoom: 1 },
 					},
+					{
+						Name: "Byrne",
+						AllowTypes: { BellflowerConsortium: 1 },
+					},
+					{
+						Name: "ByrneKitty",
+						AllowTypes: { BellflowerConsortium: 2 },
+					},
+					{
+						Name: "Rebeca",
+						AllowTypes: { BellflowerConsortium: 3 },
+					},
+					{
+						Name: "Sif",
+						AllowTypes: { BellflowerConsortium: 4 },
+					},
+					{
+						Name: "Celeste",
+						AllowTypes: { BellflowerConsortium: 5 },
+					},
+					{
+						Name: "River",
+						AllowTypes: { BellflowerConsortium: 6 },
+					},
+					{
+						Name: "Amethyst",
+						AllowTypes: { BellflowerConsortium: 7 },
+					},
 				],
 			},
 			{
@@ -66054,6 +66322,15 @@ var AssetFemale3DCG = [
 					BuyGroup: true,
 				},
 			},
+			{
+				Name: "CT50Mask",
+				CopyConfig: {
+					GroupName: "ItemHood",
+					AssetName: "CT50Mask",
+					BuyGroup: true,
+				},
+				DynamicGroupName: "ItemHood",
+			},
 		],
 		Color: [
 			"Default",
@@ -70246,6 +70523,61 @@ var AssetFemale3DCG = [
 					GroupName: "ItemMouth",
 					BuyGroup: true,
 				},
+			},
+			{
+				Name: "CT50Mask",
+				InventoryID: 1449,
+				Value: 85,
+				Difficulty: 20,
+				Time: 10,
+				Random: false,
+				AllowLock: true,
+				DrawLocks: false,
+				Priority: 44,
+				Top: 107,
+				Left: 190,
+				Layer: [
+					{
+						Name: "Base",
+						Color: ["#202020"],
+					},
+					{
+						Name: "Top",
+						Color: ["#202020"],
+					},
+					{
+						Name: "GlassOpaque", 
+						AllowTypes: { v: 0 },
+						Color: ["#3F3F3F"],
+					},
+					{
+						Name: "GlassTransparent",
+						AllowTypes: { v: 1 },
+						CopyLayerColor: "GlassOpaque",
+					},
+					{
+						Name: "Goggles",
+						Color: ["#191919"],
+					},
+					{
+						Name: "AttachmentPorts",
+						Color: ["#555555"],
+					},
+					{
+						Name: "Front",
+						Color: ["#474747"],
+					},
+					{
+						Name: "FilterLeft",
+						AllowTypes: { l: 1 },
+						Color: ["#333333"],
+					},
+					{
+						Name: "FilterRight",
+						AllowTypes: { r: 1 },
+						Color: ["#333333"],
+					}
+				]
 			},
 		],
 		Color: [

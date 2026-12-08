@@ -1671,7 +1671,7 @@ function AssetInventoryIDValidate(debugHoles = false) {
 	if (debugHoles) {
 		// Inventory saves compress contiguous IDs, so a new gap has to be recorded here on purpose.
 		const knownInventoryIDHoles = new Set([
-			165, 641, 1131, 1202, 1247, 1281, 1294, 1295, 1296, 1435,
+			165, 641, 1131, 1202, 1247, 1281, 1294, 1295, 1296, 1435, 1449,
 		]);
 		/** @type {Set<number>} */
 		const holes = new Set();

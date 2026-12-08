@@ -287,13 +287,11 @@ var ChatRoomMenuButtons = [];
  */
 let ChatRoomTopMenuBuiltSig = "";
 
-/** @deprecated */
 const ChatRoomFontSizes = {
 	Small: 28,
 	Medium: 36,
 	Large: 44,
 };
-/** @deprecated */
 let ChatRoomFontSize = ChatRoomFontSizes.Medium;
 
 /** Sets whether an add/remove for one list automatically triggers an add/remove for another list */
@@ -2103,7 +2101,9 @@ function ChatRoomStimulationMessage(Action) {
  * @type {ScreenResizeHandler}
  */
 function ChatRoomResize(load) {
-	ElementPositionFixed("chat-room-wrapper", 0, 0, 2000, 1000);
+	// FIXME: Keep passing an explicit font size here; usage of `ElementPositionFixed()`
+	// breaks the scroll height preservation upon screen resizing
+	ElementPositionFix("chat-room-wrapper", ChatRoomFontSize, 0, 0, 2000, 1000);
 	ChatRoomActiveView?.Resize(false);
 	ChatRoomMapViewSetSplitPosition(ChatRoomMapViewSplitPosition);
 }
