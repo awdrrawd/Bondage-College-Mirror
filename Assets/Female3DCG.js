@@ -22926,7 +22926,7 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "PropellerHat",
-				InventoryID: 1448,
+				InventoryID: 1452,
 				Priority: 55,
 				Value: 10,
 				Top: 10,
@@ -25457,7 +25457,7 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "SeasonPins",
-				InventoryID: 1445,
+				InventoryID: 1453,
 				Value: 20,
 				Top: 80,
 				Left: 186,
@@ -26708,7 +26708,7 @@ var AssetFemale3DCG = [
 		Asset: [
 			{
 				Name: "RavenArmOrnaments",
-				InventoryID: 1447,
+				InventoryID: 1454,
 				Value: 45,
 				Random: false,
 				StyleOverride: ["EchoV2"],
@@ -32176,7 +32176,7 @@ var AssetFemale3DCG = [
 				Name: "ButterflyTattoo",
 				Priority: 13,
 				Value: 80,
-				InventoryID: 1446,
+				InventoryID: 1455,
 				Top: 250,
 				Left: 230,
 				Layer: [{ Color: ["#1A1A1Af4"] }],
