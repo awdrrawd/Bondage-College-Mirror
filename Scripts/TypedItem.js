@@ -280,7 +280,7 @@ function TypedItemGenerateAllowEffect({ asset, options, allowEffect }) {
  */
 function TypedItemGenerateAllowBlock({ asset, options }) {
 	const mutableAsset = /** @type {Mutable<Asset>} */(asset);
-	const allowBlock = mutableAsset.AllowBlock = Array.isArray(mutableAsset.Block) ? mutableAsset.Block.slice() : [];
+	const allowBlock = /** @type {AssetGroupItemName[]} */(mutableAsset.AllowBlock);
 	for (const option of options) {
 		CommonArrayConcatDedupe(allowBlock, option.Property.Block ?? []);
 	}

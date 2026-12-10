@@ -1366,7 +1366,7 @@ var PropertyData = {
 		{
 			..._PropertyDataArraysDefaults,
 			validate(prop, { asset }, defaults) {
-				const valueSet = asset.Group.IsScript() ? this.metaData.valueSet : new Set(asset.AllowBlock ?? []);
+				const valueSet = asset.Group.IsScript() ? this.metaData.valueSet : new Set(asset.AllowBlock);
 				const metaData = { ...this.metaData, name: this.name, valueSet };
 				const ret = this.validateAsLiteralSet(prop, defaults, metaData);
 

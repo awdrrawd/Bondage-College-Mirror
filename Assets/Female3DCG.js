@@ -22948,7 +22948,7 @@ var AssetFemale3DCG = [
 						Name: "Propeller",
 						Color: ["#FFE6E6"],
 					},
-				]
+				],
 			},
 		],
 		Color: [
@@ -25503,7 +25503,6 @@ var AssetFemale3DCG = [
 						AllowTypes: { l: 3 },
 						ColorGroup: "LPin",
 						Color: ["#A8E0F5"],
-
 					},
 					{
 						Name: "SnowflakeR",
@@ -25512,7 +25511,7 @@ var AssetFemale3DCG = [
 						Color: ["#A8E0F5"],
 					},
 				],
-			}
+			},
 		],
 		Color: [
 			"Default",
@@ -26281,6 +26280,7 @@ var AssetFemale3DCG = [
 				Priority: 30,
 				Top: 9,
 				Left: 75,
+				ParentGroup: {},
 				Value: 50,
 				Layer: [
 					{
@@ -26308,6 +26308,7 @@ var AssetFemale3DCG = [
 				],
 				PoseMapping: {
 					...AssetPoseMapping.Gloves,
+					BackCuffs: PoseType.HIDE,
 					BackElbowTouch: PoseType.HIDE,
 					BackBoxTie: PoseType.HIDE,
 					Hogtied: PoseType.HIDE,
@@ -26468,6 +26469,7 @@ var AssetFemale3DCG = [
 				],
 				PoseMapping: {
 					...AssetPoseMapping.Gloves,
+					BackCuffs: PoseType.HIDE,
 					BackElbowTouch: PoseType.HIDE,
 					BackBoxTie: PoseType.HIDE,
 					Hogtied: PoseType.HIDE,
@@ -26663,6 +26665,7 @@ var AssetFemale3DCG = [
 				],
 				PoseMapping: {
 					...AssetPoseMapping.Gloves,
+					BackCuffs: PoseType.HIDE,
 					BackElbowTouch: PoseType.HIDE,
 					BackBoxTie: PoseType.HIDE,
 					Hogtied: PoseType.HIDE,
@@ -31040,7 +31043,7 @@ var AssetFemale3DCG = [
 					License: "CC BY-SA-NC 4.0",
 				},
 			},
-			{
+{
 				Name: "MothWings",
 				InventoryID: 1440,
 				Category: ["Fantasy"],
@@ -31381,6 +31384,18 @@ var AssetFemale3DCG = [
 						Priority: 3,
 						Top: 256,
 						Left: 78,
+						AllowTypes: { a: 2 },
+						CopyLayerColor: "OuterFakeEye",
+						EditOpacity: true,
+						Opacity: 1,
+						MinOpacity: 0,
+						MaxOpacity: 1,
+					},
+					{
+						Name: "OuterFakeEye4",
+						Priority: 3,
+						Top: 256,
+						Left: 78,
 						AllowTypes: { a: 3 },
 						CopyLayerColor: "OuterFakeEye",
 						EditOpacity: true,
@@ -31415,6 +31430,19 @@ var AssetFemale3DCG = [
 					},
 					{
 						Name: "OuterFakeEyeReflection3",
+						Priority: 4,
+						Top: 256,
+						Left: 78,
+						AllowTypes: { a: 2 },
+						ColorGroup: "Reflection",
+						CopyLayerColor: "OuterFakeEyeReflection",
+						EditOpacity: true,
+						Opacity: 0.02,
+						MinOpacity: 0,
+						MaxOpacity: 1,
+					},
+					{
+						Name: "OuterFakeEyeReflection4",
 						Priority: 4,
 						Top: 256,
 						Left: 78,
@@ -32179,7 +32207,18 @@ var AssetFemale3DCG = [
 				InventoryID: 1455,
 				Top: 250,
 				Left: 230,
-				Layer: [{ Color: ["#1A1A1Af4"] }],
+				ParentGroup: {},
+				PoseMapping: {
+					BackBoxTie: PoseType.DEFAULT,
+					BackCuffs: PoseType.DEFAULT,
+					BackElbowTouch: PoseType.DEFAULT,
+					OverTheHead: PoseType.DEFAULT,
+					TapedHands: PoseType.DEFAULT,
+					Yoked: PoseType.DEFAULT,
+					AllFours: PoseType.HIDE,
+					Hogtied: PoseType.HIDE,
+				},
+				Layer: [{ Color: ["#1A1A1A"] }],
 			},
 		],
 		Color: [
@@ -36972,7 +37011,6 @@ var AssetFemale3DCG = [
 				AllowLock: true,
 				SetPose: ["Spread"],
 				Effect: [E.Freeze, E.BlockWardrobe, E.MapImmobile],
-				AllowActivityOn: ["ItemLegs", "ItemBoots"],
 				Layer: [
 					{ Name: "Chain", Priority: 6 },
 					{ Name: "Cuffs", StyleOverride: ["EchoV2"] },
@@ -37144,7 +37182,6 @@ var AssetFemale3DCG = [
 				Random: false,
 				AllowLock: true,
 				DrawLocks: false,
-				AllowActivityOn: ["ItemLegs"],
 				Extended: true,
 				RemoveAtLogin: true,
 				SetPose: ["BaseLower"],
@@ -37170,7 +37207,6 @@ var AssetFemale3DCG = [
 				Time: 10,
 				Random: false,
 				AllowLock: true,
-				AllowActivityOn: ["ItemLegs"],
 				Extended: true,
 				RemoveAtLogin: true,
 				SetPose: ["BaseLower"],
@@ -47835,8 +47871,6 @@ var AssetFemale3DCG = [
 				HideItemExclude: ["GartersDropBag"],
 				AllowActivityOn: [
 					"ItemPelvis",
-					"ItemTorso",
-					"ItemTorso2",
 					"ItemBreast",
 					"ItemHands",
 					"ItemHandheld",
@@ -56207,6 +56241,10 @@ var AssetFemale3DCG = [
 					{
 						Name: "Amethyst",
 						AllowTypes: { BellflowerConsortium: 7 },
+					},
+					{
+						Name: "Anya",
+						AllowTypes: { PonyStables: 1 },
 					},
 				],
 			},
@@ -70546,7 +70584,7 @@ var AssetFemale3DCG = [
 						Color: ["#202020"],
 					},
 					{
-						Name: "GlassOpaque", 
+						Name: "GlassOpaque",
 						AllowTypes: { v: 0 },
 						Color: ["#3F3F3F"],
 					},
@@ -70576,8 +70614,8 @@ var AssetFemale3DCG = [
 						Name: "FilterRight",
 						AllowTypes: { r: 1 },
 						Color: ["#333333"],
-					}
-				]
+					},
+				],
 			},
 		],
 		Color: [
@@ -72576,7 +72614,7 @@ var AssetFemale3DCG = [
 				SetPose: ["KneelingSpread"],
 				Effect: [E.FillVulva, E.Freeze, E.Mounted],
 				Block: ["ItemPelvis", "ItemButt", "ItemVulva"],
-				AllowActivityOn: ["ItemBoots", "ItemPelvis"],
+				AllowActivityOn: ["ItemPelvis"],
 				RemoveAtLogin: true,
 				ArousalZone: "ItemVulva",
 				DynamicScriptDraw: true,
@@ -74885,13 +74923,7 @@ var AssetFemale3DCG = [
 				Block: ["ItemVulva", "ItemPelvis", "ItemVulvaPiercings"],
 				DynamicBeforeDraw: true,
 				DynamicScriptDraw: true,
-				AllowActivityOn: [
-					"ItemFeet",
-					"ItemLegs",
-					"ItemBoots",
-					"ItemVulvaPiercings",
-					"ItemPelvis",
-				],
+				AllowActivityOn: ["ItemVulvaPiercings", "ItemPelvis"],
 				ArousalZone: "ItemVulva",
 				Alpha: [{ Group: ["Pussy"], Masks: [[0, 524, 500, 40]] }],
 				Layer: [

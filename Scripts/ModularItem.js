@@ -749,7 +749,7 @@ function ModularItemGenerateValidationProperties(data) {
 	asset.Extended = true;
 	const allowEffect = asset.AllowEffect = CommonIsArray(asset.AllowEffect) ? [...data.allowEffect, ...asset.AllowEffect] : [...data.allowEffect];
 	CommonArrayConcatDedupe(allowEffect, asset.Effect);
-	const allowBlock = asset.AllowBlock = CommonIsArray(asset.Block) ? asset.Block.slice() : [];
+	const allowBlock = /** @type {AssetGroupItemName[]} */(asset.AllowBlock);
 	const allowHide = asset.AllowHide = CommonIsArray(asset.Hide) ? asset.Hide.slice() : [];
 	const allowHideItem = asset.AllowHideItem = CommonIsArray(asset.HideItem) ? asset.HideItem.slice() : [];
 	for (const module of modules) {

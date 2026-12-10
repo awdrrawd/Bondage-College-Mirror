@@ -1393,7 +1393,7 @@ interface Asset {
 	readonly BuyGroup?: string;
 	readonly Effect: readonly EffectName[];
 	readonly Bonus?: AssetBonusName;
-	readonly Block?: readonly AssetGroupItemName[];
+	readonly Block: readonly AssetGroupItemName[];
 	readonly Expose: readonly AssetGroupItemName[];
 	readonly Hide?: readonly AssetGroupName[];
 	readonly HideItem?: readonly AssetFullName[];
@@ -1443,7 +1443,7 @@ interface Asset {
 	readonly ExpressionTrigger?: readonly ExpressionTrigger[];
 	readonly RemoveItemOnRemove: readonly RemoveOnItemRemove[];
 	readonly AllowEffect?: readonly EffectName[];
-	readonly AllowBlock?: readonly AssetGroupItemName[];
+	readonly AllowBlock: readonly AssetGroupItemName[];
 	readonly AllowHide?: readonly AssetGroupName[];
 	readonly AllowHideItem?: readonly AssetFullName[];
 	readonly AllowTighten: boolean;
@@ -3379,7 +3379,7 @@ interface AssetDefinitionProperties {
 	 * A list of groups allowed activities
 	 * @see {@link Asset.AllowActivityOn}
 	 */
-	AllowActivityOn?: AssetGroupName[];
+	AllowActivityOn?: AssetGroupItemName[];
 
 	/**
 	 * Items that should be hidden by this item

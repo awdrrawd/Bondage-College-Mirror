@@ -2233,6 +2233,7 @@ HairAccessory1MothAntennaGlowingUpwardsAntenna,Glowing Upwards Antenna
 HairAccessory1MothAntennaGlowingSidewaysAntenna,Glowing Sideways Antenna
 HairAccessory1MothAntennaGlowingHeartAntenna,Glowing Heart Antenna
 HairAccessory1MothAntennaGlowingBigHeartAntenna,Glowing Big Heart Antenna
+HairAccessory1MothAntennaGlowingFloppyAntenna, Glowing Floppy Antenna
 HairAccessory1MothAntennaGlowingWideFloppyAntenna,Glowing Wide Floppy Antenna
 HairAccessory1SeasonPinsSelectBase,Choose the hairpin models.
 HairAccessory1SeasonPinsModuleLeft,Left pin
@@ -8059,8 +8060,8 @@ WingsMothWingsModuleEffects,Effects
 WingsMothWingsSelectEffects,Set the Effects
 WingsMothWingsOptionb0,No Effect
 WingsMothWingsOptiona0,Folded Wings
-WingsMothWingsOptiona1,Ring Wings
-WingsMothWingsOptiona2,Ray Wings
+WingsMothWingsOptiona1,Ray Wings
+WingsMothWingsOptiona2,Ring Wings
 WingsMothWingsOptiona3,Spiral Wings
 WingsMothWingsOptionb1,Dust
 WingsMothWingsOptionb2,Spiral
@@ -9627,6 +9628,13 @@ ItemHandheldPlushieSetBellflowerConsortium4,SourceCharacter places a cute Sif pl
 ItemHandheldPlushieSetBellflowerConsortium5,SourceCharacter places a cute Celeste plushie in DestinationCharacter hands.
 ItemHandheldPlushieSetBellflowerConsortium6,SourceCharacter places a cute River plushie in DestinationCharacter hands.
 ItemHandheldPlushieSetBellflowerConsortium7,SourceCharacter places a cute Amethyst plushie in DestinationCharacter hands.
+ItemHandheldPlushieModulePonyStables,Pony Stables
+ItemHandheldPlushieSelectPonyStables,Pony Stables
+ItemHandheldPlushiePonyStablesSelect,Choose the plushie:
+ItemHandheldPlushieOptionPonyStables0,None
+ItemHandheldPlushieSetPonyStables0,SourceCharacter removes a plushie from DestinationCharacter hands.
+ItemHandheldPlushieOptionPonyStables1,Anya
+ItemHandheldPlushieSetPonyStables1,SourceCharacter places a cute Anya plushie in DestinationCharacter hands.
 ItemHandheldCigaretteSelect,Choose position of the cigarette:
 ItemHandheldCigaretteInMouth,In Mouth
 ItemHandheldCigaretteInHand,In Hand

@@ -74,6 +74,46 @@ class CachedImage {
 		 * @private
 		 */
 		this._generation = 0;
+		/**
+		 * The promise handed out by `loaded()` and its callbacks, while something waits on the load.
+		 * @type {{ promise: Promise<LoadedCachedImage<T>>, resolve: (image: LoadedCachedImage<T>) => void, reject: (err: unknown) => void } | null}
+		 * @private
+		 */
+		this._waiting = null;
+	}
+
+	/**
+	 * Waits for the image to finish loading. It doesn't start the load, `ImageCache.get` does.
+	 * @returns {Promise<LoadedCachedImage<T>>} Resolves once the image is loaded, and rejects if it failed to load or got unloaded first
+	 */
+	loaded() {
+		if (this.isLoaded()) return Promise.resolve(this);
+		if (this.isFailing()) return Promise.reject(new Error("Failed to load image " + this.url));
+		if (!this._waiting) {
+			/** @type {(image: LoadedCachedImage<T>) => void} */
+			let resolve = () => {};
+			/** @type {(err: unknown) => void} */
+			let reject = () => {};
+			const promise = new Promise((res, rej) => {
+				resolve = res;
+				reject = rej;
+			});
+			this._waiting = { promise, resolve, reject };
+		}
+		return this._waiting.promise;
+	}
+
+	/**
+	 * Settles the promise handed out by `loaded()`, if anything waits on it.
+	 * @param {unknown} [err] - The load error, or nothing if the image loaded
+	 * @private
+	 */
+	_settleWaiting(err) {
+		const waiting = this._waiting;
+		if (!waiting) return;
+		this._waiting = null;
+		if (err) waiting.reject(err);
+		else if (this.isLoaded()) waiting.resolve(this);
 	}
 
 	/**
@@ -105,6 +145,7 @@ class CachedImage {
 			this.data = data;
 			this.state = CachedImageState.LOADED;
 			this.cache._imageStateDidChange(this);
+			this._settleWaiting();
 		} catch (err) {
 			if (generation !== this._generation) return;
 			if (this.state !== CachedImageState.LOADING) return;
@@ -113,6 +154,7 @@ class CachedImage {
 			console.error("Failed to load image " + this.url, { err });
 			this.state = CachedImageState.FAILED;
 			this.cache._imageStateDidChange(this);
+			this._settleWaiting(err);
 		}
 	}
 
@@ -128,6 +170,7 @@ class CachedImage {
 		this._dispose();
 
 		this.state = CachedImageState.UNCACHED;
+		this._settleWaiting(new Error("Image unloaded before it finished loading " + this.url));
 	}
 
 	/**

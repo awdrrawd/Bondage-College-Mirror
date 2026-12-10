@@ -11205,18 +11205,18 @@ var AssetFemale3DCGExtended = {
 				{
 					Name: "Visor",
 					Key: "v",
-					Options: [{},{}],
+					Options: [{}, {}],
 				},
 				{
 					Name: "LeftAccessory",
 					Key: "l",
-					Options: [{},{}],
+					Options: [{}, {}],
 				},
 				{
 					Name: "RightAccessory",
 					Key: "r",
-					Options: [{},{}],
-				}
+					Options: [{}, {}],
+				},
 			],
 		},
 	}, // ItemHood
@@ -17130,14 +17130,13 @@ var AssetFemale3DCGExtended = {
 				{
 					Name: "Left",
 					Key: "l",
-					Options: [{},{},{},{}],
+					Options: [{}, {}, {}, {}],
 				},
 				{
 					Name: "Right",
 					Key: "r",
-					Options: [{},{},{},{}],
+					Options: [{}, {}, {}, {}],
 				},
-
 			],
 		}, //Seasonal hairpins
 	}, // HairAccessory1
@@ -18753,7 +18752,6 @@ var AssetFemale3DCGExtended = {
 							Property: {
 								Difficulty: 12,
 								Effect: [E.GagHeavy, E.BlindNormal],
-								AllowActivityOn: ["ItemHead"],
 							},
 						},
 						{
@@ -18770,7 +18768,6 @@ var AssetFemale3DCGExtended = {
 							Property: {
 								Difficulty: 15,
 								Effect: [E.GagTotal, E.BlindHeavy],
-								AllowActivityOn: ["ItemHead"],
 								Hide: ["HairFront", "HairBack", "Mask"],
 								Attribute: ["ShortHair"],
 							},
@@ -23801,7 +23798,7 @@ var AssetFemale3DCGExtended = {
 		PuppeteerStrings: {
 			Archetype: ExtendedArchetype.TYPED,
 			DrawImages: false,
-			Options: [{Name: "None"}, {Name: "Strings"}],
+			Options: [{ Name: "None" }, { Name: "Strings" }],
 		},
 	}, // Gloves
 	Necklace: {
@@ -26706,7 +26703,8 @@ var AssetFemale3DCGExtended = {
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Byrne.png",
 							},
 							{
-								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_ByrneKitty.png",
+								imagePath:
+									"Assets/Female3DCG/ItemHandheld/Plushie_ByrneKitty.png",
 							},
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Rebeca.png",
@@ -26721,7 +26719,25 @@ var AssetFemale3DCGExtended = {
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_River.png",
 							},
 							{
-								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Amethyst.png",
+								imagePath:
+									"Assets/Female3DCG/ItemHandheld/Plushie_Amethyst.png",
+							},
+						],
+					},
+				},
+				{
+					Name: "PonyStables",
+					Key: "PonyStables",
+					DrawImages: true,
+					Options: [
+						{}, // Off
+						{}, // Anya
+					],
+					DrawData: {
+						elementData: [
+							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Anya.png",
 							},
 						],
 					},

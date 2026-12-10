@@ -1220,13 +1220,13 @@ function InventoryRemoveItems(C, items, options=null) {
 function InventoryGroupIsBlockedForCharacter(C, GroupName, Activity=false) {
 	const restraints = C.Appearance.filter(i => i.Asset.Group.IsItem());
 
-	if (Activity && !restraints.some(i => i.Asset.AllowActivityOn.includes(GroupName) || i.Property?.AllowActivityOn?.includes(GroupName))) {
-		Activity = false;
-	}
-
 	// Items can block each other (hoods blocks gags, belts blocks eggs, etc.)
-	if (!Activity && restraints.some(i => i.Asset.Block?.includes(GroupName) || i.Property?.Block?.includes(GroupName))) {
-		return true;
+	for (const item of restraints) {
+		const blocks = [item.Asset.Block ?? [], item.Property?.Block ?? []].flat();
+		const whitelist = Activity ? [item.Asset.AllowActivityOn ?? [], item.Property?.AllowActivityOn ?? []].flat() : [];
+		if (blocks.includes(item.Asset.Group.Name) && !whitelist.includes(item.Asset.Group.Name)) {
+			return true;
+		}
 	}
 
 	// If another character is enclosed, items other than the enclosing one cannot be used

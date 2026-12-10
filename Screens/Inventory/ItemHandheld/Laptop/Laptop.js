@@ -45,7 +45,7 @@ const LaptopExtraDecals = [
 
 // These Decals are absent from Custom T-Shirt's stamps. Crop the existing
 // previews to their visible artwork when drawing them on the lid.
-/** @type {{ name: string, bounds: [number, number, number, number], version?: string }[]} */
+/** @type {{ name: string, bounds: [number, number, number, number], version?: string, preview?: string }[]} */
 const LaptopClothingDecals = [
 	{ name: "DenOfSin", bounds: [33, 31, 156, 159] },
 	{ name: "CRABS", bounds: [0, 0, 90, 72] },
@@ -63,7 +63,8 @@ const LaptopClothingDecals = [
 	{ name: "DataRoom", bounds: [24, 13, 203, 224] },
 	{ name: "CyberTechCorp", bounds: [2, 4, 96, 96] },
 	{ name: "MelodysBoutique", bounds: [0, 0, 90, 90] },
-	{ name: "SkullDecal", bounds: [0, 0, 90, 105] },
+	// White on white in the picker otherwise, so its picker preview has an outline
+	{ name: "SkullDecal", bounds: [0, 0, 90, 105], preview: "Assets/Female3DCG/ItemHandheld/LaptopStickers/Preview/SkullDecal.png" },
 	{ name: "SpreaderBar", bounds: [0, 11, 95, 68] },
 	{ name: "BellFlower", bounds: [0, 0, 101, 101] },
 	{ name: "VelvetBunny", bounds: [1, 4, 122, 78] },
@@ -85,7 +86,9 @@ const LaptopDecalCount = LaptopExtraDecalStart + LaptopExtraDecals.length;
 
 /** @param {number} decal */
 function LaptopStickerPreviewPath(decal) {
-	return LaptopExtraDecals[decal - LaptopExtraDecalStart]?.preview ?? LaptopStickerImagePath(decal);
+	return LaptopExtraDecals[decal - LaptopExtraDecalStart]?.preview
+		?? LaptopClothingDecals[decal - LaptopShirtDecalCount]?.preview
+		?? LaptopStickerImagePath(decal);
 }
 
 /** @param {number} decal */
@@ -99,14 +102,24 @@ function LaptopStickerLabel(decal) {
 	return version ? label + " (" + AssetTextGet("Decals" + name + version) + ")" : label;
 }
 
-/** @param {number} decal */
+/**
+ * Returns the image drawn on the lid for a sticker. Laptop-only stickers are found by name, so adding a clothing decal doesn't shift them.
+ * @param {number} decal
+ * @returns {string}
+ */
 function LaptopStickerImagePath(decal) {
 	const clothingDecal = LaptopClothingDecals[decal - LaptopShirtDecalCount];
 	if (clothingDecal?.version) return "Screens/Inventory/Decals/" + clothingDecal.name + "/" + clothingDecal.version + ".png";
 	if (clothingDecal) return "Assets/Female3DCG/Decals/Preview/" + clothingDecal.name + ".png";
 	if (decal < LaptopShirtDecalCount) return "Screens/Inventory/Cloth/CustomTShirt/t" + decal + ".png";
-	return "Assets/Female3DCG/ItemHandheld/LaptopStickers/s" + decal + ".png";
+	return "Assets/Female3DCG/ItemHandheld/LaptopStickers/" + LaptopExtraDecals[decal - LaptopExtraDecalStart].name + ".png";
 }
+
+/**
+ * Characters to redraw once a sticker image loads, by image URL. Sticker paths don't trigger the usual asset redraw.
+ * @type {Map<string, Set<Character>>}
+ */
+const LaptopStickerLoads = new Map();
 
 /** @type {ExtendedItemScriptHookCallbacks.PublishAction<ModularItemData, ModularItemOption>} */
 function InventoryItemHandheldLaptopPublishActionHook(data, originalFunction, C, item, newOption, previousOption) {
@@ -202,7 +215,23 @@ function AssetsItemHandheldLaptopAfterDrawHook(data, originalFunction, { C, A, X
 	const url = LaptopStickerImagePath(decal);
 	CommonDrawMarkDrawnAsset(C, url);
 	const image = DrawGetImage(url);
-	if (!image) return;
+	if (!image) {
+		let characters = LaptopStickerLoads.get(url);
+		if (characters) {
+			// We're already waiting on that url load, so add this character to its refresh list
+			characters.add(C);
+			return;
+		}
+
+		characters = new Set([C]);
+		LaptopStickerLoads.set(url, characters);
+		CommonPromiseCatch(
+			DrawImageCache.get(url).loaded()
+				.then(() => characters?.forEach(char => char.MustDraw = true))
+				.finally(() => LaptopStickerLoads.delete(url))
+		);
+		return;
+	}
 
 	let lid = Property.TypeRecord?.typed === 1 ? LaptopLids.Open : LaptopLids.Closed;
 	if (Pose === "Yoked") lid = LaptopLids.Yoked;

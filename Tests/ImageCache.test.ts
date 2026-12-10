@@ -193,6 +193,52 @@ describe("get() over the network", () => {
 	});
 });
 
+describe("loaded()", () => {
+	it("resolves with the image once its load finishes", async () => {
+		const response = deferred<Response>();
+		Game.CommonFetch.mockReturnValue(response.promise);
+		const img = cache.get(URL_A);
+		const loaded = jest.fn();
+		img.loaded().then(loaded);
+		await flush();
+		expect(loaded).not.toHaveBeenCalled();
+
+		response.resolve(okResponse());
+		await flush();
+		expect(loaded).toHaveBeenCalledWith(img);
+	});
+
+	it("hands out the same promise to every waiter", () => {
+		Game.CommonFetch.mockReturnValue(deferred().promise);
+		const img = cache.get(URL_A);
+		expect(img.loaded()).toBe(img.loaded());
+	});
+
+	it("resolves right away for an image that is already loaded", async () => {
+		Game.CommonFetch.mockResolvedValue(okResponse());
+		const img = cache.get(URL_A);
+		await flush();
+		await expect(img.loaded()).resolves.toBe(img);
+	});
+
+	it("rejects when the load fails, and for an image that already failed", async () => {
+		Game.CommonFetch.mockRejectedValue(new TypeError("network down"));
+		const img = cache.get(URL_A);
+		const pending = expect(img.loaded()).rejects.toThrow("network down");
+		await flush();
+		await pending;
+		await expect(img.loaded()).rejects.toThrow(URL_A);
+	});
+
+	it("rejects when the image is deleted before its load finishes", async () => {
+		Game.CommonFetch.mockReturnValue(deferred().promise);
+		const img = cache.get(URL_A);
+		const pending = expect(img.loaded()).rejects.toThrow(URL_A);
+		cache.delete(URL_A);
+		await pending;
+	});
+});
+
 describe("dropping in-flight loads", () => {
 	it("a delete before the fetch resolves discards the result", async () => {
 		const fetchResult = deferred<{ ok: boolean, status: number, blob: () => Promise<Blob> }>();

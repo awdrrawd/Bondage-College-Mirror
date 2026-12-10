@@ -1438,6 +1438,59 @@ function testValidateInventoryID(context) {
 }
 
 /**
+ * Verify that `AllowActivityOn` is a subset of `AllowBlock`
+ * @param {Asset[]} assets
+ * @param {Record<ExtendedArchetype, Record<string, AssetArchetypeData>>} extendedDataRecords
+ */
+function testAllowActivityOn(assets, extendedDataRecords) {
+	// Normal item properties
+	for (const asset of assets) {
+		const block = new Set(asset.AllowBlock ?? []);
+		const allowActivity = new Set(asset.AllowActivityOn);
+		const diff = allowActivity.difference(block);
+		if (diff.size) {
+			const diffString = JSON.stringify(Array.from(diff).sort());
+			error(`${asset.Group.Name}:${asset.Name} property "AllowActivityOn" must be a subset of "AllowBlock"; offending members: ${diffString}`);
+		}
+	}
+
+	// Extended item properties
+	for (const [archetype, extendedEntries] of entries(extendedDataRecords)) {
+		for (const data of Object.values(extendedEntries)) {
+			/** @type {ExtendedItemOption[]} */
+			let options = [];
+			switch (data.archetype) {
+				case "vibrating":
+				case "typed":
+					options = data.options;
+					break;
+				case "modular":
+					options = data.modules.flatMap(mod => mod.Options);
+					break;
+			}
+
+			/** @type {ItemProperties} */
+			const baseline = data.baselineProperty;
+			const allowActivity = new Set([
+				...(baseline.AllowActivityOn ?? []),
+				...options.flatMap(o => o.Property?.AllowActivityOn ?? []),
+			]);
+
+			const asset = data.asset;
+			const block = new Set(asset.AllowBlock ?? []);
+			const diff = allowActivity.difference(block);
+			if (diff.size) {
+				const diffString = JSON.stringify(Array.from(diff).sort());
+				error(
+					`${asset.Group.Name}:${asset.Name}:${archetype} extended item property "AllowActivityOn" must be a subset of "AllowBlock"; `
+					+ `offending members: ${diffString}`
+				);
+			}
+		}
+	}
+}
+
+/**
  * Strigify and parse the passed object to get the correct Array and Object prototypes, because VM uses different ones.
  * This unfortunately results in Functions being lost and replaced with a dummy function
  * @template {object} T
@@ -1697,4 +1750,5 @@ function sanitizeVMOutput(input) {
 	testIllegalClothesEffects(assetList, effectCategories);
 	testAllowExpression(assetList);
 	testValidateInventoryID(context);
+	testAllowActivityOn(assetList, extendedItemSuperRecord);
 })();

@@ -109,5 +109,6 @@ var TitleList = [
 	{ Name: "GoodBoy", Requirement: function () { return (AsylumGGTSGetLevel(Player) >= 4) && !Player.GenderSettings.HideTitles.Male; }, Earned: true },
 	{ Name: "GoodSlaveBoy", Requirement: function () { return (AsylumGGTSGetLevel(Player) >= 5) && !Player.GenderSettings.HideTitles.Male; }, Earned: true },
 	{ Name: "GoodSlave", Requirement: function () { return (AsylumGGTSGetLevel(Player) >= 6); }, Earned: true },
-	{ Name: "Drone", Requirement: function () { return (AsylumGGTSGetLevel(Player) >= 6); }, Earned: true }
+	{ Name: "Drone", Requirement: function () { return (AsylumGGTSGetLevel(Player) >= 6); }, Earned: true },
+	{ Name: "Alcoholic", Requirement: function () { return true; } }
 ];

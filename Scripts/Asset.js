@@ -276,6 +276,8 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 		allowExpression.splice(0, 0, null);
 	}
 
+	const block = (AssetDef.Block == null ? Group.Block : AssetDef.Block) ?? [];
+
 	/** @type {Mutable<Asset>} */
 	const A = {
 		Name: AssetParseName(
@@ -309,7 +311,7 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 		InventoryID: AssetDef.InventoryID,
 		Effect: AssetDef.Effect == null ? Group.Effect : AssetDef.Effect,
 		Bonus: AssetDef.Bonus,
-		Block: AssetDef.Block == null ? Group.Block : AssetDef.Block,
+		Block: block,
 		Expose: AssetDef.Expose == null ? [] : AssetDef.Expose,
 		Hide: AssetDef.Hide == null ? Group.Hide : AssetDef.Hide,
 		HideItem: AssetDef.HideItem,
@@ -364,7 +366,7 @@ function AssetAdd(Group, AssetDef, ExtendedConfig, GroupDef) {
 				? Group.RemoveItemOnRemove
 				: Group.RemoveItemOnRemove.concat(AssetDef.RemoveItemOnRemove),
 		AllowEffect: allowEffect,
-		AllowBlock: AssetDef.AllowBlock,
+		AllowBlock: Array.from(new Set([AssetDef.AllowBlock ?? [], block].flat())),
 		AllowTighten:
 			AssetDef.AllowTighten ?? (AssetDef.IsRestraint || difficulty > 0),
 		AllowHide: AssetDef.AllowHide,
@@ -1671,7 +1673,7 @@ function AssetInventoryIDValidate(debugHoles = false) {
 	if (debugHoles) {
 		// Inventory saves compress contiguous IDs, so a new gap has to be recorded here on purpose.
 		const knownInventoryIDHoles = new Set([
-			165, 641, 1131, 1202, 1247, 1281, 1294, 1295, 1296, 1435, 1449,
+			165, 641, 1131, 1202, 1247, 1281, 1294, 1295, 1296, 1435,
 		]);
 		/** @type {Set<number>} */
 		const holes = new Set();
