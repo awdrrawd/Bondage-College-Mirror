@@ -152,6 +152,8 @@ function ActivityCheckPrerequisite(prereq, acting, acted, group) {
 			return !acting.IsMouthBlocked();
 		case "TargetMouthBlocked":
 			return acted.IsMouthBlocked();
+		case "MouthBlocked":
+			return acting.IsMouthBlocked();
 		case "IsGagged":
 			return acting.IsGagged();
 		case "TargetKneeling":
@@ -253,6 +255,94 @@ function ActivityCheckPrerequisites(activity, acting, acted, group) {
 }
 
 /**
+ * Construct a (directed) block graph for the {@link CharacterItemsForActivity}-generated activity item candidates
+ * @param {readonly Item[]} itemsSubset
+ * @param {readonly Item[]} itemsSuperset
+ * @returns {DirectedGraph<AssetGroupName>}
+ */
+function ActivityGetBlockGraph(itemsSubset, itemsSuperset) {
+	const vertices = itemsSubset.map(item => item.Asset.Group.Name);
+	/** @type {(readonly [blocker: AssetGroupName, blockees: AssetGroupName])[]} */
+	const edges = [];
+
+	// Pass one: regular blocking
+	for (const item of itemsSubset) {
+		const asset = item.Asset;
+		const blockedGroups = new Set([asset.Block ?? [], item.Property.Block ?? []].flat());
+		const allowedGroups = new Set([item.Asset.AllowActivityOn ?? [], item.Property?.AllowActivityOn ?? []].flat());
+		allowedGroups.forEach(group => blockedGroups.delete(group));
+		edges.push(...CommonFilterMap(
+			Array.from(blockedGroups),
+			(group) => vertices.includes(group) ? /** @type {const} */([asset.Group.Name, group]) : undefined,
+		));
+	}
+
+	// Pass two: check for any enclose effects in the item superset.
+	// Enclosing has priority both over `Block` and `AllowActivityOn` and, importantly,
+	// Is allowed to completely prevent an activity when the `ItemOuter` prerequisite is present
+	const enclosingItem = itemsSuperset.find(item => InventoryItemHasEffect(item, "Enclose", true));
+	if (enclosingItem) {
+		const asset = enclosingItem.Asset;
+		edges.push(...CommonFilterMap(
+			vertices,
+			(group) => group !== asset.Group.Name ? /** @type {const} */([asset.Group.Name, group]) : undefined,
+		));
+		if (!vertices.includes(asset.Group.Name)) {
+			vertices.push(asset.Group.Name);
+		}
+	}
+
+	return new DirectedGraph(vertices, edges);
+}
+
+/**
+ * Filter (and potentially expand) the passed list of items based on {@link Activity.BlockedItemTarget}.
+ * @param {Item[]} itemCandidates
+ * @param {Activity} activity
+ * @param {Character} C
+ * @returns {Item[]}
+ */
+function ActivityResolveBlockedItemTarget(itemCandidates, activity, C) {
+	const allItems = C.Appearance;
+	switch (activity.BlockedItemTarget ?? "strictBlock") {
+		case "all":
+			return itemCandidates;
+		case "inner": {
+			const graph = ActivityGetBlockGraph(itemCandidates, allItems);
+			const groupCandidates = graph.getTails();
+			return itemCandidates.filter(i => groupCandidates.has(i.Asset.Group.Name));
+		}
+		case "outer": {
+			const graph = ActivityGetBlockGraph(itemCandidates, allItems);
+			const groupCandidates = graph.getHeads();
+			return itemCandidates.filter(i => groupCandidates.has(i.Asset.Group.Name));
+		}
+		case "innerFuzzy": {
+			const graph = ActivityGetBlockGraph(allItems, allItems);
+			const groupCandidates = graph.getTails(itemCandidates.map(item => item.Asset.Group.Name));
+			return allItems.filter(i => groupCandidates.has(i.Asset.Group.Name));
+		}
+		case "outerFuzzy": {
+			const graph = ActivityGetBlockGraph(allItems, allItems);
+			const groupCandidates = graph.getHeads(itemCandidates.map(item => item.Asset.Group.Name));
+			return allItems.filter(i => groupCandidates.has(i.Asset.Group.Name));
+		}
+		case "innerStrict": {
+			const graph = ActivityGetBlockGraph(allItems, allItems);
+			const groupCandidates = graph.getTails(itemCandidates.map(item => item.Asset.Group.Name));
+			return itemCandidates.filter(i => groupCandidates.has(i.Asset.Group.Name));
+		}
+		case "outerStrict": {
+			const graph = ActivityGetBlockGraph(allItems, allItems);
+			const groupCandidates = graph.getHeads(itemCandidates.map(item => item.Asset.Group.Name));
+			return itemCandidates.filter(i => groupCandidates.has(i.Asset.Group.Name));
+		}
+		default:
+			throw new Error(`${activity.Name}: Unknown activity BlockedItemTarget value ${activity.BlockedItemTarget}`);
+	}
+}
+
+/**
  *
  * @param {Character} acting
  * @param {Character} acted
@@ -262,10 +352,12 @@ function ActivityCheckPrerequisites(activity, acting, acted, group) {
  * @param {boolean} useTargetItems
  */
 function ActivityGenerateItemActivitiesFromNeed(acting, acted, needsItem, activity, targetGroup, useTargetItems = false) {
-	let items = CharacterItemsForActivity(useTargetItems ? acted : acting, needsItem);
-	if ((useTargetItems ? acted : acting).HasEffect("Chaste")) {
+	const C = useTargetItems ? acted : acting;
+	let items = CharacterItemsForActivity(C, needsItem).filter(item => !InventoryGroupIsBlockedByOwnerRule(C, item.Asset.Group.Name));
+	if (C.HasEffect("Chaste")) {
 		items = items.filter(item => item.Asset.Name !== "Penis");
 	}
+	items = ActivityResolveBlockedItemTarget(items, activity, C);
 
 	return items.reduce((activities, item) => {
 		const typeList = CommonIsObject(item.Property?.TypeRecord) ? PropertyTypeRecordToStrings(item.Property.TypeRecord) : [null];
@@ -276,8 +368,6 @@ function ActivityGenerateItemActivitiesFromNeed(acting, acted, needsItem, activi
 			blocked = "limited";
 		} else if (typeList.some((type) => InventoryBlockedOrLimited(acted, item, type))) {
 			blocked = "blocked";
-		} else if (InventoryGroupIsBlocked(useTargetItems ? acted : acting, /** @type {AssetGroupItemName} */(item.Asset.Group.Name))) {
-			return activities;
 		}
 
 		// this doesnt allow penetrative handheld items from being used while acting is restrained

@@ -1,15 +1,53 @@
 {
 	"needsGagItem": {
-		"accept": [
-			{ "group": "ItemMouth", "name": "BallGag" },
-			{ "group": "ItemMouth2", "name": "BallGag" },
-			{ "group": "ItemMouth3", "name": "BallGag" },
-			{ "group": "ItemTorso", "name": "TentacleSuit", "type": { "m": 1 } },
-			{ "group": "ItemTorso2", "name": "TentacleSuit", "type": { "m": 1 } },
-			{ "group": "ItemArms", "name": "InflatableDress", "type": { "h": 1 } },
-			{ "group": "ItemNeck", "name": "ExtendablePostureCollar", "type": { "g": 2 } },
-			{ "group": "ItemHood", "name": "LeatherHoodSealed" },
-			{ "group": "ItemDevices", "name": "SmallWoodenBox" }
+		"singleItem": [
+			{ "group": "ItemMouth", "asset": "BallGag", "validTarget": ["self", "other"] },
+			{ "group": "ItemMouth2", "asset": "BallGag", "validTarget": ["self", "other"] },
+			{ "group": "ItemMouth3", "asset": "BallGag", "validTarget": ["self", "other"] },
+			{ "group": "ItemTorso", "asset": "TentacleSuit", "type": { "m": 1 }, "validTarget": ["self", "other"] },
+			{ "group": "ItemTorso2", "asset": "TentacleSuit", "type": { "m": 1 }, "validTarget": ["self", "other"] },
+			{ "group": "ItemArms", "asset": "InflatableDress", "type": { "h": 1 }, "validTarget": ["self", "other"] },
+			{ "group": "ItemNeck", "asset": "ExtendablePostureCollar", "type": { "g": 2 }, "validTarget": ["self", "other"] },
+			{ "group": "ItemHood", "asset": "LeatherHoodSealed", "validTarget": ["self", "other"] },
+			{ "group": "ItemDevices", "asset": "SmallWoodenBox", "validTarget": ["self"] },
+			{ "group": "ItemMouth", "asset": "KittyGag", "validTarget": ["other"] }
+		],
+		"multiItem": [
+			{
+				"name": "blocking gag",
+				"wornItems": [
+					{ "group": "ItemMouth", "asset": "BallGag" },
+					{ "group": "ItemMouth3", "asset": "KittyHarnessPanelGag" }
+				],
+				"resolvedActivityItem": {
+					"self": { "group": "ItemMouth", "asset": "BallGag" },
+					"other": { "group": "ItemMouth3", "asset": "KittyHarnessPanelGag" }
+				}
+			},
+			{
+				"name": "blocking non-gag",
+				"wornItems": [
+					{ "group": "ItemMouth", "asset": "KittyGag" },
+					{ "group": "ItemMouth3", "asset": "KittyHarnessPanelGag" },
+					{ "group": "ItemHood", "asset": "SackHood" }
+				],
+				"resolvedActivityItem": {
+					"self": { "group": "ItemMouth3", "asset": "KittyHarnessPanelGag" },
+					"other": { "group": "ItemHood", "asset": "SackHood" }
+				}
+			},
+			{
+				"name": "enclosing",
+				"wornItems": [
+					{ "group": "ItemMouth", "asset": "BallGag" },
+					{ "group": "ItemMouth3", "asset": "KittyHarnessPanelGag" },
+					{ "group": "ItemDevices", "asset": "WoodenBox" }
+				],
+				"resolvedActivityItem": {
+					"self": { "group": "ItemMouth", "asset": "BallGag" },
+					"other": null
+				}
+			}
 		]
 	}
 }

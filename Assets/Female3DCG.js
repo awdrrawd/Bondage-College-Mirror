@@ -31043,7 +31043,7 @@ var AssetFemale3DCG = [
 					License: "CC BY-SA-NC 4.0",
 				},
 			},
-{
+			{
 				Name: "MothWings",
 				InventoryID: 1440,
 				Category: ["Fantasy"],
@@ -80274,6 +80274,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 1,
 		MaxProgress: 60,
 		Prerequisite: ["IsGagged", "Needs-GagItem"],
+		BlockedItemTarget: "inner",
 		Target: [],
 		TargetSelf: ["ItemMouth"],
 		MakeSound: true,
@@ -80284,6 +80285,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 2,
 		MaxProgress: 10,
 		Prerequisite: ["IsGagged", "Needs-GagItem"],
+		BlockedItemTarget: "inner",
 		Target: [],
 		TargetSelf: ["ItemMouth"],
 		MakeSound: true,
@@ -80294,6 +80296,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 3,
 		MaxProgress: 40,
 		Prerequisite: ["IsGagged", "Needs-GagItem"],
+		BlockedItemTarget: "inner",
 		Target: [],
 		TargetSelf: ["ItemMouth"],
 		MakeSound: true,
@@ -80304,6 +80307,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 4,
 		MaxProgress: 30,
 		Prerequisite: ["IsGagged", "Needs-GagItem"],
+		BlockedItemTarget: "inner",
 		Target: [],
 		TargetSelf: ["ItemMouth"],
 		MakeSound: true,
@@ -80314,6 +80318,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 5,
 		MaxProgress: 10,
 		Prerequisite: ["IsGagged", "Needs-GagItem"],
+		BlockedItemTarget: "inner",
 		Target: [],
 		TargetSelf: ["ItemMouth"],
 		MakeSound: true,
@@ -80324,6 +80329,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 6,
 		MaxProgress: 20,
 		Prerequisite: ["IsGagged", "Needs-GagItem"],
+		BlockedItemTarget: "inner",
 		Target: [],
 		TargetSelf: ["ItemMouth"],
 		MakeSound: true,
@@ -80334,11 +80340,11 @@ var ActivityFemale3DCG = [
 		ActivityID: 7,
 		MaxProgress: 55,
 		Prerequisite: [
-			"ZoneAccessible",
 			"UseMouth",
 			"TargetMouthBlocked",
-			"TargetNeeds-GagItem",
+			"TargetNeeds-MouthBlockedItem",
 		],
+		BlockedItemTarget: "outerFuzzy",
 		Target: ["ItemMouth"],
 	},
 	{
@@ -80346,6 +80352,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 67,
 		MaxProgress: 60,
 		Prerequisite: ["Needs-ChewItem", "IsGagged"],
+		BlockedItemTarget: "inner",
 		Target: [],
 		TargetSelf: ["ItemMouth"],
 		MakeSound: true,
@@ -80356,6 +80363,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 68,
 		MaxProgress: 30,
 		Prerequisite: ["ZoneAccessible", "TargetMouthBlocked", "Needs-SpitItem"],
+		BlockedItemTarget: "outerStrict",
 		Target: [],
 		TargetSelf: ["ItemMouth"],
 	},
@@ -80466,7 +80474,8 @@ var ActivityFemale3DCG = [
 		Name: "GaggedKiss",
 		ActivityID: 12,
 		MaxProgress: 40,
-		Prerequisite: ["IsGagged", "Needs-GagItem"],
+		Prerequisite: ["MouthBlocked", "Needs-MouthBlockedItem"],
+		BlockedItemTarget: "outerFuzzy",
 		Target: [
 			"ItemArms",
 			"ItemBoots",
@@ -80871,6 +80880,7 @@ var ActivityFemale3DCG = [
 		TargetSelf: true,
 		MaxProgress: 0,
 		Prerequisite: ["Needs-ShakeItem", "UseHands"],
+		BlockedItemTarget: "outerStrict",
 		Target: ["ItemHands"],
 	},
 	{
@@ -80879,6 +80889,7 @@ var ActivityFemale3DCG = [
 		TargetSelf: true,
 		MaxProgress: 0,
 		Prerequisite: ["Needs-PowderItem", "UseHands"],
+		BlockedItemTarget: "outerStrict",
 		Target: [
 			"ItemArms",
 			"ItemBoots",
@@ -80903,6 +80914,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 43,
 		MaxProgress: 70,
 		Prerequisite: ["Needs-SpankItem", "UseHands"],
+		BlockedItemTarget: "outerStrict",
 		Target: [
 			"ItemArms",
 			"ItemBoots",
@@ -80928,6 +80940,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 44,
 		MaxProgress: 50,
 		Prerequisite: ["Needs-TickleItem"],
+		BlockedItemTarget: "outerStrict",
 		Target: [
 			"ItemArms",
 			"ItemBoots",
@@ -80959,6 +80972,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 45,
 		MaxProgress: 60,
 		Prerequisite: ["Needs-RubItem", "UseHands"],
+		BlockedItemTarget: "outerStrict",
 		Target: [
 			"ItemArms",
 			"ItemBoots",
@@ -80989,6 +81003,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 61,
 		MaxProgress: 0,
 		Prerequisite: ["Needs-SqueezeItem", "UseHands"],
+		BlockedItemTarget: "innerStrict",
 		Target: ["ItemHands"],
 		TargetSelf: true,
 		ActivityExpression: [{ Group: "Mouth", Name: "Grin", Timer: 10 }],
@@ -80998,6 +81013,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 46,
 		MaxProgress: 30,
 		Prerequisite: ["Needs-RollItem", "UseHands"],
+		BlockedItemTarget: "outerStrict",
 		Target: [
 			"ItemArms",
 			"ItemBoots",
@@ -81024,6 +81040,7 @@ var ActivityFemale3DCG = [
 			"UseHands",
 			"ZoneAccessible",
 		],
+		BlockedItemTarget: "outerStrict",
 		Target: [
 			"ItemBreast",
 			"ItemButt",
@@ -81058,6 +81075,7 @@ var ActivityFemale3DCG = [
 			"ItemPelvis",
 			"ItemTorso",
 		],
+		BlockedItemTarget: "outerStrict",
 		TargetSelf: true,
 	},
 	{
@@ -81080,6 +81098,7 @@ var ActivityFemale3DCG = [
 			"ItemNeck",
 			"ItemNeckAccessories",
 		],
+		BlockedItemTarget: "outerStrict",
 		TargetSelf: true,
 		ActivityExpression: [
 			{ Group: "Blush", Name: "Medium", Timer: 10 },
@@ -81101,6 +81120,7 @@ var ActivityFemale3DCG = [
 			"ItemLegs",
 			"ItemFeet",
 		],
+		BlockedItemTarget: "outerStrict",
 		TargetSelf: true,
 	},
 	{
@@ -81115,6 +81135,7 @@ var ActivityFemale3DCG = [
 			"Needs-PenetrateItem",
 			"ZoneNaked",
 		],
+		BlockedItemTarget: "outerStrict",
 		Target: ["ItemButt", "ItemMouth", "ItemVulva"],
 	},
 	{
@@ -81129,6 +81150,7 @@ var ActivityFemale3DCG = [
 			"Needs-PenetrateItem",
 			"ZoneNaked",
 		],
+		BlockedItemTarget: "outerStrict",
 		Target: ["ItemButt", "ItemMouth", "ItemVulva"],
 	},
 	{
@@ -81136,6 +81158,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 53,
 		MaxProgress: 0,
 		Prerequisite: ["TargetCanUseTongue", "Needs-SipItem", "UseHands"],
+		BlockedItemTarget: "outerStrict",
 		Target: ["ItemMouth"],
 		TargetSelf: true,
 	},
@@ -81144,6 +81167,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 54,
 		MaxProgress: 0,
 		Prerequisite: ["TargetCanUseTongue", "Needs-EatItem"],
+		BlockedItemTarget: "outerStrict",
 		Target: ["ItemMouth"],
 		TargetSelf: true,
 	},
@@ -81152,6 +81176,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 55,
 		MaxProgress: 0,
 		Prerequisite: ["UseHands", "Needs-Scratch"],
+		BlockedItemTarget: "outerStrict",
 		Target: [
 			"ItemArms",
 			"ItemBreast",
@@ -81183,6 +81208,7 @@ var ActivityFemale3DCG = [
 		ActivityID: 56,
 		MaxProgress: 0,
 		Prerequisite: ["UseHands", "Needs-ThrowItem"],
+		BlockedItemTarget: "outerStrict",
 		Target: ["ItemTorso", "ItemMouth", "ItemBreast", "ItemFeet", "ItemHead"],
 		TargetSelf: true,
 	},
@@ -81252,6 +81278,7 @@ var ActivityFemale3DCG = [
 		Target: ["ItemHead"],
 		TargetSelf: true,
 		ActivityExpression: [{ Group: "Blush", Name: "Low", Timer: 5 }],
+		BlockedItemTarget: "outerStrict",
 	},
 	{
 		Name: "DeepThroat",
@@ -81263,6 +81290,7 @@ var ActivityFemale3DCG = [
 			"ZoneNaked",
 			"TargetNeeds-PenetrateItem",
 		],
+		BlockedItemTarget: "outerStrict",
 		Target: ["ItemVulva"],
 	},
 	{
@@ -81275,6 +81303,7 @@ var ActivityFemale3DCG = [
 			"ZoneNaked",
 			"TargetNeeds-PenetrateItem",
 		],
+		BlockedItemTarget: "outerStrict",
 		Target: ["ItemVulva"],
 	},
 ];

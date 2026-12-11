@@ -6294,10 +6294,14 @@ var AssetFemale3DCGExtended = {
 					Key: "g",
 					Options: [
 						{}, // g0 - None
-						{}, // g1 - Panel
 						{
 							Property: {
-								Effect: [E.GagMedium],
+								Effect: [E.BlockMouth],
+							},
+						}, // g1 - Panel
+						{
+							Property: {
+								Effect: [E.BlockMouth, E.GagMedium],
 							},
 						}, // g2 - Ballgag
 					],

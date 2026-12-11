@@ -2307,6 +2307,8 @@ function CharacterItemsForActivity(C, Activity) {
 				const gagEffects = effects ??= new Set(CommonKeys(SpeechGagLevelLookup));
 				return InventoryGetItemProperty(item, "Effect")?.some(i => gagEffects.has(i));
 			}
+			case "MouthBlockedItem":
+				return InventoryGetItemProperty(item, "Effect")?.includes("BlockMouth");
 			default:
 				return false;
 		}

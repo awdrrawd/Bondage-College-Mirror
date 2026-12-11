@@ -46,7 +46,7 @@ class CachedImage<T> {
 	new (cache: ImageCache<T>, url: string);
 
 	unload(): void;
-
+	loaded(): Promise<LoadedCachedImage<T>>;
 	get width(): number;
 	get height(): number;
 	isLoading(): boolean;

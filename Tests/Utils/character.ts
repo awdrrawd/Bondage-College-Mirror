@@ -52,9 +52,9 @@ export function appearanceReset(C: Character): void {
 /**
  * Equip the passed item bundle
  */
-export function inventoryWear(C: Character, itemBundle: ItemBundle): Item {
+export function inventoryWear(C: Character, itemBundle: ItemBundle, options?: { refresh?: boolean }): Item {
 	itemBundle = cloneDeep(itemBundle);
-	const item: null | Item = Game.InventoryWear(C, itemBundle.Name, itemBundle.Group, itemBundle.Color, itemBundle.Difficulty, null, itemBundle.Craft, false);
+	const item: null | Item = Game.InventoryWear(C, itemBundle.Name, itemBundle.Group, itemBundle.Color, itemBundle.Difficulty, null, itemBundle.Craft, options?.refresh ?? false);
 	if (item == null) {
 		throw new Error(`Failed to equip "${JSON.stringify(itemBundle)}" bundle`);
 	}

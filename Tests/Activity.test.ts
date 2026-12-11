@@ -1,9 +1,14 @@
 import { Game, character } from "./Utils";
 
 import _testParam from "./Activity.json";
+
+type TestItem = { group: AssetGroupName, asset: AssetName, type?: TypeRecord };
 const testParam = _testParam as Record<
 	keyof typeof _testParam,
-	Record<"accept", { group: AssetGroupName, name: AssetName, type?: TypeRecord }[]>
+	{
+		singleItem: (TestItem & { validTarget: ("self" | "other")[] })[],
+		multiItem: { name: string, wornItems: TestItem[], resolvedActivityItem: Record<"self" | "other", null | TestItem> }[],
+	}
 >;
 
 let char: Character;
@@ -13,8 +18,11 @@ beforeAll(async () => {
 	await Game.loadAll();
 	// Disable screen-specific activity restrictions
 	Game.ActivityAllowed = () => true;
+	Game.CharacterHasArousalEnabled = () => true;
 	char = character.create("sourceChar");
 	player = Game.Player;
+	player.Type = "player";
+	Game.PreferenceInit(char);
 });
 
 beforeEach(() => {
@@ -68,38 +76,76 @@ describe("ActivityCheckPrerequisite sibling activities", () => {
 });
 
 describe("ActivityAllowedForGroup Needs-GagItem activities", () => {
-	const targetActivities: ActivityName[] = [
+	const targetSelfActivities: ActivityName[] = [
 		"MoanGag",
 		"MoanGagTalk",
 		"MoanGagWhimper",
 		"MoanGagGroan",
 		"MoanGagAngry",
 		"MoanGagGiggle",
-		"GaggedKiss"
 	];
 
-	const targetSelfActivities: ActivityName[] = [
+	const targetActivities: ActivityName[] = [
 		"GagKiss",
 	];
 
-	it.each(testParam.needsGagItem.accept)("Target - $group/$name", ({ group, name, type }) => {
-		const item = character.inventoryWear(char, { Group: group, Name: name });
+	const singleParam = testParam.needsGagItem.singleItem.flatMap(entry => [
+		{ ...entry, name: `TargetSelf - ${entry.group}/${entry.asset}`, target: "self" as const },
+		{ ...entry, name: `Target - ${entry.group}/${entry.asset}`, target: "other" as const }
+	]);
+	it.each(singleParam)("$name", ({ name, group, asset, type, target, validTarget }) => {
+		const targetChar = target === "self" ? player : char;
+		const item = character.inventoryWear(targetChar, { Group: group, Name: asset }, { refresh: type === undefined });
 		if (type !== undefined) {
-			Game.ExtendedItemSetOptionByRecord(char, item, type, { refresh: true });
+			Game.ExtendedItemSetOptionByRecord(targetChar, item, type, { refresh: true });
 		}
 
-		const activities: ActivityName[] = Game.ActivityAllowedForGroup(char, "ItemMouth").map((i: ItemActivity) => i.Activity.Name);
-		expect(targetActivities).toEqual(expect.arrayContaining(activities));
+		const refActivityNames = target === "self" ? targetSelfActivities : targetActivities;
+		const activities: ActivityName[] = Game.ActivityAllowedForGroup(targetChar, "ItemMouth").map((i: ItemActivity) => i.Activity.Name);
+		if (validTarget.includes(target)) {
+			expect(activities).toEqual(expect.arrayContaining(refActivityNames));
+		} else {
+			expect(activities).not.toEqual(expect.arrayContaining(refActivityNames));
+		}
 	});
 
-	it.each(testParam.needsGagItem.accept)("TargetSelf - $group/$name", ({ group, name, type }) => {
-		const item = character.inventoryWear(player, { Group: group, Name: name });
-		if (type !== undefined) {
-			Game.ExtendedItemSetOptionByRecord(player, item, type, { refresh: true });
+	const multiParam = testParam.needsGagItem.multiItem.flatMap(entry => [
+		{ ...entry, name: `TargetSelf - ${entry.name}`, ref: entry.resolvedActivityItem.self, target: "self" as const },
+		{ ...entry, name: `Target - ${entry.name}`, ref: entry.resolvedActivityItem.other, target: "other" as const }
+	]);
+	it.each(multiParam)("Multi item resolving - $name", ({ name, wornItems, ref, target }) => {
+		const targetChar = target === "self" ? player : char;
+		for (const { asset, group, type } of wornItems) {
+			const item = character.inventoryWear(targetChar, { Group: group, Name: asset });
+			if (type !== undefined) {
+				Game.ExtendedItemSetOptionByRecord(targetChar, item, type, { refresh: false });
+			}
+		}
+		Game.CharacterRefresh(targetChar);
+
+		const activities: ItemActivity[] = Game.ActivityAllowedForGroup(targetChar, "ItemMouth");
+		const activityNames = new Set(activities.map(i => i.Activity.Name));
+		const refActivityNames = new Set(target === "self" ? targetSelfActivities : targetActivities);
+		const diff = refActivityNames.difference(activityNames);
+		if (ref === null) {
+			expect(diff).toEqual(refActivityNames);
+			return;
+		} else {
+			expect(diff).toEqual(new Set);
 		}
 
-		const activities: ActivityName[] = Game.ActivityAllowedForGroup(char, "ItemMouth").map((i: ItemActivity) => i.Activity.Name);
-		expect(targetSelfActivities).toEqual(expect.arrayContaining(activities));
+		const invalidActivityItems: Partial<Record<ActivityName, string | TestItem>> = {};
+		for (const activityName of refActivityNames) {
+			const activity = activities.find(a => a.Activity.Name === activityName);
+			if (!activity) {
+				invalidActivityItems[activityName] = "missing activity";
+			} else if (!activity.Item) {
+				invalidActivityItems[activityName] = "missing activity item";
+			} else if (activity.Item.Asset.Group.Name !== ref.group || activity.Item.Asset.Name !== ref.asset) {
+				invalidActivityItems[activityName] = { group: activity.Item.Asset.Group.Name, asset: activity.Item.Asset.Name };
+			}
+		}
+		expect(invalidActivityItems).toEqual({});
 	});
 });
 

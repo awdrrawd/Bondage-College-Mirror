@@ -1592,6 +1592,7 @@ type ActivityNameItem =
 	| "Scratch"
 	| "ThrowItem"
 	| "GagItem"
+	| "MouthBlockedItem"
 ;
 
 type ActivityName = ActivityNameBasic | ActivityNameItem;
@@ -1602,7 +1603,7 @@ type ActivityPrerequisite =
 	`TargetNeeds-${ActivityNameItem}` |
 	"TargetCanUseTongue" | "TargetKneeling" | "TargetMouthBlocked" | "TargetMouthOpen" | "TargetZoneAccessible" | "TargetZoneNaked" |
 	"UseArms" | "UseFeet" | "UseHands" | "UseMouth" | "UseTongue" | "VulvaEmpty" | "ZoneAccessible" | "ZoneNaked" |
-	"Sisters" | "Brothers" | "SiblingsWithDifferentGender" | "SiblingsNeutral" | "Collared"
+	"Sisters" | "Brothers" | "SiblingsWithDifferentGender" | "SiblingsNeutral" | "Collared" | "MouthBlocked"
 ;
 
 interface Activity {
@@ -1613,6 +1614,24 @@ interface Activity {
 	Prerequisite: ActivityPrerequisite[];
 	Target: AssetGroupItemName[];
 	TargetSelf?: AssetGroupItemName[] | true;
+	/**
+	 * Determines which item(s) are elligble for a `Needs-${}` or `TargetNeeds-${}` activities when dealing with multiple item candidates:
+	 * * `outer`: Pick the item candidates not blocked by any other candidates.
+	 *   Can be used for letting gag-based activities use the outer gag.
+	 * * `outerFuzzy`: Like `outer`, but if the candidates are blocked by any other worn non-candidates then those are used instead; promoting them to candidates.
+	 *   Can be used for letting gag-based activities use the outer gag or, if it's blocked by something like a hood, use that instead.
+	 * * `outerStrict`: Like `outer`, but if the candidates are blocked by any other worn non-candidates then they are invalidated.
+	 * * `inner`: Pick the item candidates not blocking any other candidates.
+	 *   Can be used for letting gag-based activites use the inner gag.
+	 * * `innerFuzzy`: Like `inner`, but if the candidates are blocking any other worn non-candidates then those are used instead; promoting them to candidates.
+	 *   Can be used for letting gag-based activites use the inner gag or, if there's a non-gagging gag underneath (e.g. the medical mask), use that instead.
+	 * * `innerStrict`: Like `inner`, but if the candidates are blocking any other worn non-candidates then they are invalidated.
+	 * * `all`: All item candidates are considered elligble.
+	 *
+	 * @default
+	 * "outerStrict"
+	 */
+	BlockedItemTarget?: "inner" | "outer" | "innerFuzzy" | "outerFuzzy" | "innerStrict" | "outerStrict" | "all";
 	/** used for setting {@link ExtendedItemAutoPunishHandled} */
 	MakeSound?: boolean;
 	/** An action that trigger when that activity is used */

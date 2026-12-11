@@ -1682,7 +1682,7 @@ var PropertyData = {
 					const numberValue = seedArray[i];
 					if (numberValue === null) {
 						return { status: "criticalError", errorDescription: [`Invalid '${this.name}[i]' stringified number '${stringValue}'`] };
-					} else if (seedArray.includes(i)) {
+					} else if (!seedArray.includes(i)) {
 						return { status: "criticalError", errorDescription: [`Missing '${this.name}' entry ${i}`] };
 					} else {
 						return { status: "ok", value: numberValue };

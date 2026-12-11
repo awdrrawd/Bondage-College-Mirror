@@ -16,8 +16,8 @@
  */
 class DirectedGraph {
 	/**
-	 * @param {T[]} vertices
-	 * @param {[T, T][]} edges
+	 * @param {readonly T[]} vertices
+	 * @param {readonly (readonly [T, T])[]} edges
 	 */
 	constructor(vertices, edges) {
 		this.vertices = vertices;
@@ -28,11 +28,10 @@ class DirectedGraph {
 
 	/**
 	 * Constructs and sets the adjacency list for this graph based on its edge definitions
-	 * @returns {Record<string, string[]>} - The adjacency list for the graph
+	 * @returns {Record<T, T[]>} - The adjacency list for the graph
 	 */
 	buildAdjacencyList() {
-		/** @type {Record<string, string[]>} */
-		const adjacencyList = {};
+		const adjacencyList = /** @type {Record<T, T[]>} */({});
 		for (const v of this.vertices) {
 			adjacencyList[v] = [];
 		}
@@ -179,8 +178,8 @@ class DirectedGraph {
 				if (w === startVertex) {
 					cycles.push(stack.concat(startVertex));
 					f = true;
-				} else if (!blocked.has(/** @type {T} */ (w))) {
-					if (cycle(/** @type {T} */ (w))) {
+				} else if (!blocked.has(w)) {
+					if (cycle(w)) {
 						f = true;
 					}
 				}
@@ -189,8 +188,8 @@ class DirectedGraph {
 				unblock(v);
 			} else {
 				for (const w of componentGraph.adjacencyList[v]) {
-					if (!blockMap.get(/** @type {T} */ (w))?.has(v)) {
-						blockMap.get(/** @type {T} */ (w))?.add(v);
+					if (!blockMap.get(w)?.has(v)) {
+						blockMap.get(w)?.add(v);
 					}
 				}
 			}
@@ -211,5 +210,69 @@ class DirectedGraph {
 		}
 
 		return cycles;
+	}
+
+	/**
+	 * Traverse up/down the graph until an extremite is reached
+	 * @param {T} node
+	 * @param {Set<readonly [to: T, from: T]>} visitedEdges Precaution against accidental cyclic graphs
+	 * @param {Set<T>} gatheredNodes
+	 * @param {boolean} forward
+	 */
+	#extremiteDFS(node, visitedEdges, gatheredNodes, forward) {
+		for (const edge of this.edges) {
+			if (visitedEdges.has(edge)) {
+				return;
+			} else {
+				visitedEdges.add(edge);
+			}
+
+			const [superNode, subNode] = edge;
+			const [toNode, fromNode] = forward ? [subNode, superNode] : [superNode, subNode];
+			if (fromNode === node) {
+				gatheredNodes.add(toNode);
+				this.#extremiteDFS(toNode, visitedEdges, gatheredNodes, forward);
+			}
+		}
+	}
+
+	/**
+	 * @param {null | readonly T[]} startingNodes
+	 * @param {"heads" | "tails"} type
+	 * @returns {Set<T>}
+	 */
+	#getExtremites(startingNodes, type) {
+		/** @type {Set<T>} */
+		const candidates = new Set(startingNodes ?? this.vertices);
+		if (startingNodes !== null) {
+			/** @type {Set<readonly [from: T, to: T]>} */
+			const visitedEdges = new Set;
+			for (const node of startingNodes) {
+				// Reach the heads/tails of the graph from the provided starting points
+				this.#extremiteDFS(node, visitedEdges, candidates, type === "tails");
+			}
+		}
+
+		// Trim any non-head/tail nodes
+		this.edges.forEach(([to, from]) => candidates.delete(type === "tails" ? to : from));
+		return candidates;
+	}
+
+	/**
+	 * Return the heads of the graph: all vertices that do not direct _to_ another vertex.
+	 * @param {null | readonly T[]} [startingNodes] If provided, only includes those tails that connect to the passed nodes; indirect or otherwise
+	 * @returns {Set<T>}
+	 */
+	getHeads(startingNodes=null) {
+		return this.#getExtremites(startingNodes, "heads");
+	}
+
+	/**
+	 * Return the tails of the graph: all vertices that are not directed _from_ another vertex.
+	 * @param {null | readonly T[]} [startingNodes] If provided, only includes those tails that connect to the passed nodes; indirect or otherwise
+	 * @returns {Set<T>}
+	 */
+	getTails(startingNodes=null) {
+		return this.#getExtremites(startingNodes, "tails");
 	}
 }

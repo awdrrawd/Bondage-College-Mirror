@@ -56,7 +56,7 @@ var InventoryItemNeckSlaveCollarTypes = [
 	},{
 		Name: "LeatherCorsetCollar",
 		Image: "LeatherCorsetCollar",
-		Property: { TypeRecord: { noarch: 12 }, Effect: ["GagNormal"], Block: ["ItemMouth", "ItemMouth2", "ItemMouth3"] },
+		Property: { TypeRecord: { noarch: 12 }, Effect: [], Block: ["ItemMouth", "ItemMouth2", "ItemMouth3"] },
 	},{
 		Name: "StrictPostureCollar",
 		Image: "StrictPostureCollar",
@@ -64,7 +64,7 @@ var InventoryItemNeckSlaveCollarTypes = [
 	},{
 		Name: "LatexPostureCollar",
 		Image: "LatexPostureCollar",
-		Property: { TypeRecord: { noarch: 14 }, Effect: ["GagNormal", "FixedHead"], Block: ["ItemMouth", "ItemMouth2", "ItemMouth3"] },
+		Property: { TypeRecord: { noarch: 14 }, Effect: ["GagNormal", "FixedHead", "BlockMouth"], Block: ["ItemMouth", "ItemMouth2", "ItemMouth3"] },
 	},{
 		Name: "HeartCollar",
 		Image: "HeartCollar",

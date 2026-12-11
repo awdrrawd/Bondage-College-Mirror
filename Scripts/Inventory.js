@@ -1224,7 +1224,7 @@ function InventoryGroupIsBlockedForCharacter(C, GroupName, Activity=false) {
 	for (const item of restraints) {
 		const blocks = [item.Asset.Block ?? [], item.Property?.Block ?? []].flat();
 		const whitelist = Activity ? [item.Asset.AllowActivityOn ?? [], item.Property?.AllowActivityOn ?? []].flat() : [];
-		if (blocks.includes(item.Asset.Group.Name) && !whitelist.includes(item.Asset.Group.Name)) {
+		if (blocks.includes(GroupName) && !whitelist.includes(GroupName)) {
 			return true;
 		}
 	}

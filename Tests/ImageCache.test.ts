@@ -199,6 +199,7 @@ describe("loaded()", () => {
 		Game.CommonFetch.mockReturnValue(response.promise);
 		const img = cache.get(URL_A);
 		const loaded = jest.fn();
+		// eslint-disable-next-line
 		img.loaded().then(loaded);
 		await flush();
 		expect(loaded).not.toHaveBeenCalled();
