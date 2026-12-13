@@ -37037,7 +37037,16 @@ var AssetFemale3DCG = [
 				Extended: true,
 				RemoveItemOnRemove: [{ Name: "X-Cross", Group: "ItemDevices" }],
 				Layer: [
-					{ Name: "Chain", ParentGroup: "", AllowTypes: { typed: 2 } },
+					{
+						Name: "Chain",
+						ParentGroup: "",
+						AllowTypes: { typed: 2 },
+						PoseMapping: {
+							...AssetPoseMapping.ItemFeet,
+							LegsClosed: PoseType.HIDE,
+							Spread: "Spread",
+						},
+					},
 					{ Name: "Cuffs" },
 				],
 			},
