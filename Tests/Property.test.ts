@@ -199,7 +199,7 @@ describe("PropertyDataEntry.validateSetLikeArray", () => {
 	});
 });
 
-describe("Object validation", () => {
+describe("Property validation", () => {
 	it("Invalid layer rotation entry", () => {
 		const entry: ItemProperty.EntryNullable<"LayerRotation"> = Game.PropertyData.LayerRotation;
 		expect(entry).not.toBe(undefined);
@@ -211,6 +211,24 @@ describe("Object validation", () => {
 		expect(output.status).toBe("error");
 		expect(output.value?.Ball).toBe(99);
 		expect(output.value?.Foo).toBe(undefined);
+	});
+});
+
+describe("Property merging", () => {
+	it("Mutually exclusive effects", () => {
+		const entry: ItemProperty.EntryNullable<"Effect"> = Game.PropertyData.Effect;
+		expect(entry).not.toBe(undefined);
+
+		const asset: Asset = Game.AssetGet("Female3DCG", "ItemMouth", "BallGag");
+		expect(asset).not.toBe(undefined);
+
+		const output = new Set(entry.union([
+			["BlindLight", "DeafTotal", "BlurLight"],
+			["BlindNormal", "DeafHeavy", "BlurTotal", "GagEasy"],
+			["BlindHeavy", "DeafNormal", "BlurNormal", "GagTotal"],
+			["BlindTotal", "DeafLight", "BlurHeavy", "GagMedium"],
+		], { asset }));
+		expect(output).toEqual(new Set(["BlindTotal", "DeafTotal", "BlurTotal", "GagTotal"]));
 	});
 });
 

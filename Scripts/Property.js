@@ -1444,6 +1444,30 @@ var PropertyData = {
 	Effect: new PropertyDataEntry("Effect", undefined,
 		{
 			..._PropertyDataArraysDefaults,
+			union(prop) {
+				const ret = new Set(prop.flat());
+
+				// When effects are mutually exclusive, ensure that one with the largest magnitude is picked (e.g. the highest gag level)
+				/** @type {[name: EffectName, magnitude: number][][]} */
+				const leveledEffects = [
+					CommonEntries(SpeechGagLevelLookup).filter(([name]) => ret.has(name)),
+					Array.from(CharacterBlindLevels).filter(([name]) => ret.has(name)),
+					Array.from(CharacterDeafLevels).filter(([name]) => ret.has(name)),
+					Array.from(CharacterBlurLevels).filter(([name]) => ret.has(name)),
+				];
+				for (const effects of leveledEffects) {
+					if (!effects.length) {
+						continue;
+					}
+					const nameMax = effects.reduce((prev, next) => prev[1] > next[1] ? prev : next)[0];
+					for (const [name] of effects) {
+						if (name !== nameMax) {
+							ret.delete(name);
+						}
+					}
+				}
+				return Array.from(ret);
+			},
 			compress(prop, { asset }) {
 				/** @type {Mandatory<ItemPropertiesMinimized, "Effect">} */
 				const ret = { Effect: /** @type {never} */(undefined) };

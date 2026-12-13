@@ -304,7 +304,7 @@ function ActivityGetBlockGraph(itemsSubset, itemsSuperset) {
  */
 function ActivityResolveBlockedItemTarget(itemCandidates, activity, C) {
 	const allItems = C.Appearance;
-	switch (activity.BlockedItemTarget ?? "strictBlock") {
+	switch (activity.BlockedItemTarget ?? "outerStrict") {
 		case "all":
 			return itemCandidates;
 		case "inner": {

@@ -67,10 +67,11 @@ class ContextualMenuManagerImpl {
 		const event = options?.event;
 		if (!event || event.shiftKey) return false;
 		const items = this.#buildMenuItems(contextType, contextData);
-		if (items.length === 0) return false;
 
 		this.#close();
-		this.#renderMenu(items, event.clientX, event.clientY);
+		if (items.length > 0) {
+			this.#renderMenu(items, event.clientX, event.clientY);
+		}
 		if (event.type === "contextmenu" && event.isTrusted) {
 			event.preventDefault();
 			event.stopPropagation();

@@ -234,7 +234,7 @@ var ContextualVanillaMenus = Object.freeze({
 				type: "button",
 				label: TextGet("CopyMessage"),
 				callback: () => ChatRoomCopyMessageText(messageElement),
-				hidden: !messageElement
+				hidden: !messageElement?.querySelector(".chat-room-message-content"),
 			},
 		];
 	},

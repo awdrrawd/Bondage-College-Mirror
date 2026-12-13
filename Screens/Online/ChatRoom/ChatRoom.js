@@ -2930,7 +2930,7 @@ function ChatRoomClick(event) {
 
 /**
  * Copy a chat message's text to the clipboard.
- * @param {HTMLElement | null} messageElement
+ * @param {Element | null} messageElement
  */
 function ChatRoomCopyMessageText(messageElement) {
 	if (!messageElement) return;
@@ -2946,9 +2946,10 @@ function ChatRoomCopyMessageText(messageElement) {
  */
 function ChatRoomMessageRightClick(event) {
 	const target = event.target instanceof HTMLElement ? event.target : null;
-	const messageElement = target?.closest(".ChatMessage");
-	if (!(messageElement instanceof HTMLElement)) return;
-	const msgNode = messageElement.querySelector("[msgid]");
+	const textArea = target?.closest("#TextAreaChatLog");
+	if (!textArea) return;
+	const messageElement = target?.closest(".ChatMessage") ?? null;
+	const msgNode = messageElement?.querySelector("[msgid]");
 	const msgId = msgNode?.getAttribute("msgid") || null;
 	ContextualMenu.show("chatMessage", { messageElement, msgId }, { event });
 }
