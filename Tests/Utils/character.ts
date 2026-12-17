@@ -70,6 +70,17 @@ export function inventoryGet(C: Character, group: AssetGroupName): Item | null {
 }
 
 /**
+ * Get the passed asset and raise if it cannot be found
+ */
+export function assetGet(groupName: AssetGroupName, assetName: AssetName): Asset {
+	const asset: null | Asset = Game.AssetGet("Female3DCG", groupName, assetName);
+	if (asset == null) {
+		throw new Error(`Unknown asset "${groupName}/${assetName}"`);
+	}
+	return asset;
+}
+
+/**
  * Convert the passed item list into item bundles, removing any undefined item properties
  */
 export function appearancePack(items: readonly Item[]): ItemBundle[] {

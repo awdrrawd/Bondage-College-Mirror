@@ -54,12 +54,15 @@ const LoginIDs = Object.freeze({
  */
 function LoginDoNextThankYou() {
 	LoginThankYou = CommonRandomItemFromList(LoginThankYou, LoginThankYouList);
-	const char = /** @type {NPCCharacter} */ (LoginCharacter);
-	CharacterRelease(char, false);
-	CharacterAppearanceFullRandom(char, undefined, false);
-	if (InventoryGet(char, "ItemNeck") != null) InventoryRemove(char, "ItemNeck", false);
-	CharacterFullRandomRestrain(char, undefined, false);
-	CharacterRefresh(char, false);
+	const char = LoginCharacter;
+	if (char) {
+		// `LoginCharacter` can still turn up as null in bondage brawl
+		CharacterRelease(char, false);
+		CharacterAppearanceFullRandom(char, undefined, false);
+		if (InventoryGet(char, "ItemNeck") != null) InventoryRemove(char, "ItemNeck", false);
+		CharacterFullRandomRestrain(char, undefined, false);
+		CharacterRefresh(char, false);
+	}
 	LoginThankYouNext = CommonTime() + 4000;
 }
 

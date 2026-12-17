@@ -204,8 +204,7 @@ describe("Property validation", () => {
 		const entry: ItemProperty.EntryNullable<"LayerRotation"> = Game.PropertyData.LayerRotation;
 		expect(entry).not.toBe(undefined);
 
-		const asset: Asset = Game.AssetGet("Female3DCG", "ItemMouth", "BallGag");
-		expect(asset).not.toBe(undefined);
+		const asset = character.assetGet("ItemMouth", "BallGag");
 
 		const output = entry.validate({ Ball: 99, Foo: 1 }, { asset });
 		expect(output.status).toBe("error");
@@ -244,6 +243,25 @@ describe("Property validation", () => {
 			expect(output.value ?? []).not.toContain("Lock");
 		}
 	});
+
+	it("ItemPropertiesValidate with an unknown property", () => {
+		const asset = character.assetGet("ItemMouth", "BallGag");
+		const status: ItemProperty.ValidationMultiOutput = Game.ItemPropertiesValidate({ foo: 1 }, asset);
+		expect(status.status).toEqual("ok");
+		expect((status.value as any).foo).toEqual(1);
+	});
+
+	it("ItemPropertiesValidate with omission", () => {
+		const asset = character.assetGet("Eyes", "Eyes1");
+
+		const status1: ItemProperty.ValidationMultiOutput = Game.ItemPropertiesValidate({ Expression: "Closed" }, asset);
+		expect(status1.status).toEqual("ok");
+		expect(status1.value.Expression).toEqual("Closed");
+
+		const status2: ItemProperty.ValidationMultiOutput = Game.ItemPropertiesValidate({ Expression: "Closed" }, asset, { omit: ["Expression"] });
+		expect(status2.status).toEqual("ok");
+		expect(status2.value.Expression).toEqual(undefined);
+	});
 });
 
 describe("Property merging", () => {
@@ -251,8 +269,7 @@ describe("Property merging", () => {
 		const entry: ItemProperty.EntryNullable<"Effect"> = Game.PropertyData.Effect;
 		expect(entry).not.toBe(undefined);
 
-		const asset: Asset = Game.AssetGet("Female3DCG", "ItemMouth", "BallGag");
-		expect(asset).not.toBe(undefined);
+		const asset = character.assetGet("ItemMouth", "BallGag");
 
 		const output = new Set(entry.union([
 			["BlindLight", "DeafTotal", "BlurLight"],

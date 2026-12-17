@@ -1,4 +1,4 @@
-import { Game } from "./Utils";
+import { Game, character } from "./Utils";
 
 beforeAll(async () => {
 	await Game.loadAll();
@@ -40,14 +40,12 @@ describe("crafting body area markers", () => {
 	});
 
 	it("lists every area a craft fits, not only the first asset's", () => {
-		const assets = ["ItemArms", "ItemLegs", "ItemFeet"].map(group => Game.AssetGet("Female3DCG", group, "HempRope"));
-		expect(assets.every(Boolean)).toBe(true);
+		const assets = (["ItemArms", "ItemLegs", "ItemFeet"] as const).map(group => character.assetGet(group, "HempRope"));
 		expect(Game.CraftingEligibleGroups({ Assets: assets })).toEqual(new Set(["ItemArms", "ItemLegs", "ItemFeet"]));
 	});
 
 	it("merges the mouth slots into the one area the grid shows", () => {
-		const assets = ["ItemMouth", "ItemMouth2", "ItemMouth3"].map(group => Game.AssetGet("Female3DCG", group, "BallGag"));
-		expect(assets.every(Boolean)).toBe(true);
+		const assets = (["ItemMouth", "ItemMouth2", "ItemMouth3"] as const).map(group => character.assetGet(group, "BallGag"));
 		expect(Game.CraftingEligibleGroups({ Assets: assets })).toEqual(new Set(["ItemMouth"]));
 	});
 
@@ -72,7 +70,7 @@ describe("filtering the item list by body area", () => {
 describe("the one area the preview wears a craft on", () => {
 	/** Hemp rope fits many areas; these three are enough to pick from */
 	function ropeAssets() {
-		return ["ItemArms", "ItemLegs", "ItemFeet"].map(group => Game.AssetGet("Female3DCG", group, "HempRope"));
+		return (["ItemArms", "ItemLegs", "ItemFeet"] as const).map(group => character.assetGet(group, "HempRope"));
 	}
 
 	it("uses the picked area when the craft fits there", () => {
@@ -87,7 +85,7 @@ describe("the one area the preview wears a craft on", () => {
 	});
 
 	it("wears a gag in one mouth slot, not all three", () => {
-		const gags = ["ItemMouth", "ItemMouth2", "ItemMouth3"].map(group => Game.AssetGet("Female3DCG", group, "BallGag"));
+		const gags = (["ItemMouth", "ItemMouth2", "ItemMouth3"] as const).map(group => character.assetGet(group, "BallGag"));
 		expect(Game.CraftingPreviewAsset({ Assets: gags }, "ItemMouth")).toBe(gags[0]);
 	});
 
@@ -120,10 +118,10 @@ describe("clearing the crafted item", () => {
 		const craft = {
 			Name: "My craft",
 			Description: "Something nice",
-			Assets: [Game.AssetGet("Female3DCG", "ItemArms", "LeatherCuffs")],
+			Assets: [character.assetGet("ItemArms", "LeatherCuffs")],
 			ItemProperty: { OverridePriority: 5 },
 			TypeRecord: { typed: 1 },
-			Lock: Game.AssetGet("Female3DCG", "ItemMisc", "MetalPadlock"),
+			Lock: character.assetGet("ItemMisc", "MetalPadlock"),
 		};
 		Game.CraftingClearAsset(craft);
 		const { Name, Description, Assets, ItemProperty, TypeRecord, Lock } = craft;

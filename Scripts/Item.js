@@ -426,8 +426,11 @@ function ItemPropertiesValidate(properties, asset, options=undefined) {
 	for (const [propName, propValue] of CommonEntries(properties)) {
 		/** @type {undefined | PropertyDataEntry<any>} */
 		const entry = PropertyData[propName];
-		if (!entry || omit.has(propName)) {
+		if (omit.has(propName)) {
+			continue;
+		} else if (!entry) {
 			// TODO: Consider bumping this to a (critical) error once `PropertyData` is complete
+			/** @type {Unknown<ItemProperties>} */(ret.value)[propName] = propValue;
 			continue;
 		}
 

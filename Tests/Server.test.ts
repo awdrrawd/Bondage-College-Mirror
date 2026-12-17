@@ -16,10 +16,7 @@ const fooAsset = {
 
 beforeAll(async () => {
 	const ret = await Game.loadAll();
-	extendedAsset = Game.AssetGet("Female3DCG", "ItemPelvis", "ModularChastityBelt");
-	if (!extendedAsset) {
-		throw new Error(`Failed to retrieve asset "ItemPelvis/ModularChastityBelt"`);
-	}
+	extendedAsset = character.assetGet("ItemPelvis", "ModularChastityBelt");
 	return ret;
 });
 
@@ -183,12 +180,11 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 	const lockParam = testParam.lock.assets.flatMap(({ asset, group, comment, type }) => {
 		return Object.entries(testParam.lock.locks).map(([lock, _data]) => {
 			const data = _data as Record<"initialItemProperty" | "itemBundleProperty" | "finalItemProperty", ItemProperties>;
-			return { name: `${lock} - ${group}/${asset} (${comment})`, assetParam: { asset, group, type }, ...data };
+			return { name: `${lock} - ${group}/${asset} (${comment})`, assetParam: { asset, group: group as AssetGroupName, type }, ...data };
 		});
 	 });
 	it.each(lockParam)("lock item: $name", ({ initialItemProperty, itemBundleProperty, finalItemProperty, assetParam }) => {
-		const asset: Asset = Game.AssetGet("Female3DCG", assetParam.group, assetParam.asset);
-		expect(asset, "asset fetching").not.toBe(null);
+		const asset = character.assetGet(assetParam.group, assetParam.asset);
 
 		const item = {
 			Asset: asset,
@@ -228,9 +224,7 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 
 	it("script item", () => {
 		const { initialItemProperty, itemBundleProperty, finalItemProperty } = testParam.itemScript;
-		const asset: Asset = Game.AssetGet("Female3DCG", "ItemScript", "Script");
-		expect(asset, "asset fetching").not.toBe(null);
-
+		const asset = character.assetGet("ItemScript", "Script");
 		const item = { Asset: asset, Property: initialItemProperty };
 		const bundle: ItemBundle = Game.ServerBundledItemFromAppearanceItem(item);
 		const itemRestored: null | Item = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
@@ -256,10 +250,8 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 				"#A37394"
 			],
 			"Property": "Temp"
-		};
-		const asset: Asset = Game.AssetGet("Female3DCG", bundle.Group, bundle.Name);
-		expect(asset, "asset fetching").not.toBe(null);
-
+		} as const;
+		const asset = character.assetGet(bundle.Group, bundle.Name);
 		const item: Item | null = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
 		expect(Object.keys(item!)).toIncludeAllMembers(["Asset", "Color", "Difficulty", "Craft", "Property"]);
 		expect(item?.Asset).toEqual(asset);
@@ -268,12 +260,10 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 	});
 
 	const baselineParam = testParam.baseline.map(({ asset, group, comment, ...rest }) => {
-		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group }, ...rest };
+		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group: group as AssetGroupName }, ...rest };
 	});
 	it.each(baselineParam)("extended item baseline without typerecord: $name", ({ initialItemProperty, itemBundleProperty, finalItemProperty, assetParam }) => {
-		const asset: Asset = Game.AssetGet("Female3DCG", assetParam.group, assetParam.asset);
-		expect(asset, "asset fetching").not.toBe(null);
-
+		const asset = character.assetGet( assetParam.group, assetParam.asset);
 		const item = { Asset: asset, Property: initialItemProperty };
 		const bundle: ItemBundle = Game.ServerBundledItemFromAppearanceItem(item);
 		const itemRestored: null | Item = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
@@ -292,12 +282,10 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 
 
 	const effectsParam = testParam.effects.map(({ asset, group, comment, ...rest }) => {
-		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group }, ...rest };
+		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group: group as AssetGroupName }, ...rest };
 	});
 	it.each(effectsParam)("items with custom effects: $name", ({ initialItemProperty, itemBundleProperty, finalItemProperty, assetParam }) => {
-		const asset: Asset = Game.AssetGet("Female3DCG", assetParam.group, assetParam.asset);
-		expect(asset, "asset fetching").not.toBe(null);
-
+		const asset = character.assetGet(assetParam.group, assetParam.asset);
 		const item = { Asset: asset, Property: initialItemProperty };
 		const bundle: ItemBundle = Game.ServerBundledItemFromAppearanceItem(item);
 		const itemRestored: null | Item = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
@@ -313,12 +301,10 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 	});
 
 	const variableHeightParam = testParam.variableHeight.map(({ asset, group, comment, ...rest }) => {
-		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group }, ...rest };
+		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group: group as AssetGroupName }, ...rest };
 	});
 	it.each(variableHeightParam)("variable height extended item: $name", ({ initialItemProperty, itemBundleProperty, finalItemProperty, assetParam }) => {
-		const asset: Asset = Game.AssetGet("Female3DCG", assetParam.group, assetParam.asset);
-		expect(asset, "asset fetching").not.toBe(null);
-
+		const asset = character.assetGet(assetParam.group, assetParam.asset);
 		const item = { Asset: asset, Property: initialItemProperty };
 		const bundle: ItemBundle = Game.ServerBundledItemFromAppearanceItem(item);
 		const itemRestored: null | Item = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
@@ -335,12 +321,10 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 	});
 
 	const overridePriorityParam = testParam.overridePriority.map(({ asset, group, comment, ...rest }) => {
-		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group }, ...rest };
+		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group: group as AssetGroupName }, ...rest };
 	});
 	it.each(overridePriorityParam)("extended item with a mutable property: $name", ({ initialItemProperty, itemBundleProperty, finalItemProperty, assetParam }) => {
-		const asset: Asset = Game.AssetGet("Female3DCG", assetParam.group, assetParam.asset);
-		expect(asset, "asset fetching").not.toBe(null);
-
+		const asset = character.assetGet(assetParam.group, assetParam.asset);
 		const item = { Asset: asset, Property: initialItemProperty };
 		const bundle: ItemBundle = Game.ServerBundledItemFromAppearanceItem(item);
 		const itemRestored: null | Item = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
@@ -360,12 +344,10 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 	});
 
 	const expressionParam = testParam.expression.map(({ asset, group, comment, ...rest }) => {
-		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group }, ...rest };
+		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group: group as AssetGroupName }, ...rest };
 	});
 	it.each(expressionParam)("expression item: $name", ({ initialItemProperty, itemBundleProperty, finalItemProperty, assetParam }) => {
-		const asset: Asset = Game.AssetGet("Female3DCG", assetParam.group, assetParam.asset);
-		expect(asset, "asset fetching").not.toBe(null);
-
+		const asset = character.assetGet(assetParam.group, assetParam.asset);
 		const item = { Asset: asset, Property: initialItemProperty };
 		const bundle: ItemBundle = Game.ServerBundledItemFromAppearanceItem(item);
 		const itemRestored: null | Item = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
@@ -383,14 +365,12 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 
 	const vibratorModeParam = Object.entries(testParam.vibratingItem.modes).map(([mode, _data]) => {
 		const asset = testParam.vibratingItem.asset;
-		const group = testParam.vibratingItem.group;
+		const group = testParam.vibratingItem.group as AssetGroupName;
 		const data = _data as Record<"initialItemProperty" | "itemBundleProperty" | "finalItemProperty", ItemProperties>;
 		return { name: `${group}/${asset} (${mode})`, assetParam: { asset, group }, ...data };
 	});
 	it.each(vibratorModeParam)("vibrating extended item: $name", ({ initialItemProperty, itemBundleProperty, finalItemProperty, assetParam }) => {
-		const asset: Asset = Game.AssetGet("Female3DCG", assetParam.group, assetParam.asset);
-		expect(asset, "asset fetching").not.toBe(null);
-
+		const asset = character.assetGet(assetParam.group, assetParam.asset);
 		const item = { Asset: asset, Property: initialItemProperty };
 		const bundle: ItemBundle = Game.ServerBundledItemFromAppearanceItem(item);
 		const itemRestored: null | Item = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
@@ -410,12 +390,10 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 	});
 
 	const slaveCollarParam = testParam.slaveCollar.map(({ asset, group, comment, ...rest }) => {
-		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group }, ...rest };
+		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group: group as AssetGroupName }, ...rest };
 	});
 	it.each(slaveCollarParam)("slave collar extended item: $name", ({ initialItemProperty, itemBundleProperty, finalItemProperty, assetParam }) => {
-		const asset: Asset = Game.AssetGet("Female3DCG", assetParam.group, assetParam.asset);
-		expect(asset, "asset fetching").not.toBe(null);
-
+		const asset = character.assetGet(assetParam.group, assetParam.asset);
 		const item = { Asset: asset, Property: initialItemProperty };
 		const bundle: ItemBundle = Game.ServerBundledItemFromAppearanceItem(item);
 		const itemRestored: null | Item = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
@@ -433,12 +411,10 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 	});
 
 	const subScreenParam = testParam.subScreen.map(({ asset, group, comment, ...rest }) => {
-		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group }, ...rest };
+		return { name: `${group}/${asset} (${comment})`, assetParam: { asset, group: group as AssetGroupName }, ...rest };
 	});
 	it.each(subScreenParam)("extended item with subscreen: $name", ({ initialItemProperty, itemBundleProperty, finalItemProperty, assetParam }) => {
-		const asset: Asset = Game.AssetGet("Female3DCG", assetParam.group, assetParam.asset);
-		expect(asset, "asset fetching").not.toBe(null);
-
+		const asset = character.assetGet(assetParam.group, assetParam.asset);
 		const item = { Asset: asset, Property: initialItemProperty };
 		const bundle: ItemBundle = Game.ServerBundledItemFromAppearanceItem(item);
 		const itemRestored: null | Item = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
@@ -456,10 +432,9 @@ describe("ServerBundledItemFromAppearanceItem", () => {
 	it("non-extended item: translations properties", () => {
 		const { initialItemProperty, itemBundleProperty, finalItemProperty } = testParam.translation_property;
 		const item = {
-			Asset: Game.AssetGet("Female3DCG", "ClothLower", "Tutu"),
+			Asset: character.assetGet("ClothLower", "Tutu"),
 			Property: initialItemProperty,
 		};
-		expect(item.Asset, "asset fetching").not.toBe(null);
 
 		const bundle: ItemBundle = Game.ServerBundledItemFromAppearanceItem(item);
 		const itemRestored: null | Item = Game.ServerBundledItemToAppearanceItem("Female3DCG", bundle);
