@@ -724,11 +724,11 @@ function ModularItemGenerateAllowLockType({ asset, modules }) {
 	const allowLockType = /** @type {Record<string, Set<number>>} */ ({ ...(asset.AllowLockType ?? {}) });
 	let allowAll = true;
 	for (const module of modules) {
-		allowLockType[module.Name] = new Set();
+		allowLockType[module.Key] = new Set();
 		for (const [i, option] of CommonEnumerate(module.Options)) {
 			const allowLock = typeof option.AllowLock === "boolean" ? option.AllowLock : asset.AllowLock;
 			if (allowLock) {
-				allowLockType[module.Name].add(i);
+				allowLockType[module.Key].add(i);
 			} else {
 				allowAll = false;
 			}
@@ -753,7 +753,7 @@ function ModularItemGenerateValidationProperties(data) {
 	const allowHide = asset.AllowHide = CommonIsArray(asset.Hide) ? asset.Hide.slice() : [];
 	const allowHideItem = asset.AllowHideItem = CommonIsArray(asset.HideItem) ? asset.HideItem.slice() : [];
 	for (const module of modules) {
-		for (const {Property} of module.Options) {
+		for (const { Property, AllowLock } of module.Options) {
 			if (Property) {
 				if (Property.Effect) CommonArrayConcatDedupe(allowEffect, Property.Effect);
 				if (Property.Block) CommonArrayConcatDedupe(allowBlock, Property.Block);
@@ -761,6 +761,7 @@ function ModularItemGenerateValidationProperties(data) {
 				if (Property.HideItem) CommonArrayConcatDedupe(allowHideItem, Property.HideItem);
 				if (Property.Tint && Array.isArray(Property.Tint) && Property.Tint.length > 0) asset.AllowTint = true;
 			}
+			if (AllowLock) CommonArrayConcatDedupe(allowEffect, ["Lock"]);
 		}
 	}
 	if (allowEffect.includes("Leash") && !allowEffect.includes("IsLeashed")) {

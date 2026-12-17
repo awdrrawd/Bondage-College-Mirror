@@ -7370,7 +7370,7 @@ function ClubCardRenderPanel() {
 		if (ClubCardLog.length == 0) {
 			const Elem = document.getElementById("CCLog");
 			if (Elem) {
-				Elem.innerHTML = "";
+				Elem.replaceChildren();
 			}
 		}
 	}

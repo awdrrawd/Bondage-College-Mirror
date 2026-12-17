@@ -1169,7 +1169,7 @@ var ChatRoomSep = {
 	},
 
 	/**
-	 * Return a {@link HTMLElement.innerHTML} representation of the separators room name
+	 * Return a {@link HTMLElement.children} representation of the separators room name
 	 * @param {HTMLDivElement} roomSep - The chat room separator
 	 * @returns {(string | HTMLElement)[]}
 	 */
@@ -5116,6 +5116,7 @@ function ChatRoomMessageDisplay(data, msg, SenderCharacter, metadata) {
 			target: data.Target,
 		},
 		innerHTML,
+		warnInnerHTML: false,
 		children: divChildren,
 		style: {
 			"--label-color": ["Emote", "Action", "Activity"].includes(data.Type) ? SenderCharacter.LabelColor : undefined,

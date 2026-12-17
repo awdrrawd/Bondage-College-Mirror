@@ -2227,7 +2227,7 @@ var CommonRegEscape = (() => {
 	// As of the time of writing a limited number of browsers have native `RegExp.escape` support
 	// See https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/escape
 	if ("escape" in RegExp && typeof RegExp.escape === "function") {
-		return RegExp.escape;
+		return /** @type {(S: string) => string} */(RegExp.escape);
 	}
 
 	const WHITESPACES = (

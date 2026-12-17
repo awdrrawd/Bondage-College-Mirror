@@ -266,7 +266,12 @@ function TypedItemGenerateAllowEffect({ asset, options, allowEffect }) {
 		...(CommonIsArray(mutableAsset.AllowEffect) ? mutableAsset.AllowEffect : []),
 		...allowEffect,
 	];
-	options.forEach(o => effects.push(...(o.Property.Effect || [])));
+	for (const { Property, AllowLock } of options) {
+		effects.push(...(Property.Effect ?? []));
+		if (AllowLock) {
+			effects.push("Lock");
+		}
+	}
 	if (effects.includes("Leash") && !effects.includes("IsLeashed")) {
 		effects.push("IsLeashed");
 	}

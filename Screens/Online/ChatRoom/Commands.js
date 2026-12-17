@@ -828,7 +828,9 @@ var CommandsHelp = {
 				{
 					tag: "span",
 					classList: ["commands-command-description"],
+					// FIXME: Move away from innerHTML assignment
 					innerHTML: description,
+					warnInnerHTML: false,
 				},
 			],
 		});
@@ -919,14 +921,18 @@ var CommandsHelp = {
 	 * @returns {void} - Nothing
 	 */
 	ShowForPartial: function ShowForPartial(low) {
-		const text = TextGet("CommandHelp").replace('KeyWord', low);
 		const helpTextElement = ElementCreate({
 			tag: "div",
 			children: [
 				{
 					tag: "span",
 					classList: ["commands-help-text"],
-					innerHTML: text
+					children: [
+						{
+							tag: "strong",
+							children: [TextGet("CommandHelp")],
+						},
+					],
 				},
 				{
 					tag: "br"
@@ -1247,7 +1253,9 @@ var CommandsChangelog = {
 			classList: ["chat-room-changelog"],
 			attributes: { id, "aria-busy": "true" },
 			dataAttributes: { start: startID, stop: stopID ?? undefined },
+			// Can't realistically move away from innerHTML assignment here
 			innerHTML: innerHTML.replace("<img", "<img loading='lazy'"),
+			warnInnerHTML: false,
 		});
 
 		// The original <h1> will eventually be removed, but keep hold of its text content for later

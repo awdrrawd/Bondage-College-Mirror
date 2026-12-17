@@ -1164,7 +1164,7 @@ function ChatSearchGetSpaceName(space) {
  */
 function ChatSearchGridUpdate(rooms) {
 	if (!ChatSearchRoomGrid) return;
-	ChatSearchRoomGrid.innerHTML = "";
+	ChatSearchRoomGrid.replaceChildren();
 	for (const [index, room] of rooms.entries()) {
 		ChatSearchCreateGridRoom(room, index);
 	}

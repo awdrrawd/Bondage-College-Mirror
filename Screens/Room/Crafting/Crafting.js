@@ -2344,7 +2344,7 @@ function CraftingExitResetElements() {
 	// Open the asset-based side panel and reset the styling of its control button
 	const assetControlButton = /** @type {null | HTMLButtonElement} */(document.getElementById(CraftingID.assetButton));
 	if (assetControlButton) {
-		assetControlButton.innerHTML = "";
+		assetControlButton.replaceChildren();
 		// FIXME: Avoid using private API like this
 		ElementButton._ParseLabel(assetControlButton.id, TextGet("SelectItem"), "bottom", { parent: assetControlButton });
 		ElementButton._ParseImage(assetControlButton.id, "./Icons/NoCraft.png", null, { parent: assetControlButton });

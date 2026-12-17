@@ -1,4 +1,4 @@
-import { Game } from "./Utils";
+import { Game, character } from "./Utils";
 
 import _valdiationTestParam from "./Property-validation.json";
 const valdiationTestParam = _valdiationTestParam as never as Record<
@@ -211,6 +211,38 @@ describe("Property validation", () => {
 		expect(output.status).toBe("error");
 		expect(output.value?.Ball).toBe(99);
 		expect(output.value?.Foo).toBe(undefined);
+	});
+
+	const allowLockParam = [
+		{ group: "ItemDevices", asset: "FurBlanketWrap", type: { typed: 2 }, archetype: "typed", lockable: true },
+		{ group: "ItemDevices", asset: "FurBlanketWrap", type: { typed: 0 }, archetype: "typed", lockable: false },
+		{ group: "ItemDevices", asset: "WoodenRack", type: { t: 5 }, archetype: "modular", lockable: true },
+		{ group: "ItemDevices", asset: "WoodenRack", type: { t: 0 }, archetype: "modular", lockable: false },
+	].map(obj => ({ ...obj, name: `- ${obj.group}/${obj.asset}/${obj.archetype} ${obj.lockable ? "lockable" : "not lockable"}` }));
+	it.each(allowLockParam)("Extended item with option-specific AllowLock values $name", ({ name, group, asset, type, lockable }) => {
+		const C = character.create(name);
+		const entry: ItemProperty.EntryNullable<"Effect"> = Game.PropertyData.Effect;
+		expect(entry).not.toBe(undefined);
+
+		const item: Item = Game.InventoryWear(C, asset, group);
+		expect(item).not.toBe(null);
+		expect(item.Asset.AllowEffect).toContain("Lock");
+		Game.ExtendedItemSetOptionByRecord(C, item, type);
+
+		Game.InventoryLock(C, item, "ExclusivePadlock");
+		if (lockable) {
+			expect(item.Property.Effect).toContain("Lock");
+		} else {
+			expect(item.Property.Effect ?? []).not.toContain("Lock");
+		}
+
+		const output = entry.validate(item.Property.Effect, { asset: item.Asset });
+		expect(output.status).toBe("ok");
+		if (lockable) {
+			expect(output.value).toContain("Lock");
+		} else {
+			expect(output.value ?? []).not.toContain("Lock");
+		}
 	});
 });
 

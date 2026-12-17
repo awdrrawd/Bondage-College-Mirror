@@ -351,7 +351,7 @@ var Layering = {
 			case "translation": {
 				const container = document.getElementById("layering-content-container");
 				if (container) {
-					container.innerHTML = "";
+					container.replaceChildren();
 					const content = Layering._GetTabContents(Layering.activeTab);
 					content.forEach(c => container.appendChild(c));
 					Layering._ApplyTranslations();
@@ -397,7 +397,7 @@ var Layering = {
 
 		const container = document.getElementById("layering-content-container");
 		if (container) {
-			container.innerHTML = "";
+			container.replaceChildren();
 			const content = Layering._GetTabContents(Layering.activeTab);
 			content.forEach(c => container.appendChild(c));
 			Layering._ApplyTranslations();
@@ -1000,7 +1000,7 @@ var Layering = {
 								this.activeTab = key;
 								const container = document.getElementById("layering-content-container");
 								if (container) {
-									container.innerHTML = "";
+									container.replaceChildren();
 									const content = this._GetTabContents(this.activeTab);
 									content.forEach(c => container.appendChild(c));
 									this._ApplyTranslations();

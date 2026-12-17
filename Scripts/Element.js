@@ -44,29 +44,6 @@ function ElementValue(elementOrId, Value) {
 }
 
 /**
- * Handles the content of a HTML element. It sets the content of the element when the Content parameter is provided or it returns the value when the parameter is omitted
- * @param {ElementHelp.ElementOrId} elementOrId - The id of the element for which we want to get/set the value.
- * @param {string} [Content] - The content/inner HTML to give to the element (if applicable)
- * @returns {string} - The content of the element (When no Content parameter was passed to the function)
- * @deprecated Use {@link ElementClearContents} or {@link ElementCreate} instead.
- */
-function ElementContent(elementOrId, Content) {
-	const e = ElementWrap(elementOrId);
-	const id = typeof elementOrId === "string" ? elementOrId : elementOrId.id;
-	if (!e) {
-		console.error("ElementContent called on a missing element: " + id.toString());
-		return "";
-	}
-
-	if (Content == null)
-		return e.innerHTML;
-
-	// eslint-disable-next-line nounsanitized/property
-	e.innerHTML = Content;
-	return "";
-}
-
-/**
  * Clears the contents of an HTML element
  * @param {ElementHelp.ElementOrId} elementOrId - The id of the element for which we want to clear the contents.
  */
@@ -101,6 +78,8 @@ const ElementNoParent = 0;
  * @returns {HTMLElementTagNameMap[T]} - The created element
  */
 function ElementCreate(options) {
+	const warnInnerHTML = options.warnInnerHTML ?? true;
+
 	const elem = document.createElement(options.tag);
 
 	for (const [k, v] of Object.entries(options.attributes ?? {})) {
@@ -137,10 +116,18 @@ function ElementCreate(options) {
 		}
 	}
 
-	// eslint-disable-next-line nounsanitized/property
-	if (options.innerHTML) { elem.innerHTML = options.innerHTML; }
+	if (options.innerHTML) {
+		if (warnInnerHTML) {
+			console.error(
+				`"innerHTML" content is passed to a ${options.tag} element without an explicit "warnInnerHTML: false" flag.`,
+				'It is generally recommend to avoid "innerHTML" setting due to being prone to XSS attacks.',
+			);
+		}
+		// eslint-disable-next-line nounsanitized/property
+		elem.innerHTML = options.innerHTML;
+	}
 
-	elem.append(...ElementParseChildren(options.children ?? []));
+	elem.append(...ElementParseChildren(options.children ?? [], warnInnerHTML));
 	if (options.parent) { options.parent.appendChild(elem); }
 	return elem;
 }
@@ -149,9 +136,10 @@ function ElementCreate(options) {
 /**
  * Convert the list of passed HTML option children into a list of nodes and/or string
  * @param {HTMLOptions<any>["children"]} children
+ * @param {boolean} [warnInnerHTML]
  * @returns {(string | Node)[]}
  */
-function ElementParseChildren(children) {
+function ElementParseChildren(children, warnInnerHTML) {
 	/** @type {(string | Node)[]} */
 	const ret = [];
 	for (const childElem of children ?? []) {
@@ -159,7 +147,7 @@ function ElementParseChildren(children) {
 			if (typeof childElem === "string" || childElem instanceof Node) {
 				ret.push(childElem);
 			} else {
-				ret.push(ElementCreate({ ...childElem }));
+				ret.push(ElementCreate({ warnInnerHTML, ...childElem }));
 			}
 		}
 	}
@@ -3520,11 +3508,10 @@ var ElementSearchQuery = {
 		options ??= {};
 		const queries = query.split(" ").map(i => i.trim()).filter(Boolean).map(i => CommonRegEscape(i));
 		if (queries.length > 0) {
-			const regex = new RegExp(queries.join("|"), 'gi');
+			const regex = new RegExp(queries.join("|"), 'gid');
 			return Array.from(elements).filter(el => {
-				const { match, innerHTML } = ElementSearchQuery._getInnerHTML(el.textContent, regex, options);
-				// eslint-disable-next-line nounsanitized/property
-				el.innerHTML = innerHTML;
+				const { match, children } = ElementSearchQuery._getChildren(el.textContent, regex, options);
+				el.replaceChildren(...children);
 				return match;
 			});
 		} else {
@@ -3549,16 +3536,27 @@ var ElementSearchQuery = {
 	 * @param {string} textContent
 	 * @param {RegExp} pattern
 	 * @param {ElementSearchQuery.Options} options
-	 * @returns {{ match: boolean, innerHTML: string }}
+	 * @returns {{ match: boolean, children: (string | Node)[] }}
 	 */
-	_getInnerHTML: function _getInnerHTML(textContent, pattern, options) {
-		if (pattern.test(textContent)) {
-			const className = options.classList?.join(" ") ?? "highlight";
-			const tag = options.tag ?? "em";
-			return { match: true, innerHTML: `${textContent.replace(pattern, match => `<${tag} class="${className}">${ChatRoomHTMLEntities(match)}</${tag}>`)}` };
-		} else {
-			return { match: false, innerHTML: ChatRoomHTMLEntities(textContent) };
+	_getChildren: function _getChildren(textContent, pattern, options) {
+		const classList = options.classList ?? ["highlight"];
+		const tag = options.tag ?? "em";
+		/** @type {(string | Node)[]} */
+		const children = [];
+		let i = 0;
+		for (const match of textContent.matchAll(pattern)) {
+			children.push(textContent.slice(i, match.index));
+			for (const extremite of (match.indices ?? [])) {
+				if (!extremite) {
+					continue;
+				}
+				const [start, stop] = extremite;
+				children.push(ElementCreate({ tag, classList, children: [textContent.slice(start, stop)] }));
+				i = stop;
+			}
 		}
+		children.push(textContent.slice(i, undefined));
+		return { match: i !== 0, children: children.filter(elem => elem !== "") };
 	},
 };
 

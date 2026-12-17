@@ -269,13 +269,18 @@ function KinkyDungeonErrorImage(src) {
 	return img;
 }
 
+/**
+ *
+ * @param {string[]} content
+ * @returns {HTMLParagraphElement}
+ */
 function KinkyDungeonErrorPreamble(content) {
 	const preamble = document.createElement("p");
-	Object.assign(preamble.style, {
+	CommonAssign(preamble.style, {
 		margin: "0 0 0.5em",
 		fontSize: "1.25em",
 	});
-	preamble.innerHTML = content.join(" ");
+	preamble.replaceChildren(...content);
 	return preamble;
 }
 
