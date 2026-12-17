@@ -11,11 +11,173 @@ This changelog follows the format outlined in [keepachangelog.com](https://keepa
 
 **Note to contributors:** To avoid merge conflicts, please don't update this file yourself in your PRs - one of the developers will update the changelog with your change before your PR is merged.
 
-* Changelog last updated: 2026-11-16
-* Last recorded PR: [#6974](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6974)
-* Last recorded commit hash: `5169f4ade98ece50518324be69c1aac6eb301ef6`
+* Changelog last updated: 2026-12-16
+* Last recorded PR: [#7113](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7113)
+* Last recorded commit hash: `6e8024d34c607cbd78f6ac87058bd83a997b2676`
 
 ## [Generated]
+
+## [R135]
+
+### [Changes]
+
+* SharShar - Added ACF Decal ([#6965](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6965))
+* SharShar - Add LMF plushies Liri, Alicia, and Andrea ([#7022](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7022))
+* SharShar - Add Rotating Anal Beads - vibrator + locking ([#7026](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7026))
+* SharShar - Add Plushie Haphi (Snep) and Plushie John (LMF) ([#7033](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7033))
+* SharShar - Add final plushie - LMF Wendle ([#7079](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7079))
+* maple - Six items no longer require a specific chest or genitals ([#7008](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7008))
+* AnsonIsTheBest - Refined and completed Bondage Club Chinese translation ([#7014](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7014))
+* LeByrneAuChocolat - Added Cable Tail, Petal Sallet and Glowing Eyes ([#7024](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7024))
+* LeByrneAuChocolat & Sera Eldritch Esper - Seasonal Hairpins, Butterfly Tattoo, 7 new plushies, Propeller hat, CT50 Mask, puppeteer strings, kotatsu, made face paints avaliable in the face markings slot ([#7080](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7080))
+* FreyaCoding - Map: exit Drawing mode when losing admin mid-edit ([#6958](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6958))
+* FreyaCoding - Add Ember Sweep and braided Viking hairstyles ([#7021](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7021))
+* FreyaCoding - Allow vibing through vac beds and VacCube ([#6980](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6980))
+* FreyaCoding - Added Nordic Style Raven Outfit ([#7072](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7072))
+* FreyaCoding - Add new Skirt and T-Shirt ([#7074](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7074))
+* FreyaCoding - Map Improved Teather Drawing ([#7082](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7082))
+* Haruhi - Add LowerBodyScars, Padded Choker, Bold Collar, HairBack86, 87 and update Cock Ring Leash, Spiked Choker, HairFront57, HairBack61b ([#6970](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6970))
+* duckduckgoose420 - Allow dynamic IsLeashed on CockRingLeash ([#6911](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6911))
+* AnonymAshy - Adding Moth Wings and Antenna ([#6964](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6964))
+* AnonymAshy - Adding EditOpacity Sepia's items. ([#6946](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6946))
+* AnonymAshy - Edit - Moth Wings ([#7097](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7097))
+* AnonymAshy - Moth edit - Switching Buttons, Adding Missing Key ([#7091](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7091))
+* AnonymAshy - Adding Heart Items and Butterfly Gag ([#7034](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7034))
+* AnonymAshy - Moth Wings - Fixing Naming, FakeEyes ([#7058](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7058))
+* Felix & Tifa & Lemmy - Adds new facial hair: Stubble Beard ([#7087](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7087))
+* Felix - Crafting QOL improvements ([#6962](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6962))
+* Felix - Customizable stickers for the Laptop ([#7054](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7054))
+* SlimeQueenSamantha - New Velvet Bunny Cabaret plushies ([#6959](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6959))
+* SlimeQueenSamantha - New LMF, ACF and Vagabond plushies ([#6945](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6945))
+* SlimeQueenSamantha - New Data Room plushie: Skye ([#7051](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7051))
+* SlimeQueenSamantha - New Fox Den plushie and a fix for see-through parts ([#7057](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7057))
+* SlimeQueenSamantha - New Pony Stables plushie ([#7098](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7098))
+* x3mmusic - serving tray position ([#7053](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7053))
+* x3mmusic - make locks colorable: ItemBoots pt1 ([#7036](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7036))
+* x3mmusic - make locks colorable: ItemBoots pt2 ([#7073](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7073))
+* x3mmusic - make locks colorable: ItemDevices ([#7019](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7019))
+* Sin - Adds Alcoholic title to the game ([#7093](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7093))
+* Sin & Kammy - Added pwo decal ([#6928](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6928))
+* Deep - Tab title name ([#7013](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7013))
+* Deep - Contextual Menu ([#6922](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6922))
+* Rama - Do not show multiple assets from the same buy group that share a name ([#7086](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7086))
+* Estsanatlehi - Move the inventory search button in the same place BCX had it ([#6991](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6991))
+* Estsanatlehi - Make the GetUp game fullscreen ([#7003](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7003))
+* Ben987 - Echo Import - Hair Back # 1, 1b, 11, 15, 16, 17, 26, 27, 34, 38, 39, 40, 41, 42, 43, 44, 45 & 50
+* Ben987 - Echo Import - Hair Front 1c & 1d
+* Ben987 - Echo Import - Hair Front 2c & 2d
+* Ben987 - Echo Import - Hair Front 3c & 3d
+* Ben987 - Echo Import - Hair Front 4c, 4d, 5c & 5d
+* Ben987 - Echo Import - Hair Front 6c, 6d, 7c & 7d
+* Ben987 - Echo Import - Hair Front 8c, 8d, 9c, 9d, 10c, 10d, 12c & 12d
+* Ben987 - Echo Import - Hair Front 14c & 14d
+* Ben987 - Echo Import - Hair Front 15b & 16b
+* Ben987 - Echo Import - Hair Front 17c, 17d & 18b
+* Ben987 - Echo Import - Hair Front 19b & 30b
+* Ben987 - Echo Import - Hair Front 31b & 32b
+* Ben987 - Echo Import - Hair Front 41c, 41d, 55b & 58b
+* Ben987 - Change Log + Credits + Patrons
+
+### [Fixes]
+
+* EllieThePink - Fix the name of the SteelGray wall tile ([#6999](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6999))
+* Lanaryx - Fix missing-text warnings after names in translated chat actions ([#6995](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6995))
+* duckduckgoose420 - Fix MCuffCollar leash held state to use dynamic IsLeashed ([#6909](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6909))
+* Nala3248 - Players stuck helping Sophie punishes Sarah and/or Amanda ([#7083](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7083))
+* x3mmusic - appearance filtering in preview mod ([#7012](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7012))
+* x3mmusic - fix SteelAnkleCuffs missing an echo layer ([#7110](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7110))
+* FreyaCoding - recoloring of single-tile pink couch ([#7017](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7017))
+* FreyaCoding - kitchen map asset connections for sink with water ([#7018](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7018))
+* FreyaCoding - Changed Map Object Settings to fit better on the Map ([#7081](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7081))
+* FreyaCoding - map effect stretch on chat resize and effect overwrite sync. ([#7085](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7085))
+* Felix - Map rooms and pasted maps with unknown tiles or objects load instead of breaking ([#6977](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6977))
+* Felix - Fix the map chat resizer staying on screen after leaving a map room ([#6982](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6982))
+* Felix - Fix laptop stickers not showing up right away, the wrong image for Whiskers and Ball Gag, and the white skull sticker in the picker ([#7088](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7088))
+* Deep - fix argument completion crash ([#6983](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6983))
+* Deep - decrease font size ([#6988](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6988))
+* Deep - infosheet ([#6996](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6996))
+* Deep - preference - images stretched ([#6997](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6997))
+* Deep - infosheet - update layout and sections.. again ([#7011](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7011))
+* Rama - Fix two appearance items having restraint-only effects ([#6984](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6984))
+* Rama - Ensure that null/empty expressions appear at the start of the expression list ([#6989](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6989))
+* Rama - Revert the `interactive-widget` viewport change ([#6990](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6990))
+* Rama - Ensure that `ExtendedItemInit()` log messages are fully stringified ([#6992](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6992))
+* Rama - Fix missing subset evaluation logic for the typerecord ([#6993](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6993))
+* Rama - Fix a double counting issue with of two properties in successive `ExtendedItemInit()` calls ([#6994](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6994))
+* Rama - Fix lock `...Init()` functions failing to add the `"Lock"` effect in certain cases ([#7002](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7002))
+* Rama - Fix the layering screen throwing when encountering undefined `OverridePriority`s ([#7004](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7004))
+* Rama - Fix the `Random` mode of vibrators starting with a -1 `Intensity` ([#7010](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7010))
+* Rama - Fix potentially missing character data in `ExtendedItemCustomChatPrefix()` ([#7009](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7009))
+* Rama - Fix the validation logic of a handful of item properties ([#7007](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7007))
+* Rama - Fix text and variable height archetypes using invalid item property fallback values ([#7015](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7015))
+* Rama - Fix `UseRemote` and `ShockItem` activity logic ([#7023](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7023))
+* Rama - Fix `CharacterSetFacialExpression()` assigning nested item color arrays ([#7027](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7027))
+* Rama - Ensure that the `RemoveTimer` validation actually looks at the lock's `Asset.MaxTimer` ([#7042](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7042))
+* Rama - Stop `LoginKeyDown()` from firing whenever another element is focused ([#7041](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7041))
+* Rama - Fix BC breaking `<dialog>` Esc key press handling ([#7040](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7040))
+* Rama - Fix the dialog `colorExpression` menu failing to handle exits ([#7039](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7039))
+* Rama - Fix `ActivityIsItemActivity()` failing to handle nullish values ([#7055](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7055))
+* Rama - Ensure that the `CommonGetFontName()` cache is reset upon updating the font ([#7060](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7060))
+* Rama - Ensure that the `AppearanceItem` item constructors initialize the difficulty to `Asset.Difficulty` ([#7067](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7067))
+* Rama - Fix the chat log scroll position failing to be preserved on resize ([#7090](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7090))
+* Rama - Fix `Asset.AllowActivityOn` being applied in an inter- rather than intra-item fashion ([#7095](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7095))
+* Rama - Fix a broken `LockPickSeed` validation check ([#7100](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7100))
+* Rama - Fix the inadequate Block resolving of item-based activities ([#7101](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7101))
+* Rama - Fix `InventoryGroupIsBlockedForCharacter()` checking the wrong group ([#7103](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7103))
+* Rama - Prevent mutually exclusive magnitude-based item effects from appearing more than once ([#7106](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7106))
+* Rama - Hide the context menu `CopyMessage` button if an element's content cannot be coppied ([#7107](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7107))
+* Rama - Fix `Activity.BlockItemTarget` not being properly treated as optional ([#7109](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7109))
+* Rama - Fix extended item option-specific `AllowLock` values failing to make it into the asset's `AllowEffect` array ([#7111](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7111))
+* Rama - Get rid of all remaining `innerHTML` usage where possible ([#7113](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7113))
+* Estsanatlehi - Fix a bunch of issues with sensory deprivation ([#7062](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7062))
+* Estsanatlehi - Fix ChatRoomGetCharacter not resolving names ([#7063](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7063))
+* Estsanatlehi - Fix DrawCharacter destination canvas' inconsistency ([#7068](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7068))
+* Estsanatlehi - Fix the broken SteelGray tile after rename ([#7031](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7031))
+* Estsanatlehi - Move the keybinding sorting to the UI ([#7047](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7047))
+* Estsanatlehi - Move tab name setting and fix preference persistence bug ([#7044](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7044))
+* Estsanatlehi - Fix BondageBrawl not starting right ([#6985](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6985))
+* Estsanatlehi - Brawl 2 ([#6987](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6987))
+* Estsanatlehi - Return undefined for unknown animations in Platform ([#7006](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7006))
+* Estsanatlehi - Fix the lockpicking never completing ([#7005](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7005))
+* Ben987 - InventoryID Fix
+
+### [Technical]
+
+* AnonymAshy - Edit Heartchastity removing duplicate pngs ([#7096](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7096))
+* Felix - Load Common.js before ChatRoom.js in the ChatRoom test ([#7076](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7076))
+* Felix - Add a generic test for CommonDrawWithLayerTransforms ([#7077](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7077))
+* Felix - Add InventoryID 1449 to the known holes ([#7089](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7089))
+* Felix - Fix CI asset checks after Alpha 3 ([#7092](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7092))
+* x3mmusic - CI ([#7020](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7020))
+* Rama - Fix `CommonStringShuffle()` random indices failing to be integers ([#6976](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6976))
+* Rama - Ensure that all items with a gag effect are eligible for `Needs-GagItem`-based activities ([#6981](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6981))
+* Rama - Add preliminary TS7 support ([#6978](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6978))
+* Rama - Deduplicate item property validation ([#6986](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6986))
+* Rama - Expand the lists of expected CSS features with the `:has()` pseudo-class ([#7029](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7029))
+* Rama - Throw an error when attempting to assign nullish item properties ([#7048](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7048))
+* Rama - Minor graphical preference style changes ([#7043](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7043))
+* Rama - Consolidate the handling of font sizes. ([#7037](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7037))
+* Rama - Allow `...Click` and `...Run` screen functions to be optional ([#7059](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7059))
+* Rama - Expose html options to the `ElementDOMScreen` API ([#7061](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7061))
+* Rama - Add an `omit` parameter to `ItemPropertiesDecompress()` ([#7066](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7066))
+* Rama - Improve validation-related error logging ([#7071](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7071))
+* Rama - Make the character appearance readonly and add appropriate helpers ([#7069](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7069))
+* Rama - Verify browser support for expected CSS features ([#7000](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7000))
+* Rama - Add a test to verify that the first `AllowExpression` element is `null` (empty expression) ([#7001](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7001))
+* Rama - Let eslint allow `never` values in template strings ([#7056](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7056))
+* Rama - Fix missing layer names ([#7065](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7065))
+* Rama - Add a TS emit test ([#6979](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6979))
+* Rama - Fix typing issues in the test suite ([#7032](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7032))
+* Rama - Misc type improvements ([#7070](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7070))
+* Estsanatlehi - Streamline the copy/paste handling code to report clipboard problems ([#7016](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7016))
+* Estsanatlehi - Make AssetCheck run the InventoryID consistency checks ([#7035](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7035))
+* Estsanatlehi - Streamline `ChatRoomSyncCharacter` & `ChatRoomSyncSingle` ([#7050](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7050))
+* Estsanatlehi - Move the thank you list into its own CSV file ([#7046](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7046))
+* Estsanatlehi - Simplify arousal entrypoint ([#7045](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7045))
+* Estsanatlehi - Improve DrawCharacter ([#7030](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7030))
+* Estsanatlehi - Fix CI ([#7052](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7052))
+* Estsanatlehi - Overhaul image minification script ([#6952](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6952))
+* Estsanatlehi - Renumber the new assets ([#7028](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/7028))
 
 ## [R134]
 
@@ -41,7 +203,7 @@ This changelog follows the format outlined in [keepachangelog.com](https://keepa
 * FreyaCoding - Map: Added Recolor Options for a lot of Decoration Furniture ([#6930](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6930))
 * duckduckgoose420 - Allow dynamic IsLeashed on PelvisChainLeash ([#6910](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6910))
 * Bruh & Tifa & Felix - Adds new item: Frog Hat ([#6895](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6895))
-* Felix - Club Card Chinese translation update by Lumi ([#6969](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6969))
+* Felix & Lumi - Club Card Chinese translation update ([#6969](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6969))
 * x3mmusic - make locks colorable: ItemMouth ([#6840](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6840))
 * x3mmusic - Add panties mask as hood option ([#6816](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6816))
 * x3mmusic - Another batch of missing stuff ([#6793](https://gitgud.io/BondageProjects/Bondage-College/-/merge_requests/6793))
