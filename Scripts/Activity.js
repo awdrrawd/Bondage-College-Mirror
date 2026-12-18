@@ -593,9 +593,10 @@ function ActivitySetArousal(C, Progress) {
  * @param {AssetGroupItemName} Zone - The target zone of the activity
  * @param {number} Progress - Progress to set
  * @param {Asset | null} [Asset] - The asset used to perform the activity
+ * @param {boolean} [OnOther] - Whether the arousal comes from the player performing the activity on someone else
  * @returns {void} - Nothing
  */
-function ActivitySetArousalTimer(C, Activity, Zone, Progress, Asset) {
+function ActivitySetArousalTimer(C, Activity, Zone, Progress, Asset, OnOther=false) {
 
 	// If there's already a progress timer running, we add it's value but divide it by 2 to lessen the impact, the progress must be between -25 and 25
 	Progress = Math.round((C.ArousalSettings.ProgressTimer / 2) + Progress);
@@ -605,7 +606,7 @@ function ActivitySetArousalTimer(C, Activity, Zone, Progress, Asset) {
 	let Max = ((Activity == null || Activity.MaxProgress == null) || (Activity.MaxProgress > 100)) ? 100 : Activity.MaxProgress;
 	if (Max > 95 && !PreferenceGetZoneOrgasm(C, Zone)) Max = 95;
 	// For activities on other, it cannot go over 2/3
-	if (Max > 67 && C.IsPlayer()) {
+	if (Max > 67 && OnOther) {
 		if (["PenetrateSlow", "PenetrateFast"].includes(Activity?.Name ?? "") && Asset && Asset.Group.Name === "Pussy" && Asset.Name === "Penis") {
 			// If it's a penis penetration, don't cap it. This makes the cap either 100 or 95, depending on the character orgasm setting
 			Max = PreferenceGetZoneOrgasm(Player, "ItemVulva") ? 100 : 95;
@@ -955,7 +956,7 @@ function ActivityRunSelf(Source, Target, Activity, Group, Asset) {
 	let Factor = (PreferenceGetActivityFactor(Player, Activity.Name, false) * 5) - 10; // Check how much the player likes the activity, from -10 to +10
 	Factor = Factor + Math.floor((Math.random() * 8)); // Random 0 to 7 bonus
 	if (Target.IsLoverOfPlayer()) Factor = Factor + Math.floor((Math.random() * 8)); // Another random 0 to 7 bonus if the target is the player's lover
-	ActivitySetArousalTimer(Player, Activity, Group.Name, Factor, Asset);
+	ActivitySetArousalTimer(Player, Activity, Group.Name, Factor, Asset, true);
 }
 
 /**

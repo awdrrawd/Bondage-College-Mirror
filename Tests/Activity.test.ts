@@ -170,3 +170,27 @@ describe("ActivityAllowedForGroup ShockItem", () => {
 		expect(activities).not.toContain("ShockItem");
 	});
 });
+
+describe("ActivitySetArousalTimer", () => {
+	let masturbateHand: Activity;
+
+	beforeAll(() => {
+		masturbateHand = Game.AssetGetActivity("Female3DCG", "MasturbateHand");
+		Game.PreferenceInit(player);
+	});
+
+	beforeEach(() => {
+		player.ArousalSettings.Progress = 60;
+		player.ArousalSettings.ProgressTimer = 0;
+	});
+
+	it("does not cap activities done to the player at 67", () => {
+		Game.ActivitySetArousalTimer(player, masturbateHand, "ItemVulva", 25, null);
+		expect(player.ArousalSettings.ProgressTimer).toBe(25);
+	});
+
+	it("caps the player's arousal at 67 when they do the activity on someone else", () => {
+		Game.ActivitySetArousalTimer(player, masturbateHand, "ItemVulva", 25, null, true);
+		expect(player.ArousalSettings.ProgressTimer).toBe(7);
+	});
+});
