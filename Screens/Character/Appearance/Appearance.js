@@ -186,7 +186,15 @@ function CharacterAppearanceSetDefault(C) {
 	// Resets the current appearance and prepares the assets
 	if (!AppearanceGroupAllowed(C, "ALL")) return;
 	C.PoseMapping = {};
-	InventoryReplaceAppearance(C, [], { neverFallback: true });
+
+	/** @type {Item[]} */
+	const defaultItems = [];
+	for (const [group, [asset]] of AssetGetAllAppearanceForCharacter(C)) {
+		if (asset.Group.IsDefault && !InventoryGet(C, group)) {
+			defaultItems.push(AppearanceItem.fromAsset(asset));
+		}
+	}
+	InventoryReplaceAppearance(C, defaultItems, { neverFallback: true });
 
 	// Loads the new character canvas and just refresh the entire thing
 	CharacterRefresh(C, false, false);

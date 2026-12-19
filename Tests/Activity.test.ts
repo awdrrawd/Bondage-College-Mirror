@@ -150,23 +150,34 @@ describe("ActivityAllowedForGroup Needs-GagItem activities", () => {
 });
 
 describe("ActivityAllowedForGroup ShockItem", () => {
-	it("With remote", () => {
+	it("With TriggerShock and remote", () => {
 		character.inventoryWear(player, { Group: "ItemNeck", Name: "ShockCollar" });
 		character.inventoryWear(player, { Group: "ItemHandheld", Name: "ShockRemote" });
 		const activities: ActivityName[] = Game.ActivityAllowedForGroup(player, "ItemNeck").map((i: ItemActivity) => i.Activity.Name);
 		expect(activities).toContain("ShockItem");
 	});
 
-	it("With remote (invalid target group)", () => {
+	it("With TriggerShock and remote (invalid target group)", () => {
 		character.inventoryWear(player, { Group: "ItemNeck", Name: "ShockCollar" });
 		character.inventoryWear(player, { Group: "ItemHandheld", Name: "ShockRemote" });
 		const activities: ActivityName[] = Game.ActivityAllowedForGroup(player, "ItemArms").map((i: ItemActivity) => i.Activity.Name);
 		expect(activities).not.toContain("ShockItem");
 	});
 
-	it("Without remote", () => {
+	it("With TriggerShock and without remote", () => {
 		character.inventoryWear(player, { Group: "ItemNeck", Name: "ShockCollar" });
 		const activities: ActivityName[] = Game.ActivityAllowedForGroup(player, "ItemNeck").map((i: ItemActivity) => i.Activity.Name);
+		expect(activities).not.toContain("ShockItem");
+	});
+
+	it("Without TriggerShock and with ShockItem", () => {
+		character.inventoryWear(player, { Group: "ItemHandheld", Name: "CattleProd" });
+		const activities: ActivityName[] = Game.ActivityAllowedForGroup(player, "ItemArms").map((i: ItemActivity) => i.Activity.Name);
+		expect(activities).toContain("ShockItem");
+	});
+
+	it("Without TriggerShock and without ShockItem", () => {
+		const activities: ActivityName[] = Game.ActivityAllowedForGroup(player, "ItemArms").map((i: ItemActivity) => i.Activity.Name);
 		expect(activities).not.toContain("ShockItem");
 	});
 });

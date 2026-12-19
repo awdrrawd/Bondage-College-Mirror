@@ -25,7 +25,7 @@ var ContextualVanillaMenus = Object.freeze({
 				label: TextGet("ChangeClothes"),
 				icon: "Icons/Dress.png",
 				callback: () => ChatRoomAppearanceLoadCharacter(char),
-				hidden: !Player.CanChangeClothesOn(char)
+				hidden: outOfRange || !Player.CanChangeClothesOn(char)
 			},
 			{
 				type: "button",
@@ -100,55 +100,55 @@ var ContextualVanillaMenus = Object.freeze({
 						type: "button",
 						label: TextGet("FriendNoNotification"),
 						callback: () => ChatRoomListUpdate(Player.FriendList, true, memberNumber),
-						hidden: ChatRoomCanRemoveFriend(char),
+						hidden: !ChatRoomCanAddFriend(char),
 					},
 					{
 						type: "button",
 						label: TextGet("FriendNotification"),
 						callback: () => ChatRoomListUpdate(Player.FriendList, true, memberNumber, "FriendRequest"),
-						hidden: ChatRoomCanRemoveFriend(char),
+						hidden: !ChatRoomCanAddFriend(char),
 					},
 					{
 						type: "button",
 						label: TextGet("Unfriend"),
 						callback: () => ChatRoomListUpdate(Player.FriendList, false, memberNumber),
-						hidden: ChatRoomCanAddFriend(char),
+						hidden: !ChatRoomCanRemoveFriend(char),
 					},
 					{
 						type: "button",
 						label: TextGet("Whitelist"),
 						callback: () => ChatRoomListUpdate(Player.WhiteList, true, memberNumber),
-						hidden: ChatRoomCanRemoveWhiteList(char),
+						hidden: !ChatRoomCanAddWhiteList(char),
 					},
 					{
 						type: "button",
 						label: TextGet("Unwhitelist"),
 						callback: () => ChatRoomListUpdate(Player.WhiteList, false, memberNumber),
-						hidden: ChatRoomCanAddWhiteList(char),
+						hidden: !ChatRoomCanRemoveWhiteList(char),
 					},
 					{
 						type: "button",
 						label: TextGet("Blacklist"),
 						callback: () => ChatRoomListUpdate(Player.BlackList, true, memberNumber),
-						hidden: ChatRoomCanRemoveBlackList(char),
+						hidden: !ChatRoomCanAddBlackList(char),
 					},
 					{
 						type: "button",
 						label: TextGet("Unblacklist"),
 						callback: () => ChatRoomListUpdate(Player.BlackList, false, memberNumber),
-						hidden: ChatRoomCanAddBlackList(char),
+						hidden: !ChatRoomCanRemoveBlackList(char),
 					},
 					{
 						type: "button",
 						label: TextGet("Ghost"),
 						callback: () => ChatRoomListUpdate(Player.GhostList, true, memberNumber),
-						hidden: ChatRoomCanRemoveGhost(char),
+						hidden: !ChatRoomCanAddGhost(char),
 					},
 					{
 						type: "button",
 						label: TextGet("Unghost"),
 						callback: () => ChatRoomListUpdate(Player.GhostList, false, memberNumber),
-						hidden: ChatRoomCanAddGhost(char),
+						hidden: !ChatRoomCanRemoveGhost(char),
 					},
 				],
 				hidden: char.IsPlayer()

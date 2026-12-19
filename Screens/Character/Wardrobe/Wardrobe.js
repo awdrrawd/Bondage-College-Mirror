@@ -795,7 +795,8 @@ function WardrobeFastLoad(C, W, Update = false, Options = {}) {
 		if (!InventoryAvailable(Player, A.Name, A.Group.Name)) continue;
 		if (!WardrobeGroupAccessible(C, A.Group, { ExcludeNonCloth: true })) continue;
 
-		const item = CharacterAppearanceSetItem(C, w.Group, A, { color: w.Color, initExtendedItem: false });
+		// _only_ initialize extended items when we're not overriding them with custom properties
+		const item = CharacterAppearanceSetItem(C, w.Group, A, { color: w.Color, initExtendedItem: !w.Property });
 		if (item && w.Property) {
 			item.Property = ItemPropertiesDecompress(item, w.Property, { C, omit: ["Expression"] });
 		}

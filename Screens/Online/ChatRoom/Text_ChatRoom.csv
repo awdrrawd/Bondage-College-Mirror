@@ -227,7 +227,9 @@ Move,Move
 CopyMessage,Copy message
 Relations,Relations
 Blacklist,Blacklist
+Unblacklist,Unblacklist
 Ghost,Ghost and ignore
+Unghost,Unghost
 FriendNotification,Friend with notification
 FriendNoNotification,Friend without notification
 Unfriend,Unfriend

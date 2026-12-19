@@ -431,14 +431,16 @@ function ActivityAllowedForGroup(character, groupname) {
 		let targetNeedsItem = activity.Prerequisite.find(p => p.startsWith("TargetNeeds-"));
 		let needsItem = activity.Prerequisite.find(p => p.startsWith("Needs-"));
 
-		if (activity.Name === "ShockItem") {
-			const remote = (targetedItem && InventoryItemHasEffect(targetedItem, "ReceiveShock")) ? Player.Appearance.find(a => InventoryItemHasEffect(a, "TriggerShock")) : undefined;
-			if (remote) {
-				ActivityLog(`${Player.Name} on ${character.Name}, act: ${activity.Name}: can trigger shock, adding in`);
-				return allowedActivities.concat({ Activity: activity, Item: remote, Group: group.Name });
-			} else {
-				return allowedActivities;
-			}
+		const viaShockRemote = (
+			activity.Name === "ShockItem"
+			&& targetedItem
+			&& InventoryItemHasEffect(targetedItem, "ReceiveShock")
+		) ? Player.Appearance.find(a => InventoryItemHasEffect(a, "TriggerShock")) : undefined;
+
+		if (viaShockRemote) {
+			// Special casing for triggering shocks via a `TriggerShock` item on a `ReceiveShock` item
+			ActivityLog(`${Player.Name} on ${character.Name}, act: ${activity.Name}: can trigger shock, adding in`);
+			return allowedActivities.concat({ Activity: activity, Item: viaShockRemote, Group: group.Name });
 		} else {
 			if (needsItem) {
 				const needsItemActivity = /** @type {ActivityNameItem} */(needsItem.substring(6));

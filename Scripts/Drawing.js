@@ -518,7 +518,7 @@ function DrawCharacter(C, X, Y, Zoom, options, legacyCanvas) {
  * @param {number} [options.fontSizeZoom]
  */
 function DrawCharacterName(C, X, Y, Zoom, options) {
-	let { canvas = MainCanvas, fontSizeZoom = Zoom } = options ?? {};
+	let { canvas = MainCanvas, fontSizeZoom = 1 } = options ?? {};
 	const currentFont = canvas.font;
 	const currentAlign = canvas.textAlign;
 	const currentBaseline = canvas.textBaseline;
