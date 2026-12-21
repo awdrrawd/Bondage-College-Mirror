@@ -280,3 +280,66 @@ describe("editor selection", () => {
 		resetEditor();
 	});
 });
+
+describe("Nordic braided border", () => {
+	it.each([
+		["", "BorderHorizontal", 0], ["E", "BorderHorizontal", 0], ["W", "BorderHorizontal", 0], ["EW", "BorderHorizontal", 0],
+		["N", "BorderHorizontal", 90], ["S", "BorderHorizontal", 90], ["NS", "BorderHorizontal", 90],
+		["ES", "Corner", 0], ["SW", "Corner", 90], ["NW", "Corner", 180], ["NE", "Corner", 270],
+		["ESW", "Tee", 0], ["NSW", "Tee", 90], ["NEW", "Tee", 180], ["NES", "Tee", 270],
+		["NESW", "Cross", 0],
+	] as const)("connects to '%s' and updates when erased", (directions, style, rotation) => {
+		const map = Game.MapManager.Map;
+		const border = Game.MapDataGetTile(183);
+		map.setTile(2, 2, border);
+		map.setTile(1, 1, border);
+		const offsets = { N: [2, 1], E: [3, 2], S: [2, 3], W: [1, 2] };
+		for (const [direction, [x, y]] of Object.entries(offsets)) {
+			if (directions.includes(direction)) map.setTile(x, y, border);
+		}
+		const image = Game.ChatRoomMapViewResolveTile(border, 2, 2, false);
+		expect(image.Style).toBe("NordicBraided" + style);
+		expect(image.Rotation ?? 0).toBe(rotation);
+		for (const [x, y] of Object.values(offsets)) map.setTile(x, y, Game.MapDataGetTile(180));
+		expect(Game.ChatRoomMapViewResolveTile(border, 2, 2, false).Style).toBe("NordicBraidedBorderHorizontal");
+	});
+
+	it("does not wrap across rows", () => {
+		const border = Game.MapDataGetTile(183);
+		Game.MapManager.Map.setTile(Game.ChatRoomMapViewWidth - 1, 0, border);
+		Game.MapManager.Map.setTile(0, 2, border);
+		expect(Game.ChatRoomMapViewResolveTile(border, 0, 1, false)).toMatchObject({ Style: border.Style, Rotation: 90 });
+	});
+});
+
+it("draws the connected border through the grid renderer with a single placeable ID", () => {
+	const map = Game.MapManager.Map;
+	const border = Game.MapDataGetTile(183);
+	for (const [x, y] of [[1, 2], [2, 2], [3, 2], [2, 3]]) map.setTile(x, y, border);
+	const draw = jest.fn();
+	const mocks = {
+		ChatRoomMapViewCollision: () => {},
+		ChatRoomMapViewDrawTethers: () => {},
+		ChatRoomPlayerIsAdmin: () => false,
+		ChatRoomCharacter: [],
+		ChatRoomMapViewPerceptionRange: 5,
+		MouseIn: () => false,
+		DrawGetImage: (url: string) => url,
+		DrawImageResize: draw,
+		DrawRect: () => {},
+		MainCanvas: {},
+		CommonGetFont: () => "12px sans-serif",
+	};
+	const saved = Object.fromEntries(Object.keys(mocks).map(key => [key, Reflect.get(Game, key)]));
+	try {
+		Object.assign(Game, mocks);
+		Game.ChatRoomMapViewDrawGrid(0, 0, 1100, 1100);
+		expect(draw).toHaveBeenCalledWith("Assets/Map/Tiles/Floor/NordicBraidedTee.png", 700, 700, 100, 100, { Rotation: 0 });
+		expect(draw).toHaveBeenCalledWith("Assets/Map/Tiles/Floor/NordicBraidedBorderHorizontal.png", 700, 800, 100, 100, { Rotation: 90 });
+		map.setTile(2, 1, border);
+		Game.ChatRoomMapViewDrawGrid(0, 0, 1100, 1100);
+		expect(draw).toHaveBeenCalledWith("Assets/Map/Tiles/Floor/NordicBraidedCross.png", 700, 700, 100, 100, { Rotation: undefined });
+	} finally {
+		Object.assign(Game, saved);
+	}
+});

@@ -337,6 +337,10 @@ const AssetsMapDataTiles = [
 	{ ID: 108, Type: "Floor", Style: "Tatami", Name: "Tatami Mat"},
 
 	{ ID: 110, Type: "Floor", Style: "Stone", Name: "Stone"},
+	{ ID: 111, Type: "Floor", Style: "WhiteMarble", Name: "White Marble" },
+	{ ID: 112, Type: "Floor", Style: "DarkGranite", Name: "Dark Granite" },
+	{ ID: 113, Type: "Floor", Style: "PaleLimestone", Name: "Pale Limestone" },
+	{ ID: 114, Type: "Floor", Style: "ConcreteSlabs", Name: "Concrete Slabs" },
 	{ ID: 115, Type: "Floor", Style: "Pavement", Name: "Pavement"},
 	{ ID: 120, Type: "Floor", Style: "Ceramic", Name: "Ceramic"},
 	{ ID: 121, Type: "Floor", Style: "CeramicDark", Name: "Dark Ceramic"},
@@ -345,6 +349,21 @@ const AssetsMapDataTiles = [
 	{ ID: 170, Type: "Floor", Style: "HexBlue", Name: "Blue Hex"},
 	{ ID: 171, Type: "Floor", Style: "HexPurple", Name: "Purple Hex"},
 	{ ID: 172, Type: "Floor", Style: "Machine", Name: "Machine"},
+	{ ID: 180, Type: "Floor", Style: "NordicAncientSlabs", Name: "Nordic Ancient Slabs" },
+	{ ID: 181, Type: "Floor", Style: "NordicKnotwork", Name: "Nordic Knotwork" },
+	{ ID: 182, Type: "Floor", Style: "NordicRunicCircle", Name: "Nordic Runic Circle" },
+	{ ID: 183, Type: "Floor", Style: "NordicBraidedBorderHorizontal", Name: "Nordic Braided Border",
+		ConnectedImage({ North, East, South, West }) {
+			if (North && East && South && West) return { Style: "NordicBraidedCross" };
+			if (North && South && (East || West)) return { Style: "NordicBraidedTee", Rotation: East ? 270 : 90 };
+			if (East && West && (North || South)) return { Style: "NordicBraidedTee", Rotation: North ? 180 : 0 };
+			if ((North || South) && (East || West)) {
+				return { Style: "NordicBraidedCorner", Rotation: South ? (East ? 0 : 90) : (East ? 270 : 180) };
+			}
+			return { Style: this.Style, Rotation: North || South ? 90 : 0 };
+		},
+	},
+
 	{ ID: 199, Type: "Floor", Style: "HalfWall", BlockVision: true, CanEnter: () => false, Name: "Half Wall"},
 
 	{ ID: 200, Type: "FloorExterior", Style: "Dirt", Name: "Dirt"},
@@ -355,6 +374,10 @@ const AssetsMapDataTiles = [
 	{ ID: 235, Type: "FloorExterior", Style: "Asphalt", Name: "Asphalt"},
 	{ ID: 240, Type: "FloorExterior", Style: "Snow", Name: "Snow"},
 	{ ID: 250, Type: "FloorExterior", Style: "StoneSquareGray", Name: "Gray Stone Squares"},
+	{ ID: 251, Type: "FloorExterior", Style: "Flagstone", Name: "Flagstone" },
+	{ ID: 252, Type: "FloorExterior", Style: "Cobblestone", Name: "Cobblestone" },
+	{ ID: 253, Type: "FloorExterior", Style: "CrackedSlate", Name: "Cracked Slate" },
+	{ ID: 254, Type: "FloorExterior", Style: "MossyStone", Name: "Mossy Stone" },
 	{ ID: 260, Type: "FloorExterior", Style: "ScatteredLeaves", Name: "Scattered Leaves"},
 	{ ID: 270, Type: "FloorExterior", Style: "ScatteredLeavesDirt", Name: "Scattered Leaves On Dirt"},
 	{ ID: 280, Type: "FloorExterior", Style: "ScatteredLeavesThick", Name: "Dense Leaves"},

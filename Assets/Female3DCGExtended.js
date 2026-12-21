@@ -2240,6 +2240,10 @@ var AssetFemale3DCGExtended = {
 				Option: "BodyMarkingsFacePaintsOption",
 			},
 		}, //FacePaints
+		Glitter: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: { GroupName: "Mask", AssetName: "Glitter" },
+		}, // Glitter
 	},
 	HairFront: {
 		HairFront56: {
@@ -2643,45 +2647,8 @@ var AssetFemale3DCGExtended = {
 		}, // Scarf
 		Glitter: {
 			Archetype: ExtendedArchetype.TYPED,
-			Options: [
-				{
-					Name: "Freckles",
-				},
-				{
-					Name: "MidFreckles",
-				},
-				{
-					Name: "SplitFreckles",
-				},
-				{
-					Name: "FrecklesSmall",
-				},
-				{
-					Name: "MidFrecklesSmall",
-				},
-				{
-					Name: "SplitFrecklesSmall",
-				},
-				{
-					Name: "StarsBoth",
-				},
-				{
-					Name: "StarsLeft",
-				},
-				{
-					Name: "StarsRight",
-				},
-				{
-					Name: "DotsBoth",
-				},
-				{
-					Name: "DotsLeft",
-				},
-				{
-					Name: "DotsRight",
-				},
-			],
-		}, //Glitter
+			CopyConfig: { GroupName: "Mask", AssetName: "Glitter" },
+		}, // Glitter
 		Kissmark: {
 			Archetype: ExtendedArchetype.MODULAR,
 			ChatSetting: ModularItemChatSetting.PER_MODULE,
@@ -19519,6 +19486,10 @@ var AssetFemale3DCGExtended = {
 					Name: "DotsRight",
 				},
 			],
+			DialogPrefix: {
+				Header: "MaskGlitterSelect",
+				Option: "MaskGlitter",
+			},
 		}, //Glitter
 		HeadHarness: {
 			Archetype: ExtendedArchetype.TYPED,

@@ -1378,6 +1378,25 @@ function ChatRoomMapViewGetConnectivityDirections(X, Y, Condition) {
 }
 
 /**
+ * Resolve a connected floor without revealing changes behind fog.
+ * @param {ChatRoomMapTile} tile
+ * @param {number} x
+ * @param {number} y
+ * @param {boolean} fogActive
+ * @returns {ChatRoomMapTile}
+ */
+function ChatRoomMapViewResolveTile(tile, x, y, fogActive) {
+	if (!tile.ConnectedImage) return tile;
+	const neighbors = ChatRoomMapViewGetConnectivityDirections(x, y, (nx, ny) => {
+		if (nx < 0 || nx >= ChatRoomMapViewWidth || ny < 0 || ny >= ChatRoomMapViewHeight) return false;
+		const index = MapCoordinatesToIndex(nx, ny);
+		const id = fogActive && !MapManager.Map.isTileVisible(index) ? ChatRoomMapViewTileFog?.[index] : MapManager.Map.getTileId(index);
+		return id === tile.ID;
+	});
+	return { ...tile, ...tile.ConnectedImage(neighbors) };
+}
+
+/**
  * Returns the object located at a X and Y position on the map, or NULL if nothing
  * @param {number} x - The X position on the map
  * @param {number} y - The Y position on the map
@@ -1787,6 +1806,7 @@ function ChatRoomMapViewDrawGrid(Left, Top, Width, Height) {
 
 		// Draw the tile on the grid
 		if (TileData) {
+			TileData = ChatRoomMapViewResolveTile(TileData, X, Y, FogActive);
 			const url = MapGetDoodadAssetUrl(TileData);
 			TileImage = url ? DrawGetImage(url) : undefined;
 			if (TileImage) {

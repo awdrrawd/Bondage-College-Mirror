@@ -5632,6 +5632,7 @@ interface ChatRoomMapPhysicalElement extends ChatRoomMapDoodad {
 /** {@link MapDoodadIsTile}  */
 interface ChatRoomMapTile extends ChatRoomMapPhysicalElement {
 	readonly Type: ChatRoomMapTileType;
+	readonly ConnectedImage?: (neighbors: ReturnType<typeof ChatRoomMapViewGetConnectivityDirections>) => Pick<ChatRoomMapTile, "Style" | "Rotation">;
 }
 
 /** {@link MapDoodadIsObject}  */

@@ -7745,98 +7745,12 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "Glitter",
-				InventoryID: 175,
-				Value: 10,
-				Priority: 8,
-				BuyGroup: "Glitter",
-				Left: 150,
-				Top: 20,
-				Extended: true,
-				BodyCosplay: true,
-				Layer: [
-					{ Name: "Freckles", Color: ["#DCA07C"], AllowTypes: { typed: 0 } },
-					{ Name: "Freckles2", Color: ["#DCA07C"], AllowTypes: { typed: 0 } },
-					{
-						Name: "MidFreckles",
-						AllowTypes: { typed: 1 },
-						CopyLayerColor: "Freckles",
-					},
-					{
-						Name: "SplitFreckles",
-						AllowTypes: { typed: 2 },
-						CopyLayerColor: "Freckles",
-					},
-					{
-						Name: "SplitFreckles2",
-						AllowTypes: { typed: 2 },
-						CopyLayerColor: "Freckles2",
-					},
-					{
-						Name: "FrecklesSmall",
-						AllowTypes: { typed: 3 },
-						CopyLayerColor: "Freckles",
-					},
-					{
-						Name: "Freckles2Small",
-						AllowTypes: { typed: 3 },
-						CopyLayerColor: "Freckles2",
-					},
-					{
-						Name: "MidFrecklesSmall",
-						AllowTypes: { typed: 4 },
-						CopyLayerColor: "Freckles",
-					},
-					{
-						Name: "SplitFrecklesSmall",
-						AllowTypes: { typed: 5 },
-						CopyLayerColor: "Freckles",
-					},
-					{
-						Name: "SplitFreckles2Small",
-						AllowTypes: { typed: 5 },
-						CopyLayerColor: "Freckles2",
-					},
-					{
-						Name: "StarsLeft",
-						AllowTypes: { typed: [6, 7] },
-						CopyLayerColor: "Freckles2",
-					},
-					{
-						Name: "StarsLeft2",
-						AllowTypes: { typed: [6, 7] },
-						CopyLayerColor: "Freckles",
-					},
-					{
-						Name: "StarsRight",
-						AllowTypes: { typed: [6, 8] },
-						CopyLayerColor: "Freckles2",
-					},
-					{
-						Name: "StarsRight2",
-						AllowTypes: { typed: [6, 8] },
-						CopyLayerColor: "Freckles",
-					},
-					{
-						Name: "DotsLeft",
-						AllowTypes: { typed: [9, 10] },
-						CopyLayerColor: "Freckles",
-					},
-					{
-						Name: "DotsLeft2",
-						AllowTypes: { typed: [9, 10] },
-						CopyLayerColor: "Freckles2",
-					},
-					{
-						Name: "DotsRight",
-						AllowTypes: { typed: [9, 11] },
-						CopyLayerColor: "Freckles",
-					},
-					{
-						Name: "DotsRight2",
-						AllowTypes: { typed: [9, 11] },
-						CopyLayerColor: "Freckles2",
-					},
-				],
+				DynamicGroupName: "Mask",
+				CopyConfig: {
+					GroupName: "Mask",
+					AssetName: "Glitter",
+					BuyGroup: true,
+				},
 			},
 			{
 				Name: "CatsuitCollar",
@@ -14778,6 +14692,17 @@ var AssetFemale3DCG = [
 					BuyGroup: true,
 				},
 				DynamicGroupName: "BodyMarkings",
+			},
+			{
+				Name: "RavenLeatherTop",
+				DynamicGroupName: "Cloth",
+				Left: 0,
+				Top: 0,
+				CopyConfig: {
+					GroupName: "Cloth",
+					AssetName: "RavenLeatherTop",
+					BuyGroup: true,
+				},
 			},
 		],
 		Color: [
@@ -33960,6 +33885,15 @@ var AssetFemale3DCG = [
 					BuyGroup: true,
 				},
 				DynamicGroupName: "BodyMarkings",
+			},
+			{
+				Name: "Glitter",
+				DynamicGroupName: "Mask",
+				CopyConfig: {
+					GroupName: "Mask",
+					AssetName: "Glitter",
+					BuyGroup: true,
+				},
 			},
 		],
 		Color: [
