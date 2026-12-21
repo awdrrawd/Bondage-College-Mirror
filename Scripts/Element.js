@@ -146,6 +146,8 @@ function ElementParseChildren(children, warnInnerHTML) {
 		if (childElem != null) {
 			if (typeof childElem === "string" || childElem instanceof Node) {
 				ret.push(childElem);
+			} else if (typeof childElem === "number") {
+				ret.push(childElem.toString());
 			} else {
 				ret.push(ElementCreate({ warnInnerHTML, ...childElem }));
 			}
@@ -1753,9 +1755,11 @@ var ElementButton = {
 	 * Parse the passed icon list, returning its corresponding `<img>` grid and tooltip if non-empty
 	 * @param {string} id - The ID of the parent element
 	 * @param {readonly (InventoryIcon | ElementButton.CustomIcon | null | undefined)[]} [icons] - The (optional) list of icons
+	 * @param {Omit<HTMLOptions<"div">, "tag">} [htmlOptions]
 	 * @returns {null | { iconGrid: HTMLDivElement, tooltip: [HTMLSpanElement, HTMLElement] }} - `null` if the provided icon list is empty and otherwise an object containing the icon grid and a icon-specific tooltip
 	 */
-	_ParseIcons: function _ParseIcons(id, icons) {
+	_ParseIcons: function _ParseIcons(id, icons, htmlOptions=undefined) {
+		htmlOptions ??= {};
 		icons = icons?.filter(i => i != null);
 		if (!icons || icons.length === 0) {
 			return null;
@@ -1769,9 +1773,10 @@ var ElementButton = {
 		});
 
 		const iconGrid = /** @type {HTMLDivElement} */(document.getElementById(`${id}-icon-grid`)) ?? ElementCreate({
+			...htmlOptions,
 			tag: "div",
-			classList: ["button-icon-grid"],
-			attributes: { id: `${id}-icon-grid`, "aria-hidden": "true" },
+			classList: ["button-icon-grid", ...(htmlOptions.classList ?? [])],
+			attributes: { id: `${id}-icon-grid`, "aria-hidden": "true", ...(htmlOptions.attributes ?? {}) },
 		});
 		const iconNames = Array.from(iconGrid.querySelectorAll(".button-icon")).map(el => el.getAttribute("data-name"));
 
@@ -1830,7 +1835,7 @@ var ElementButton = {
 	 * @private
 	 * @param {string} id
 	 * @param {"left" | "right" | "top" | "bottom"} [position]
-	 * @param {readonly (null | undefined | string | Node | HTMLOptions<any>)[]} [children]
+	 * @param {readonly (null | undefined | string | number | Node | HTMLOptions<any>)[]} [children]
 	 * @param {Omit<HTMLOptions<"div">, "tag">} [options]
 	 * @returns {null | HTMLDivElement}
 	 */
@@ -1941,7 +1946,7 @@ var ElementButton = {
 	 * @param {null | string} id - The ID of the to-be created search button
 	 * @param {null | ((this: HTMLButtonElement, ev: PointerEvent) => any)} onClick - The click event listener to-be attached to the tooltip
 	 * @param {null | ElementButton.Options} [options] - High level options for the to-be created button
-	 * @param {Partial<Record<"button" | "tooltip" | "img" | "label", Omit<HTMLOptions<any>, "tag">>>} [htmlOptions] - Additional low-level {@link ElementCreate} options to-be applied to the either the button or tooltip
+	 * @param {Partial<Record<"button" | "tooltip" | "img" | "label" | "iconGrid", Omit<HTMLOptions<any>, "tag">>>} [htmlOptions] - Additional low-level {@link ElementCreate} options to-be applied to the either the button or tooltip
 	 * @returns {HTMLButtonElement} - The created button
 	 */
 	Create: function Create(id, onClick, options, htmlOptions) {
@@ -1960,10 +1965,10 @@ var ElementButton = {
 		const labelPosition = options.labelPosition ?? (options.image == null ? "center" : "bottom");
 		const image = this._ParseImage(id, options.image, options.imageColor, htmlOptions.img);
 		const label = this._ParseLabel(id, options.label, labelPosition, htmlOptions.label);
-		const icons = this._ParseIcons(id, options.icons);
+		const icons = this._ParseIcons(id, options.icons, htmlOptions.iconGrid);
 
 		// Only add the icon-based component of the tooltip if there is an actual tooltip
-		/** @type {(null | undefined | string | Node | HTMLOptions<any>)[]} */
+		/** @type {(null | undefined | string | Node | number | HTMLOptions<any>)[]} */
 		const protoTooltip = [...(CommonIsArray(options.tooltip) ? options.tooltip : [options.tooltip])];
 		if (!protoTooltip.every(i => i == null)) {
 			protoTooltip.push(...(icons?.tooltip ?? []));
@@ -2073,7 +2078,7 @@ var ElementButton = {
 	 * @param {null | Character} C - The character wearing the asset/item (if any)
 	 * @param {null | ((this: HTMLButtonElement, ev: PointerEvent) => any)} onClick - The click event listener to-be attached to the tooltip
 	 * @param {null | ElementButton.Options} [options] - High level options for the to-be created button
-	 * @param {null | Partial<Record<"button" | "tooltip" | "img" | "label", Omit<HTMLOptions<any>, "tag">>>} htmlOptions - Additional low-level {@link ElementCreate} options to-be applied to the either the button or tooltip
+	 * @param {null | Partial<Record<"button" | "tooltip" | "img" | "label" | "iconGrid", Omit<HTMLOptions<any>, "tag">>>} htmlOptions - Additional low-level {@link ElementCreate} options to-be applied to the either the button or tooltip
 	 * @returns {HTMLButtonElement} - The created button
 	 */
 	CreateForAsset: function CreateForAsset(idPrefix, asset, C, onClick, options=null, htmlOptions=null) {
@@ -2207,7 +2212,7 @@ var ElementButton = {
 	 * @param {Character} C - The target character of the activity
 	 * @param {(this: HTMLButtonElement, ev: PointerEvent) => any} onClick - The click event listener to-be attached to the tooltip
 	 * @param {null | ElementButton.Options} [options] - High level options for the to-be created button
-	 * @param {null | Partial<Record<"button" | "tooltip" | "img" | "label", Omit<HTMLOptions<any>, "tag">>>} htmlOptions - Additional low-level {@link ElementCreate} options to-be applied to the either the button or tooltip
+	 * @param {null | Partial<Record<"button" | "tooltip" | "img" | "label" | "iconGrid", Omit<HTMLOptions<any>, "tag">>>} htmlOptions - Additional low-level {@link ElementCreate} options to-be applied to the either the button or tooltip
 	 * @returns {HTMLButtonElement} - The created button
 	 */
 	CreateForActivity: function CreateForActivity(idPrefix, activity, C, onClick, options=null, htmlOptions=null) {
@@ -2235,14 +2240,31 @@ var ElementButton = {
 			"button-tooltip-justify",
 		];
 
+		/** @type {(InventoryIcon | ElementButton.CustomIcon)[]} */
+		const itemIcons = (activity.Activity.ImageIcons ?? []).map(icon => ({ name: icon, iconSrc: `./Icons/Previews/${icon}` }));
+		if (activity.Item && (activity.Activity.ImageType ?? "item") === "activity") {
+			itemIcons.push({
+				name: "ActivityItem",
+				iconSrc: `./${AssetGetPreviewPath(activity.Item.Asset)}/${activity.Item.Asset.Name}.png`,
+				tooltipText: activity.Item.Asset.Description,
+			});
+		}
+		if (activity.Item?.Asset.Group.Name === "ItemHandheld") {
+			itemIcons.push("Handheld");
+		}
+
 		options ??= {};
 		options.label ??= ActivityDictionaryText(ActivityBuildChatTag(C, group, activity.Activity, true));
-		options.image ??= (activity.Item ? `./${AssetGetPreviewPath(activity.Item.Asset)}/${activity.Item.Asset.Name}.png` : `./Icons/Activity/${activity.Activity.Name}.png`);
+		options.image ??= (
+			(activity.Item && (activity.Activity.ImageType ?? "item") === "item")
+			? `./${AssetGetPreviewPath(activity.Item.Asset)}/${activity.Item.Asset.Name}.png`
+			: `./Icons/Activity/${activity.Activity.ImageName ?? activity.Activity.Name}.png`
+		);
 		options.icons = [
 			...(options.icons ?? []),
 			activity.Blocked === "blocked" ? "Blocked" : undefined,
 			activity.Blocked === "limited" ? "AllowedLimited" : undefined,
-			activity.Item ? "Handheld" : undefined,
+			...itemIcons,
 		];
 		options.tooltipPosition ??= "bottom";
 		options.tooltip ??= options.icons.length ? [""] : undefined;

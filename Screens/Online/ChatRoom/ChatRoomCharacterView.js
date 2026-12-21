@@ -136,14 +136,8 @@ function ChatRoomCharacterViewClickCharacter(C, CharX, CharY, Zoom, ClickX, Clic
 			return;
 		}
 
-		// BlockWhisper rule, if owner is in chatroom
-		if (ChatRoomOwnerPresenceRule("BlockWhisper", C)) return;
-
-		// Sensory deprivation setting: Total (no whispers) blocks whispers while blind unless both players are in the virtual realm. Then they can text each other.
-		if (Player.GameplaySettings.SensDepChatLog === "SensDepExtreme" && Player.GetBlindLevel() >= 3 && !(Player.Effect.includes("VRAvatars") && C.Effect.includes("VRAvatars"))) return;
-
 		// Sets the target
-		ChatRoomSetTarget(C.MemberNumber);
+		if (!ChatRoomWhisperBlocked(C)) ChatRoomSetTarget(C.MemberNumber);
 		return;
 	}
 

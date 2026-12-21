@@ -50,6 +50,7 @@ class ContextualMenuManagerImpl {
 	#anchor = null;
 	/** Gap kept between a menu edge and the viewport, in pixels. */
 	#viewportMargin = 8;
+	/** Set when a long press opens the menu, since lifting the finger can still click */
 	#openedAt = 0;
 	/** @type {{ [K in keyof ContextualMenu.ContextMap]?: (contextData: ContextualMenu.ContextMap[K]) => ContextualMenu.Item[] }} */
 	#vanillaMenus = {
@@ -77,6 +78,7 @@ class ContextualMenuManagerImpl {
 			event.stopPropagation();
 		} else {
 			this.#suppressNextContextMenu = true;
+			this.#openedAt = Date.now();
 		}
 		return true;
 	}
@@ -429,7 +431,7 @@ class ContextualMenuManagerImpl {
 					classList: ["contextual-menu-item", "contextual-menu-submenu-button"],
 					eventListeners: {
 						click: (ev) => {
-							if (disabled || (ev.target instanceof Node && submenu.contains(ev.target))) return;
+							if (disabled || Date.now() - this.#openedAt < 500 || (ev.target instanceof Node && submenu.contains(ev.target))) return;
 							const open = ev.detail === 0 || !submenu.classList.contains("contextual-menu-submenu-open");
 							submenu.classList.toggle("contextual-menu-submenu-open", open);
 							if (open) this.#fitSubmenu(submenu);
@@ -531,7 +533,6 @@ class ContextualMenuManagerImpl {
 			x: (clientX - canvasRect.left) / (canvasRect.width || 1),
 			y: (clientY - canvasRect.top) / (canvasRect.height || 1),
 		};
-		this.#openedAt = Date.now();
 		this.#fitWithinViewport();
 		window.addEventListener("resize", this.#onResize);
 		menu.focus({ preventScroll: true, focusVisible: false });

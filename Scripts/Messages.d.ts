@@ -920,6 +920,16 @@ interface ServerChatRoomMessage extends ServerChatRoomMessageBase {
 	Timeout?: number;
 }
 
+/**
+ * Client-only chat message.
+ * A string {@link ServerChatRoomLocalMessage.Content} is rendered as HTML.
+ * Any other {@link ElementButton.StaticNode} is appended as DOM content.
+ */
+interface ServerChatRoomLocalMessage extends Omit<ServerChatRoomMessage, "Content" | "Type"> {
+	Type: "LocalMessage";
+	Content: string | ElementButton.StaticNode;
+}
+
 interface ServerChatRoomGameCardGameData {
     MemberNumber: number;
     Playing: boolean;

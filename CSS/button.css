@@ -23,6 +23,7 @@
 	--tooltip-gap: var(--half-gap);
 	/* The size of the icons within a button's icon grid (`.button-icon-grid`) */
 	--icon-size: min(50px, 5vh, 2.5vw);
+	--icon-gap: calc(var(--icon-size) / 8);
 	/* The size of the inner border that appears whenever a button is clicked upon or toggled to its `checked` state */
 	--inner-border-width: calc(2 * var(--border-width));
 
@@ -220,12 +221,18 @@
 	top: var(--inner-border-width);
 	left: var(--inner-border-width);
 	grid-template-rows: repeat(4, var(--icon-size));
-	gap: calc(var(--icon-size) / 8);
+	gap: var(--icon-gap);
+	justify-items: center;
 }
 
 .button-icon {
 	width: var(--icon-size);
 	height: var(--icon-size);
+}
+
+.button-icon[data-name="ActivityItem"] {
+	width: calc(1.25 * var(--icon-size));
+	height: calc(1.25 * var(--icon-size));
 }
 
 .button-icon-tooltip-ul {

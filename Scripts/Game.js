@@ -101,6 +101,9 @@ async function GameStart(isNode=false) {
 	}
 
 	CSSCheckSupport(CSSSupportCases);
+	if (ESFutureTarget > ESTarget) {
+		ESStatusToToast(ESCheck(ESFutureTarget, { throwOnFailure: false }));
+	}
 	return CommonSetScreen("Character", "Login");
 }
 

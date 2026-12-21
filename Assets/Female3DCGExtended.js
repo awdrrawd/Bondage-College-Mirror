@@ -597,6 +597,23 @@ var AssetFemale3DCGExtended = {
 				},
 			],
 		},
+		FluffySkunkTail: {
+			Archetype: ExtendedArchetype.TYPED,
+			Options: [
+				{
+					Name: "LeftStripe",
+				},
+				{
+					Name: "LeftTwoStripes",
+				},
+				{
+					Name: "RightStripe",
+				},
+				{
+					Name: "RightTwoStripes",
+				},
+			],
+		}, // FluffySkunkTail
 		KitsuneTailStraps: {
 			Archetype: ExtendedArchetype.MODULAR,
 			Modules: [
@@ -758,6 +775,13 @@ var AssetFemale3DCGExtended = {
 				AssetName: "MilitaryFatigue",
 			},
 		}, // MilitaryFatigue
+		Kimono: {
+			Archetype: ExtendedArchetype.MODULAR,
+			CopyConfig: {
+				GroupName: "Cloth",
+				AssetName: "Kimono",
+			},
+		}, // Kimono
 		OffTheShoulderTop: {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: {
@@ -980,6 +1004,66 @@ var AssetFemale3DCGExtended = {
 				},
 			],
 		}, // CustomTShirt
+		Kimono: {
+			Archetype: ExtendedArchetype.MODULAR,
+			Modules: [
+				{
+					Name: "Style",
+					Key: "s",
+					Options: [
+						{}, // s0 - Furisode
+						{}, // s1 - Short
+					],
+					DrawImages: false,
+				},
+				{
+					Name: "Sleeves",
+					Key: "l",
+					Options: [
+						{}, // l0 - Long sleeves
+						{}, // l1 - Detached sleeves
+						{}, // l2 - Sleeveless
+					],
+					DrawImages: false,
+				},
+				{
+					Name: "Pattern",
+					Key: "p",
+					Options: [
+						{}, // p0 - Plain
+						{}, // p1 - Sakura
+						{}, // p2 - Seigaiha waves
+						{}, // p3 - Asanoha
+						{}, // p4 - Akatsuki clouds
+						{}, // p5 - Dragon
+					],
+					DrawImages: false,
+				},
+				{
+					Name: "Collar",
+					Key: "e",
+					Options: [
+						{}, // e0 - With collar
+						{}, // e1 - No collar
+					],
+					DrawImages: false,
+				},
+				{
+					Name: "Obi",
+					Key: "c",
+					Options: [
+						{}, // c0 - With obi
+						{}, // c1 - No obi
+					],
+					DrawImages: false,
+				},
+			],
+			DialogPrefix: {
+				Header: "ClothKimonoSelect",
+				Option: "ClothKimonoOption",
+				Module: "ClothKimonoModule",
+			},
+		}, // Kimono
 		MilitaryFatigue: {
 			Archetype: ExtendedArchetype.MODULAR,
 			Modules: [
@@ -20505,7 +20589,7 @@ var AssetFemale3DCGExtended = {
 					Property: {
 						Effect: [E.Slow],
 						SetPose: ["BaseLower"],
-						AllowActivePose: ["Kneel", ...PoseAllStanding],
+						AllowActivePose: ["Kneel", "KneelingSpread", ...PoseAllStanding],
 					},
 				},
 			],
@@ -25669,6 +25753,75 @@ var AssetFemale3DCGExtended = {
 				},
 			],
 		}, // Uchiwa
+		SodaCan: {
+			Archetype: ExtendedArchetype.MODULAR,
+			ChatTags: [
+				CommonChatTags.SOURCE_CHAR,
+				CommonChatTags.DEST_CHAR,
+				CommonChatTags.ASSET_NAME,
+			],
+			Modules: [
+				{
+					Name: "Design",
+					Key: "a",
+					Options: [
+						{}, // a0
+						{}, // a1
+						{}, // a2
+						{}, // a3
+						{}, // a4
+						{}, // a5
+						{}, // a6
+						{}, // a7
+						{}, // a8
+						{}, // a9
+					],
+				},
+				{
+					Name: "Label",
+					Key: "b",
+					Options: [
+						{}, // b0
+						{}, // b1
+						{}, // b2
+						{}, // b3
+						{}, // b4
+						{}, // b5
+						{}, // b6
+					],
+				},
+				{
+					Name: "Logo",
+					Key: "c",
+					Options: [
+						{}, // c0
+						{}, // c1
+						{}, // c2
+						{}, // c3
+						{}, // c4
+					],
+				},
+				{
+					Name: "Straw",
+					Key: "d",
+					Options: [
+						{}, // d0
+						{}, // d1
+						{}, // d2
+					],
+				},
+				{
+					Name: "Content",
+					Key: "e",
+					Options: [
+						{}, // e0
+						{}, // e1
+						{}, // e2
+						{}, // e3
+					],
+				},
+			],
+		}, // SodaCan
 		CustomPaddle: {
 			Archetype: ExtendedArchetype.MODULAR,
 			Modules: [
@@ -26205,6 +26358,9 @@ var AssetFemale3DCGExtended = {
 						{}, // Robin
 						{}, // Blake
 						{}, // Fosco
+						{}, // Sophia
+						{}, // Vladilena
+						{}, // Selena
 					],
 					DrawData: {
 						elementData: [
@@ -26291,6 +26447,16 @@ var AssetFemale3DCGExtended = {
 							},
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Fosco.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Sophia.png",
+							},
+							{
+								imagePath:
+									"Assets/Female3DCG/ItemHandheld/Plushie_Vladilena.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Selena.png",
 							},
 						],
 					},
@@ -26574,6 +26740,11 @@ var AssetFemale3DCGExtended = {
 						{}, // Andrea
 						{}, // John
 						{}, // Wendle
+						{}, // Cookie
+						{}, // Glen
+						{}, // Muffler
+						{}, // Shadowcat
+						{}, // Dutchy
 					],
 					DrawData: {
 						elementData: [
@@ -26610,6 +26781,22 @@ var AssetFemale3DCGExtended = {
 							},
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Wendle.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Cookie.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Glen.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Muffler.png",
+							},
+							{
+								imagePath:
+									"Assets/Female3DCG/ItemHandheld/Plushie_Shadowcat.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Dutchy.png",
 							},
 						],
 					},
@@ -26742,6 +26929,35 @@ var AssetFemale3DCGExtended = {
 							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Anya.png",
+							},
+						],
+					},
+				},
+				{
+					Name: "TwentySixthFloor",
+					Key: "TwentySixthFloor",
+					DrawImages: true,
+					Options: [
+						{}, // Off
+						{}, // Tori
+						{}, // Chyl
+						{}, // Annabel
+						{}, // Jess
+					],
+					DrawData: {
+						elementData: [
+							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Tori.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Chyl.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Annabel.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Jess.png",
 							},
 						],
 					},

@@ -165,7 +165,7 @@ type HTMLOptions<T extends keyof HTMLElementTagNameMap> = {
 	/** A list of CSS classes to-be assigned to the element (see {@link HTMLElement.classList}). */
 	classList?: readonly (null | undefined | string)[];
 	/** Any to-be added child elements. */
-	children?: readonly (null | undefined | string | Node | HTMLOptionsUnion)[];
+	children?: readonly (null | undefined | string | number | Node | HTMLOptionsUnion)[];
 	/**
 	 * The {@link HTMLElement.innerHTML} of the element; will be assigned before appending children.
 	 *
@@ -1645,6 +1645,25 @@ interface Activity {
 	 * "outerStrict"
 	 */
 	BlockedItemTarget?: "inner" | "outer" | "innerFuzzy" | "outerFuzzy" | "innerStrict" | "outerStrict" | "all";
+	/**
+	 * Whether the activity is presented via an activity-specific image or the underlying item's image.
+	 * Only relevant when dealing with `Needs-${}` and `TargetNeeds-${}` activities.
+	 *
+	 * @default
+	 * "item"
+	 */
+	ImageType?: "item" | "activity";
+	/**
+	 * Icons to be added to the activity preview image.
+	 *
+	 * See the `Icons/Previews/` directory.
+	 */
+	ImageIcons?: ("Anger.svg" | "Heart.svg" | "Droplet.svg" | "Volume.svg" | `${InventoryIcon}.png`)[];
+	/**
+	 * The name of the activity .png file (without extension).
+	 * Defaults to {@link Activity.Name}.
+	 */
+	ImageName?: ActivityName;
 	/** used for setting {@link ExtendedItemAutoPunishHandled} */
 	MakeSound?: boolean;
 	/** An action that trigger when that activity is used */
@@ -4492,6 +4511,7 @@ type AudioEffectName =
 	| "FanOpen"
 	| "Flogger"
 	| "FuturisticApply"
+	| "Gulp"
 	| "Hallo"
 	| "HighChair"
 	| "HoodedCloak"
@@ -4530,6 +4550,7 @@ type AudioEffectName =
 	| "Shocks"
 	| "Slime"
 	| "SmackCrop"
+	| "SodacanOpens"
 	| "SoftCloth1"
 	| "SoftCloth2"
 	| "SoftClothWithMetal1"

@@ -1,6 +1,7 @@
 BraLeatherBunnyHollowBraBody,Body
 BraLeatherBunnyHollowBraReflection,Shine
 ClothAccessoryBowAccessoryAccessory,Accessory
+ClothKimonoObi,Obi
 ClothAccessoryBowAccessoryAccessoryBead,Accessory Bead
 ClothAccessoryBowAccessoryAccessoryRing,Accessory Ring
 ClothAccessoryBowAccessoryBaseColor,Base Color
@@ -256,6 +257,7 @@ HairAccessory1CustomizableElfEarsExtras,Extras Left
 HairAccessory1CustomizableElfEarsExtrasRight,Extras Right
 HairAccessory1CustomizableCowEarsExtras,Extras Left
 HairAccessory1CustomizableCowEarsExtrasRight,Extras Right
+HairAccessory1FluffySkunkEarsReflection,Reflection
 MaskFestivalFoxMaskEyes,Eyes
 NecklaceBeadNecklaceDragon,Dragon
 NecklaceBeadNecklaceCursedEye,Cursed Eye
@@ -270,6 +272,8 @@ SuitGlossyBodystockingBodyHighlightDetails,Body Highlight Details
 SuitGlossyBodystockingBodyShadeDetails,Body Shade Details
 TailStrapsKitsuneTailStrapsTails,Tails
 TailStrapsKitsuneTailStrapsTips,Tips
+TailStrapsFluffySkunkTailReflection,Reflection
+TailStrapsFluffySkunkTailStripes,Stripes
 WingsSeraphWingsBases,Bases
 WingsSeraphWingsTips,Tips
 WingsSeraphWingsWings,Wings
@@ -289,6 +293,8 @@ ItemHandheldToyHammerReflection,Reflection
 ItemHandheldHeartRingGagReflection,Reflection
 ItemHandheldHeartGagReflection,Reflection
 ItemHandheldButterflyGagReflection,Reflection
+ItemHandheldSodaCanReflection,Reflection
+ItemHandheldSodaCanLogo,Logo
 PantiesBulkyDiaperGradients,Gradients
 PantiesBulkyDiaperBase,Diaper
 PantiesPoofyDiaperBase,Diaper

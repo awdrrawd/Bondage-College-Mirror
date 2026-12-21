@@ -60,6 +60,7 @@ var AudioList = [
 	{ Name: "SqueakyToy", File: "SqueakyToy" },
 	{ Name: "Whip1", File: "SmackWhip1" },
 	{ Name: "Bubbles", File: "bubbles" },
+	{ Name: "SodacanOpens", File: "SodacanOpens" },
 	{ Name: "Whip2", File: "SmackWhip2" },
 	{ Name: "Sybian", File: "Sybian" },
 	{ Name: "Unlock", File: "UnlockSmall" },
@@ -92,7 +93,7 @@ var AudioList = [
 	{ Name: "LeatherStretchingShort", File: "LeatherStretchingShort" },
 	{ Name: "LeatherStretchingWithMetal", File: ["LeatherStretchingWithMetal1", "LeatherStretchingWithMetal2", "TightLeatherStretchWithMetal"] },
 	{ Name: "PolyesterWoosh1", File: "PolyesterWoosh1" },
-	{ Name: "Pour", File: "pour" },
+	{ Name: "Gulp", File: "gulp" },
 	{ Name: "PolyesterWoosh2", File: "PolyesterWoosh2" },
 	{ Name: "PolyesterWooshWithMetal1", File: "PolyesterWooshWithMetal1" },
 	{ Name: "PolyesterWooshWithMetal2", File: "PolyesterWooshWithMetal2" },
@@ -133,6 +134,14 @@ var AudioActions = [
 	{
 		IsAction: (data) => data.Content.startsWith("TimerRelease"),
 		GetSoundEffect: () => "Unlock"
+	},
+	{
+		IsAction: (data) => [
+			"ItemHandheldSodaCanSete1",
+			"ItemHandheldSodaCanSete2",
+			"ItemHandheldSodaCanSete3"
+		].some(A => data.Content.includes(A)),
+		GetSoundEffect: () => "SodacanOpens",
 	},
 	{
 		IsAction: (data) => data.Content === "ActionUnlock",

@@ -1692,7 +1692,12 @@ var PropertyData = {
 	),
 	LockPickSeed: new PropertyDataEntry("LockPickSeed", undefined,
 		{
-			validate(prop, itemData, defaults) {
+			compress(prop) { return { [this.name]: prop }; }, // Never compress
+			validate(prop, { lockAsset }, defaults) {
+				if (!lockAsset?.PickDifficulty) {
+					return { status: "criticalError", errorDescription: [`Illegal property '${this.name}'`] };
+				}
+
 				const stringCheck = this.validateString(prop, defaults);
 				if (stringCheck.status !== "ok") {
 					return stringCheck;
@@ -1700,14 +1705,17 @@ var PropertyData = {
 
 				const seedStringArray = stringCheck.value.split(",");
 				const seedArray = seedStringArray.map(i => CommonParseInt(i));
-				/** @type {ItemProperty.ValidationOutput<number>[]} */
-				const arrayOutput = CommonRange(0, seedArray.length - 1).map(i => {
+				const iMax = StruggleDifficultyToNPins(lockAsset.PickDifficulty);
+				/** @type {ItemProperty.ValidationOutput<number | undefined>[]} */
+				const arrayOutput = CommonRange(0, Math.max(seedArray.length, iMax) - 1).map(i => {
 					const stringValue = seedStringArray[i];
 					const numberValue = seedArray[i];
 					if (numberValue === null) {
-						return { status: "criticalError", errorDescription: [`Invalid '${this.name}[i]' stringified number '${stringValue}'`] };
+						return { status: "criticalError", errorDescription: [`Invalid '${this.name}[${i}]' stringified number '${stringValue}'`] };
 					} else if (!seedArray.includes(i)) {
 						return { status: "criticalError", errorDescription: [`Missing '${this.name}' entry ${i}`] };
+					} else if (numberValue > iMax) {
+						return { status: "criticalError", errorDescription: [`'${this.name}[${i}]' value ${numberValue} too large for an asset pick difficulty of ${lockAsset.PickDifficulty}`] };
 					} else {
 						return { status: "ok", value: numberValue };
 					}

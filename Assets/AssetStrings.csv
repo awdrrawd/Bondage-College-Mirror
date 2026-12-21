@@ -969,6 +969,32 @@ ClothCustomTShirtOptiont6,Staff
 ClothCustomTShirtOptiont7,Elite
 ClothCustomTShirtOptiont8,Raiders
 ClothCustomTShirtOptiont9,White Moon
+ClothKimonoSelectBase,Kimono: choose how it is worn.
+ClothKimonoModuleStyle,Style
+ClothKimonoSelectStyle,Select style
+ClothKimonoOptions0,Furisode
+ClothKimonoModuleSleeves,Sleeves
+ClothKimonoSelectSleeves,Select sleeves
+ClothKimonoOptionl0,Long sleeves
+ClothKimonoOptionl1,Detached sleeves
+ClothKimonoOptionl2,Sleeveless
+ClothKimonoModulePattern,Pattern
+ClothKimonoSelectPattern,Select pattern
+ClothKimonoOptionp0,Plain
+ClothKimonoOptionp1,Sakura
+ClothKimonoOptionp2,Seigaiha waves
+ClothKimonoOptionp3,Asanoha
+ClothKimonoOptionp4,Akatsuki clouds
+ClothKimonoOptionp5,Dragon
+ClothKimonoModuleCollar,Collar
+ClothKimonoSelectCollar,Select collar
+ClothKimonoOptione0,With collar
+ClothKimonoOptione1,No collar
+ClothKimonoModuleObi,Obi
+ClothKimonoSelectObi,Select obi
+ClothKimonoOptionc0,With obi
+ClothKimonoOptionc1,No obi
+ClothKimonoOptions1,Short
 ClothCustomTShirtOptiont25,Bunny Cropout
 ClothCustomTShirtSelectBase,T-shirt options:
 ClothCustomTShirtSelectShirt,Choose your T-shirt's positioning:
@@ -7939,6 +7965,11 @@ TailStrapsCableTailOptiont0,USB
 TailStrapsCableTailOptiont1,Ethernet
 TailStrapsCableTailOptiont2,TRS
 TailStrapsCableTailOptiont3,Gamepad
+TailStrapsFluffySkunkTailSelect,Choose your Tail:
+TailStrapsFluffySkunkTailLeftStripe,Left Stripe
+TailStrapsFluffySkunkTailLeftTwoStripes,Left Two Stripes
+TailStrapsFluffySkunkTailRightStripe,Right Stripe
+TailStrapsFluffySkunkTailRightTwoStripes,Right Two Stripes
 TamperLockSetBy,Locked by:
 TamperLockSetTime,Locked on:
 TapedClitEggDecreaseTo-1,DestinationCharacterName vibrating egg on TargetPronounPossessive clitoris stops vibrating.
@@ -9435,6 +9466,12 @@ ItemHandheldPlushieOptionVelvetBunnyCabaret25,Blake
 ItemHandheldPlushieSetVelvetBunnyCabaret25,SourceCharacter places a cute Blake plushie in DestinationCharacter hands.
 ItemHandheldPlushieOptionVelvetBunnyCabaret26,Fosco
 ItemHandheldPlushieSetVelvetBunnyCabaret26,SourceCharacter places a cute Fosco plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionVelvetBunnyCabaret27,Sophia
+ItemHandheldPlushieSetVelvetBunnyCabaret27,SourceCharacter places a cute Sophia plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionVelvetBunnyCabaret28,Vladilena
+ItemHandheldPlushieSetVelvetBunnyCabaret28,SourceCharacter places a cute Vladilena plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionVelvetBunnyCabaret29,Selena
+ItemHandheldPlushieSetVelvetBunnyCabaret29,SourceCharacter places a cute Selena plushie in DestinationCharacter hands.
 ItemHandheldPlushieModuleSubbycatsPlace,Subbycat's Place
 ItemHandheldPlushieSelectSubbycatsPlace,Subbycat's Place
 ItemHandheldPlushieSubbycatsPlaceSelect,Choose the plushie:
@@ -9572,6 +9609,16 @@ ItemHandheldPlushieOptionLMF10,John
 ItemHandheldPlushieSetLMF10,SourceCharacter places a cute Andrea plushie in DestinationCharacter hands.
 ItemHandheldPlushieOptionLMF11,Wendle
 ItemHandheldPlushieSetLMF11,SourceCharacter places a cute Wendle plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionLMF12,Cookie
+ItemHandheldPlushieSetLMF12,SourceCharacter places a cute Cookie plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionLMF13,Glen
+ItemHandheldPlushieSetLMF13,SourceCharacter places a cute Glen plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionLMF14,Muffler
+ItemHandheldPlushieSetLMF14,SourceCharacter places a cute Muffler plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionLMF15,Shadowcat
+ItemHandheldPlushieSetLMF15,SourceCharacter places a cute Shadow plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionLMF16,Dutchy
+ItemHandheldPlushieSetLMF16,SourceCharacter places a cute Dutchy plushie in DestinationCharacter hands.
 ItemHandheldPlushieModuleACF,ACF
 ItemHandheldPlushieSelectACF,ACF
 ItemHandheldPlushieACFSelect,Choose the plushie:
@@ -9635,6 +9682,19 @@ ItemHandheldPlushieOptionPonyStables0,None
 ItemHandheldPlushieSetPonyStables0,SourceCharacter removes a plushie from DestinationCharacter hands.
 ItemHandheldPlushieOptionPonyStables1,Anya
 ItemHandheldPlushieSetPonyStables1,SourceCharacter places a cute Anya plushie in DestinationCharacter hands.
+ItemHandheldPlushieModuleTwentySixthFloor,26th Floor
+ItemHandheldPlushieSelectTwentySixthFloor,26th Floor
+ItemHandheldPlushieTwentySixthFloorSelect,Choose the plushie:
+ItemHandheldPlushieOptionTwentySixthFloor0,None
+ItemHandheldPlushieSetTwentySixthFloor0,SourceCharacter removes a plushie from DestinationCharacter hands.
+ItemHandheldPlushieOptionTwentySixthFloor1,Tori
+ItemHandheldPlushieSetTwentySixthFloor1,SourceCharacter places a cute Tori plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionTwentySixthFloor2,Chyl
+ItemHandheldPlushieSetTwentySixthFloor2,SourceCharacter places a cute Chyl plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionTwentySixthFloor3,Annabel
+ItemHandheldPlushieSetTwentySixthFloor3,SourceCharacter places a cute Annabel plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionTwentySixthFloor4,Jess
+ItemHandheldPlushieSetTwentySixthFloor4,SourceCharacter places a cute Jess plushie in DestinationCharacter hands.
 ItemHandheldCigaretteSelect,Choose position of the cigarette:
 ItemHandheldCigaretteInMouth,In Mouth
 ItemHandheldCigaretteInHand,In Hand
@@ -10152,6 +10212,76 @@ ItemHandheldToyHammerOptiona0,No Text
 ItemHandheldToyHammerSeta0,SourceCharacter removes the Text Bubble from DestinationCharacter AssetName.
 ItemHandheldToyHammerOptiona1,Text Bubble
 ItemHandheldToyHammerSeta1,SourceCharacter adds a Text Bubble to DestinationCharacter AssetName.
+ItemHandheldSodaCanSelect,Design your Soda Can
+ItemHandheldSodaCanModuleDesign,Design
+ItemHandheldSodaCanSelectDesign,Choose the design
+ItemHandheldSodaCanSeta0,SourceCharacter changes DestinationCharacter AssetName design to a line.
+ItemHandheldSodaCanSeta1,SourceCharacter changes DestinationCharacter AssetName design to a small line.
+ItemHandheldSodaCanSeta2,SourceCharacter changes DestinationCharacter AssetName design to a wide line.
+ItemHandheldSodaCanSeta3,SourceCharacter changes DestinationCharacter AssetName design to a diagonal line.
+ItemHandheldSodaCanSeta4,SourceCharacter changes DestinationCharacter AssetName design to a thin diagonal line.
+ItemHandheldSodaCanSeta5,SourceCharacter changes DestinationCharacter AssetName design to a wide diagonal line.
+ItemHandheldSodaCanSeta6,SourceCharacter changes DestinationCharacter AssetName design to a zigzag line.
+ItemHandheldSodaCanSeta7,SourceCharacter changes DestinationCharacter AssetName design to a thin zigzag line.
+ItemHandheldSodaCanSeta8,SourceCharacter changes DestinationCharacter AssetName design to a thin zigzag line.
+ItemHandheldSodaCanSeta9,SourceCharacter changes DestinationCharacter AssetName to a basic design.
+ItemHandheldSodaCanOptiona0,Line
+ItemHandheldSodaCanOptiona1,Small Line
+ItemHandheldSodaCanOptiona2,Wide Line
+ItemHandheldSodaCanOptiona3,Diagonal Line
+ItemHandheldSodaCanOptiona4,Diagonal Thin Line
+ItemHandheldSodaCanOptiona5,Diagonal Wide Line
+ItemHandheldSodaCanOptiona6,Zigzag Line
+ItemHandheldSodaCanOptiona7,Zigzag Thin Line
+ItemHandheldSodaCanOptiona8,Zigzag Wide Line
+ItemHandheldSodaCanOptiona9,Basic
+ItemHandheldSodaCanModuleLabel,Label
+ItemHandheldSodaCanSelectLabel,Choose the Label
+ItemHandheldSodaCanSetb0,SourceCharacter removes the label DestinationCharacter AssetName.
+ItemHandheldSodaCanSetb1,SourceCharacter adds a circular label to DestinationCharacter AssetName.
+ItemHandheldSodaCanSetb2,SourceCharacter adds a rectangular label to DestinationCharacter AssetName.
+ItemHandheldSodaCanSetb3,SourceCharacter adds a trapezoidal label to DestinationCharacter AssetName.
+ItemHandheldSodaCanSetb4,SourceCharacter adds a wavy trapezoidal label to DestinationCharacter AssetName.
+ItemHandheldSodaCanSetb5,SourceCharacter adds a parallelogram-shaped label to DestinationCharacter AssetName.
+ItemHandheldSodaCanSetb6,SourceCharacter adds a wavy parallelogram-shaped label to DestinationCharacter AssetName.
+ItemHandheldSodaCanOptionb0,No Label
+ItemHandheldSodaCanOptionb1,Circle
+ItemHandheldSodaCanOptionb2,Rectangle
+ItemHandheldSodaCanOptionb3,Trapezoid
+ItemHandheldSodaCanOptionb4,Wavy Trapezoid
+ItemHandheldSodaCanOptionb5,Parallelogram
+ItemHandheldSodaCanOptionb6,Wavy Parallelogram
+ItemHandheldSodaCanModuleLogo,Logo
+ItemHandheldSodaCanSelectLogo,Choose the logo
+ItemHandheldSodaCanSetc0,SourceCharacter removes the logo from DestinationCharacter AssetName
+ItemHandheldSodaCanSetc1,SourceCharacter adds a lemon logo from DestinationCharacter AssetName
+ItemHandheldSodaCanSetc2,SourceCharacter adds a bubble logo from DestinationCharacter AssetName
+ItemHandheldSodaCanSetc3,SourceCharacter adds a energy logo from DestinationCharacter AssetName
+ItemHandheldSodaCanSetc4,SourceCharacter adds a heart logo from DestinationCharacter AssetName
+ItemHandheldSodaCanOptionc0,No Logo
+ItemHandheldSodaCanOptionc1,Lemon
+ItemHandheldSodaCanOptionc2,Bubble
+ItemHandheldSodaCanOptionc3,Energy
+ItemHandheldSodaCanOptionc4,Heart
+ItemHandheldSodaCanModuleStraw,Straw
+ItemHandheldSodaCanSelectStraw,Choose the straw
+ItemHandheldSodaCanSetd0,SourceCharacter removes the straw from DestinationCharacter AssetName.
+ItemHandheldSodaCanSetd1,SourceCharacter adds a straw to DestinationCharacter AssetName.
+ItemHandheldSodaCanSetd2,SourceCharacter adds a long straw to DestinationCharacter AssetName.
+ItemHandheldSodaCanOptiond0,No Straw
+ItemHandheldSodaCanOptiond1,Straw
+ItemHandheldSodaCanOptiond2,Long Straw
+ItemHandheldSodaCanModuleContent,Content
+ItemHandheldSodaCanSelectContent,Choose the content
+ItemHandheldSodaCanSete0,SourceCharacter drinks from DestinationCharacter AssetName.
+ItemHandheldSodaCanSete1,SourceCharacter opens DestinationCharacter fizzy AssetName.
+ItemHandheldSodaCanSete2,SourceCharacter opens DestinationCharacter leaky  AssetName.
+ItemHandheldSodaCanSete3,SourceCharacter opens DestinationCharacter foamy AssetName.
+ItemHandheldSodaCanOptione0,No Liquid/Closed
+ItemHandheldSodaCanOptione1,Bubbles
+ItemHandheldSodaCanOptione2,Liquid
+ItemHandheldSodaCanOptione3,Liquid and Bubbles
+ItemHandheldSodaCanSelectBase,Design your Soda Can
 ClothLowerPVCHobbleSkirtSelectBase,PVC Hobble Dress main menu:
 ClothLowerPVCHobbleSkirtModuleLength,Length option
 ClothLowerPVCHobbleSkirtSelectLength,Select a skirt length:

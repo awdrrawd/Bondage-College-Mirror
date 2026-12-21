@@ -71,16 +71,24 @@ function NoArchCreateNoArchItemData(asset, {
 }, parentOption=null) {
 	BaselineProperty ??= {};
 	DialogPrefix ??= {};
+
 	if (asset.RemoveTimer) {
 		// Really any number satisfying `<= CurrentTime` would do here; mostly need this for runtime data type checking
 		BaselineProperty.RemoveTimer ??= 0;
 	}
-
 	if (asset.IsLock) {
 		BaselineProperty.LockedBy ??= /** @type {AssetLockType} */(asset.Name);
 		BaselineProperty.LockMemberNumber ??= -1;
 		BaselineProperty.LockMemberName ??= "";
 		BaselineProperty.LockMessage ??= "";
+	}
+	if (asset.PickDifficulty && BaselineProperty.LockPickSeed === undefined) {
+		Object.defineProperty(
+			BaselineProperty,
+			"LockPickSeed",
+			/** @type {TypedPropertyDescriptor<string>} */
+			{ get() { return StruggleDifficultyToSeed(asset.PickDifficulty).join(","); } },
+		);
 	}
 
 	/** @type {`${AssetGroupName}${string}`} */

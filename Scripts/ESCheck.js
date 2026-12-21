@@ -5,6 +5,20 @@
  * @typedef {2020 | 2021 | 2022 | 2023 | 2024 | 2025} ESVersions
  */
 
+/**
+ * The current minimum ES version as required by BC.
+ * Failure to meet this version on the browser's end will throw an exception.
+ * @type {ESVersions}
+ */
+var ESTarget = 2022;
+
+/**
+ * The future minimum ES version in preperation for a soon-ish version bump.
+ * Failure to meet this version on the browser's end will log a warning and present it to the user via a toast (see {@link GameStart}).
+ * @type {ESVersions}
+ */
+var ESFutureTarget = ESTarget;
+
 // Use Map as, contrary to plain objects, it guarantees that iteration order follows insertion order
 /**
  * ES versions and {@link eval} code strings for verifying support for its features
@@ -57,7 +71,7 @@ var ESCheckEntries = new Map(/** @type {[ESVersions, Record<string, string>][]} 
 		{
 			["Object.groupBy()"]: "Object.groupBy([{ foo: 1 }], () => 'bar')",
 			["Map.groupBy()"]: "Map.groupBy([{ foo: 1 }], () => 'bar')",
-			["String isWellFormed()"]: "'foo'.isWellFormed()",
+			["String.isWellFormed()"]: "'foo'.isWellFormed()",
 			["String.toWellFormed()"]: "'foo'.toWellFormed()",
 			["Promise.withResolvers()"]: " Promise.withResolvers()",
 		},
@@ -98,9 +112,16 @@ var ESCheckEntries = new Map(/** @type {[ESVersions, Record<string, string>][]} 
 
 /**
  * Check if the player's browser supports up to and including the provided ES version
- * @param {ESVersions} minVersion
+ * @param {ESVersions} minVersion The minimum required ES version
+ * @param {object} [options]
+ * @param {boolean} [options.throwOnFailure] Whether to throw an error and abort the window initialization upon encountering a missing ES feature. Defaults to `true`.
+ * @returns {Map<ESVersions, string[]>}
  */
-function ESCheck(minVersion) {
+function ESCheck(minVersion, options=undefined) {
+	const { throwOnFailure = true } = options ?? {};
+
+	/** @type {Map<ESVersions, string[]>} */
+	const missingFeatures = new Map;
 	for (const [version, entries] of ESCheckEntries.entries()) {
 		if (version > minVersion) {
 			break;
@@ -120,14 +141,67 @@ function ESCheck(minVersion) {
 			}
 		}
 		if (errs.length) {
-			const missingFeatures = errs.map(i => `    * ${i}`).join("\n");
-			const err = `Outdated browser error.\nIf you see this message, it means that your browser lacks ES${version} support and will not be working in Bondage Club.\nMissing features:\n${missingFeatures}`;
-			window.alert(err);
-			window.stop();
-			throw new Error(err, { cause: errCause });
+			if (throwOnFailure) {
+				const missingFeaturesString = errs.map(i => `    * ${i}`).join("\n");
+				const err = `Outdated browser error.\nIf you see this message, it means that your browser lacks ES${version} support and will not be working in Bondage Club.\nMissing features:\n${missingFeaturesString}`;
+				window.alert(err);
+				window.stop();
+				throw new Error(err, { cause: errCause });
+			} else {
+				missingFeatures.set(version, errs);
+			}
 		}
 	}
-	console.log(`Successfully verified ES${minVersion} browser support`);
+	if (missingFeatures.size) {
+		console.error(`Failed to verify ES${minVersion} browser support`);
+	} else {
+		console.log(`Successfully verified ES${minVersion} browser support`);
+	}
+	return missingFeatures;
 }
 
-ESCheck(2022);
+/**
+ * @param {Map<ESVersions, string[]>} status
+ */
+function ESStatusToToast(status) {
+	if (!status.size) {
+		return;
+	}
+
+	console.error(
+		`Browser lacks support for the following ES features and will stop working in the future:`,
+		`${JSON.stringify(Object.fromEntries(status), undefined, 4)}`
+	);
+	ToastManager.warning(
+		[
+			"Your browser lacks support for expected ES features and will stop working in the future:",
+			...Array.from(status.entries()).map(([esVersion, missingFeatures]) => {
+				const labelID = ElementGenerateID();
+				return ElementCreate({
+					tag: "section",
+					style: { "padding-top": "var(--gap)" },
+					children: [
+						{ tag: "b", children: [`ES${esVersion}:`], attributes: { id: labelID } },
+						{
+							tag: "ul",
+							attributes: { "aria-labelledby": labelID },
+							style: { "list-style-type": '"❌"', "margin-block": "unset", "padding-left": "2.3em" },
+							children: missingFeatures.map((feat) => { return { tag: "li", children: [feat], style: { "padding-left": "0.15em" } }; }),
+						},
+					],
+				});
+			}),
+		],
+		{
+			clampMessage: false,
+			duration: 30_000,
+			title: "Outdated browser warning",
+			onClick: (ev, toast) => CommonClipboardWrite(
+				toast.innerText,
+				(result) => { if (result.ok()) { ToastManager.info("Message coppied to clipboard"); }},
+			),
+		},
+	);
+}
+
+ESCheck(ESTarget);

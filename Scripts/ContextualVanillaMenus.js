@@ -5,6 +5,9 @@ var ContextualVanillaMenus = Object.freeze({
 	character(data) {
 		const char = data?.character;
 		if (!char) return [];
+		// Same owner rules as opening the dialog
+		if (ChatRoomOwnerPresenceRule("BlockAccessSelf", char)) return [];
+		if (ChatRoomOwnerPresenceRule("BlockAccessOther", char)) return [];
 		const memberNumber = char.MemberNumber;
 		/**
 		 * @param {string} message
@@ -31,8 +34,10 @@ var ContextualVanillaMenus = Object.freeze({
 				type: "button",
 				label: TextGet("WhisperTarget"),
 				icon: "Icons/Whisper.png",
-				callback: () => ChatRoomSetTarget(memberNumber),
-				hidden: char.IsPlayer() || ChatRoomTargetMemberNumber === char.MemberNumber,
+				callback: () => {
+					if (!ChatRoomWhisperBlocked(char)) ChatRoomSetTarget(memberNumber);
+				},
+				hidden: !ChatRoomCanStartWhisper(char),
 			},
 			{
 				type: "button",

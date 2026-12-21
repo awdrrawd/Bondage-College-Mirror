@@ -281,6 +281,26 @@ describe("Property merging", () => {
 	});
 });
 
+describe("LockPickSeed", () => {
+	const param = Object.entries({
+		"ok": { seed: "0,1,2,3,4,5", status: "ok" },
+		"too short": { seed: "0", status: "criticalError" },
+		"too long": { seed: "0,1,2,3,4,5,6,7,8", status: "criticalError" },
+		"missing numbers": { seed: "2,3,4,5,6,7", status: "criticalError" },
+		"invalid character": { seed: "0,1,2,bleb,4,5", status: "criticalError" },
+	}).map(([name, { seed, status }]) => ({ name, seed, status }));
+
+	it.each(param)(": $name", ({ name, seed, status }) => {
+		const lockAsset = Game.AssetGet("Female3DCG", "ItemMisc", "IntricatePadlock");
+		const asset = Game.AssetGet("Female3DCG", "ItemMouth", "BallGag");
+		expect(lockAsset).not.toBe(null);
+		expect(asset).not.toBe(null);
+
+		const output: ItemProperty.ValidationOutput<string> = Game.PropertyData.LockPickSeed?.validate(seed, { asset, lockAsset });
+		expect(output.status).toBe(status);
+	});
+});
+
 type ExtendedItemDataUnion = (
 	ModularItemData
 	| TypedItemData

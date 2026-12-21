@@ -210,6 +210,7 @@ Cloth,WhiteDress,White Dress
 Cloth,Xmas2025,Christmas Dress
 Cloth,YuletideVelvetWarmth,Yuletide Velvet Warmth
 Cloth,Yukata1,Yukata
+Cloth,Kimono,Kimono
 Cloth,CocktailDress,Cocktail Dress
 Cloth,MaidBikini,Maid Bikini
 Cloth,MilitaryFatigue,Military Fatigue
@@ -594,6 +595,7 @@ HairAccessory1,SkunkEars,Skunk Ears
 HairAccessory1,AquaticEars,AquaticEars
 HairAccessory1,MothAntenna,Moth Antenna
 HairAccessory1,SeasonPins,Seasonal Pins
+HairAccessory1,FluffySkunkEars,Fluffy Skunk Ears
 HairAccessory2,,Ears
 HairAccessory3,,Hair Accessory
 HairBack,,Back Hair
@@ -1356,6 +1358,7 @@ ItemHandheld,ToyHammer,Toy Hammer
 ItemHandheld,ButterflyGag,Butterfly Gag
 ItemHandheld,HeartRingGag,Heart Ring Gag
 ItemHandheld,HeartGag,Heart Gag
+ItemHandheld,SodaCan,Soda Can
 ItemHands,,Hands
 ItemHands,BalletBootsMittens,Ballet Boots Mittens
 ItemHands,CheerleaderPomPoms,Pom Pom Mitts
@@ -2253,6 +2256,7 @@ TailStraps,WolfTailStrap3,Wolf White Tail Strap
 TailStraps,LatexFoxTail,Latex Fox Tail
 TailStraps,SkunkTail,Skunk Tail
 TailStraps,CableTail,Cable Tail
+TailStraps,FluffySkunkTail,Fluffy Skunk Tail
 Wings,,Wings
 Wings,AngelFeather,Angel Feather
 Wings,AngelWings,Angel Wings

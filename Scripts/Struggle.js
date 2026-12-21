@@ -1388,6 +1388,39 @@ function StruggleLockPickProcess() {
 	}
 }
 
+/**
+ * Convert the passed asset pick difficulty into a matching number of lock picking pins.
+ * @param {number} difficulty
+ * @returns {number}
+ */
+function StruggleDifficultyToNPins(difficulty) {
+	let nPins = 4;
+	if (difficulty >= 6) nPins += 2; // 6 pins for the intricate lock
+	if (difficulty >= 8) nPins += 1; // 7 pins for the exclusive lock (outdated info?)
+	if (difficulty >= 10) nPins += 1; // 8 pins for the high security lock
+	if (difficulty >= 11) nPins += 2; // Cap at 10 pins
+	return nPins;
+}
+
+/**
+ * Convert the passed asset pick difficulty into a random lock pick seed.
+ * @param {number} difficulty
+ * @returns {number[]}
+ */
+function StruggleDifficultyToSeed(difficulty) {
+	const lockPickSeed = CommonRange(0, StruggleDifficultyToNPins(difficulty) - 1);
+
+	/* Randomize array in-place using Durstenfeld shuffle algorithm */
+	// https://stackoverflow.com/questions/2450954/how-to-randomize-shuffle-a-javascript-array
+	for (let i = lockPickSeed.length - 1; i > 0; i--) {
+		const j = Math.floor(Math.random() * (i + 1));
+		const temp = lockPickSeed[i];
+		lockPickSeed[i] = lockPickSeed[j];
+		lockPickSeed[j] = temp;
+	}
+	return lockPickSeed;
+}
+
 
 /**
  * Draw the lockpicking dialog
@@ -1595,7 +1628,6 @@ function StruggleLockPickSetup(C, Item) {
 	StruggleLockPickArousalTick = 0;
 
 	const lock = Item && InventoryGetLock(Item);
-	let LockRating = 1;
 	let LockPickingImpossible = false;
 	if (Item != null && lock) {
 		// Gets the lock rating
@@ -1606,7 +1638,6 @@ function StruggleLockPickSetup(C, Item) {
 		S = S + SkillGetWithRatio(Player, "LockPicking"); // Add the player evasion level (modified by the effectiveness ratio)
 		if (lock.Asset.PickDifficulty && lock.Asset.PickDifficulty > 0) {
 			S = S - lock.Asset.PickDifficulty; // Subtract the item difficulty (regular difficulty + player that restrained difficulty)
-			LockRating = lock.Asset.PickDifficulty; // Some features of the minigame are independent of the relative skill level
 		}
 		//if (Item.Asset && Item.Asset.Difficulty) {
 		//S -= BondageLevel/2 // Adds the bondage skill of the item but not the base difficulty!
@@ -1659,13 +1690,9 @@ function StruggleLockPickSetup(C, Item) {
 		}
 
 		// Gets the number of pins on the lock
-		let NumPins = 4;
-		if (LockRating >= 6) NumPins += 2; // 6 pins for the intricate lock
-		if (LockRating >= 8) NumPins += 1; // 7 pins for the exclusive lock
-		if (LockRating >= 10) NumPins += 1; // 8 pins for the high security lock
-		if (LockRating >= 11) NumPins += 2; // Cap at 10 pins
+		StruggleLockPickOrder = StruggleDifficultyToSeed(lock.Asset.PickDifficulty || 1);
+		const NumPins = StruggleLockPickOrder.length;
 
-		StruggleLockPickOrder = [];
 		StruggleLockPickSet = [];
 		StruggleLockPickSetFalse = [];
 		StruggleLockPickOffset = [];
@@ -1681,19 +1708,10 @@ function StruggleLockPickSetup(C, Item) {
 		StruggleLockPickFailTime = 0;
 
 		for (let P = 0; P < NumPins; P++) {
-			StruggleLockPickOrder.push(P);
 			StruggleLockPickSet.push(false);
 			StruggleLockPickSetFalse.push(false);
 			StruggleLockPickOffset.push(0);
 			StruggleLockPickOffsetTarget.push(0);
-		}
-		/* Randomize array in-place using Durstenfeld shuffle algorithm */
-		// https://stackoverflow.com/questions/2450954/how-to-randomize-shuffle-a-javascript-array
-		for (var i = StruggleLockPickOrder.length - 1; i > 0; i--) {
-			const j = Math.floor(Math.random() * (i + 1));
-			const temp = StruggleLockPickOrder[i];
-			StruggleLockPickOrder[i] = StruggleLockPickOrder[j];
-			StruggleLockPickOrder[j] = temp;
 		}
 
 		// Save the pins to the item

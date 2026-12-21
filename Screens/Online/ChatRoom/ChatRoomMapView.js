@@ -3046,8 +3046,10 @@ function ChatRoomMapViewSetSelectedTile(pos) {
 function ChatRoomMapViewRightClick(event) {
 	if (OnlineGameClick()) return;
 
-	if ((MouseX <= ChatRoomCharacterViewWidth) && (ChatRoomMapViewFocusedCharacter !== null) && (ChatRoomMapViewEditMode !== "Tile") && (ChatRoomMapViewEditMode !== "Object") && !ChatRoomMapViewEditStarted) {
-		ContextualMenu.show("character", { character: ChatRoomMapViewFocusedCharacter }, { event });
+	// A long press hasn't hovered anything, so check the name tags too
+	const character = ChatRoomMapViewNameTags.find(tag => MouseIn(...tag.rect))?.C ?? ChatRoomMapViewHoveredCharacter?.C;
+	if ((MouseX <= ChatRoomMapViewSplitPosition) && character && (ChatRoomMapViewEditMode !== "Tile") && (ChatRoomMapViewEditMode !== "Object") && (ChatRoomMapViewEditMode !== "ObjectSettings") && !ChatRoomMapViewEditStarted) {
+		ContextualMenu.show("character", { character }, { event });
 	}
 }
 

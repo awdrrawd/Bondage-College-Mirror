@@ -1,5 +1,7 @@
 import { Game, character } from "./Utils";
 
+import fs from "fs";
+
 import _testParam from "./Activity.json";
 
 type TestItem = { group: AssetGroupName, asset: AssetName, type?: TypeRecord };
@@ -203,5 +205,42 @@ describe("ActivitySetArousalTimer", () => {
 	it("caps the player's arousal at 67 when they do the activity on someone else", () => {
 		Game.ActivitySetArousalTimer(player, masturbateHand, "ItemVulva", 25, null, true);
 		expect(player.ArousalSettings.ProgressTimer).toBe(7);
+	});
+});
+
+describe("ActivityFemale3DCG tests", () => {
+	it("activity .png files", () => {
+		const activities: Activity[] = Game.ActivityFemale3DCG;
+		const missingFiles = new Set(
+			activities.map(activity => {
+				if (
+					activity.Prerequisite.some(prereq => prereq.startsWith("Needs-") || prereq.startsWith("TargetNeeds-"))
+					&& (activity.ImageType ?? "item") === "item"
+				) {
+					// Item-based activities use the asset's preview image
+					return undefined;
+				}
+				const filePath = `./Icons/Activity/${activity.ImageName ?? activity.Name}.png`;
+				return fs.statSync(filePath, { throwIfNoEntry: false })?.isFile() ? undefined : filePath;
+			}).filter(i => {
+				return i !== undefined;
+			}).sort()
+		);
+		expect(missingFiles, "Missing activity .png files").toEqual(new Set());
+	});
+
+	it("activity icon .png files", () => {
+		const activities: Activity[] = Game.ActivityFemale3DCG;
+		const missingFiles = new Set(
+			activities.flatMap(activity => {
+				return (activity.ImageIcons ?? []).map(icon => {
+					const filePath = `./Icons/Previews/${icon}`;
+					return fs.statSync(filePath, { throwIfNoEntry: false })?.isFile() ? undefined : filePath;
+				}).filter(i => {
+					return i !== undefined;
+				});
+			}).sort()
+		);
+		expect(missingFiles, "Missing activity .png icon files").toEqual(new Set());
 	});
 });

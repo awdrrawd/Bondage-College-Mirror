@@ -829,12 +829,13 @@ function DialogCanPerformCharacterAction() {
 
 /**
  * Returns TRUE if the player can enter in whisper mode with the currently focused character
+ * @param {Character | null} [C] - The character to check, the focused one by default
  * @returns {boolean} - TRUE is whipser can be started
  */
-function ChatRoomCanStartWhisper() {
-	if (!CurrentCharacter || CurrentCharacter.IsPlayer()) return false;
-	if (CurrentCharacter.MemberNumber === ChatRoomTargetMemberNumber) return false;
-	if (ChatRoomActiveView?.CanStartWhisper) return ChatRoomActiveView.CanStartWhisper(CurrentCharacter);
+function ChatRoomCanStartWhisper(C = CurrentCharacter) {
+	if (!C || C.IsPlayer()) return false;
+	if (C.MemberNumber === ChatRoomTargetMemberNumber) return false;
+	if (ChatRoomActiveView?.CanStartWhisper) return ChatRoomActiveView.CanStartWhisper(C);
 	return true;
 }
 
@@ -1914,6 +1915,20 @@ function ChatRoomFirstTimeHelp() {
 }
 
 /**
+ * Returns TRUE if an owner rule or the sensory deprivation setting stops the player whispering to a character.
+ * The owner rule posts its own warning, so only call this on a click.
+ * @param {Character} C - The target character
+ * @returns {boolean} - TRUE if the whisper is blocked
+ */
+function ChatRoomWhisperBlocked(C) {
+	// BlockWhisper rule, if owner is in chatroom
+	if (ChatRoomOwnerPresenceRule("BlockWhisper", C)) return true;
+
+	// Sensory deprivation setting: Total (no whispers) blocks whispers while blind unless both players are in the virtual realm. Then they can text each other.
+	return Player.GameplaySettings.SensDepChatLog === "SensDepExtreme" && Player.GetBlindLevel() >= 3 && !(Player.Effect.includes("VRAvatars") && C.Effect.includes("VRAvatars"));
+}
+
+/**
  * Sets the current whisper target and flags a target update
  * @param {number} MemberNumber - The target member number to set. -1 to unselect
  * @returns {void} - Nothing
@@ -2949,6 +2964,10 @@ function ChatRoomMessageRightClick(event) {
 	const textArea = target?.closest("#TextAreaChatLog");
 	if (!textArea) return;
 	const messageElement = target?.closest(".ChatMessage") ?? null;
+	// Selections and links keep the browser menu
+	const selection = window.getSelection();
+	if (messageElement?.contains(selection?.anchorNode ?? null) && selection?.type === "Range") return;
+	if (target?.closest("a")) return;
 	const msgNode = messageElement?.querySelector("[msgid]");
 	const msgId = msgNode?.getAttribute("msgid") || null;
 	ContextualMenu.show("chatMessage", { messageElement, msgId }, { event });
@@ -2965,7 +2984,7 @@ function ChatRoomRightClick(event) {
 		return;
 	}
 
-	if (MouseIn(0, 0, 1000, 1000)) {
+	if (MouseIn(0, 0, ChatRoomMapViewSplitPosition, 1000)) {
 		return ChatRoomActiveView?.RightClick?.(event);
 	}
 }
@@ -3642,9 +3661,10 @@ function ChatRoomSendWhisper(targetNumber, msg) {
 }
 
 /**
- * Sends message to user with HTML tags
- * @param {string} Content - InnerHTML for the message
- * @param {number} [Timeout] - total time to display the message in ms
+ * Sends a message only the current user can see.
+ * A string is inserted as HTML. Any other {@link ElementButton.StaticNode} is appended as content.
+ * @param {string | ElementButton.StaticNode} Content
+ * @param {number} [Timeout] - Time in ms before the message is removed
  * @returns {void} - Nothing
  */
 function ChatRoomSendLocal(Content, Timeout) {
@@ -3652,7 +3672,8 @@ function ChatRoomSendLocal(Content, Timeout) {
 	ChatRoomMessage({
 		Sender: Player.MemberNumber,
 		Type: "LocalMessage",
-		Content, Timeout,
+		Content,
+		Timeout,
 	});
 }
 
@@ -4708,15 +4729,17 @@ function ChatRoomMessageRunHandlers(type, data, sender, msg, metadata) {
  * Handles the reception of a chatroom message.
  *
  * @see ChatRoomMessageHandler for more information
- * @param {ServerChatRoomMessage} data - Message object containing things like the message type, sender, content, etc.
+ * @param {ServerChatRoomMessage | ServerChatRoomLocalMessage} data - Message object containing things like the message type, sender, content, etc.
  * @returns {void} - Nothing.
  */
 function ChatRoomMessage(data) {
 
-	// Make sure the message is valid (needs a Sender and Content)
-	if (typeof data !== "object" || typeof data.Content !== "string" || typeof data.Sender !== "number")
+	// Make sure the message is valid (needs a Sender and Content).
+	if (typeof data !== "object" || typeof data.Sender !== "number")
 		return;
-
+		// Local messages may carry a StaticNode instead of a string.
+	if (typeof data.Content !== "string" && data.Type !== "LocalMessage")
+		return;
 	// We're not in a chat room anymore
 	if (!ChatRoomData) return;
 
@@ -4724,10 +4747,13 @@ function ChatRoomMessage(data) {
 	const SenderCharacter = ChatRoomCharacter.find(c => c.MemberNumber == data.Sender);
 	if (!SenderCharacter) return;
 
-	// Make a copy of the message for the purpose of substitutions
-	let msg = String(data.Content);
+	// Make a copy of the message for the purpose of substitutions.
+	// Non-string local content is DOM, not text.
+	let msg = typeof data.Content === "string" ? data.Content : "";
+	// Handlers only consume string content; non-string local content stays on `data` for display.
+	const message = /** @type {ServerChatRoomMessage} */ (data);
 
-	const preHandlers = ChatRoomMessageRunHandlers("pre", data, SenderCharacter, msg);
+	const preHandlers = ChatRoomMessageRunHandlers("pre", message, SenderCharacter, msg);
 	if (typeof preHandlers === "boolean" && preHandlers)
 		return;
 	else if (typeof preHandlers === "string")
@@ -4737,7 +4763,7 @@ function ChatRoomMessage(data) {
 	if (data.Type === "Hidden") return;
 
 	// Metadata extracted from the message's dictionary
-	const { metadata, substitutions } = ChatRoomMessageRunExtractors(data, SenderCharacter);
+	const { metadata, substitutions } = ChatRoomMessageRunExtractors(message, SenderCharacter);
 
 	// Substitute actions and server messages for their fulltext version
 	switch (data.Type) {
@@ -4781,7 +4807,7 @@ function ChatRoomMessage(data) {
 		metadata.OriginalMsg = CommonStringSubstitute(messageEntry.Original, substitutions);
 	}
 
-	ChatRoomMessageRunHandlers("post", data, SenderCharacter, msg, metadata);
+	ChatRoomMessageRunHandlers("post", message, SenderCharacter, msg, metadata);
 }
 
 /**
@@ -4977,7 +5003,7 @@ function ChatRoomScrollToReplyID(msg) {
 /**
  * Update the Chat log with the recieved message
  *
- * @param {ServerChatRoomMessage} data
+ * @param {ServerChatRoomMessage | ServerChatRoomLocalMessage} data
  * @param {string} msg
  * @param {OnlineCharacter} SenderCharacter
  * @param {IChatRoomMessageMetadata} metadata
@@ -5079,8 +5105,13 @@ function ChatRoomMessageDisplay(data, msg, SenderCharacter, metadata) {
 			break;
 
 		case "LocalMessage":
-			// Local messages can have HTML embedded in them
-			innerHTML = data.Content;
+			// Strings are HTML. Anything else is appended as DOM content.
+			if (typeof data.Content === "string") {
+				innerHTML = data.Content;
+			} else if (data.Content != null) {
+				const nodes = CommonIsArray(data.Content) ? data.Content : [data.Content];
+				divChildren.push(...ElementParseChildren(nodes));
+			}
 			break;
 
 		case "Emote":
