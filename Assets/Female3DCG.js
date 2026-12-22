@@ -23929,7 +23929,7 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "FluffySkunkEars",
-				InventoryID: 1456,
+				InventoryID: 1457,
 				Value: -1,
 				BuyGroup: "FluffySkunk",
 				EditOpacity: true,
@@ -30032,7 +30032,7 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "FluffySkunkTail",
-				InventoryID: 1456,
+				InventoryID: 1457,
 				Value: 100,
 				BuyGroup: "FluffySkunk",
 				EditOpacity: true,
@@ -55977,7 +55977,7 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "SodaCan",
-				InventoryID: 1456,
+				InventoryID: 1458,
 				ParentGroup: "",
 				Value: 30,
 				DrawLocks: false,
