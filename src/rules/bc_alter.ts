@@ -1001,20 +1001,33 @@ export function initRules_bc_alter() {
 		name: "Allow changing the whole appearance",
 		type: RuleType.Alt,
 		loggable: false,
-		shortDescription: "of PLAYER_NAME - for the defined roles",
+		shortDescription: "of PLAYER_NAME - for the defined roles and members",
 		keywords: ["force", "setting", "wardrobe", "body", "modifications"],
-		longDescription: "This rule lets you define a minimum role which (and all higher roles) has permission to fully change the whole appearance of PLAYER_NAME (body and cosplay items), ignoring the settings of the BC online preferences 'Allow others to alter your whole appearance' and 'Prevent others from changing cosplay items'. So this rule can define a group of people which is allowed, while everyone else is not. IMPORTANT: Only other BCX users will be able to change PLAYER_NAME's appearance if this rule allows them to, while the BC settings would forbid them to.",
+		longDescription: "This rule lets you define a minimum role which (and all higher roles) has permission to fully change the whole appearance of PLAYER_NAME (body and cosplay items), ignoring the settings of the BC online preferences 'Allow others to alter your whole appearance' and 'Prevent others from changing cosplay items'. Specific member numbers can also be allowed, even if they do not have that role. So this rule can define a group of people which is allowed, while everyone else is not. To allow only listed members, set the minimum role as high as possible. IMPORTANT: Only other BCX users will be able to change PLAYER_NAME's appearance if this rule allows them to, while the BC settings would forbid them to.",
 		defaultLimit: ConditionsLimit.blocked,
 		dataDefinition: {
 			minimumRole: {
 				type: "roleSelector",
 				default: AccessLevel.owner,
 				description: "Minimum role that is allowed:",
+				Y: 320,
+			},
+			allowedMembers: {
+				type: "memberNumberList",
+				default: [],
+				description: "Member numbers also allowed:",
+				Y: 490,
+				options: {
+					pageSize: 2,
+				},
 			},
 		},
 		init(state) {
 			queryHandlers.rule_alt_allow_changing_appearance = (sender) => {
-				return state.inEffect && !!state.customData && getCharacterAccessLevel(sender) <= state.customData.minimumRole;
+				return state.inEffect && !!state.customData && (
+					getCharacterAccessLevel(sender) <= state.customData.minimumRole ||
+					(state.customData.allowedMembers ?? []).includes(sender.MemberNumber)
+				);
 			};
 			let appearanceCharacterAllowed: null | number = null;
 			hookFunction("CharacterAppearanceLoadCharacter", 0, (args, next) => {
@@ -1049,7 +1062,10 @@ export function initRules_bc_alter() {
 		},
 		load(state) {
 			const allow = (memberNumber: number): boolean => {
-				return state.inEffect && !!state.customData && getCharacterAccessLevel(memberNumber) <= state.customData.minimumRole;
+				return state.inEffect && !!state.customData && (
+					getCharacterAccessLevel(memberNumber) <= state.customData.minimumRole ||
+					(state.customData.allowedMembers ?? []).includes(memberNumber)
+				);
 			};
 			hookFunction("ValidationCanAddOrRemoveItem", 4, (args, next) => {
 				const params = args[1];

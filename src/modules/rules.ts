@@ -1358,6 +1358,14 @@ export class ModuleRules extends BaseModule {
 						return [false, `Unknown rule '${condition}'`];
 					}
 
+					if (definition.dataDefinition && isObject(validatedData.customData)) {
+						for (const [k, def] of Object.entries<RuleCustomDataEntryDefinition>(definition.dataDefinition)) {
+							if (validatedData.customData[k] === undefined) {
+								validatedData.customData[k] = cloneDeep(typeof def.default === "function" ? def.default() : def.default);
+							}
+						}
+					}
+
 					if (!guard_RuleCustomData(condition, validatedData.customData)) {
 						return [false, `Invalid rule configuration`];
 					}

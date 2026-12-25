@@ -14,6 +14,10 @@ On the bright side we also aren't simply going away. There is a certain secret p
 
 # BCX Changelog
 
+## Development
+
+- [ADD] Allow specific member numbers on the "Allow changing the whole appearance" rule
+
 ## 1.1.26
 
 [FIX] Stop clothing/body curses from looping on `Property.Difficulty` (#106)

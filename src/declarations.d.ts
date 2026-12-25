@@ -450,6 +450,7 @@ type RuleCustomData = {
 	};
 	alt_allow_changing_appearance: {
 		minimumRole: import("./modules/authority").AccessLevel;
+		allowedMembers: number[];
 	};
 	speech_block_gagged_ooc: {
 		allowWhispers: boolean;
