@@ -603,10 +603,23 @@ ChainBondageSuspensionHogtied,Suspended Hogtie
 ChainBondageWristElbowHarnessTie,Wrist & Elbow Harness Tie
 ChainBondageWristElbowTie,Wrist and Elbow Tie
 ChainBondageWristTie,Wrist Tie
-ChainClampSetChain,SourceCharacter changes the chain style on DestinationCharacter chest.
-ChainClampSetChain2,SourceCharacter changes the chain style on DestinationCharacter chest.
-ChainClapNipplesChain,Style 1
-ChainClapNipplesChain2,Style 2
+ItemNipplesChainClampSelectBase,Select options
+ItemNipplesChainClampSelectChain,Select the chain style
+ItemNipplesChainClampSelectLocks,Select amount of locks
+ItemNipplesChainClampSetc0,SourceCharacter changes the chain style on DestinationCharacter chest.
+ItemNipplesChainClampSetc1,SourceCharacter changes the chain style on DestinationCharacter chest.
+ItemNipplesChainClampSetl0,SourceCharacter removes locks from DestinationCharacter chain.
+ItemNipplesChainClampSetl1,SourceCharacter puts a lock on DestinationCharacter chain.
+ItemNipplesChainClampSetl2,SourceCharacter puts a two locks on DestinationCharacter chain.
+ItemNipplesChainClampSetl3,SourceCharacter puts a three locks on DestinationCharacter chain.
+ItemNipplesChainClampc0,Style 1
+ItemNipplesChainClampc1,Style 2
+ItemNipplesChainClampl0,No Locks
+ItemNipplesChainClampl1,One Lock
+ItemNipplesChainClampl2,Two Locks
+ItemNipplesChainClampl3,Three Locks
+ItemNipplesChainClampModuleChain,Chain
+ItemNipplesChainClampModuleLocks,Locks
 NecklaceInitialLocketTextLabel,Engrave up to two characters
 chains,chains
 ChangeClothes,SourceCharacter changes DestinationCharacter clothes.
@@ -7681,7 +7694,6 @@ SelectBunnyMaskStyle,Select a style.
 SelectCageType,Select the type of cage.
 SelectCeilingChainState,Select Bondage.
 SelectChainBondage,Select the chain bondage
-SelectChainType,Select the chain style
 SelectCoffinType,Select coffin closed or open
 SelectCryoCapsuleType,Select cryogenic capsule state.
 SelectCushionStyle,Choose an action.
@@ -9459,6 +9471,8 @@ ItemHandheldPlushieOptionVelvetBunnyCabaret28,Vladilena
 ItemHandheldPlushieSetVelvetBunnyCabaret28,SourceCharacter places a cute Vladilena plushie in DestinationCharacter hands.
 ItemHandheldPlushieOptionVelvetBunnyCabaret29,Selena
 ItemHandheldPlushieSetVelvetBunnyCabaret29,SourceCharacter places a cute Selena plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionVelvetBunnyCabaret30,Vespera
+ItemHandheldPlushieSetVelvetBunnyCabaret30,SourceCharacter places a cute Vespera plushie in DestinationCharacter hands.
 ItemHandheldPlushieModuleSubbycatsPlace,Subbycat's Place
 ItemHandheldPlushieSelectSubbycatsPlace,Subbycat's Place
 ItemHandheldPlushieSubbycatsPlaceSelect,Choose the plushie:
@@ -9569,6 +9583,8 @@ ItemHandheldPlushieOptionFoxDen3,Felix
 ItemHandheldPlushieSetFoxDen3,SourceCharacter places a cute Felix plushie in DestinationCharacter hands.
 ItemHandheldPlushieOptionFoxDen4,Lilith
 ItemHandheldPlushieSetFoxDen4,SourceCharacter places a cute Lilith plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionFoxDen5,Lia
+ItemHandheldPlushieSetFoxDen5,SourceCharacter places a cute Lia plushie in DestinationCharacter hands.
 ItemHandheldPlushieModuleLMF,LMF
 ItemHandheldPlushieSelectLMF,LMF
 ItemHandheldPlushieLMFSelect,Choose the plushie:
@@ -9636,6 +9652,8 @@ ItemHandheldPlushieOptionDataRoom0,None
 ItemHandheldPlushieSetDataRoom0,SourceCharacter removes a plushie from DestinationCharacter hands.
 ItemHandheldPlushieOptionDataRoom1,Skye
 ItemHandheldPlushieSetDataRoom1,SourceCharacter places a cute Skye plushie in DestinationCharacter hands.
+ItemHandheldPlushieOptionDataRoom2,Jenny
+ItemHandheldPlushieSetDataRoom2,SourceCharacter places a cute Jenny plushie in DestinationCharacter hands.
 ItemHandheldPlushieModulePosition,Position
 ItemHandheldPlushieSelectPosition,Where the plushie is:
 ItemHandheldPlushieOptionPosition0,In hands
@@ -9682,6 +9700,13 @@ ItemHandheldPlushieOptionTwentySixthFloor3,Annabel
 ItemHandheldPlushieSetTwentySixthFloor3,SourceCharacter places a cute Annabel plushie in DestinationCharacter hands.
 ItemHandheldPlushieOptionTwentySixthFloor4,Jess
 ItemHandheldPlushieSetTwentySixthFloor4,SourceCharacter places a cute Jess plushie in DestinationCharacter hands.
+ItemHandheldPlushieModuleKittyParadise,Kitty Paradise
+ItemHandheldPlushieSelectKittyParadise,Kitty Paradise
+ItemHandheldPlushieKittyParadiseSelect,Choose the plushie:
+ItemHandheldPlushieOptionKittyParadise0,None
+ItemHandheldPlushieSetKittyParadise0,SourceCharacter removes a plushie from DestinationCharacter hands.
+ItemHandheldPlushieOptionKittyParadise1,Dani
+ItemHandheldPlushieSetKittyParadise1,SourceCharacter places a cute Dani plushie in DestinationCharacter hands.
 ItemHandheldCigaretteSelect,Choose position of the cigarette:
 ItemHandheldCigaretteInMouth,In Mouth
 ItemHandheldCigaretteInHand,In Hand

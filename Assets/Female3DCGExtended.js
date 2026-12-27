@@ -14359,6 +14359,10 @@ var AssetFemale3DCGExtended = {
 		}, // GlassJar
 		ShackledOneBarPrison: {
 			Archetype: ExtendedArchetype.MODULAR,
+			ScriptHooks: {
+				ScriptDraw: AssetsItemDevicesShackledOneBarPrisonScriptDrawHook,
+				BeforeDraw: AssetsItemDevicesShackledOneBarPrisonBeforeDrawHook,
+			},
 			ChangeWhenLocked: false,
 			ChatTags: [
 				CommonChatTags.SOURCE_CHAR,
@@ -15504,24 +15508,28 @@ var AssetFemale3DCGExtended = {
 					Name: "Light",
 					Property: {
 						InflateLevel: 1,
+						Difficulty: 1,
 					},
 				},
 				{
 					Name: "Inflated",
 					Property: {
 						InflateLevel: 2,
+						Difficulty: 3,
 					},
 				},
 				{
 					Name: "Bloated",
 					Property: {
 						InflateLevel: 3,
+						Difficulty: 5,
 					},
 				},
 				{
 					Name: "Maximum",
 					Property: {
 						InflateLevel: 4,
+						Difficulty: 7,
 					},
 				},
 			],
@@ -15590,10 +15598,10 @@ var AssetFemale3DCGExtended = {
 					DrawImages: false,
 					Options: [
 						{ Property: { InflateLevel: 0 } }, // f0 - Empty
-						{ Property: { InflateLevel: 1 } }, // f1 - Light
-						{ Property: { InflateLevel: 2 } }, // f2 - Inflated
-						{ Property: { InflateLevel: 3 } }, // f3 - Bloated
-						{ Property: { InflateLevel: 4 } }, // f4 - Maximum
+						{ Property: { InflateLevel: 1, Difficulty: 1 } }, // f1 - Light
+						{ Property: { InflateLevel: 2, Difficulty: 3 } }, // f2 - Inflated
+						{ Property: { InflateLevel: 3, Difficulty: 5 } }, // f3 - Bloated
+						{ Property: { InflateLevel: 4, Difficulty: 7 } }, // f4 - Maximum
 					],
 				},
 				{
@@ -15708,21 +15716,25 @@ var AssetFemale3DCGExtended = {
 	}, // ItemNipplesPiercings
 	ItemNipples: {
 		ChainClamp: {
-			Archetype: ExtendedArchetype.TYPED,
+			Archetype: ExtendedArchetype.MODULAR,
 			ChatTags: [CommonChatTags.SOURCE_CHAR, CommonChatTags.DEST_CHAR],
-			Options: [
+			Modules: [
 				{
 					Name: "Chain",
+					Key: "c",
+					Options: [{}, {}],
 				},
 				{
-					Name: "Chain2",
+					Name: "Locks",
+					Key: "l",
+					Options: [{}, {}, {}, {}],
 				},
 			],
 			DialogPrefix: {
-				Header: "SelectChainType",
-				Option: "ChainClapNipples",
-				Chat: "ChainClampSet",
-				Npc: "ItemNipplesChainClamp",
+				Header: "ItemNipplesChainClampSelect",
+				Option: "ItemNipplesChainClamp",
+				Chat: "ItemNipplesChainClampSet",
+				Module: "ItemNipplesChainClampModule",
 			},
 		}, //ChainClamp
 		LactationPump: {
@@ -26332,6 +26344,7 @@ var AssetFemale3DCGExtended = {
 						{}, // Sophia
 						{}, // Vladilena
 						{}, // Selena
+						{}, // Vespera
 					],
 					DrawData: {
 						elementData: [
@@ -26428,6 +26441,9 @@ var AssetFemale3DCGExtended = {
 							},
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Selena.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Vespera.png",
 							},
 						],
 					},
@@ -26675,6 +26691,7 @@ var AssetFemale3DCGExtended = {
 						{}, // Tifa
 						{}, // Felix
 						{}, // Lilith
+						{}, // Lia
 					],
 					DrawData: {
 						elementData: [
@@ -26690,6 +26707,9 @@ var AssetFemale3DCGExtended = {
 							},
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Lilith.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Lia.png",
 							},
 						],
 					},
@@ -26834,12 +26854,16 @@ var AssetFemale3DCGExtended = {
 					Options: [
 						{}, // Off
 						{}, // Skye
+						{}, // Jenny
 					],
 					DrawData: {
 						elementData: [
 							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Skye.png",
+							},
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Jenny.png",
 							},
 						],
 					},
@@ -26929,6 +26953,23 @@ var AssetFemale3DCGExtended = {
 							},
 							{
 								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Jess.png",
+							},
+						],
+					},
+				},
+				{
+					Name: "KittyParadise",
+					Key: "KittyParadise",
+					DrawImages: true,
+					Options: [
+						{}, // Off
+						{}, // Dani
+					],
+					DrawData: {
+						elementData: [
+							{ imagePath: "Screens/Inventory/ItemHandheld/Plushies/None.png" },
+							{
+								imagePath: "Assets/Female3DCG/ItemHandheld/Plushie_Dani.png",
 							},
 						],
 					},

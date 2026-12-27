@@ -4068,8 +4068,6 @@ ItemDevicesShackledOneBarPrisonCuffRight1
 右
 ItemDevicesShackledOneBarPrisonCuffRight2
 右
-ItemDevicesShackledOneBarPrisonMask
-遮罩
 ItemDevicesShackledOneBarPrisonPhallus
 假阳具
 ItemDevicesShackledOneBarPrisonPiston

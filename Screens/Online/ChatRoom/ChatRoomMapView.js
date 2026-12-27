@@ -2354,10 +2354,7 @@ function ChatRoomMapViewPullWithinLeashRange(anchor) {
 
 	}
 
-	// Sends the movement packet
-	Player.MapData.Pos.X = targetX;
-	Player.MapData.Pos.Y = targetY;
-	ChatRoomMapViewUpdatePlayerFlag();
+	Player.Position = { X: targetX, Y: targetY };
 }
 
 /**

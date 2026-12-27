@@ -32,6 +32,7 @@ var LoginFrameCount = 0;
 var LoginFrameTotalTime = 0;*/
 
 const LoginIDs = Object.freeze({
+	loginForm: "Login",
 	name: "InputName",
 	password: "InputPassword",
 	language: "LanguageDropdown",
@@ -404,22 +405,9 @@ function LoginKeyDown(ev) {
  * Unload function - called when the login page unloads
  */
 function LoginUnload() {
-	ElementRemove(LoginIDs.welcome);
-	ElementRemove(LoginIDs.status);
-
-	ElementRemove(LoginIDs.nameLabel);
-	ElementRemove(LoginIDs.name);
-	ElementRemove(LoginIDs.passwordLabel);
-	ElementRemove(LoginIDs.password);
-
+	ElementRemove(LoginIDs.loginForm);
 	ElementRemove(LoginIDs.login);
-
 	ElementRemove(LoginIDs.footer);
-	ElementRemove(LoginIDs.newCharacter);
-	ElementRemove(LoginIDs.register);
-	ElementRemove(LoginIDs.passwordReset);
-	ElementRemove(LoginIDs.cheats);
-	ElementRemove(LoginIDs.language);
 
 	CharacterDelete(/** @type {NPCCharacter} */ (LoginCharacter));
 	LoginCharacter = null;

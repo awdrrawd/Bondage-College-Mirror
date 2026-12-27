@@ -47,7 +47,11 @@ Game.load("../Scripts/Map.js");
 
 Game.MapDataLoad();
 
-Game.Player = {};
+Game.Player = {
+	set Position(pos: ChatRoomMapPos) {
+		Game.Player.MapData.Pos = pos;
+	},
+};
 Game.Player.MapData = null;
 
 beforeEach(() => {

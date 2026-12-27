@@ -12,13 +12,6 @@ const knownMissingOverrides = new Set([
 	"ItemArms:HempRope:null",
 	"ItemHood:Balloon:Head",
 	"ItemHood:Balloon:Shine",
-	"Panties:WaistLegHarness:BeltsA",
-	"Panties:WaistLegHarness:BeltsA2",
-	"Panties:WaistLegHarness:BeltsB",
-	"Panties:WaistLegHarness:BeltsC",
-	"Panties:WaistLegHarness:MetalA",
-	"Panties:WaistLegHarness:MetalB",
-	"Panties:WaistLegHarness:MetalC",
 ]);
 
 /**
