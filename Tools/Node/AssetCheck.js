@@ -1049,12 +1049,41 @@ function padPoseMapping(poseMapping, poseRecord) {
 }
 
 /**
- * Check that all assets have the expected .png images.
+ * @typedef ExpectedLayerFile
+ * @property {string} file Absolute path of the expected PNG
+ * @property {string} relativePath Path relative to `Assets/Female3DCG/`
+ * @property {string} key `DynamicGroupName:AssetName:LayerName`
+ * @property {string} style Body style name, or `DEFAULT_STYLE`
+ * @property {Asset} asset The asset this layer file belongs to
+ * @property {AssetLayer} layer The actual layer matching the file
+ */
+
+/**
+ * Yield every layer PNG path implied by the current asset definitions.
+ * Path rules match {@link testAssetHasPNG} and `CommonDrawAppearanceBuild`.
  * @param {readonly Asset[]} assets
  * @param {Record<ExtendedArchetype, Record<string, AssetArchetypeData>>} extendedDataRecords
  * @param {Record<AssetPoseName, Pose>} poseRecord
+ * @param {{ includeInvisible?: boolean, keepDefaultPose?: boolean, includeBodyStyleGroupOverrides?: boolean, honorCreateLayerTypesOverride?: boolean }} [options]
+ * @returns {Generator<ExpectedLayerFile>}
  */
-function testAssetHasPNG(assets, extendedDataRecords, poseRecord) {
+function* iterateExpectedLayerFiles(assets, extendedDataRecords, poseRecord, {
+	includeInvisible = false,
+	keepDefaultPose = false,
+	includeBodyStyleGroupOverrides = false,
+	honorCreateLayerTypesOverride = false,
+} = {}) {
+	/** @type {Map<string, Set<string>>} */
+	const bodyStyleGroupOverrides = new Map();
+	if (includeBodyStyleGroupOverrides) {
+		for (const styleAsset of assets) {
+			if (styleAsset.Group.Name !== "BodyStyle") {
+				continue;
+			}
+			const groups = styleAsset.Layer[0]?.StyleOverride ?? [];
+			bodyStyleGroupOverrides.set(styleAsset.Name, new Set(groups));
+		}
+	}
 	const expressionGroups = new Set(assets.filter(a => a.Group.AllowExpression).map(a => a.Group.Name));
 	const assetGroups = /** @type {Record<AssetGroupName, AssetGroup>} */({});
 	const assetGroupMap = /** @type {Record<AssetGroupName, { F: Set<string>, M: Set<string>, FM: Set<string> }>} */({});
@@ -1076,7 +1105,7 @@ function testAssetHasPNG(assets, extendedDataRecords, poseRecord) {
 	}
 
 	for (const asset of assets) {
-		if (!asset.Visible) {
+		if (!includeInvisible && !asset.Visible) {
 			continue;
 		}
 
@@ -1086,9 +1115,14 @@ function testAssetHasPNG(assets, extendedDataRecords, poseRecord) {
 			}
 
 			// Combinations involving pose-specific directories
-			const poseMapping = asset.AllowActivePose ? layer.PoseMapping : padPoseMapping(layer.PoseMapping, poseRecord);
+			// Reverse matching always pads PoseMapping so the implied default pose directory is included.
+			const poseMapping = (keepDefaultPose || !asset.AllowActivePose)
+				? padPoseMapping(layer.PoseMapping, poseRecord)
+				: layer.PoseMapping;
 			const poses = new Set(Object.values(poseMapping).filter(p => p !== PoseType.HIDE));
 			if (poses.size === 0) {
+				poses.add(PoseType.DEFAULT);
+			} else if (keepDefaultPose) {
 				poses.add(PoseType.DEFAULT);
 			}
 
@@ -1140,7 +1174,11 @@ function testAssetHasPNG(assets, extendedDataRecords, poseRecord) {
 					layerTypes = options.map((o, i) => {
 						const optionPoses = o.Property?.AllowActivePose ?? asset.AllowActivePose ?? keys(poseMapping);
 						let mappedPoses = optionPoses.map(p => poseMapping[p] ?? PoseType.DEFAULT);
-						if (mappedPoses.length && mappedPoses.every(p => p === PoseType.HIDE)) {
+						if (keepDefaultPose) {
+							// Drawing still resolves pose directories from PoseMapping, including poses
+							// that AllowActivePose does not list, and empty mappings still use the default pose.
+							mappedPoses = [...poses];
+						} else if (mappedPoses.length && mappedPoses.every(p => p === PoseType.HIDE)) {
 							mappedPoses = [];
 						} else {
 							mappedPoses = mappedPoses.filter(p => p !== PoseType.HIDE && p !== PoseType.DEFAULT);
@@ -1187,15 +1225,33 @@ function testAssetHasPNG(assets, extendedDataRecords, poseRecord) {
 
 			// Combinations involving BodyStyle
 			const DEFAULT_STYLE = "DEFAULT_STYLE";
-			let bodyStyles = layer.StyleOverride ?? ["DEFAULT_STYLE"];
-			bodyStyles.splice(0, 0, DEFAULT_STYLE);
+			const bodyStyleSet = new Set([DEFAULT_STYLE, ...(layer.StyleOverride ?? [])]);
+			if (includeBodyStyleGroupOverrides) {
+				for (const [styleName, groups] of bodyStyleGroupOverrides) {
+					if (groups.has(asset.DynamicGroupName)) {
+						bodyStyleSet.add(styleName);
+					}
+				}
+			}
+			const bodyStyles = [...bodyStyleSet];
 
 			for (const style of bodyStyles) {
 				const styleSubpath = style !== DEFAULT_STYLE ? `Override/${style}/` : "";
-				const root = `${BASE_PATH}Assets/${asset.Group.Family}/${styleSubpath}${asset.DynamicGroupName}/`;
+				const relativeRoot = `${styleSubpath}${asset.DynamicGroupName}/`;
+				const root = `${BASE_PATH}Assets/${asset.Group.Family}/${relativeRoot}`;
 				for (const color of colors) {
 					for (const expression of expressions) {
 						for (const [type, poseList] of layerTypes) {
+							if (
+								honorCreateLayerTypesOverride
+								&& style !== DEFAULT_STYLE
+								&& layer.CreateLayerTypesOverride?.length
+							) {
+								const typeNumber = Number.parseInt(String(type ?? "").replace(/^[^\d]*/, ""), 10);
+								if (!layer.CreateLayerTypesOverride.includes(typeNumber)) {
+									continue;
+								}
+							}
 							for (const pose of poseList) {
 								/** @type {undefined | "" | AssetGroupName} */
 								const parentGroup = layer.ParentGroup[pose] ?? layer.ParentGroup[PoseType.DEFAULT];
@@ -1206,8 +1262,7 @@ function testAssetHasPNG(assets, extendedDataRecords, poseRecord) {
 
 								for (const parent of parentNames) {
 									const pngPath = (
-										root
-										+ (pose ? `${pose}/` : "")
+										(pose ? `${pose}/` : "")
 										+ (expression ? `${expression}/` : "")
 									);
 									const fileParts = [];
@@ -1216,20 +1271,39 @@ function testAssetHasPNG(assets, extendedDataRecords, poseRecord) {
 									if (type) fileParts.push(type);
 									if (color) fileParts.push(color);
 									if (layer.Name) fileParts.push(layer.Name);
-									const file = pngPath + fileParts.join("_") + ".png";
-									const key = `${asset.DynamicGroupName}:${asset.Name}:${layer.Name}`;
-									if (!fs.existsSync(file)) {
-										if (style === DEFAULT_STYLE) {
-											error(`${key}: Missing layer file "${file}"`);
-										} else if (!knownMissingOverrides.has(key)) {
-											error(`${key}: Missing override layer file for style ${style} "${file}"`);
-										}
-									}
+									const fileName = fileParts.join("_") + ".png";
+									yield {
+										file: root + pngPath + fileName,
+										relativePath: relativeRoot + pngPath + fileName,
+										key: `${asset.DynamicGroupName}:${asset.Name}:${layer.Name}`,
+										style,
+										asset,
+										layer,
+									};
 								}
 							}
 						}
 					}
 				}
+			}
+		}
+	}
+}
+
+/**
+ * Check that all assets have the expected .png images.
+ * @param {readonly Asset[]} assets
+ * @param {Record<ExtendedArchetype, Record<string, AssetArchetypeData>>} extendedDataRecords
+ * @param {Record<AssetPoseName, Pose>} poseRecord
+ */
+function testAssetHasPNG(assets, extendedDataRecords, poseRecord) {
+	const DEFAULT_STYLE = "DEFAULT_STYLE";
+	for (const { file, key, style } of iterateExpectedLayerFiles(assets, extendedDataRecords, poseRecord)) {
+		if (!fs.existsSync(file)) {
+			if (style === DEFAULT_STYLE) {
+				error(`${key}: Missing layer file "${file}"`);
+			} else if (!knownMissingOverrides.has(key)) {
+				error(`${key}: Missing override layer file for style ${style} "${file}"`);
 			}
 		}
 	}
@@ -1480,6 +1554,368 @@ function testAllowActivityOn(assets, extendedDataRecords) {
 				);
 			}
 		}
+	}
+}
+
+/**
+ * Recursively list PNG files under `Assets/Female3DCG/`, using on-disk casing.
+ * @returns {string[]} Paths relative to `Assets/Female3DCG/`
+ */
+function listFemale3DCGPngFiles() {
+	const root = `${BASE_PATH}Assets/Female3DCG`;
+	/** @type {string[]} */
+	const files = [];
+	for (const entry of fs.readdirSync(root, { encoding: "utf8", recursive: true })) {
+		const relativePath = entry.split(path.sep).join("/");
+		if (relativePath.endsWith(".png")) {
+			files.push(relativePath);
+		}
+	}
+	return files;
+}
+
+/**
+ * Return whether `relativePath` matches a skiplist entry.
+ * Entries may be exact paths or `*`-globs.
+ * @param {string} relativePath
+ * @param {readonly string[]} skiplist
+ */
+function isSkiplistedAssetFile(relativePath, skiplist) {
+	return skiplist.some(pattern => {
+		if (!pattern.includes("*")) {
+			return relativePath === pattern;
+		}
+		const regex = new RegExp(`^${pattern.split("*").map(part => part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join(".*")}$`);
+		return regex.test(relativePath);
+	});
+}
+
+/**
+ * Collect Female3DCG image paths referenced by extended item button `imagePath`s.
+ * @param {Record<ExtendedArchetype, Record<string, AssetArchetypeData>>} dataSuperRecord
+ * @returns {Set<string>} Paths relative to `Assets/Female3DCG/`
+ */
+function collectExtendedFemale3DCGImagePaths(dataSuperRecord) {
+	/** @type {Set<string>} */
+	const paths = new Set();
+
+	/**
+	 * @param {ExtendedItemDrawData<ElementMetaData>} drawData
+	 */
+	const parseDrawData = (drawData) => {
+		for (const buttonData of drawData.elementData) {
+			if (typeof buttonData.imagePath === "string" && buttonData.imagePath.startsWith("Assets/Female3DCG/")) {
+				paths.add(buttonData.imagePath.slice("Assets/Female3DCG/".length));
+			}
+		}
+	};
+
+	for (const dataRecord of Object.values(dataSuperRecord)) {
+		if (dataRecord === null || typeof dataRecord !== "object") {
+			continue;
+		}
+		for (const data of Object.values(dataRecord)) {
+			if (data.archetype === "modular") {
+				for (const mod of data.modules) {
+					parseDrawData(mod.drawData);
+				}
+			}
+			parseDrawData(data.drawData);
+		}
+	}
+	return paths;
+}
+
+/**
+ * Split a Female3DCG-relative PNG path into the group directory and filename.
+ * Override paths are unwrapped so `Override/EchoV2/Suit/Foo.png` maps to `Suit`.
+ * @param {string} relativePath
+ * @returns {{ groupDir: string, fileName: string, inPreview: boolean } | null}
+ */
+function parseFemale3DCGAssetPath(relativePath) {
+	const parts = relativePath.split("/");
+	if (parts.length < 2) {
+		return null;
+	}
+
+	let offset = 0;
+	if (parts[0] === "Override") {
+		if (parts.length < 4) {
+			return null;
+		}
+		offset = 2;
+	}
+
+	const groupDir = parts[offset];
+	const fileName = parts[parts.length - 1];
+	const inPreview = parts[offset + 1] === "Preview";
+	return { groupDir, fileName, inPreview };
+}
+
+/**
+ * Pick the asset that owns a PNG filename, preferring the longest matching name.
+ * @param {string} fileName
+ * @param {readonly Asset[]} groupAssets
+ * @returns {Asset | null}
+ */
+function findAssetForFileName(fileName, groupAssets) {
+	const base = fileName.endsWith(".png") ? fileName.slice(0, -4) : fileName;
+	/** @type {Asset | null} */
+	let match = null;
+	for (const asset of groupAssets) {
+		if (asset.Name === "") {
+			if (!match) {
+				match = asset;
+			}
+			continue;
+		}
+		if (base === asset.Name || base.startsWith(`${asset.Name}_`)) {
+			if (!match || asset.Name.length > match.Name.length) {
+				match = asset;
+			}
+		}
+	}
+	return match;
+}
+
+/**
+ * Walk known assets, generate every potential layer filename, then cross-check
+ * that set against the PNG files that actually exist under `Assets/Female3DCG/`.
+ * @param {readonly Asset[]} assets
+ * @param {Record<ExtendedArchetype, Record<string, AssetArchetypeData>>} extendedDataRecords
+ * @param {Record<AssetPoseName, Pose>} poseRecord
+ */
+function testLayerFileStorage(assets, extendedDataRecords, poseRecord) {
+	// Use this to only get some assets looked at
+	/** @type {string[]} */
+	const focusedAssets = [
+	];
+	// Files that exist on disk but cannot be expressed by the asset definition
+	/** @type {string[]} */
+	const skippedFiles = [
+		// Kennel door animation frames; BeforeDraw overrides LayerType to A2-A10
+		"ItemDevices/Kennel_A*_Door.png",
+		// Held leash art selected by BeforeDraw when the character is leashed
+		"*CollarLeash_Held_*.png",
+		"*ChainLeash_Held_*.png",
+		"*ChokeChain_Held_*.png",
+		"*CockRingLeash_Held_*.png",
+		"ItemArms/*HempRope_*Held_*.png",
+		// Lucky Wheel overlays drawn by script rather than asset layers
+		"ItemDevices/LuckyWheel_BlinkingLights_*.png",
+		"ItemDevices/LuckyWheel_*_*.png",
+		"ItemDevices/LuckyWheel_2.png",
+		"ItemDevices/LuckyWheel_3.png",
+		"ItemDevices/LuckyWheel_4.png",
+		"ItemDevices/LuckyWheel_5.png",
+		"ItemDevices/LuckyWheel_6.png",
+		"ItemDevices/LuckyWheel_7.png",
+		"ItemDevices/LuckyWheel_8.png",
+		// Steampunk Wings animation frames selected by BeforeDraw
+		"Wings/SteampunkWings_*_Wings.png",
+		"Wings/SteampunkWings_*_WingFrames.png",
+		"Wings/SteampunkWings_*_Gears.png",
+		// Laptop sticker art loaded by the laptop screen
+		"ItemHandheld/LaptopStickers/*",
+	];
+
+	function log(assetID, ...args) {
+		if (focusedAssets.includes(assetID))
+			console.debug(`${assetID}:`, ...args);
+	}
+
+	const diskFiles = listFemale3DCGPngFiles();
+	const diskFileSet = new Set(diskFiles);
+	/** @type {Map<string, string[]>} */
+	const diskFilesByLowerCase = new Map();
+	for (const relativePath of diskFiles) {
+		const key = relativePath.toLowerCase();
+		const variants = diskFilesByLowerCase.get(key) ?? [];
+		variants.push(relativePath);
+		diskFilesByLowerCase.set(key, variants);
+	}
+	const extraImagePaths = collectExtendedFemale3DCGImagePaths(extendedDataRecords);
+
+	/**
+	 * Return the on-disk path that matches `relativePath` ignoring case, if any.
+	 * Prefers an exact match when both the expected name and a differently cased
+	 * duplicate are present.
+	 * @param {string} relativePath
+	 * @returns {string | null}
+	 */
+	function findDiskFileIgnoringCase(relativePath) {
+		const variants = diskFilesByLowerCase.get(relativePath.toLowerCase());
+		if (!variants?.length) {
+			return null;
+		}
+		return variants.includes(relativePath) ? relativePath : variants[0];
+	}
+
+	/** @type {Map<string, Asset[]>} */
+	const assetsByDynamicGroup = new Map();
+	for (const asset of assets) {
+		const groupAssets = assetsByDynamicGroup.get(asset.DynamicGroupName) ?? [];
+		groupAssets.push(asset);
+		assetsByDynamicGroup.set(asset.DynamicGroupName, groupAssets);
+	}
+
+	/** @type {Map<string, string[]>} */
+	const diskFilesByAsset = new Map();
+	/** @type {Set<string>} */
+	const claimedFiles = new Set();
+	for (const relativePath of diskFiles) {
+		const parsed = parseFemale3DCGAssetPath(relativePath);
+		if (!parsed) {
+			continue;
+		}
+		const groupAssets = assetsByDynamicGroup.get(parsed.groupDir);
+		if (!groupAssets) {
+			continue;
+		}
+		const owner = findAssetForFileName(parsed.fileName, groupAssets);
+		if (!owner) {
+			continue;
+		}
+		const assetID = `${owner.Group.Name}/${owner.Name}`;
+		const owned = diskFilesByAsset.get(assetID) ?? [];
+		owned.push(relativePath);
+		diskFilesByAsset.set(assetID, owned);
+		claimedFiles.add(relativePath);
+	}
+
+	/** @type {Map<string, Set<string>>} */
+	const expectedFilesByAsset = new Map();
+	/** @type {Map<string, Set<string>>} */
+	const requiredFilesByAsset = new Map();
+	/** @type {Set<string>} */
+	const allowedMissingOverrides = new Set();
+	for (const expected of iterateExpectedLayerFiles(assets, extendedDataRecords, poseRecord, {
+		keepDefaultPose: true,
+		includeBodyStyleGroupOverrides: true,
+		honorCreateLayerTypesOverride: true,
+	})) {
+		const assetID = `${expected.asset.Group.Name}/${expected.asset.Name}`;
+		const expectedFiles = expectedFilesByAsset.get(assetID) ?? new Set();
+		expectedFiles.add(expected.relativePath);
+		expectedFilesByAsset.set(assetID, expectedFiles);
+	}
+	// Missing-file reporting stays aligned with testAssetHasPNG; the wider set above
+	// is only used so valid default-pose files are not flagged as extras.
+	for (const expected of iterateExpectedLayerFiles(assets, extendedDataRecords, poseRecord)) {
+		const assetID = `${expected.asset.Group.Name}/${expected.asset.Name}`;
+		const requiredFiles = requiredFilesByAsset.get(assetID) ?? new Set();
+		requiredFiles.add(expected.relativePath);
+		requiredFilesByAsset.set(assetID, requiredFiles);
+		if (expected.style !== "DEFAULT_STYLE" && knownMissingOverrides.has(expected.key)) {
+			allowedMissingOverrides.add(expected.relativePath);
+		}
+	}
+	for (const asset of assets) {
+		if (asset.Visible && asset.Group.AllowNone) {
+			const assetID = `${asset.Group.Name}/${asset.Name}`;
+			const expectedFiles = expectedFilesByAsset.get(assetID) ?? new Set();
+			expectedFiles.add(`${asset.DynamicGroupName}/Preview/${asset.Name}.png`);
+			expectedFilesByAsset.set(assetID, expectedFiles);
+		}
+	}
+	for (const relativePath of extraImagePaths) {
+		const parsed = parseFemale3DCGAssetPath(relativePath);
+		if (!parsed) {
+			continue;
+		}
+		const groupAssets = assetsByDynamicGroup.get(parsed.groupDir);
+		const owner = groupAssets ? findAssetForFileName(parsed.fileName, groupAssets) : null;
+		if (!owner) {
+			continue;
+		}
+		const assetID = `${owner.Group.Name}/${owner.Name}`;
+		const expectedFiles = expectedFilesByAsset.get(assetID) ?? new Set();
+		expectedFiles.add(relativePath);
+		expectedFilesByAsset.set(assetID, expectedFiles);
+	}
+
+	let issues = 0;
+	for (const asset of assets) {
+		if (!asset.Visible) {
+			continue;
+		}
+
+		const assetID = `${asset.Group.Name}/${asset.Name}`;
+		if (focusedAssets.length && !focusedAssets.includes(assetID)) continue;
+		log(assetID, "Processing");
+
+		/**
+		 * @typedef AssetFileCheck
+		 * @property {"matched"|"missing"|"unexpected"|"casing"} status the file status
+		 * @property {string} [expectedPath] the expected path of the file if it is a casing mismatch
+		 */
+		/** @type {Map<string, AssetFileCheck>} */
+		const files = new Map();
+		for (const relativePath of diskFilesByAsset.get(assetID) ?? []) {
+			if (isSkiplistedAssetFile(relativePath, skippedFiles) || extraImagePaths.has(relativePath)) {
+				files.set(relativePath, { status: "matched" });
+			} else {
+				files.set(relativePath, { status: "unexpected" });
+			}
+		}
+
+		for (const relativePath of expectedFilesByAsset.get(assetID) ?? []) {
+			if (diskFileSet.has(relativePath)) {
+				files.set(relativePath, { status: "matched" });
+				continue;
+			}
+			const diskPath = findDiskFileIgnoringCase(relativePath);
+			if (diskPath && diskPath !== relativePath) {
+				files.set(diskPath, { status: "casing", expectedPath: relativePath });
+			}
+		}
+		for (const relativePath of requiredFilesByAsset.get(assetID) ?? []) {
+			if (diskFileSet.has(relativePath) || allowedMissingOverrides.has(relativePath)) {
+				continue;
+			}
+			const diskPath = findDiskFileIgnoringCase(relativePath);
+			if (diskPath && diskPath !== relativePath) {
+				files.set(diskPath, { status: "casing", expectedPath: relativePath });
+				continue;
+			}
+			if (!files.has(relativePath)) {
+				files.set(relativePath, { status: "missing" });
+			}
+		}
+
+		const assetIssues = [...files].filter(([, file]) => file.status === "missing" || file.status === "unexpected" || file.status === "casing");
+		if (assetIssues.length > 0) {
+			error(`${asset.Group.Name}/${asset.Name}: ${files.size} files detected, ${assetIssues.length} issues found:`);
+			for (const [file, check] of assetIssues.sort(([a], [b]) => a.localeCompare(b))) {
+				const label = (check.status === "casing" ? "case mismatch" : `${check.status} file`).padEnd("unexpected file".length);
+				if (check.status === "casing") {
+					console.error(`\t${label}: "Assets/Female3DCG/${file}" expected "Assets/Female3DCG/${check.expectedPath}"`);
+				} else {
+					console.error(`\t${label}: "Assets/Female3DCG/${file}"`);
+				}
+			}
+			console.log();
+			issues += 1;
+		}
+	}
+
+	if (!focusedAssets.length) {
+		const leftoverFiles = diskFiles
+			.filter(relativePath => !claimedFiles.has(relativePath))
+			.filter(relativePath => !isSkiplistedAssetFile(relativePath, skippedFiles))
+			.filter(relativePath => !extraImagePaths.has(relativePath))
+			.sort();
+		if (leftoverFiles.length > 0) {
+			error(`Found ${leftoverFiles.length} Female3DCG PNG files that do not belong to any asset:`);
+			for (const relativePath of leftoverFiles) {
+				console.error(`\tunexpected file: "Assets/Female3DCG/${relativePath}"`);
+			}
+			issues += 1;
+		}
+	}
+
+	if (issues > 0) {
+		error(`Found ${issues} assets with issues`);
 	}
 }
 
@@ -1744,4 +2180,8 @@ function sanitizeVMOutput(input) {
 	testAllowExpression(assetList);
 	testValidateInventoryID(context);
 	testAllowActivityOn(assetList, extendedItemSuperRecord);
+	// Reverse file scan is opt-in until the outstanding unexpected/casing issues are worked through.
+	if (process.argv.includes("--files")) {
+		testLayerFileStorage(assetList, extendedItemSuperRecord, poseRecord);
+	}
 })();

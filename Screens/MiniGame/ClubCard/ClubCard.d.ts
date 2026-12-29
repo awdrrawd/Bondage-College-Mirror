@@ -87,14 +87,6 @@ interface ClubCard {
 	EffectType?: string;
 	Revealed?: boolean;
 	CanActive?: boolean;
-	//### Animations
-	AnimationState?: string;
-	DelayedAnimationState?: string;
-	CurrentX?: number;
-	CurrentY?: number;
-	CurrentW?: number;
-	IsVisible?: boolean;
-	//### ### ### ###
 	OnPlay?: (C: ClubCardPlayer) => void;
 	BeforeTurnEnd?: (C: ClubCardPlayer) => void;
 	AfterTurnEnd?: (C: ClubCardPlayer) => void;
@@ -117,7 +109,7 @@ interface ClubCard {
 	 */
 	onLeaveClub?: (C: ClubCardPlayer) => void;
 	onMemberLeaveClub?: (C: ClubCardPlayer, Card: ClubCard, DidntDiscard: boolean) => void;
-	onRender?: (C: ClubCardPlayer, X: number, Y: number, W: number) => void;
+	onRender?: (C: ClubCardPlayer) => null | string;
 	turnStart?: (C: ClubCardPlayer) => void;
 	onLevelUp?: (C: ClubCardPlayer) => void;
 	onOpponentLevelUp?: (C: ClubCardPlayer) => void;
@@ -141,6 +133,20 @@ type ClubCardDefaultDecks =
 	| "Pound Town"
 ;
 
+/** Display options for `ClubCardCreateCardElement` / `ClubCardUpdateCardElement` */
+interface ClubCardElementOptions {
+	/** Where the card is shown, defaults to `card.Location` */
+	location?: null | string;
+	/** Show this sleeve (card back) instead of the card face */
+	sleeve?: null | number;
+	/** Highlight the card as a valid target for the pending card */
+	targetable?: boolean;
+	/** Highlight the card, the player can play it */
+	playable?: boolean;
+	/** Add tooltips to the icons */
+	detailed?: boolean;
+}
+
 interface ClubCardPlayer {
 	Character: Character;
 	Control: "AI" | "Player" | "Online";
@@ -151,7 +157,6 @@ interface ClubCardPlayer {
 	Hand: ClubCard[];
 	Board: ClubCard[];
 	Event: ClubCard[];
-	RenderFullBoard: ClubCard[];
 	DiscardPile: ClubCard[];
 	Level: number;
 	Money: number;
@@ -175,8 +180,8 @@ interface ClubCardPopupType {
     Text?: string;
     Button1?: string;
     Button2?: string;
-    Function1?: string;
-    Function2?: string;
+    Function1?: () => void;
+    Function2?: () => void;
     CardsPool?: ClubCard[];
 }
 
@@ -220,41 +225,4 @@ interface ClubCardMessage {
 	Placeholders: {
 		[key in ClubCardPlaceholderKeysType]?: string;
 	};
-}
-
-interface ClubCardPosition {
-    x: number;
-    y: number;
-    w: number;
-}
-
-/**
- * Represents an active card animation in progress.
- */
-interface ClubCardActiveAnimation {
-	/** The card being animated. */
-	Card: ClubCard;
-	/** The original card (if a copy is animated). */
-	OriginalCard?: ClubCard | null;
-	/** Timestamp when the animation started (in milliseconds). */
-	StartTime: number;
-	/** Total animation duration in milliseconds. */
-	Duration: number;
-	/** Initial position of the card. */
-	StartPosition: { x: number, y: number, w: number };
-	/** Target position of the card. */
-	EndPosition: { x: number, y: number, w: number };
-	/** Whether to hide the original card during animation. */
-	HideOriginal: boolean;
-	/** Whether the original card should stay hidden after animation completes. */
-	KeepOriginalHidden: boolean;
-	/** Timeout ID for fallback handling (used to restore the card state in case of failure). */
-	SafetyTimeout: number;
-	/** Callback function called when the animation completes. */
-	OnComplete?: AnyFunction|null;
-	// Processed elsewhere
-	// /** Callback function called when the animation starts. */
-	// OnStart?: Function|null;
-	/** Animation rendering level priority*/
-	Priority: number;
 }

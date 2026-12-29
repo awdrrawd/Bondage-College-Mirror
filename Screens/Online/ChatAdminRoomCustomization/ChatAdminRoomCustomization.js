@@ -711,7 +711,7 @@ function ChatAdminRoomCustomizationCommand(args) {
 		if (ChatRoomData.Custom.ImageFilter) str.push(`Background filter: ${ChatRoomData.Custom.ImageFilter}`);
 		if (ChatRoomData.Custom.MusicURL) str.push(`Background music: ${ChatRoomData.Custom.MusicURL}`);
 		str.push(`Music sync is: ${ChatRoomData.Custom.MusicStart !== undefined ? "on" : "off"}`);
-		ChatRoomSendLocal("Custom room info:\n" + str.map(s => `- ${s}`).join("\n"));
+		ChatRoomSendLocal(ChatRoomHTMLEntities("Custom room info:\n" + str.map(s => `- ${s}`).join("\n")));
 		return;
 	}
 

@@ -1,0 +1,1011 @@
+/* ClubCard: the card component (also used by the Builder) and the game screen */
+
+/* Tier colors */
+:is(.club-card, .club-card-tier)[data-level="1"] {
+	--level-color: #ffffff;
+}
+
+:is(.club-card, .club-card-tier)[data-level="2"] {
+	--level-color: #c6c6c6;
+}
+
+:is(.club-card, .club-card-tier)[data-level="3"] {
+	--level-color: #d0ffd0;
+}
+
+:is(.club-card, .club-card-tier)[data-level="4"] {
+	--level-color: #d0d0ff;
+}
+
+:is(.club-card, .club-card-tier)[data-level="5"] {
+	--level-color: #ffd0d0;
+}
+
+/* ==========================================================================
+ * Card component (ClubCardCreateCardElement): 1cqw = 1% of the card width
+ * ========================================================================== */
+
+.club-card {
+	container-type: inline-size;
+	position: relative;
+	aspect-ratio: 1 / 2;
+	/* Ignores the text styles around it */
+	font:
+		normal normal 16px Arial,
+		sans-serif;
+	text-align: center;
+	user-select: none;
+	-webkit-user-select: none;
+	/* No iOS image menu on long press */
+	-webkit-touch-callout: none;
+}
+
+.club-card-face,
+.club-card-glow,
+.club-card-target {
+	position: absolute;
+	inset: 0;
+}
+
+.club-card-glow,
+.club-card-target {
+	pointer-events: none;
+}
+
+.club-card-face > * {
+	position: absolute;
+}
+
+/* Images that failed to load */
+.club-card img[data-missing] {
+	visibility: hidden;
+}
+
+.club-card-frame {
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+
+.club-card-sleeve {
+	inset: 2px;
+	width: calc(100% - 4px);
+	height: calc(100% - 4px);
+}
+
+.club-card-art {
+	left: 5cqw;
+	top: 16cqw;
+	width: 90cqw;
+	height: 180cqw;
+}
+
+/* onRender image positioning */
+.club-card-render-image {
+	left: 10cqw;
+	top: 40cqw;
+	width: 30cqw;
+	height: 60cqw;
+}
+
+.club-card-title,
+.club-card-groups,
+.club-card-text,
+.club-card-time {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow-wrap: break-word;
+}
+
+.club-card-title {
+	left: 5cqw;
+	top: 5cqw;
+	width: 90cqw;
+	height: 10cqw;
+	font-weight: bold;
+	font-size: 8.333cqw;
+	line-height: 9.091cqw;
+}
+
+.club-card-time {
+	left: 0;
+	top: 56cqw;
+	width: 100cqw;
+	height: 68cqw;
+	font-weight: bold;
+	font-size: 66.667cqw;
+	line-height: 1;
+	text-shadow: 1px 1px 0 silver;
+}
+
+.club-card-text-box {
+	left: 5cqw;
+	top: 141cqw;
+	width: 90cqw;
+	height: 58cqw;
+	background-color: var(--level-color);
+	opacity: 0.627;
+}
+
+.club-card-groups {
+	left: 5cqw;
+	top: 144cqw;
+	width: 92.5cqw;
+	height: 10cqw;
+	font-weight: bold;
+	font-size: 6.25cqw;
+	line-height: 9.091cqw;
+}
+
+.club-card-text {
+	left: 5cqw;
+	top: 150cqw;
+	width: 92.5cqw;
+	height: 48cqw;
+	font-weight: bold;
+	font-size: 6.25cqw;
+	line-height: 9.091cqw;
+}
+
+.club-card-text[data-has-groups] {
+	top: 158.5cqw;
+	height: 38cqw;
+}
+
+.club-card-text[data-flavor] {
+	font-weight: normal;
+	font-style: italic;
+}
+
+.club-card[data-negated] .club-card-text:not([data-flavor]) {
+	color: grey;
+}
+
+.club-card-bubbles {
+	left: 5cqw;
+	top: 20cqw;
+	display: flex;
+	flex-direction: column;
+	gap: 6.25cqw;
+}
+
+.club-card-bubble {
+	position: relative;
+	width: 12.5cqw;
+	height: 12.5cqw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.club-card-bubble-image {
+	position: absolute;
+	left: 0;
+	top: -0.625cqw;
+	width: 100%;
+	height: 100%;
+}
+
+.club-card-bubble-value {
+	position: relative;
+	font-weight: bold;
+	font-size: 8.333cqw;
+	line-height: 1;
+}
+
+.club-card-tooltip {
+	display: none;
+	position: absolute;
+	left: calc(100% + 1.5cqw);
+	top: 0;
+	width: max-content;
+	max-width: 70cqw;
+	font-size: calc(6.25cqw * 0.9);
+	pointer-events: none;
+}
+
+.club-card-bubble:hover > .club-card-tooltip,
+button:focus[data-show-tooltip] .club-card-tooltip {
+	display: block;
+}
+
+.club-card-keyword {
+	color: #1a237e;
+}
+
+.club-card[data-negated] .club-card-keyword {
+	color: inherit;
+}
+
+.club-card-keywords {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5em;
+	pointer-events: none;
+}
+
+.club-card-keyword-box {
+	font-size: 0.9em;
+}
+
+.club-card-keyword-box > b {
+	color: #1a237e;
+}
+
+.club-card-tooltip,
+.club-card-keyword-box,
+.club-card-player-info [data-tip]:hover::after,
+:is(#club-card-game, #club-card-builder) .button-tooltip {
+	z-index: 3;
+	box-sizing: border-box;
+	padding: 0.45em 0.6em;
+	background-color: white;
+	color: black;
+	border: 0.15em solid black;
+	border-radius: 0.55em;
+	box-shadow: 0 0.15em 0.5em rgb(0 0 0 / 45%);
+	font-family: Arial, sans-serif;
+	font-weight: normal;
+	line-height: 1.3;
+	text-align: left;
+}
+
+.club-card-glow,
+.club-card-target {
+	left: 0.5cqw;
+	top: 1cqw;
+	width: 99cqw;
+	height: 198cqw;
+	box-sizing: border-box;
+	border-radius: 4cqw;
+}
+
+/* Faded from JS */
+.club-card-glow {
+	border: 2cqw solid var(--glow-color, white);
+	opacity: 0;
+}
+
+/* Over the card's black edge */
+.club-card-target {
+	display: none;
+	left: 0;
+	top: 0;
+	width: 100cqw;
+	height: 200cqw;
+	border: 3cqw solid #2fd584;
+	box-shadow: 0 0 8cqw 2cqw #2fd584;
+}
+
+.club-card[data-targetable] .club-card-target {
+	display: block;
+	animation: club-card-target-pulse 1s ease-in-out infinite alternate;
+}
+
+/* Cards the player can play on their turn: a still glow around the card */
+.club-card[data-playable] .club-card-face {
+	border-radius: 4cqw;
+	box-shadow:
+		0 0 0 1cqw #63c7ff,
+		0 0 7cqw 2cqw #63c7ff;
+}
+
+@keyframes club-card-target-pulse {
+	from {
+		opacity: 1;
+	}
+	to {
+		opacity: 0.7;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.club-card[data-targetable] .club-card-target {
+		animation: none;
+	}
+}
+
+/* ==========================================================================
+ * Game screen: 1cqw = 20 canvas pixels
+ * ========================================================================== */
+
+#club-card-game {
+	container-type: size;
+	display: grid;
+	grid-template-columns: 85% 15%;
+	/* Cuts the cards going off screen */
+	overflow: clip;
+}
+
+/* One line labels, shrunk to fit by ElementFitText */
+#club-card-game .button-label {
+	white-space: nowrap;
+}
+
+/* For ClubCardSlideCards */
+#club-card-game .club-card {
+	transform-origin: 0 0;
+}
+
+/* ==========================================================================
+ * Side panel
+ * ========================================================================== */
+
+#club-card-panel {
+	/* Above the cards */
+	position: relative;
+	min-height: 0;
+	box-sizing: border-box;
+	padding: 0.25cqw 0.25cqw 0.25cqw 0.15cqw;
+	border-left: 0.1cqw solid white;
+	display: flex;
+	flex-direction: column;
+	background-color: #404040;
+}
+
+/* Log and chat */
+
+#CCLog {
+	flex: 1;
+	font-size: 1cqw;
+	line-height: 1.4;
+	background-color: black;
+	color: white;
+	overflow: hidden auto;
+	overflow-wrap: break-word;
+	white-space: pre-wrap;
+}
+
+.club-card-log-turn {
+	margin: 10px 0;
+	border: solid white;
+	border-width: 1px 0;
+	border-radius: 10px;
+}
+
+.club-card-log-message {
+	margin: 2px 0;
+}
+
+.club-card-log-message[data-type="StartTurnInfo"] {
+	font-weight: bold;
+	text-align: center;
+	color: #ff9999;
+}
+
+.club-card-log-message:is(
+	[data-type="ActionSeparator"],
+	[data-type="SystemMessage"],
+	[data-type="PlayersMessage"],
+	[data-type="Prerequisite"],
+	[data-type="PlayersDisconnected"]
+) {
+	border: solid white;
+	border-width: 1px 0;
+}
+
+.club-card-log-message[data-type="ActionSeparator"] {
+	background-color: #2e2e2e;
+}
+
+.club-card-log-message:is(
+	[data-type="SystemMessage"],
+	[data-type="PlayersMessage"],
+	[data-type="Prerequisite"],
+	[data-type="PlayersDisconnected"]
+) {
+	border-radius: 5px;
+	background-color: #15171a;
+}
+
+.club-card-log-message[data-type="SystemMessage"] {
+	background-color: #04122a;
+}
+
+.club-card-log-message[data-type="PlayersDisconnected"] {
+	background-color: #8b0000;
+}
+
+.club-card-log-fame {
+	color: #5a73ff;
+}
+
+.club-card-log-money {
+	color: #228b22;
+}
+
+#CCChat {
+	height: 2.5cqw;
+	margin: 0.5cqw 0 0.75cqw;
+}
+
+/* Buttons, the ones sharing a place never show together */
+
+#club-card-buttons {
+	display: grid;
+	grid-template: repeat(2, 4.5cqw) / repeat(3, 4.5cqw);
+	gap: 0.5cqw;
+}
+
+#club-card-draw {
+	grid-area: 1 / 1 / 3 / 2;
+}
+
+#club-card-discard-pile,
+#club-card-cancel,
+#club-card-random-tier-2 {
+	grid-area: 1 / 2;
+}
+
+#club-card-info,
+#club-card-close-info {
+	grid-area: 1 / 3;
+}
+
+#club-card-random-tier-1 {
+	grid-area: 1 / 1;
+}
+
+#club-card-random-tier-3 {
+	grid-area: 2 / 1;
+}
+
+#club-card-bankrupt,
+#club-card-random-tier-4 {
+	grid-area: 2 / 2;
+}
+
+#club-card-concede,
+#club-card-random-tier-5 {
+	grid-area: 2 / 3;
+}
+
+#club-card-buttons > .club-card-tier {
+	--button-color: var(--level-color);
+}
+
+/* Fills the places without buttons */
+#club-card-status {
+	grid-area: 1 / 1 / 3 / 3;
+	margin: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	font-size: 1.3cqw;
+	color: white;
+}
+
+#club-card-status[data-low] {
+	grid-row-start: 2;
+}
+
+#club-card-status[data-wide] {
+	grid-column-end: 4;
+}
+
+#club-card-status[data-large] {
+	font-size: 1.6cqw;
+}
+
+/* Draw button */
+
+.club-card-draw-sleeve,
+.club-card-draw-border,
+.club-card-draw-count-display,
+.club-card-draw-count,
+.club-card-draw-cannot,
+.club-card-draw-empty {
+	position: absolute;
+	display: none;
+	pointer-events: none;
+}
+
+#club-card-draw[data-state="draw"]
+	:is(.club-card-draw-sleeve, .club-card-draw-border, .club-card-draw-count-display, .club-card-draw-count),
+#club-card-draw[data-state="cannot"] .club-card-draw-cannot,
+#club-card-draw[data-state="empty"] .club-card-draw-empty {
+	display: block;
+}
+
+/* Centered inside the border with an even gap */
+.club-card-draw-sleeve,
+.club-card-draw-border,
+.club-card-draw-count-display {
+	left: var(--inset);
+	top: var(--inset);
+	width: calc(100% - 2 * var(--inset));
+	height: calc(100% - 2 * var(--inset));
+}
+
+.club-card-draw-sleeve {
+	--inset: 0.1cqw;
+}
+
+.club-card-draw-border {
+	--inset: 0.05cqw;
+}
+
+.club-card-draw-count-display {
+	--inset: 0cqw;
+}
+
+.club-card-draw-count {
+	left: 0;
+	top: calc(2.25cqw - var(--border-width));
+	width: 100%;
+	transform: translateY(-50%);
+	font-size: 1.1cqw;
+	line-height: 1;
+	color: #c3facf;
+}
+
+/* Bigger than the button */
+.club-card-draw-cannot,
+.club-card-draw-empty {
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.club-card-draw-cannot {
+	width: 6cqw;
+	height: 6.8cqw;
+}
+
+.club-card-draw-empty {
+	width: 7.4cqw;
+	height: 9.25cqw;
+}
+
+/* ==========================================================================
+ * Table
+ * ========================================================================== */
+
+#club-card-table {
+	position: relative;
+	display: grid;
+	grid-template-rows: 25cqw 25cqw;
+}
+
+.club-card-side {
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+}
+
+#club-card-side-0 {
+	border-top: 0.1cqw solid white;
+	padding-top: 0.15cqw;
+}
+
+#club-card-side-1 {
+	padding-bottom: 0.125cqw;
+}
+
+/* Not this player's turn */
+.club-card-side[data-shadow] {
+	background-color: #0000007f;
+}
+
+.club-card-side[data-shadow] > .club-card-board .club-card,
+.club-card-side[data-shadow] .club-card-player-info-liability-icon {
+	filter: brightness(0.5);
+}
+
+/* Rows of cards, overlapping when full */
+.club-card-zone {
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+}
+
+.club-card-slot {
+	flex: 0 1 var(--slot-width);
+	min-width: 0;
+}
+
+/* Not visibility: losing the focus breaks the long press */
+.club-card-slot[data-away] {
+	opacity: 0;
+	pointer-events: none;
+}
+
+.club-card-slot > button {
+	display: block;
+	width: var(--card-width);
+	margin-left: 0.25cqw;
+}
+
+.club-card-board {
+	flex: 1;
+	min-height: 0;
+	--slot-width: 8.5cqw;
+	--card-width: calc(85cqw / 12 - 0.25cqw);
+}
+
+#club-card-board-1 {
+	padding-top: 0.5cqw;
+}
+
+#club-card-board-0 {
+	margin-top: -0.25cqw;
+}
+
+/* Half off screen */
+.club-card-hand {
+	flex: 0 0 8.25cqw;
+	min-height: 0;
+	--slot-width: 10.625cqw;
+	--card-width: 8.25cqw;
+}
+
+#club-card-hand-1 {
+	align-items: flex-end;
+}
+
+/* Player info */
+
+.club-card-player-info {
+	/* Tooltips above the cards */
+	position: relative;
+	flex: 0 0 2.5cqw;
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	font-size: 1.25cqw;
+	line-height: 1.15cqw;
+}
+
+.club-card-player-info > div {
+	min-width: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.4cqw;
+	text-align: center;
+}
+
+.club-card-player-info span {
+	color: var(--text-color, white);
+}
+
+.club-card-player-info span[data-negative] {
+	--text-color: pink;
+}
+
+.club-card-player-info-level,
+.club-card-player-info-liability {
+	--text-color: var(--level-color);
+}
+
+/* A filter would darken the tooltips */
+.club-card-side[data-shadow] .club-card-player-info span {
+	color: grey;
+}
+
+@supports (color: color-mix(in srgb, white 50%, black)) {
+	.club-card-side[data-shadow] .club-card-player-info span {
+		color: color-mix(in srgb, var(--text-color, white) 50%, black);
+	}
+}
+
+.club-card-player-info-liability-icon {
+	width: 1.7cqw;
+	height: 1.45cqw;
+}
+
+.club-card-player-info [data-tip] {
+	position: relative;
+}
+
+.club-card-player-info [data-tip]:hover::after {
+	content: attr(data-tip);
+	position: absolute;
+	right: calc(100% + 0.4cqw);
+	top: 50%;
+	transform: translateY(-50%);
+	width: max-content;
+	max-width: 16cqw;
+	font-size: 0.95cqw;
+	/* Doesn't stay open over the text on its left */
+	pointer-events: none;
+}
+
+/* Above the sliding cards */
+#club-card-side-0 ~ * {
+	z-index: 2;
+}
+
+/* Focused card, its keywords and the pending card */
+
+#club-card-focus {
+	position: absolute;
+	inset: 0;
+	margin: auto;
+	width: 13.75cqw;
+	height: 27.5cqw;
+}
+
+/* Same text size as the focused card */
+#club-card-keywords {
+	position: absolute;
+	right: calc(50% + 7.375cqw);
+	top: 11.25cqw;
+	width: 13cqw;
+	font-size: calc(13.75cqw * 0.0625);
+}
+
+#club-card-pending {
+	position: absolute;
+	left: calc(50% + 7.25cqw);
+	top: 20cqw;
+	width: 5cqw;
+	pointer-events: none;
+}
+
+#club-card-level-up,
+#club-card-card-action {
+	position: absolute;
+}
+
+#club-card-level-up {
+	right: 0.2cqw;
+	top: 19.4cqw;
+	width: 17cqw;
+	height: 3cqw;
+}
+
+#club-card-card-action {
+	left: calc(50% - 5.375cqw);
+	top: 25.25cqw;
+	width: 10.75cqw;
+	height: 2.5cqw;
+}
+
+/* ==========================================================================
+ * Popups
+ * ========================================================================== */
+
+#club-card-popup {
+	position: absolute;
+	inset: 0;
+	padding: 0.9cqw;
+	display: grid;
+	place-content: center;
+	gap: 0.5cqw;
+	font-size: 1.8cqw;
+	/* Keeps the focused card clickable */
+	pointer-events: none;
+}
+
+#club-card-popup > * {
+	box-sizing: border-box;
+	pointer-events: auto;
+}
+
+.club-card-popup-box {
+	border: 0.1cqw solid white;
+	background-color: black;
+}
+
+/* Color on the texts only, the buttons would inherit it */
+.club-card-popup-box h2,
+.club-card-popup-message > p {
+	color: white;
+}
+
+.club-card-popup-box h2 {
+	margin: 0;
+	height: 3cqw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 1em;
+	font-weight: normal;
+}
+
+/* TEXT and YESNO */
+
+.club-card-popup-message {
+	width: 20.2cqw;
+	height: 15.2cqw;
+	padding: 0.5cqw;
+	display: flex;
+	flex-direction: column;
+}
+
+/* Right of the focused card */
+#club-card-popup[data-beside] {
+	justify-content: start;
+	padding-left: calc(50% + 7.9cqw);
+}
+
+.club-card-popup-message > p {
+	flex: 1;
+	margin: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	overflow-wrap: anywhere;
+}
+
+.club-card-popup-buttons {
+	display: flex;
+	justify-content: center;
+	gap: 1cqw;
+}
+
+.club-card-popup-buttons > button {
+	width: 9cqw;
+	height: 3cqw;
+}
+
+#club-card-popup[data-mode="TEXT"] .club-card-popup-buttons > button {
+	width: 15cqw;
+}
+
+/* DECK */
+
+#club-card-popup[data-mode="DECK"] {
+	grid-auto-flow: column;
+	align-items: start;
+}
+
+.club-card-popup-default-decks,
+.club-card-popup-decks {
+	padding: 0.5cqw;
+	display: flex;
+	flex-direction: column;
+	gap: 1cqw;
+}
+
+.club-card-popup-default-decks {
+	width: 16cqw;
+}
+
+.club-card-popup-default-decks > select,
+.club-card-popup-default-decks > button {
+	height: 3cqw;
+}
+
+.club-card-popup-decks {
+	width: 30.2cqw;
+}
+
+.club-card-popup-deck-list {
+	display: grid;
+	grid-template-rows: repeat(5, 3cqw);
+	grid-auto-columns: 1fr;
+	grid-auto-flow: column;
+	gap: 1cqw;
+}
+
+/* TIERSELECTION */
+
+.club-card-popup-tiers {
+	padding: 1cqw;
+	display: flex;
+	gap: 1cqw;
+}
+
+.club-card-popup-tier {
+	position: relative;
+	width: 11.5cqw;
+	height: 23cqw;
+}
+
+.club-card-popup-tier > img {
+	width: 100%;
+	height: 100%;
+}
+
+.club-card-popup-tier > button {
+	position: absolute;
+	inset: 0;
+	margin: auto;
+	width: 9.5cqw;
+	height: 2.5cqw;
+}
+
+#club-card-popup[data-mode="TifaActive"] {
+	padding-top: 3.9cqw;
+}
+
+#club-card-popup[data-mode="TifaActive"] > button {
+	width: 10.75cqw;
+	height: 2.5cqw;
+}
+
+.club-card-popup-info {
+	width: 63.7cqw;
+	height: 25.2cqw;
+	display: flex;
+	justify-content: space-between;
+	border-color: var(--level-color);
+}
+
+.club-card-popup-info-rows {
+	padding-left: 0.5cqw;
+	display: grid;
+	grid-template: 3.5cqw repeat(5, 4.3cqw) / 2.2cqw 8.45cqw 1fr;
+	column-gap: 0.55cqw;
+	align-items: center;
+}
+
+.club-card-popup-info-rows :is(h2, h3, p) {
+	margin: 0;
+	color: var(--level-color);
+}
+
+.club-card-popup-info-rows :is(h2, h3) {
+	font-size: 1.6cqw;
+	font-weight: bold;
+}
+
+.club-card-popup-info-rows h2 {
+	grid-column: 1 / -1;
+}
+
+.club-card-popup-info-rows p {
+	font-size: 1.1cqw;
+	line-height: 1.2;
+}
+
+.club-card-popup-info-icon {
+	position: relative;
+	height: 2.2cqw;
+	box-sizing: border-box;
+	border: 0.1cqw solid black;
+	background-color: var(--level-color);
+}
+
+.club-card-popup-info-icon > img {
+	width: 100%;
+	height: 100%;
+}
+
+.club-card-popup-info-icon > span {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 1.1cqw;
+}
+
+.club-card-popup-info-card {
+	flex: 0 0 12.5cqw;
+}
+
+/* DISCARDPILE and SEARCH */
+
+#club-card-popup[data-mode="DISCARDPILE"] {
+	align-content: space-between;
+}
+
+#club-card-popup[data-mode="SEARCH"] {
+	align-content: end;
+}
+
+/* The room on the right is for the last card when full */
+#club-card-popup .club-card-zone {
+	width: 75.8cqw;
+	--slot-width: 9.475cqw;
+	--card-width: 7.33cqw;
+}
+
+.club-card-popup-streets {
+	width: 80.2cqw;
+	height: 20.2cqw;
+	display: flex;
+	flex-direction: column;
+	gap: 0.9cqw;
+}
+
+.club-card-popup-search {
+	width: 83.2cqw;
+	height: 16.7cqw;
+	padding: 0.9cqw 1.6cqw 0;
+}

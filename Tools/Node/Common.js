@@ -58,6 +58,7 @@ export const NEEDED_FILES = [
 	"Screens/Inventory/ItemVulva/TechnoChastityCage/TechnoChastityCage.js",
 	"Screens/Inventory/ItemPelvis/FuturisticTrainingBelt/FuturisticTrainingBelt.js",
 	"Screens/Inventory/ItemDevices/KabeshiriWall/KabeshiriWall.js",
+	"Screens/Inventory/ItemDevices/SpankingMachine/SpankingMachine.js",
 	"Screens/Inventory/ItemDevices/FuckMachine/FuckMachine.js",
 	"Screens/Inventory/ItemDevices/ShackledOneBarPrison/ShackledOneBarPrison.js",
 	"Screens/Inventory/ItemDevices/CardBoardBox/CardBoardBox.js",

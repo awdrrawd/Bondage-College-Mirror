@@ -1298,8 +1298,8 @@ function ChatRoomCreateElement() {
 						"aria-valuemax": "100",
 						"aria-valuenow": "0",
 					},
-					classList: ["chat-room-struggle-progress"],
-					children: [{ tag: "div", classList: ["chat-room-struggle-progress-fill"] }],
+					classList: ["progress-bar", "chat-room-struggle-progress"],
+					children: [{ tag: "div", classList: ["progress-bar-fill"] }],
 				},
 				{
 					tag: "div",
@@ -2680,7 +2680,7 @@ function ChatRoomStruggleSync() {
 
 	const progressValue = Math.round(ChatRoomStruggleData.Progress);
 	const progressBar = ElementWrap("chat-room-struggle-progress");
-	const progressFill = progressBar?.querySelector(".chat-room-struggle-progress-fill");
+	const progressFill = progressBar?.querySelector(".progress-bar-fill");
 	if (progressBar) {
 		progressBar.setAttribute("aria-valuenow", progressValue.toString());
 	}

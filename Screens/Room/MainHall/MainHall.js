@@ -102,9 +102,6 @@ function MainHallMaidsDisabledBegForMore() { return (LogValue("MaidsDisabled", "
  */
 function MainHallMaidsDisabledAtLeast30MinutesLeft() { const expire = (LogValue("MaidsDisabled", "Maid") ?? 0) - CurrentTime; return (expire < 30 * MS_PER_MIN); }
 function MainHallMaidsDisabledAtLeast1HourLeft() { const expire = (LogValue("MaidsDisabled", "Maid") ?? 0) - CurrentTime; return (expire < MS_PER_HOUR); }
-function MainHallMaidsDisabledAtLeast12HourLeft() { const expire = (LogValue("MaidsDisabled", "Maid") ?? 0) - CurrentTime; return (expire < 12 * MS_PER_HOUR); }
-function MainHallMaidsDisabledAtLeastDaysLeft1() { const expire = (LogValue("MaidsDisabled", "Maid") ?? 0) - CurrentTime; return (expire < MS_PER_DAY); }
-function MainHallMaidsDisabledAtLeastDaysLeft3() { const expire = (LogValue("MaidsDisabled", "Maid") ?? 0) - CurrentTime; return (expire < 3 * MS_PER_DAY); }
 function MainHallMaidsDisabledAtLeastDaysLeft7() { const expire = (LogValue("MaidsDisabled", "Maid") ?? 0) - CurrentTime; return (expire < MS_PER_WEEK); }
 
 /**
@@ -118,8 +115,6 @@ function MainHallCanTrickMaid() { return (ManagementIsClubSlave() && SarahUnlock
  * @returns {boolean} - Returns true, if the player has either a lover or owner item on herself, false otherwise
  */
 function MainHallHasOwnerOrLoverItem() { return InventoryCharacterHasOwnerOnlyRestraint(Player) || InventoryCharacterHasLoverOnlyRestraint(Player) || InventoryCharacterHasFamilyOnlyRestraint(Player); }
-function MainHallHasOwnerOrLoverItemAndMaidsNotDisabled() { return !MainHallIsMaidsDisabled() && MainHallHasOwnerOrLoverItem(); }
-function MainHallHasNoOwnerOrLoverItemAndMaidsNotDisabled() { return !MainHallIsMaidsDisabled() && !MainHallHasOwnerOrLoverItem(); }
 function MainHallHasOwnerItemAndMaidsNotDisabled() { return !MainHallIsMaidsDisabled() && InventoryCharacterHasOwnerOnlyRestraint(Player); }
 function MainHallHasLoverItemAndMaidsNotDisabled() { return !MainHallIsMaidsDisabled() && InventoryCharacterHasLoverOnlyRestraint(Player); }
 function MainHallHasFamilyItemAndMaidsNotDisabled() { return !MainHallIsMaidsDisabled() && InventoryCharacterHasFamilyOnlyRestraint(Player); }
@@ -137,6 +132,486 @@ function MainHallAllow(room) {
 	if (!ID) return true;
 	return !LogContain("BlockScreen", "OwnerRule", ID);
 }
+
+const MainHall = (() => {
+	/** @returns {boolean} */
+	function canMove() {
+		return Player.CanWalk() && (!Player.IsRestrained() || !Player.GameplaySettings.OfflineLockedRestrained);
+	}
+
+	/**
+	 * @param {keyof typeof MainHallAllowIDToScreenMap} room
+	 * @returns {boolean}
+	 */
+	function canEnter(room) {
+		return canMove() && MainHallAllow(room);
+	}
+
+	/** @returns {boolean} */
+	function rescueIdle() {
+		return MainHallStartEventTimer === null || MainHallNextEventTimer === null;
+	}
+
+	/** @returns {boolean} */
+	function maidDrinkAccess() {
+		return !canMove() && Player.CanWalk() && MaidQuartersOnlineDrinkStarted;
+	}
+
+	/** @returns {boolean} */
+	function bountyAccess() {
+		return !canMove() && Player.CanWalk()
+			&& (InventoryIsWorn(Player, "ItemMisc", "BountySuitcase") || InventoryIsWorn(Player, "ItemMisc", "BountySuitcaseEmpty"));
+	}
+
+	return {
+		ids: Object.freeze({
+			screen: "main-hall-screen",
+			leftRooms: "main-hall-left-rooms",
+			rightRooms: "main-hall-right-rooms",
+			tip: "main-hall-tip",
+			tipBox: "main-hall-tip-box",
+			tipPrev: "main-hall-tip-prev",
+			tipNext: "main-hall-tip-next",
+			online: "main-hall-online",
+			rescue: "main-hall-rescue",
+			progress: "main-hall-progress",
+			footer: "main-hall-footer",
+			/** @param {string} name */
+			buttonId: (name) => `main-hall-${name}`,
+		}),
+
+		/** @type {Record<string, MainHallButton>} */
+		buttons: {
+			exit: {
+				label: "Exit",
+				icon: "Icons/Exit.png",
+				callback: () => {
+					if (window.confirm(TextGet("ExitConfirm"))) {
+						ServerAccountUpdate.SyncToServer();
+						location.reload();
+					}
+				},
+				group: "right",
+			},
+			appearance: {
+				label: "Appearance",
+				icon: "Icons/Dress.png",
+				callback: () => CharacterAppearanceLoadCharacter(Player),
+				predicate: () => Player.CanChangeOwnClothes(),
+				group: "right",
+			},
+			profile: {
+				label: "Profile",
+				icon: "Icons/Character.png",
+				callback: () => InformationSheetLoadCharacter(Player),
+				group: "right",
+			},
+			chatRooms: {
+				label: "ChatRooms",
+				icon: "Icons/Chat.png",
+				callback: () => MainHallMoveToChatSelect(),
+				group: "right",
+			},
+			gambling: {
+				label: "Gambling",
+				icon: "Icons/Random.png",
+				callback: () => MainHallWalk("Gambling"),
+				predicate: () => canEnter("Gambling"),
+				group: "left",
+			},
+			prison: {
+				label: "Prison",
+				icon: "Icons/Cage.png",
+				callback: () => MainHallWalk("Prison"),
+				predicate: () => canEnter("Prison"),
+				group: "left",
+			},
+			photographic: {
+				label: "Photographic",
+				icon: "Icons/Camera.png",
+				callback: () => MainHallWalk("Photographic"),
+				predicate: () => canEnter("Photographic"),
+				group: "left",
+			},
+			stable: {
+				label: "Stable",
+				icon: "Icons/Horse.png",
+				callback: () => MainHallWalk("Stable"),
+				predicate: () => canEnter("Stable"),
+				group: "left",
+			},
+			magic: {
+				label: "Magic",
+				icon: "Icons/Magic.png",
+				callback: () => MainHallWalk("Magic"),
+				predicate: () => canEnter("Magic"),
+				group: "left",
+			},
+			nursery: {
+				label: "Nursery",
+				icon: "Icons/Diaper.png",
+				callback: () => MainHallWalk("Nursery"),
+				predicate: () => canEnter("Nursery"),
+				group: "left",
+			},
+			cafe: {
+				label: "Cafe",
+				icon: "Icons/Refreshsments.png",
+				callback: () => MainHallWalk("Cafe"),
+				predicate: () => canEnter("Cafe") || maidDrinkAccess(),
+				group: "left",
+			},
+			arcade: {
+				label: "Arcade",
+				icon: "Icons/Arcade.png",
+				callback: () => MainHallWalk("Arcade"),
+				predicate: () => canEnter("Arcade"),
+				group: "left",
+			},
+			shop: {
+				label: "Shop",
+				icon: "Icons/Shop.png",
+				callback: () => MainHallWalk("Shop"),
+				predicate: () => canEnter("Shop"),
+				group: "right",
+			},
+			privateRoom: {
+				label: "PrivateRoom",
+				icon: "Icons/Private.png",
+				callback: () => MainHallWalk("Private"),
+				predicate: () => canMove() && !LogQuery("LockOutOfPrivateRoom", "Rule") && MainHallAllow("Private"),
+				group: "right",
+			},
+			introduction: {
+				label: "IntroductionClass",
+				icon: "Icons/Introduction.png",
+				callback: () => MainHallWalk("Introduction"),
+				predicate: () => canEnter("Introduction"),
+				group: "right",
+			},
+			maidQuarters: {
+				label: "MaidQuarters",
+				icon: "Icons/Maid.png",
+				callback: () => MainHallWalk("MaidQuarters"),
+				predicate: () => canEnter("MaidQuarters") || maidDrinkAccess(),
+				group: "right",
+			},
+			management: {
+				label: "ClubManagement",
+				icon: "Icons/Management.png",
+				callback: () => MainHallWalk("Management"),
+				predicate: () => canMove(),
+				group: "right",
+			},
+			clubCard: {
+				label: "ClubCard",
+				icon: "Icons/ClubCard.png",
+				callback: () => MainHallWalk("ClubCardLounge"),
+				predicate: () => canEnter("ClubCard"),
+				group: "right",
+			},
+			kidnapLeague: {
+				label: "KidnapLeague",
+				icon: "Icons/Kidnap.png",
+				callback: () => MainHallWalk("KidnapLeague"),
+				predicate: () => canEnter("KidnapLeague") || bountyAccess(),
+				group: "right",
+			},
+			shibariDojo: {
+				label: "ShibariDojo",
+				icon: "Icons/Dojo.png",
+				callback: () => MainHallWalk("Shibari"),
+				predicate: () => canEnter("ShibariDojo"),
+				group: "right",
+			},
+			sarah: {
+				label: () => SarahRoomLabel(),
+				icon: "Icons/Explore.png",
+				callback: () => MainHallWalk("Sarah"),
+				predicate: () => canEnter("Sarah") && SarahRoomAvailable,
+				group: "right",
+			},
+			crafting: {
+				label: "Crafting",
+				icon: "Icons/Crafting.png",
+				callback: () => CraftingShowScreen(false),
+				predicate: () => canEnter("Crafting"),
+				group: "right",
+			},
+			trouble: {
+				label: "LookForTrouble",
+				icon: "Icons/Question.png",
+				callback: () => MainHallWalk("Trouble"),
+				predicate: () => canEnter("Trouble"),
+				group: "right",
+			},
+			slaveMarket: {
+				label: "SlaveMarket",
+				icon: "Icons/Gavel.png",
+				callback: () => MainHallWalk("SlaveMarket"),
+				predicate: () => canEnter("SlaveMarket"),
+				group: "right",
+			},
+			cell: {
+				label: "Cell",
+				icon: "Icons/Cell.png",
+				callback: () => MainHallWalk("Cell"),
+				predicate: () => canEnter("Cell"),
+				group: "right",
+			},
+			platform: {
+				label: "Platform",
+				icon: "Icons/Platform.png",
+				callback: () => MainHallWalk("PlatformIntro"),
+				predicate: () => canEnter("Platform") && !ManagementIsClubSlave(),
+				group: "right",
+			},
+			larpBattle: {
+				label: "LARPBattle",
+				icon: "Icons/Battle.png",
+				callback: () => MainHallWalk("LARP"),
+				predicate: () => canEnter("LARPBattle") && !ManagementIsClubSlave(),
+				group: "right",
+			},
+			college: {
+				label: "College",
+				icon: "Icons/College.png",
+				callback: () => MainHallWalk("CollegeEntrance"),
+				predicate: () => canEnter("College") && !ManagementIsClubSlave(),
+				group: "right",
+			},
+			asylum: {
+				label: "Asylum",
+				icon: "Icons/Asylum.png",
+				callback: () => MainHallWalk("AsylumEntrance"),
+				predicate: () => canEnter("Asylum") && MainHallAsylumOpen,
+				group: "right",
+			},
+			magicSchool: {
+				label: "MagicSchool",
+				icon: "Icons/MagicSchool.png",
+				callback: () => MainHallWalk("MagicSchoolLaboratory"),
+				predicate: () => canEnter("MagicSchool") && Player.CanChangeOwnClothes(),
+				group: "right",
+			},
+			poker: {
+				label: "Poker",
+				icon: "Icons/Poker.png",
+				callback: () => MainHallWalk("Poker"),
+				predicate: () => canEnter("Poker") && Player.CanChangeOwnClothes() && Player.CanTalk() && !Player.IsRestrained(),
+				group: "right",
+			},
+			infiltration: {
+				label: "Infiltration",
+				icon: "Icons/Infiltration.png",
+				callback: () => MainHallWalk("Infiltration"),
+				predicate: () => canEnter("Infiltration") && Player.CanChangeOwnClothes(),
+				group: "right",
+			},
+			movieStudio: {
+				label: "MovieStudio",
+				icon: "Icons/MovieStudio.png",
+				callback: () => MainHallWalk("MovieStudio"),
+				predicate: () => canEnter("MovieStudio") && Player.CanChangeOwnClothes(),
+				group: "right",
+			},
+			changelog: {
+				label: "OpenChangelog",
+				icon: "Icons/Changelog.png",
+				callback: () => MainHallOpenChangelog(),
+				group: "footer",
+			},
+			requestMaid: {
+				label: "RequestMaid",
+				icon: "Icons/ServiceBell.png",
+				callback: () => {
+					if (MainHallNextEventTimer == null) {
+						AudioPlayInstantSound("Audio/BellSmall.mp3");
+						MainHallStartEventTimer = CommonTime();
+						MainHallNextEventTimer = CommonTime() + 40000 + Math.floor(Math.random() * 40000);
+						MainHallMaidWasCalledManually = true;
+					}
+				},
+				predicate: () => rescueIdle(),
+				group: "footer",
+			},
+			preference: {
+				label: "Preferences",
+				icon: "Icons/Preference.png",
+				callback: () => PreferenceOpen(),
+				group: "footer",
+			},
+		},
+
+		/**
+		 * @param {MainHallButton["group"]} group
+		 * @returns {[string, MainHallButton][]}
+		 */
+		buttonsIn(group) {
+			return CommonEntries(this.buttons).filter(([, def]) => def.group === group);
+		},
+
+		/**
+		 * @param {string} name
+		 * @returns {HTMLButtonElement}
+		 */
+		createButton(name) {
+			const def = this.buttons[name];
+			/** @type {ElementButton.Options["tooltipPosition"]} */
+			const tooltipPosition = def.group === "left" ? "right" : "left";
+			return ElementButton.Create(this.ids.buttonId(name), () => {
+				if (def.predicate?.() ?? true) def.callback();
+			}, {
+				image: def.icon,
+				tooltip: TextGet(CommonUnwrapThunk(def.label)),
+				tooltipPosition,
+			});
+		},
+
+		/** @returns {void} */
+		loadUi() {
+			if (ElementWrap(this.ids.screen)) return;
+
+			const leftRooms = ElementCreate({
+				tag: "div",
+				attributes: { id: this.ids.leftRooms },
+				classList: ["main-hall-rooms", "main-hall-rooms-left"],
+				children: this.buttonsIn("left").map(([name]) => this.createButton(name)),
+			});
+			const rightRooms = ElementCreate({
+				tag: "div",
+				attributes: { id: this.ids.rightRooms },
+				classList: ["main-hall-rooms", "main-hall-rooms-right"],
+				children: this.buttonsIn("right").map(([name]) => this.createButton(name)),
+			});
+			const footer = ElementCreate({
+				tag: "div",
+				attributes: { id: this.ids.footer },
+				classList: ["main-hall-footer"],
+				children: [
+					{
+						tag: "div",
+						attributes: { id: this.ids.tipBox },
+						classList: ["main-hall-tip-box"],
+						eventListeners: {
+							wheel: (event) => {
+								event.preventDefault();
+								this.shiftTip(event.deltaY > 0 ? 1 : -1);
+							},
+						},
+						children: [
+							ElementButton.Create(this.ids.tipPrev, () => this.shiftTip(-1), {
+								label: "‹",
+								noStyling: true,
+							}),
+							{
+								tag: "p",
+								attributes: { id: this.ids.tip },
+								classList: ["main-hall-tip"],
+							},
+							ElementButton.Create(this.ids.tipNext, () => this.shiftTip(1), {
+								label: "›",
+								noStyling: true,
+							}),
+						],
+					},
+					{
+						tag: "div",
+						classList: ["main-hall-status"],
+						children: [
+							{
+								tag: "span",
+								attributes: { id: this.ids.online },
+								classList: ["main-hall-online"],
+							},
+							...this.buttonsIn("footer").map(([name]) => this.createButton(name)),
+						],
+					},
+					{
+						tag: "div",
+						attributes: { id: this.ids.rescue, hidden: true },
+						classList: ["main-hall-rescue"],
+						children: [
+							{
+								tag: "span",
+								classList: ["main-hall-rescue-label"],
+								children: [TextGet("RescueIsComing")],
+							},
+							{
+								tag: "div",
+								attributes: {
+									id: this.ids.progress,
+									role: "progressbar",
+									"aria-valuemin": "0",
+									"aria-valuemax": "100",
+									"aria-valuenow": "0",
+								},
+								classList: ["progress-bar"],
+								children: [{ tag: "div", classList: ["progress-bar-fill"] }],
+							},
+						],
+					},
+				],
+			});
+
+			ElementDOMScreen.getTemplate(this.ids.screen, {
+				parent: document.body,
+				leftContent: [leftRooms],
+				rightContent: [rightRooms],
+			}, {
+				screen: { children: [footer] },
+			});
+			this.updateUi();
+		},
+
+		/** @returns {void} */
+		updateUi() {
+			const root = ElementWrap(this.ids.screen);
+			if (!root) return;
+
+			for (const [name, def] of Object.entries(this.buttons)) {
+				const button = ElementWrap(this.ids.buttonId(name));
+				if (!button) continue;
+				button.toggleAttribute("disabled", !(def.predicate?.() ?? true));
+				if (typeof def.label === "function") {
+					button.querySelector(".button-tooltip")?.replaceChildren(TextGet(CommonUnwrapThunk(def.label)));
+				}
+			}
+
+			ElementSetText(this.ids.tip, TextGet("Tip" + MainHallTip));
+
+			const idle = rescueIdle();
+			ElementSetText(this.ids.online, `${TextGet("OnlinePlayers")} ${CurrentOnlinePlayers}`);
+
+			ElementWrap(this.ids.rescue)?.toggleAttribute("hidden", idle);
+
+			const progress = ElementWrap(this.ids.progress);
+			const fill = progress?.querySelector(".progress-bar-fill");
+			if (progress && !idle && MainHallStartEventTimer != null && MainHallNextEventTimer != null) {
+				const value = Math.round((1 - ((MainHallNextEventTimer - CommonTime()) / (MainHallNextEventTimer - MainHallStartEventTimer))) * 100);
+				progress.setAttribute("aria-valuenow", value.toString());
+				if (fill instanceof HTMLElement) fill.style.width = `${value}%`;
+			}
+
+			this.syncUiVisibility();
+		},
+
+		/**
+		 * @param {number} delta
+		 * @returns {void}
+		 */
+		shiftTip(delta) {
+			MainHallTip = (MainHallTip + delta + MainHallMaxTip) % MainHallMaxTip;
+			MainHallTipCycleTimer = CommonTime();
+			ElementSetText(this.ids.tip, TextGet(`Tip${MainHallTip}`));
+		},
+
+		/** @returns {void} */
+		syncUiVisibility() {
+			ElementWrap(this.ids.screen)?.toggleAttribute("hidden", CurrentCharacter != null);
+		},
+	};
+})();
 
 /**
  * Loads the main hall by setting up the NPCs, CSVs and global variables required.
@@ -170,6 +645,7 @@ async function MainHallLoad() {
 	TextPrefetch("Character", "InformationSheet");
 	TextPrefetch("Character", "Relog");
 	TextPrefetch("Online", "ChatSearch");
+	MainHall.loadUi();
 }
 
 /**
@@ -205,6 +681,7 @@ function MainHallRun() {
 						screen = ["Room", "AsylumEntrance"];
 					}
 					ChatSearchStart(Player.LastChatRoom.Space, screen, options);
+					MainHall.syncUiVisibility();
 					return;
 				} else {
 					ChatRoomSetLastChatRoom(null);
@@ -220,6 +697,7 @@ function MainHallRun() {
 				CharacterSetCurrent(MainHallMaid);
 				MainHallMaid.Stage = "200";
 				MainHallMaid.CurrentDialog = DialogFind(MainHallMaid, "ClubUpdated");
+				MainHall.syncUiVisibility();
 				return;
 			}
 
@@ -231,6 +709,7 @@ function MainHallRun() {
 				CharacterSetCurrent(MainHallMaid);
 				MainHallStartEventTimer = null;
 				MainHallNextEventTimer = null;
+				MainHall.syncUiVisibility();
 				return;
 			}
 
@@ -239,6 +718,7 @@ function MainHallRun() {
 				CharacterSetCurrent(MainHallMaid);
 				MainHallMaid.Stage = "60";
 				MainHallMaid.CurrentDialog = DialogFind(MainHallMaid, "MistressExpulsionIntro");
+				MainHall.syncUiVisibility();
 				return;
 			}
 
@@ -268,6 +748,7 @@ function MainHallRun() {
 		MainHallNextEventTimer = null;
 	}
 
+	MainHall.syncUiVisibility();
 }
 
 /**
@@ -275,103 +756,16 @@ function MainHallRun() {
  * @returns {void} - Nothing
  */
 function MainHallDraw() {
-
-	// Draws the character and main hall buttons
 	DrawCharacter(Player, 750, 0, 1);
-	MainCanvas.font = "italic " + CommonGetFont(30);
-	DrawTextWrap(TextGet("Tip" + MainHallTip), 100, 800, 500, 200, "White");
-	MainCanvas.font = CommonGetFont(36);
-
-	// Char, Dressing, Exit & Chat
-	DrawButton(1645, 25, 90, 90, "", "White", "Icons/Character.png", TextGet("Profile"));
-	if (Player.CanChangeOwnClothes()) DrawButton(1765, 25, 90, 90, "", "White", "Icons/Dress.png", TextGet("Appearance"));
-	DrawButton(1885, 25, 90, 90, "", "White", "Icons/Exit.png", TextGet("Exit"));
-	DrawButton(1645, 145, 90, 90, "", "White", "Icons/Chat.png", TextGet("ChatRooms"));
-
-	// The options below are only available if the player can move
-	if (Player.CanWalk() && (!Player.IsRestrained() || !Player.GameplaySettings.OfflineLockedRestrained)) {
-
-		// Shop & Private Room
-		if (MainHallAllow("Shop")) DrawButton(1765, 145, 90, 90, "", "White", "Icons/Shop.png", TextGet("Shop"));
-		if (!LogQuery("LockOutOfPrivateRoom", "Rule") && MainHallAllow("Private")) DrawButton(1885, 145, 90, 90, "", "White", "Icons/Private.png", TextGet("PrivateRoom"));
-
-		// Introduction, Maid & Management
-		if (MainHallAllow("Introduction")) DrawButton(1645, 265, 90, 90, "", "White", "Icons/Introduction.png", TextGet("IntroductionClass"));
-		if (MainHallAllow("MaidQuarters")) DrawButton(1765, 265, 90, 90, "", "White", "Icons/Maid.png", TextGet("MaidQuarters"));
-		DrawButton(1885, 265, 90, 90, "", "White", "Icons/Management.png", TextGet("ClubManagement"));
-
-		// Kidnap League, Dojo, Explore/Sarah
-		if (MainHallAllow("ClubCard")) DrawButton(1525, 385, 90, 90, "", "White", "Icons/ClubCard.png", TextGet("ClubCard"));
-		if (MainHallAllow("KidnapLeague")) DrawButton(1645, 385, 90, 90, "", "White", "Icons/Kidnap.png", TextGet("KidnapLeague"));
-		if (MainHallAllow("ShibariDojo")) DrawButton(1765, 385, 90, 90, "", "White", "Icons/Dojo.png", TextGet("ShibariDojo"));
-		if (SarahRoomAvailable && MainHallAllow("Sarah")) DrawButton(1885, 385, 90, 90, "", "White", "Icons/Explore.png", TextGet(SarahRoomLabel()));
-
-		// Cell, Slave Market & Look for trouble
-		if (MainHallAllow("Crafting")) DrawButton(1525, 505, 90, 90, "", "White", "Icons/Crafting.png", TextGet("Crafting"));
-		if (MainHallAllow("Trouble")) DrawButton(1645, 505, 90, 90, "", "White", "Icons/Question.png", TextGet("LookForTrouble"));
-		if (MainHallAllow("SlaveMarket")) DrawButton(1765, 505, 90, 90, "", "White", "Icons/Gavel.png", TextGet("SlaveMarket"));
-		if (MainHallAllow("Cell")) DrawButton(1885, 505, 90, 90, "", "White", "Icons/Cell.png", TextGet("Cell"));
-
-		// Asylum, College & LARP battles
-		if (!ManagementIsClubSlave() && MainHallAllow("Platform")) DrawButton(1525, 625, 90, 90, "", "White", "Icons/Platform.png", TextGet("Platform"));
-		if (!ManagementIsClubSlave() && MainHallAllow("LARPBattle")) DrawButton(1645, 625, 90, 90, "", "White", "Icons/Battle.png", TextGet("LARPBattle"));
-		if (!ManagementIsClubSlave() && MainHallAllow("College")) DrawButton(1765, 625, 90, 90, "", "White", "Icons/College.png", TextGet("College"));
-		if (MainHallAsylumOpen && MainHallAllow("Asylum")) DrawButton(1885, 625, 90, 90, "", "White", "Icons/Asylum.png", TextGet("Asylum"));
-
-		// Movie Studio (Must be able to change to enter it)
-		if (Player.CanChangeOwnClothes() && MainHallAllow("MagicSchool")) DrawButton(1525, 745, 90, 90, "", "White", "Icons/MagicSchool.png", TextGet("MagicSchool"));
-		if (Player.CanChangeOwnClothes() && Player.CanTalk() && MainHallAllow("Poker")) DrawButton(1645, 745, 90, 90, "", "White", "Icons/Poker.png", TextGet("Poker"));
-		if (Player.CanChangeOwnClothes() && MainHallAllow("Infiltration")) DrawButton(1765, 745, 90, 90, "", "White", "Icons/Infiltration.png", TextGet("Infiltration"));
-		if (Player.CanChangeOwnClothes() && MainHallAllow("MovieStudio")) DrawButton(1885, 745, 90, 90, "", "White", "Icons/MovieStudio.png", TextGet("MovieStudio"));
-
-		// Draws the custom content rooms - Gambling, Prison & Photographic
-		if (MainHallAllow("Photographic")) DrawButton(265, 25, 90, 90, "", "White", "Icons/Camera.png", TextGet("Photographic"));
-		if (MainHallAllow("Prison")) DrawButton(145, 25, 90, 90, "", "White", "Icons/Cage.png", TextGet("Prison"));
-		if (MainHallAllow("Gambling")) DrawButton(25, 25, 90, 90, "", "White", "Icons/Random.png", TextGet("Gambling"));
-
-		// Stable, Magic-Theater & Nursery
-		if (MainHallAllow("Nursery")) DrawButton(265, 145, 90, 90, "", "White", "Icons/Diaper.png", TextGet("Nursery"));
-		if (MainHallAllow("MagicSchool")) DrawButton(145, 145, 90, 90, "", "White", "Icons/Magic.png", TextGet("Magic"));
-		if (MainHallAllow("Stable")) DrawButton(25, 145, 90, 90, "", "White", "Icons/Horse.png", TextGet("Stable"));
-
-		// Cafe, Arcade
-		if (MainHallAllow("Arcade")) DrawButton(145, 265, 90, 90, "", "White", "Icons/Arcade.png", TextGet("Arcade"));
-		if (MainHallAllow("Cafe")) DrawButton(25, 265, 90, 90, "", "White", "Icons/Refreshsments.png", TextGet("Cafe"));
-
-	} else {
-
-		// Special permission to enter the maid quarters and cafe if doing the maid serving drinks quest while being restrained
-		if (Player.CanWalk() && MaidQuartersOnlineDrinkStarted) {
-			DrawButton(1765, 265, 90, 90, "", "White", "Icons/Maid.png", TextGet("MaidQuarters"));
-			DrawButton(25, 265, 90, 90, "", "White", "Icons/Refreshsments.png", TextGet("Cafe"));
-		}
-		// Special permission to enter the kidnappers league if doing the online bounty quest while being restrained
-		if (Player.CanWalk() && (InventoryIsWorn(Player, "ItemMisc", "BountySuitcase") || InventoryIsWorn(Player, "ItemMisc", "BountySuitcaseEmpty")))
-			DrawButton(1645, 385, 90, 90, "", "White", "Icons/Kidnap.png", TextGet("KidnapLeague"));
-
-	}
-
-	// If we must show a progress bar for the rescue maid.  If not, we show the number of online players or a button to request the maid
-	if (MainHallStartEventTimer === null || MainHallNextEventTimer === null) {
-		MainCanvas.textAlign = "right";
-		DrawText(TextGet("OnlinePlayers") + " " + CurrentOnlinePlayers.toString(), 1740, 950, "White", "Black");
-		MainCanvas.textAlign = "center";
-		DrawButton(1775, 900, 90, 90, "", "White", "Icons/Changelog.png", TextGet("OpenChangelog"));
-		DrawButton(1885, 900, 90, 90, "", "White", "Icons/ServiceBell.png", TextGet("RequestMaid"));
-	} else {
-		DrawText(TextGet("RescueIsComing"), 1750, 925, "White", "Black");
-		DrawProgressBar(1525, 955, 450, 35, (1 - ((MainHallNextEventTimer - CommonTime()) / (MainHallNextEventTimer - MainHallStartEventTimer))) * 100);
-	}
-
+	MainHall.updateUi();
 }
 
 /**
- * Randomly select a new tip to display
+ * Advance to the next tip after the cycle delay
  */
 function MainHallCycleTips() {
 	if (MainHallTipCycleTimer + MainHallTipCycleDelay <= CommonTime()) {
-		MainHallTip = Math.floor(Math.random() * MainHallMaxTip);
-		MainHallTipCycleTimer = CommonTime();
+		MainHall.shiftTip(1);
 	}
 }
 
@@ -426,100 +820,26 @@ function MainHallWalk(RoomName) {
  * @returns {void} - Nothing
  */
 function MainHallClick() {
-
-	// Character, Dressing, Exit & Chat
-	if (MouseIn(750, 0, 500, 1000)) CharacterSetCurrent(Player);
-	if (MouseIn(1645, 25, 90, 90)) InformationSheetLoadCharacter(Player);
-	if (MouseIn(1765, 25, 90, 90) && Player.CanChangeOwnClothes()) CharacterAppearanceLoadCharacter(Player);
-	if (MouseIn(1885, 25, 90, 90)) {
-		if (window.confirm(TextGet("ExitConfirm"))) {
-			ServerAccountUpdate.SyncToServer();
-			window.location.reload();
-		}
+	if (MouseIn(750, 0, 500, 1000)) {
+		CharacterSetCurrent(Player);
+		MainHall.syncUiVisibility();
 	}
+}
 
-	if (MouseIn(1645, 145, 90, 90)) MainHallMoveToChatSelect();
+/**
+ * Positions the main hall DOM overlay
+ * @returns {void} - Nothing
+ */
+function MainHallResize() {
+	ElementPositionFixed(MainHall.ids.screen, 0, 0, 2000, 1000);
+}
 
-	// The options below are only available if the player can move
-	if (Player.CanWalk() && (!Player.IsRestrained() || !Player.GameplaySettings.OfflineLockedRestrained)) {
-
-		// Chat, Shop & Private Room
-		if (MouseIn(1765, 145, 90, 90) && MainHallAllow("Shop")) MainHallWalk("Shop");
-		if (MouseIn(1885, 145, 90, 90) && !LogQuery("LockOutOfPrivateRoom", "Rule") && MainHallAllow("Private")) MainHallWalk("Private");
-
-		// Introduction, Maid & Management
-		if (MouseIn(1645, 265, 90, 90) && MainHallAllow("Introduction")) MainHallWalk("Introduction");
-		if (MouseIn(1765, 265, 90, 90) && MainHallAllow("MaidQuarters")) MainHallWalk("MaidQuarters");
-		if (MouseIn(1885, 265, 90, 90)) MainHallWalk("Management");
-
-		// Kidnap League, Dojo & Explore/Sarah
-		if (MouseIn(1525, 385, 90, 90) && MainHallAllow("ClubCard")) MainHallWalk("ClubCardLounge");
-		if (MouseIn(1645, 385, 90, 90) && MainHallAllow("KidnapLeague")) MainHallWalk("KidnapLeague");
-		if (MouseIn(1765, 385, 90, 90) && MainHallAllow("ShibariDojo")) MainHallWalk("Shibari");
-		if (MouseIn(1885, 385, 90, 90) && SarahRoomAvailable && MainHallAllow("Sarah")) MainHallWalk("Sarah");
-
-		// Cell, Slave Market & Look for trouble
-		if (MouseIn(1525, 505, 90, 90) && MainHallAllow("Crafting")) CraftingShowScreen(false);
-		if (MouseIn(1645, 505, 90, 90) && MainHallAllow("Trouble")) MainHallWalk("Trouble");
-		if (MouseIn(1765, 505, 90, 90) && MainHallAllow("SlaveMarket")) MainHallWalk("SlaveMarket");
-		if (MouseIn(1885, 505, 90, 90) && MainHallAllow("Cell")) MainHallWalk("Cell");
-
-		// Asylum & College
-		if (MouseIn(1525, 625, 90, 90) && !ManagementIsClubSlave() && MainHallAllow("Platform")) MainHallWalk("PlatformIntro");
-		if (MouseIn(1645, 625, 90, 90) && !ManagementIsClubSlave() && MainHallAllow("LARPBattle")) MainHallWalk("LARP");
-		if (MouseIn(1765, 625, 90, 90) && !ManagementIsClubSlave() && MainHallAllow("College")) MainHallWalk("CollegeEntrance");
-		if (MouseIn(1885, 625, 90, 90) && MainHallAsylumOpen && MainHallAllow("Asylum")) MainHallWalk("AsylumEntrance");
-
-		// Movie Studio (Must be able to change to enter it)
-		if (MouseIn(1525, 745, 90, 90) && Player.CanChangeOwnClothes() && MainHallAllow("MagicSchool")) MainHallWalk("MagicSchoolLaboratory");
-		if (MouseIn(1645, 745, 90, 90) && Player.CanChangeOwnClothes() && !Player.IsRestrained() && Player.CanTalk() && MainHallAllow("Poker")) MainHallWalk("Poker");
-		if (MouseIn(1765, 745, 90, 90) && Player.CanChangeOwnClothes() && MainHallAllow("Infiltration")) MainHallWalk("Infiltration");
-		if (MouseIn(1885, 745, 90, 90) && Player.CanChangeOwnClothes() && MainHallAllow("MovieStudio")) MainHallWalk("MovieStudio");
-
-		// Custom content rooms - Gambling, Prison & Photographic
-		if (MouseIn(25, 25, 90, 90) && MainHallAllow("Gambling")) MainHallWalk("Gambling");
-		if (MouseIn(145, 25, 90, 90) && MainHallAllow("Prison")) MainHallWalk("Prison");
-		if (MouseIn(265, 25, 90, 90) && MainHallAllow("Photographic")) MainHallWalk("Photographic");
-
-		// Stable, Magic-Theater & Nursery
-		if (MouseIn(25, 145, 90, 90) && MainHallAllow("Stable")) MainHallWalk("Stable");
-		if (MouseIn(145, 145, 90, 90) && MainHallAllow("Magic")) MainHallWalk("Magic");
-		if (MouseIn(265, 145, 90, 90) && MainHallAllow("Nursery")) MainHallWalk("Nursery");
-
-		// Cafe, Arcade
-		if (MouseIn(25, 265, 90, 90) && MainHallAllow("Cafe")) MainHallWalk("Cafe");
-		if (MouseIn(145, 265, 90, 90) && MainHallAllow("Arcade")) MainHallWalk("Arcade");
-
-	} else {
-
-		// Special permission to enter the maid quarters and cafe if doing the maid serving drinks quest while being restrained
-		if (Player.CanWalk() && MaidQuartersOnlineDrinkStarted) {
-			if (MouseIn(1765, 265, 90, 90))
-				MainHallWalk("MaidQuarters");
-			if (MouseIn(25, 265, 90, 90))
-				MainHallWalk("Cafe");
-		}
-		// Special permission to enter the kidnappers league if doing the online bounty quest while being restrained
-		if (Player.CanWalk() && (InventoryIsWorn(Player, "ItemMisc", "BountySuitcase") || InventoryIsWorn(Player, "ItemMisc", "BountySuitcaseEmpty")))
-			if (MouseIn(1645, 385, 90, 90))
-				MainHallWalk("KidnapLeague");
-
-	}
-
-	// When the player calls for a rescue maid
-	if ((MainHallStartEventTimer == null) && (MainHallNextEventTimer == null)) {
-		if (MouseIn(1885, 900, 90, 90)) {
-			if (MainHallNextEventTimer == null) {
-				AudioPlayInstantSound("Audio/BellSmall.mp3");
-				MainHallStartEventTimer = CommonTime();
-				MainHallNextEventTimer = CommonTime() + 40000 + Math.floor(Math.random() * 40000);
-				MainHallMaidWasCalledManually = true;
-			}
-		} else if (MouseIn(1775, 900, 90, 90)) {
-			MainHallOpenChangelog();
-		}
-	}
-
+/**
+ * Removes the main hall DOM overlay
+ * @returns {void} - Nothing
+ */
+function MainHallUnload() {
+	ElementRemove(MainHall.ids.screen);
 }
 
 /**
@@ -601,16 +921,6 @@ function MainHallPunishFromChatroomStartPunishment() {
 	// Also  apply timer locks to everything
 	const I = Math.floor(Math.random() * MainHallPunishmentList.length);
 	MainHallPunishmentChoice = I;
-}
-
-
-/**
- * Triggered when the maid unlocks the player from a chat room
- * @deprecated
- * @returns {void} - Nothing
- */
-function MainHallPunishFromListEnd() {
-	ChatRoomSetLastChatRoom(null);
 }
 
 /**

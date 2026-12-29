@@ -689,6 +689,10 @@ ClothLittleFormalShirtSelectBase,Select Shirt Style
 ClothLittleFormalShirtSelectTie,Include a tie
 ClothLittleFormalShirtModuleTie,Tie
 ClothLittleFormalShirtOptiont1,No
+ClothNocturneGownFullLength,Full Length
+ClothNocturneGownShort,Short
+ClothNocturneGownHighSlit,High Slit
+ClothNocturneGownSelect,Choose a skirt style
 ClothOffTheShoulderTopSelect,Choose Style:
 ClothOffTheShoulderTopRight,Right
 ClothOffTheShoulderTopLeft,Left
@@ -4273,6 +4277,32 @@ ItemDevicesKabeshiriWallSetArms,SourceCharacter changes DestinationCharacterName
 ItemDevicesKabeshiriWallSetCum,SourceCharacter changes the fluids on DestinationCharacterName behind.
 ItemDevicesKabeshiriWallSetLegs,SourceCharacter changes DestinationCharacterName leg position in the AssetName.
 ItemDevicesKabeshiriWallSetWall,SourceCharacter changes DestinationCharacterName portrait on the AssetName.
+ItemDevicesSpankingMachineModulePlayback,Playback
+ItemDevicesSpankingMachineModuleSpeed,Speed
+ItemDevicesSpankingMachineModuleTiming,Timing
+ItemDevicesSpankingMachineOptionp0,Play
+ItemDevicesSpankingMachineOptionp1,Pause
+ItemDevicesSpankingMachineOptions0,Normal
+ItemDevicesSpankingMachineOptions1,Slow
+ItemDevicesSpankingMachineOptions2,Fast
+ItemDevicesSpankingMachineOptiont0,Alternating
+ItemDevicesSpankingMachineOptiont1,Together
+ItemDevicesSpankingMachineOptiont2,Left only
+ItemDevicesSpankingMachineOptiont3,Right only
+ItemDevicesSpankingMachinePosition,Cycle position (local preview)
+ItemDevicesSpankingMachineSelectBase,Configure the spanking machine
+ItemDevicesSpankingMachineSelectPlayback,Control playback
+ItemDevicesSpankingMachineSelectSpeed,Set the speed
+ItemDevicesSpankingMachineSelectTiming,Choose a paddle pattern
+ItemDevicesSpankingMachineSetp0,SourceCharacter starts DestinationCharacter spanking machine.
+ItemDevicesSpankingMachineSetp1,SourceCharacter pauses DestinationCharacter spanking machine.
+ItemDevicesSpankingMachineSets0,SourceCharacter sets the normal speed on DestinationCharacter spanking machine.
+ItemDevicesSpankingMachineSets1,SourceCharacter slows down DestinationCharacter spanking machine.
+ItemDevicesSpankingMachineSets2,SourceCharacter speeds up DestinationCharacter spanking machine.
+ItemDevicesSpankingMachineSett0,SourceCharacter alternates the paddles on DestinationCharacter spanking machine.
+ItemDevicesSpankingMachineSett1,SourceCharacter synchronizes the paddles on DestinationCharacter spanking machine.
+ItemDevicesSpankingMachineSett2,SourceCharacter enables only the left paddle on DestinationCharacter spanking machine.
+ItemDevicesSpankingMachineSett3,SourceCharacter enables only the right paddle on DestinationCharacter spanking machine.
 ItemDevicesKennelModuleDoor,Door
 ItemDevicesKennelModulePadding,Padding
 ItemDevicesKennelOptiond0,Open Door
@@ -6356,6 +6386,41 @@ ItemNeckShinySteelCollarRing,With ring
 ItemNeckShinySteelCollarSelect,Select ring configuration
 ItemNeckShinySteelCollarSetNoRing,SourceCharacter removes the ring from DestinationCharacter collar.
 ItemNeckShinySteelCollarSetRing,SourceCharacter attaches a ring to DestinationCharacter collar.
+ItemNeckSlutCollarAngel,ANGEL
+ItemNeckSlutCollarBitch,BITCH
+ItemNeckSlutCollarBlank,____
+ItemNeckSlutCollarBoobs,BOOBS
+ItemNeckSlutCollarCat,CAT
+ItemNeckSlutCollarDeep,DEEP
+ItemNeckSlutCollarDevil,DEVIL
+ItemNeckSlutCollarDog,DOG
+ItemNeckSlutCollarDom,DOM
+ItemNeckSlutCollarElf,ELF
+ItemNeckSlutCollarFree,FREE
+ItemNeckSlutCollarGagMe,GAG ME
+ItemNeckSlutCollarIHeartD,I ♥ D
+ItemNeckSlutCollarJewel,JEWEL
+ItemNeckSlutCollarKitty,KITTY
+ItemNeckSlutCollarLewd,LEWD
+ItemNeckSlutCollarLove,LOVE
+ItemNeckSlutCollarMaid,MAID
+ItemNeckSlutCollarMeat,MEAT
+ItemNeckSlutCollarMiss,MISS
+ItemNeckSlutCollarNeedy,NEEDY
+ItemNeckSlutCollarNice,NICE
+ItemNeckSlutCollarOdd,ODD
+ItemNeckSlutCollarOwned,OWNED
+ItemNeckSlutCollarPet,PET
+ItemNeckSlutCollarPuppy,PUPPY
+ItemNeckSlutCollarQueen,QUEEN
+ItemNeckSlutCollarSelect,Select the collar inscription
+ItemNeckSlutCollarSlave,SLAVE
+ItemNeckSlutCollarSlut,SLUT
+ItemNeckSlutCollarSub,SUB
+ItemNeckSlutCollarTaken,TAKEN
+ItemNeckSlutCollarToy,TOY
+ItemNeckSlutCollarUseMe,USE ME
+ItemNeckSlutCollarWhore,WHORE
 ItemNeckTechnoCollarModuleCollarType,Collar Type
 ItemNeckTechnoCollarModuleShockModule,Shock Module
 ItemNeckTechnoCollarOptionc0,Slender

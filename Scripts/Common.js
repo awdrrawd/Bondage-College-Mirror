@@ -1325,7 +1325,7 @@ function CommonArrayConcatDedupe(dest, src) {
  * A backport of Map.getOrInsert
  * @template K
  * @template V
- * @param {Map<K, V>} map
+ * @param {Map<K, V> | WeakMap<any, V>} map
  * @param {K} key
  * @param {V} defaultValue
  */

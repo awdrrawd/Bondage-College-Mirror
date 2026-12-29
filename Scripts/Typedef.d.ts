@@ -4318,6 +4318,7 @@ interface GameClubCardParameters {
 	Settings?: {
 		AutoSpectate?: boolean;
 		IsAnimation?: boolean;
+		IsHandAnimation?: boolean;
 	};
 }
 

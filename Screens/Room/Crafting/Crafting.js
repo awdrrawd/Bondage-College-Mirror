@@ -763,7 +763,7 @@ var CraftingEventListeners = {
 				CraftingSelectedItem = CraftingConvertItemToSelected(craft);
 				// The valdiation above guarantees the presence of an asset
 				const asset = /** @type {Asset} */(CraftingSelectedItem.Asset);
-				document.querySelector(`#${CraftingID.assetGrid} [name='${asset.Name}'][data-group='${asset.DynamicGroupName}']`)?.dispatchEvent(new Event("click"));
+				document.querySelector(`#${CraftingID.assetGrid} [name='${asset.Name}'][data-group='${asset.Group.Name}']`)?.dispatchEvent(new Event("click"));
 				alert(TextGet("UploadSuccess"));
 				return;
 			}
@@ -1703,10 +1703,11 @@ async function CraftingLoad() {
 /**
  * All body areas a craft can be used on, since one craft can fit several assets (gags, ropes...)
  * @param {null | CraftingItemSelected} craft - The craft being edited
- * @returns {Set<AssetGroupName>} - The dynamic group names of every eligible asset
+ * @returns {Set<AssetGroupName>} - The dynamic group names of every eligible asset's group
  */
 function CraftingEligibleGroups(craft) {
-	return new Set((craft?.Assets ?? []).map(asset => asset.DynamicGroupName));
+	// Not `asset.DynamicGroupName`, which can point at the group an asset borrows its files from (e.g. ears from `HairAccessory1`)
+	return new Set((craft?.Assets ?? []).map(asset => asset.Group.Name));
 }
 
 /**
@@ -1717,7 +1718,7 @@ function CraftingEligibleGroups(craft) {
  * @returns {boolean}
  */
 function CraftingItemFitsGroup(itemName, groupName) {
-	return (CraftingAssets[itemName] ?? []).some(asset => asset.DynamicGroupName === groupName);
+	return (CraftingAssets[itemName] ?? []).some(asset => asset.Group.Name === groupName);
 }
 
 /**
@@ -1728,7 +1729,7 @@ function CraftingItemFitsGroup(itemName, groupName) {
  */
 function CraftingPreviewAsset(craft, pickedGroup) {
 	const assets = craft?.Assets ?? [];
-	return assets.find(asset => asset.DynamicGroupName === pickedGroup) ?? assets[0] ?? null;
+	return assets.find(asset => asset.Group.Name === pickedGroup) ?? assets[0] ?? null;
 }
 
 /**
@@ -2004,7 +2005,7 @@ function CraftingModeSet(NewMode) {
 
 			if (CraftingSelectedItem.Asset) {
 				// Select the asset
-				document.querySelector(`#${CraftingID.assetGrid} [name='${CraftingSelectedItem.Asset.Name}'][data-group='${CraftingSelectedItem.Asset.DynamicGroupName}']`)?.dispatchEvent(new Event("click"));
+				document.querySelector(`#${CraftingID.assetGrid} [name='${CraftingSelectedItem.Asset.Name}'][data-group='${CraftingSelectedItem.Asset.Group.Name}']`)?.dispatchEvent(new Event("click"));
 			} else {
 				// Open the side pannel and manually updating the crafting preview to clear it of old items
 				document.querySelector(`#${CraftingID.assetButton}[aria-checked='false']`)?.dispatchEvent(new Event("click"));

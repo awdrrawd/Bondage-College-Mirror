@@ -334,6 +334,7 @@ ServerPlayerChatRoom.register(
 	{ screen: "GameLARP" },
 	{ screen: "GameMagicBattle" },
 	{ screen: "GameClubCard" },
+	{ screen: "ClubCard", callback: () => ClubCardIsOnline() },
 	{ screen: "Appearance", callback: () => CharacterAppearanceReturnScreen?.[1] === "ChatRoom" },
 	{ screen: "InformationSheet", callback: () => InformationSheetReturnScreen?.[1] === "ChatRoom" },
 	{ screen: "Title", callback: () => InformationSheetReturnScreen?.[1] === "ChatRoom" },

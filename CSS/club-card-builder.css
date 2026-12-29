@@ -1,0 +1,199 @@
+/* ClubCardBuilder: 1cqw = 20 canvas pixels (cards are in club-card.css) */
+
+#club-card-builder {
+	container-type: size;
+}
+
+/* One line labels, shrunk to fit by ElementFitText */
+#club-card-builder .button-label {
+	white-space: nowrap;
+}
+
+/* Texts on the background */
+.club-card-builder-title,
+#club-card-builder-rename-name,
+#club-card-builder-deck-count,
+.club-card-builder-focus > p {
+	color: white;
+	text-shadow: 1px 1px 0 black;
+}
+
+#club-card-builder > section {
+	position: absolute;
+	inset: 0;
+}
+
+#club-card-builder > section > * {
+	position: absolute;
+	margin: 0;
+}
+
+.club-card-builder-title {
+	left: 25cqw;
+	top: 2cqw;
+	width: 50cqw;
+	font-size: 1em;
+	font-weight: normal;
+	text-align: center;
+}
+
+/* Top right buttons, the first is the rightmost */
+.club-card-builder-toolbar {
+	top: 0.25cqw;
+	right: 0.25cqw;
+	display: flex;
+	flex-direction: row-reverse;
+	gap: 1.25cqw;
+}
+
+.club-card-builder-toolbar > button {
+	width: 4.5cqw;
+	height: 4.5cqw;
+}
+
+/* Deck selection */
+
+#club-card-builder-deck-list {
+	left: 7.5cqw;
+	top: 15cqw;
+	display: grid;
+	grid-template-columns: repeat(5, 15cqw);
+	column-gap: 2.5cqw;
+	row-gap: 7.5cqw;
+}
+
+.club-card-builder-deck {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5cqw;
+}
+
+.club-card-builder-deck > button {
+	height: 3cqw;
+}
+
+/* Deck rename */
+
+#club-card-builder-rename-name {
+	left: 25cqw;
+	top: 18.5cqw;
+	width: 50cqw;
+	text-align: center;
+}
+
+#club-card-builder-rename-input {
+	left: 37.5cqw;
+	top: 23.5cqw;
+	width: 25cqw;
+	height: 3cqw;
+}
+
+.club-card-builder-grid {
+	left: 0.25cqw;
+	top: 4cqw;
+	display: grid;
+	grid-template-columns: repeat(10, 7.5cqw);
+	gap: 0.25cqw 0.2cqw;
+}
+
+.club-card-builder-focus {
+	left: 77.25cqw;
+	top: 5.25cqw;
+	width: 22.25cqw;
+}
+
+.club-card-builder-focus > p {
+	margin: 14.75cqw 0.75cqw 0;
+	text-align: center;
+}
+
+.club-card-builder-slot {
+	display: block;
+	width: 100%;
+}
+
+.club-card-builder-selected {
+	display: none;
+	position: absolute;
+	right: 0;
+	top: 12%;
+	width: 27%;
+	pointer-events: none;
+}
+
+.club-card-builder-slot[aria-pressed="true"] .club-card-builder-selected {
+	display: block;
+}
+
+/* Two lines at most, before the "selected" marker */
+.club-card-builder-slot .club-card-tooltip {
+	max-width: 53cqw;
+	font-size: 4.9cqw;
+}
+
+/* Same text size as the big card */
+#club-card-builder-keywords {
+	left: 56.75cqw;
+	top: 5.25cqw;
+	width: 20cqw;
+	font-size: calc(22.25cqw * 0.0625);
+}
+
+#club-card-builder-keywords:not([data-held]) > .club-card-keyword-box {
+	visibility: hidden;
+}
+
+/* Hover stays after a tap on touch */
+@media (hover: hover) {
+	:is(#club-card-builder-card-grid, #club-card-builder-card-focus):hover
+		~ #club-card-builder-keywords
+		> .club-card-keyword-box {
+		animation: club-card-builder-show-keywords 0s 0.8s forwards;
+	}
+}
+
+@keyframes club-card-builder-show-keywords {
+	to {
+		visibility: visible;
+	}
+}
+
+/* Deck edition top bar */
+
+#club-card-builder-filters {
+	left: 0.25cqw;
+	top: 0.25cqw;
+	height: 3cqw;
+	display: flex;
+	gap: 0.1cqw;
+}
+
+#club-card-builder-tags,
+#club-card-builder-search {
+	width: 15.25cqw;
+}
+
+#club-card-builder-default-decks {
+	width: 7.5cqw;
+}
+
+.club-card-builder-clear {
+	left: 38.65cqw;
+	top: 0.25cqw;
+	width: 7.5cqw;
+	height: 3cqw;
+}
+
+#club-card-builder-deck-count {
+	left: 47cqw;
+	top: 0.25cqw;
+	width: 29.5cqw;
+	height: 3cqw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+#club-card-builder-deck-count[data-invalid] {
+	color: pink;
+}

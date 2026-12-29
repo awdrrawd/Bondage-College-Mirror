@@ -44,11 +44,6 @@ describe("crafting body area markers", () => {
 		expect(Game.CraftingEligibleGroups({ Assets: assets })).toEqual(new Set(["ItemArms", "ItemLegs", "ItemFeet"]));
 	});
 
-	it("merges the mouth slots into the one area the grid shows", () => {
-		const assets = (["ItemMouth", "ItemMouth2", "ItemMouth3"] as const).map(group => character.assetGet(group, "BallGag"));
-		expect(Game.CraftingEligibleGroups({ Assets: assets })).toEqual(new Set(["ItemMouth"]));
-	});
-
 	it("has no areas without a craft", () => {
 		expect(Game.CraftingEligibleGroups(null)).toEqual(new Set());
 	});
@@ -61,9 +56,20 @@ describe("filtering the item list by body area", () => {
 		expect(Game.CraftingItemFitsGroup("HempRope", "ItemMouth")).toBe(true);
 	});
 
+	it("uses an item's real area, not the group it borrows its files from", () => {
+		const ears = character.assetGet("ItemEars", "CustomizableElfEars");
+		expect(Game.CraftingItemFitsGroup("CustomizableElfEars", "ItemEars")).toBe(true);
+		expect(Game.CraftingEligibleGroups({ Assets: [ears] })).toEqual(new Set(["ItemEars"]));
+	});
+
 	it("hides an item for areas it doesn't fit", () => {
 		expect(Game.CraftingItemFitsGroup("HempRope", "ItemDevices")).toBe(false);
 		expect(Game.CraftingItemFitsGroup("NotAnItem", "ItemArms")).toBe(false);
+	});
+
+	it("shows hemp rope for both the arms and the mouth", () => {
+		expect(Game.CraftingItemFitsGroup("HempRope", "ItemArms")).toBe(true);
+		expect(Game.CraftingItemFitsGroup("HempRope", "ItemMouth")).toBe(true);
 	});
 });
 

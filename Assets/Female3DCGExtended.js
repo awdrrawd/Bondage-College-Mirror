@@ -782,6 +782,10 @@ var AssetFemale3DCGExtended = {
 				AssetName: "Kimono",
 			},
 		}, // Kimono
+		NocturneGown: {
+			Archetype: ExtendedArchetype.TYPED,
+			CopyConfig: { GroupName: "Cloth", AssetName: "NocturneGown" },
+		}, // NocturneGown
 		OffTheShoulderTop: {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: {
@@ -1486,6 +1490,24 @@ var AssetFemale3DCGExtended = {
 				Option: "ClothOffTheShoulderTop",
 			},
 		}, // OffTheShoulderTop
+		NocturneGown: {
+			Archetype: ExtendedArchetype.TYPED,
+			ChatSetting: TypedItemChatSetting.SILENT,
+			Options: [
+				{ Name: "FullLength" },
+				{ Name: "Short" },
+				{ Name: "HighSlit" },
+			],
+			DialogPrefix: {
+				Header: "ClothNocturneGownSelect",
+				Option: "ClothNocturneGown",
+			},
+			DrawData: {
+				elementData: [
+					{ imagePath: "Assets/Female3DCG/Cloth/Preview/NocturneGown.png" },
+				],
+			},
+		},
 		BrocadeCloudsSnowEmbroideryQipao: {
 			Archetype: ExtendedArchetype.TYPED,
 			DrawImages: false,
@@ -6132,6 +6154,49 @@ var AssetFemale3DCGExtended = {
 		}, // RestraintPillow
 	}, // ItemArms
 	ItemNeck: {
+		SlutCollar: {
+			Archetype: ExtendedArchetype.TYPED,
+			Options: [
+				{ Name: "Slut" },
+				{ Name: "Blank" },
+				{ Name: "Angel" },
+				{ Name: "Bitch" },
+				{ Name: "Boobs" },
+				{ Name: "Devil" },
+				{ Name: "Dom" },
+				{ Name: "Free" },
+				{ Name: "GagMe" },
+				{ Name: "IHeartD" },
+				{ Name: "Jewel" },
+				{ Name: "Love" },
+				{ Name: "Maid" },
+				{ Name: "Meat" },
+				{ Name: "Miss" },
+				{ Name: "Needy" },
+				{ Name: "Nice" },
+				{ Name: "Owned" },
+				{ Name: "Pet" },
+				{ Name: "Queen" },
+				{ Name: "Slave" },
+				{ Name: "Sub" },
+				{ Name: "Taken" },
+				{ Name: "Toy" },
+				{ Name: "UseMe" },
+				{ Name: "Whore" },
+				{ Name: "Elf" },
+				{ Name: "Lewd" },
+				{ Name: "Cat" },
+				{ Name: "Dog" },
+				{ Name: "Deep" },
+				{ Name: "Odd" },
+				{ Name: "Kitty" },
+				{ Name: "Puppy" },
+			],
+			DrawData: InventoryItemNeckAccessoriesCollarNameTagGetDrawData(34),
+			DrawImages: false,
+			ChangeWhenLocked: false,
+			ChatSetting: TypedItemChatSetting.SILENT,
+		}, // SlutCollar
 		ShinySteelCollar: {
 			Archetype: ExtendedArchetype.TYPED,
 			Options: [{ Name: "NoRing" }, { Name: "Ring" }],
@@ -12388,6 +12453,22 @@ var AssetFemale3DCGExtended = {
 		Sybian: {
 			Archetype: ExtendedArchetype.VIBRATING,
 		}, // Sybian
+		SpankingMachine: {
+			Archetype: ExtendedArchetype.MODULAR,
+			DrawImages: false,
+			ScriptHooks: {
+				ScriptDraw: AssetsItemDevicesSpankingMachineScriptDrawHook,
+				BeforeDraw: AssetsItemDevicesSpankingMachineBeforeDrawHook,
+				Draw: InventoryItemDevicesSpankingMachineDrawHook,
+				Load: InventoryItemDevicesSpankingMachineLoadHook,
+				Exit: InventoryItemDevicesSpankingMachineExitHook,
+			},
+			Modules: [
+				{ Name: "Playback", Key: "p", Options: [{}, {}] },
+				{ Name: "Timing", Key: "t", Options: [{}, {}, {}, {}] },
+				{ Name: "Speed", Key: "s", Options: [{}, {}, {}] },
+			],
+		}, // SpankingMachine
 		FuckMachine: {
 			Archetype: ExtendedArchetype.VIBRATING,
 			ScriptHooks: {
@@ -15111,7 +15192,7 @@ var AssetFemale3DCGExtended = {
 				{
 					Name: "Closed",
 					Property: {
-						Block: ["ItemPelvis", "ItemVulvaPiercings"],
+						Block: ["ItemVulvaPiercings"],
 						Hide: ["ItemVulvaPiercings", "Panties", "Pussy"],
 						HideItem: [
 							"ItemVulvaVibratingLatexPanties",

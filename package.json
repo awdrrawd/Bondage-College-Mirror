@@ -21,6 +21,7 @@
 		"assets:lint": "run-s -cn assets:prettier assets:eslint",
 		"assets:lint:fix": "prettier-eslint --write Assets/Female3DCG.js Assets/Female3DCGExtended.js",
 		"assets:check": "cd Tools/Node && node --unhandled-rejections=strict AssetCheck",
+		"assets:check:files": "cd Tools/Node && node --unhandled-rejections=strict AssetCheck --files",
 		"assets:posemapping": "cd Tools/Node && node --unhandled-rejections=strict PoseMapping",
 		"scripts:lint": "eslint --cache --cache-location .cache/eslint \"Scripts/**/*.js\" \"Screens/**/*.js\" \"Tools/**/*.js\" \"Backgrounds/Backgrounds.js\"",
 		"scripts:lint:fix": "eslint --cache --cache-location .cache/eslint --fix \"Scripts/**/*.js\" \"Screens/**/*.js\" \"Tools/**/*.js\" \"Backgrounds/Backgrounds.js\"",

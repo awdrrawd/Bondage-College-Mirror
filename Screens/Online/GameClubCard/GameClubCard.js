@@ -34,6 +34,7 @@ function GameClubCardSetStatus(NewStatus) {
 		if (Player.Game.ClubCard)
 			Player.Game.ClubCard.Status = NewStatus;
 		ServerAccountUpdate.QueueData({ Game: Player.Game }, true);
+		if (CurrentScreen === "ClubCard") ChatRoomCharacterUpdate(Player); // Workaround: forces the server to sync Game to the room
 	}
 
 }
@@ -123,6 +124,11 @@ function GameClubCardRun() {
 	Player.Game.ClubCard.Settings.IsAnimation ??= true;
 	DrawCheckbox(900, 880, 60, 60, "", Player.Game.ClubCard.Settings.IsAnimation);
 	DrawTextWrap(TextGet("IsAnimation"), 970, 880, 350, 60, "Black");
+
+	//Hand Animation Toggle
+	Player.Game.ClubCard.Settings.IsHandAnimation ??= false;
+	DrawCheckbox(1360, 880, 60, 60, "", Player.Game.ClubCard.Settings.IsHandAnimation, !Player.Game.ClubCard.Settings.IsAnimation);
+	DrawTextWrap(TextGet("IsHandAnimation"), 1430, 880, 350, 60, "Black");
 }
 
 /**
@@ -158,6 +164,7 @@ function GameClubCardClick() {
 		// We do that after exiting so the final Game update gets sent
 		if (P1 !== -1 && P2 !== -1) {
 			GameClubCardSetStatus("Running");
+			ChatRoomCharacterUpdate(Player); // Workaround: forces the server to sync Game to the room, so the game can be joined
 			ServerSend("ChatRoomGame", { GameProgress: "Start", Player1: P1, Player2: P2 });
 
 			// Notify everyone in the room that the game is starting
@@ -192,6 +199,11 @@ function GameClubCardClick() {
 	if (MouseIn(900, 880, 60, 60)) {
 		if (Player.Game.ClubCard.Settings)
 			Player.Game.ClubCard.Settings.IsAnimation = !Player.Game.ClubCard.Settings.IsAnimation;
+		GameClubCardChangedRunningSettings = true;
+	}
+
+	if (MouseIn(1360, 880, 60, 60) && Player.Game.ClubCard.Settings?.IsAnimation) {
+		Player.Game.ClubCard.Settings.IsHandAnimation = !Player.Game.ClubCard.Settings.IsHandAnimation;
 		GameClubCardChangedRunningSettings = true;
 	}
 }
@@ -244,7 +256,7 @@ function GameClubCardCanLaunchGame() {
  * @returns {boolean} - TRUE if the player can join
  */
 function GameClubCardCanJoinGame() {
-	return GameClubCardCanLaunchGame()
+	return !GameClubCardCanLaunchGame()
 		&& ChatRoomCharacter.some(char =>
 			Player.MemberNumber !== char.MemberNumber
 			&& ChatRoomCharacterIsAdmin(char)
@@ -439,6 +451,7 @@ function GameClubCardHandUndoBundle(Bundle, Location = null) {
 		if (Card) {
 			let NewCard = { ...Card, UniqueID };
 			if (Revealed) NewCard.Revealed = Revealed;
+			if (Location != null) NewCard.Location = Location;
 			Result.push(NewCard);
 		}
 	}
@@ -462,23 +475,15 @@ function GameClubCardLoadBundle(CCPlayer, Bundle) {
 	if (Bundle.Deck != null) CCPlayer.Deck = GameClubCardUndoBundle(Bundle.Deck);
 	if (Bundle.DiscardPile != null) CCPlayer.DiscardPile = GameClubCardUndoBundle(Bundle.DiscardPile, false, Location);
 	if (Bundle.Playing) ClubCardTurnIndex = CCPlayer.Index;
+	if (Bundle.Playing && (Bundle.TurnCardPlayed != null)) ClubCardTurnCardPlayed = Bundle.TurnCardPlayed;
 	if (Bundle.CardsPlayedThisTurn != null) CCPlayer.CardsPlayedThisTurn = Bundle.CardsPlayedThisTurn;
-	if (Bundle.CardsPlayedThisTurn !== null) CCPlayer.ClubCardTurnCounter = Bundle.ClubCardTurnCounter;
+	if (Bundle.ClubCardTurnCounter != null) CCPlayer.ClubCardTurnCounter = Bundle.ClubCardTurnCounter;
 	if (Bundle.Sleeve !== null) CCPlayer.Sleeve = Bundle.Sleeve;
 
 	//###
-	if (Bundle.Hand != null) CCPlayer.Hand = GameClubCardHandUndoBundle(Bundle.Hand);
+	if (Bundle.Hand != null) CCPlayer.Hand = GameClubCardHandUndoBundle(Bundle.Hand, (Bundle.MemberNumber === Player.MemberNumber) ? "PlayerHand" : "OpponentHand");
 	if (Bundle.Board != null) CCPlayer.Board = GameClubCardBoardUndoBundle(Bundle.Board, Location);
 	if (Bundle.Event != null) CCPlayer.Event = GameClubCardBoardUndoBundle(Bundle.Event, Location);
-	//Check that if the user has the selected ClubCardFocus card, we hide its original.
-	if (ClubCardIsAnimationOn && ClubCardFocus) {
-		let targetCard = [CCPlayer.Hand, CCPlayer.Board, CCPlayer.Event].
-			flatMap(collection => collection || []).
-			find(card => card.UniqueID === ClubCardFocus?.UniqueID);
-
-		if (targetCard) targetCard.IsVisible = false;
-	}
-	//###
 }
 
 /**
@@ -518,7 +523,6 @@ function GameClubCardAssignPlayers(data, rng, Char) {
 		ClubCardTurnIndex = Math.floor(rng * 2);
 		ClubCardDestroyPopup();
 	}
-	if (ClubCardPopup?.Mode != "DECK") ElementRemove("DefaultDecksDropdown");
 
 	if ((Char.MemberNumber == Player.MemberNumber) && (ClubCardTurnIndex == 0)) {
 		ClubCardMessageAdd(ClubCardMessageType.SYSTEM, "SelectedPlayerToStart", { "PLAYERNAME": CharacterNickname(C1) });
@@ -544,7 +548,7 @@ function GameClubCardLoadData(data) {
 			if (P.MemberNumber == ClubCardPlayer[1].Character.MemberNumber) GameClubCardLoadBundle(ClubCardPlayer[1], P);
 		}
 	}
-	if ("CCLog" in data && data.CCLog) ClubCardMessageSend(data.CCLog, false);
+	if ("CCLog" in data && ClubCardIsLogMessage(data.CCLog)) ClubCardMessageSend(data.CCLog, false);
 
 	// Check the focused card is still in the player's hand / board
 	ClubCardDefocusCardIfDiscarded();
@@ -603,7 +607,22 @@ function ClubCardIsActionPacket(data) {
 	return CommonIsObject(obj)
 		&& obj.GameProgress === "Action"
 		&& (typeof obj.CCData === "undefined" || Array.isArray(obj.CCData))
-		&& (typeof obj.CCLog === "undefined" || CommonIsObject(obj.CCLog));
+		&& (typeof obj.CCLog === "undefined" || ClubCardIsLogMessage(obj.CCLog));
+}
+
+/**
+ * Incoming Club Card log entries are untrusted. Placeholder values must be primitives.
+ * @param {unknown} log
+ * @returns {log is ClubCardMessage}
+ */
+function ClubCardIsLogMessage(log) {
+	if (!CommonIsObject(log)) return false;
+	if ("TextGetKey" in log && typeof log.TextGetKey !== "string") return false;
+	if ("MessageType" in log && typeof log.MessageType !== "string") return false;
+	if ("PlayerId" in log && (typeof log.PlayerId !== "string" && typeof log.PlayerId !== "number")) return false;
+	if ("TurnCounter" in log && (typeof log.TurnCounter !== "number" || !Number.isFinite(log.TurnCounter))) return false;
+	if (!("Placeholders" in log) || !CommonIsObject(log.Placeholders)) return false;
+	return Object.values(log.Placeholders).every(value => typeof value === "string" || typeof value === "number");
 }
 
 /**
@@ -630,6 +649,7 @@ async function GameClubCardProcess(senderNumber, rng, data) {
 				&& CurrentScreen !== "ClubCardBuilder")
 		) {
 			if (CurrentScreen !== "ChatRoom") window[`${CurrentScreen}Exit`]?.();
+			await ScreenIsLoadingPromise; // Or the game screen loads twice
 			GameClubCardSetStatus("Running");
 			await MiniGameStart("ClubCard", 0, () => GameClubCardEnd());
 			GameClubCardAssignPlayers(data, rng, sender);
@@ -639,11 +659,14 @@ async function GameClubCardProcess(senderNumber, rng, data) {
 	// If a player wants to query the game status to join it
 	if (ClubCardIsQueryResponsePacket(data)) {
 		if (sender.IsPlayer() || !GameClubCardExpectQuery) return;
+		if (![data.Player1, data.Player2].every(N => ChatRoomCharacter.some(C => C.MemberNumber === N))) return;
 		if (CurrentScreen !== "ChatRoom") window[`${CurrentScreen}Exit`]?.();
+		await ScreenIsLoadingPromise; // Or the game screen loads twice
 		GameClubCardSetStatus("Running");
 		await MiniGameStart("ClubCard", 0, () => GameClubCardEnd());
 		GameClubCardAssignPlayers(data, rng, sender);
 		GameClubCardLoadData(data);
+		if (ClubCardIsPlaying()) ClubCardIsStartTurn = true;
 		ClubCardMessageAdd(ClubCardMessageType.SYSTEM, "JoinedClubCardGame", { "PLAYERNAME": CharacterNickname(Player) });
 		GameClubCardExpectQuery = false;
 		ClubCardDestroyPopup();
@@ -651,7 +674,7 @@ async function GameClubCardProcess(senderNumber, rng, data) {
 
 	// If the admin must send the current state of the game to the player
 	if (ClubCardIsQueryRequestPacket(data)) {
-		if (sender.IsPlayer() || !GameClubCardQueryAdmin) return;
+		if (sender.IsPlayer() || !GameClubCardQueryAdmin || MiniGameEnded) return;
 		GameClubCardSyncOnlineData("Query");
 	}
 
@@ -660,6 +683,8 @@ async function GameClubCardProcess(senderNumber, rng, data) {
 		if (sender.IsPlayer()) return;
 		GameClubCardLoadData(data);
 	}
+
+	ClubCardRefresh();
 }
 
 /**
@@ -690,6 +715,7 @@ function GameClubCardSyncOnlineData(Progress = "Action", LocalPlayerOnly = false
 			DiscardPile: GameClubCardDoBundle(CCPlayer.DiscardPile),
 			CardsPlayedThisTurn: CCPlayer.CardsPlayedThisTurn,
 			ClubCardTurnCounter: CCPlayer.ClubCardTurnCounter,
+			TurnCardPlayed: ClubCardTurnCardPlayed,
 			Sleeve: CCPlayer.Sleeve
 		});
 	}
@@ -702,5 +728,5 @@ function GameClubCardSyncOnlineData(Progress = "Action", LocalPlayerOnly = false
  * @returns {void} - Nothing
  */
 function GameClubCardEnd() {
-	CommonSetScreen("Online", "ChatRoom");
+	CommonPromiseCatch(CommonSetScreen("Online", "ChatRoom").then(() => ChatRoomCharacterUpdate(Player)));
 }

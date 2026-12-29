@@ -520,6 +520,15 @@ ClothYuletideVelvetWarmthFur,Fur
 ClothYuletideVelvetWarmthBands,Bands
 ClothYuletideVelvetWarmthFabric,Fabric
 ClothYuletideVelvetWarmthBase,Base
+ClothNocturneGownBodice,Satin Bodice
+ClothNocturneGownBrocade,Bodice Brocade
+ClothNocturneGownLace,Collar and Neckline Lace
+ClothNocturneGownFiligree,Bodice Filigree
+ClothNocturneGownLacing,Corset Lacing
+ClothNocturneGownSleeves,Lace Sleeves
+ClothNocturneGownSkirtLining,Skirt Lining
+ClothNocturneGownSkirt,Satin Skirt
+ClothNocturneGownSkirtTrim,Skirt Filigree
 ClothNunRobesCloth,Cloth
 ClothNunRobesBand,Band
 ClothNunRobesShawl,Shawl
@@ -2176,6 +2185,18 @@ ItemDevicesShackledOneBarPrisonPiston,Piston
 ItemDevicesShackledOneBarPrisonLock,Locks
 ItemDevicesSnowmanButtons,Buttons
 ItemDevicesSnowmanStickHands,Arms
+ItemDevicesSpankingMachineBase,Base
+ItemDevicesSpankingMachineBolts,Bolts
+ItemDevicesSpankingMachineHubs,Hubs
+ItemDevicesSpankingMachineLeftPaddle,Left Paddle
+ItemDevicesSpankingMachineLights,Lights
+ItemDevicesSpankingMachineMachine,Machine
+ItemDevicesSpankingMachineMetal,Metal
+ItemDevicesSpankingMachinePadding,Padding
+ItemDevicesSpankingMachineRightPaddle,Right Paddle
+ItemDevicesSpankingMachineRings,Rings
+ItemDevicesSpankingMachineStraps,Straps
+ItemDevicesSpankingMachineSymbol,Symbol
 ItemDevicesTheHangingFrameBelts,Belts
 ItemDevicesTheHangingFrameFloatbag,Float bag
 ItemDevicesTheHangingFrameFrame,Frame
@@ -3714,6 +3735,11 @@ ItemNeckRestraintsPostHead,Cap
 ItemNeckRestraintsPostPost,Post
 ItemNeckShinySteelCollarCollar,Collar
 ItemNeckShinySteelCollarRing,Ring
+ItemNeckSlutCollarLeather,Leather
+ItemNeckSlutCollarLock,Lock
+ItemNeckSlutCollarStitching,Stitching
+ItemNeckSlutCollarStuds,Studs
+ItemNeckSlutCollarText,Text
 ItemNeckSpikedChokerBase,Base
 ItemNeckSpikedChokerRing,Ring
 ItemNeckSpikedChokerShine,Shine
@@ -4081,6 +4107,7 @@ ItemVulvaLockingCockringBase,Base Ring
 ItemVulvaLockingCockringPenis,Penis
 ItemVulvaLockingCockringFront,Top Ring
 ItemVulvaLockingCockringPin,Lock Pin
+ItemVulvaLockingCockringLock,Lock
 ItemVulvaChastityPouchBelt,Belt
 ItemVulvaChastityPouchBuckle,Buckle
 ItemVulvaChastityPouchLace,Lace
@@ -4103,6 +4130,7 @@ ItemVulvaFullCasingCageRing,Ring
 ItemVulvaFullCasingCageFace,Face
 ItemVulvaFullCasingCageEars,Ears
 ItemVulvaFullCasingCageMouth,Mouth
+ItemVulvaFullCasingCageLock,Lock
 ItemVulvaLatexNulgeBase,Base
 ItemVulvaLatexNulgeHeart,Heart
 ItemVulvaLatexNulgeLock,Lock
@@ -4166,6 +4194,7 @@ ItemVulvaVibratingDildoDildo,Dildo
 ItemVulvaVibratingDildoEnd,End
 ItemVulvaWandBeltBelt,Belt
 ItemVulvaWandBeltWand,Wand
+ItemVulvaWandBeltLock,Lock
 ItemVulvaWiredEggRemote,Remote
 ItemVulvaWiredEggStrap,Strap
 ItemVulvaHeartChastityCageCage,Cage
@@ -4176,6 +4205,12 @@ ItemVulvaHeartChastityCageRingReflection,Ring Reflection
 ItemVulvaHeartChastityCageLock,Lock
 ItemVulvaHeartChastityCageLockReflection,Lock Reflection
 ItemVulvaHeartChastityCagePenis,Penis
+ItemVulvaVibratingLatexPanties,Panties
+ItemVulvaVibratingLatexPantiesLock,Locks
+ItemVulvaFullLatexSuitWand,Wand
+ItemVulvaFullLatexSuitWandLock,Lock
+ItemVulvaClitAndDildoVibratorbeltBelt,Wand
+ItemVulvaClitAndDildoVibratorbeltLock,Lock
 JewelryAnkletAChain,Chain
 JewelryAnkletAChain2,Second Chain
 JewelryAnkletADiamond,Diamond

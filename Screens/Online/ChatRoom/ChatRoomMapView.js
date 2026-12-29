@@ -322,11 +322,15 @@ function ChatRoomMapViewCreateMapMovementButtons() {
 						tag: "div",
 						attributes: { id: "chat-room-map-move-row" },
 						children: [
+							ElementButton.Create("chat-room-map-move-cancel", () => {
+								ChatRoomMapViewSetMapViewMovement(null);
+							}, {
+								image: "Icons/Cancel.png",
+								tooltip: "Cancel Movement",
+							}, {
+								button: { classList: ["chat-room-map-control-btn"] }
+							}),
 							ElementButton.Create("chat-room-map-move-north", () => {
-								if (ChatRoomMapViewMovement?.Direction === "North") {
-									ChatRoomMapViewSetMapViewMovement(null);
-									return;
-								}
 								ChatRoomMapViewMove("North");
 							}, {
 								image: "Icons/North.png",
@@ -343,10 +347,6 @@ function ChatRoomMapViewCreateMapMovementButtons() {
 						children: [
 							.../** @type {ChatRoomMapDirection[]} */(["West", "South", "East"]).map((direction) => {
 								return ElementButton.Create(`chat-room-map-move-${direction.toLocaleLowerCase()}`, () => {
-									if (ChatRoomMapViewMovement?.Direction === direction) {
-										ChatRoomMapViewSetMapViewMovement(null);
-										return;
-									}
 									ChatRoomMapViewMove(direction);
 								}, {
 									image: `Icons/${direction}.png`,
@@ -366,6 +366,7 @@ function ChatRoomMapViewCreateMapMovementButtons() {
 }
 
 function ChatRoomMapViewUpdateMovementButtons() {
+	ElementWrap("chat-room-map-move-cancel")?.toggleAttribute("concealed", !ChatRoomMapViewMovement);
 	const duration = ChatRoomMapViewMovement
 		? ChatRoomMapViewMovement.TimeEnd - ChatRoomMapViewMovement.TimeStart
 		: 0;
@@ -379,7 +380,6 @@ function ChatRoomMapViewUpdateMovementButtons() {
 
 		btn.classList.toggle("active", active && !!ChatRoomMapViewMovement);
 		btn.style.setProperty("--button-animation-duration", duration + "ms");
-		ElementButton.SetImage(btn, "Icons/" + (active ? "Cancel" : capitalizedDir) + ".png");
 	});
 }
 

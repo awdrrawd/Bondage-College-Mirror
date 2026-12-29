@@ -74,26 +74,33 @@ var ClubCardBuilderLiabilityDeck = [2000, 2001, 2002, 3001, 3002, 3003, 3004, 30
 /** Whether exiting the builder should return you to the chatroom or, otherwise, the club card lounge. */
 let ClubCardBuilderReturnToChatroom = false;
 
+const ClubCardBuilderIDs = Object.freeze({
+	root: "club-card-builder",
+	deckList: "club-card-builder-deck-list",
+	renameName: "club-card-builder-rename-name",
+	renameInput: "club-card-builder-rename-input",
+	cardBackGrid: "club-card-builder-card-back-grid",
+	cardBackFocus: "club-card-builder-card-back-focus",
+	filters: "club-card-builder-filters",
+	tagsDropdown: "club-card-builder-tags",
+	searchInput: "club-card-builder-search",
+	defaultDecksDropdown: "club-card-builder-default-decks",
+	deckCount: "club-card-builder-deck-count",
+	saveButton: "club-card-builder-save",
+	cardGrid: "club-card-builder-card-grid",
+	cardFocus: "club-card-builder-card-focus",
+	keywords: "club-card-builder-keywords",
+});
+
+/** @type {ClubCard} Empty card, to show the card backs */
+const ClubCardBuilderNoCard = { ID: -1, Name: "" };
+
 /**
  * Loads the deck # in memory so it can be edited
  * @param {number} Deck
  * @returns {void} - Nothing
  */
 function ClubCardBuilderLoadDeck(Deck) {
-	// create the editor's elements
-	ElementDropdown.Create("CardsTagsDropdown", Object.keys(ClubCardBuilderFilterGroupFilters), function () {
-		ClubCardBuilderSelectedTag = /** @type {ClubCardTag} */ (this.value);
-		ClubCardBuilderFilterLoad();
-	});
-	ElementDropdown.Create("DefaultDecksDropdown", Object.keys(ClubCardBuilderDefaultDecksList), function () {
-		ClubCardBuilderDeckCurrent = ClubCardBuilderDefaultDecksList[/** @type {ClubCardDefaultDecks} */ (this.value)]?.slice();
-	});
-	ElementCreateSearchInput(
-		"CardsSearchFilter",
-		() => ClubCardList.map(i => ClubCardTextGet(i.Name)),
-		{ onInput: ClubCardBuilderInputChanged },
-	);
-
 	// Loads the default deck if no deck exists or the deck is invalid
 	ClubCardBuilderDeckIndex = Deck;
 	const playerDecks = Player.Game.ClubCard?.Deck ?? [];
@@ -139,12 +146,11 @@ function ClubCardBuilderSaveName(Save) {
 			Player.Game.ClubCard.DeckName ??= [];
 			while (Player.Game.ClubCard.DeckName.length <= 10)
 				Player.Game.ClubCard.DeckName.push("");
-			Player.Game.ClubCard.DeckName[ClubCardBuilderRenameIndex] = ElementValue("InputName").trim().substring(0, 20);
+			Player.Game.ClubCard.DeckName[ClubCardBuilderRenameIndex] = ElementValue(ClubCardBuilderIDs.renameInput).trim().substring(0, 20);
 			ServerAccountUpdate.QueueData({ Game: Player.Game }, true);
 		}
 	}
 	ClubCardBuilderRenameIndex = -1;
-	ElementRemove("InputName");
 }
 
 /**
@@ -171,14 +177,11 @@ function ClubCardBuilderShowScreen(FromChatRoom) {
 }
 
 /**
- * Resets the tag selection and remove the elements when we finish editing the deck
+ * Resets the search and tag selection when we finish editing the deck
  * @returns {void} - Nothing
  */
 function ClubCardBuilderFinishEdit() {
 	ClubCardBuilderView = ClubCardList.slice();
-	ElementRemove("CardsTagsDropdown");
-	ElementRemove("CardsSearchFilter");
-	ElementRemove("DefaultDecksDropdown");
 	ClubCardBuilderSelectedTag = "All Cards";
 }
 
@@ -187,7 +190,7 @@ function ClubCardBuilderFinishEdit() {
  * @returns {void} - Nothing
  */
 function ClubCardBuilderInputChanged() {
-	let Input = ElementValue("CardsSearchFilter");
+	let Input = ElementValue(ClubCardBuilderIDs.searchInput);
 	Input = Input.trim().toLowerCase();
 	if (Input == "") {
 		ClubCardBuilderView = ClubCardList.slice();
@@ -242,8 +245,19 @@ function ClubCardBuilderFilterLoad() {
  */
 async function ClubCardBuilderLoad() {
 	ClubCardCommonLoad();
+	await ClubCardLoadCaption();
 	ClubCardBuilderDeckIndex = -1;
 	ClubCardBuilderRenameIndex = -1;
+	ClubCardBuilderCustomizationIndex = "";
+	ElementCreate({
+		tag: "div",
+		attributes: { id: ClubCardBuilderIDs.root, "screen-generated": CurrentScreen },
+		classList: ["HideOnPopup"],
+		parent: document.body,
+	});
+	// Before fitting the labels
+	ClubCardBuilderResize(true);
+	ClubCardBuilderShowView();
 }
 
 /**
@@ -256,239 +270,399 @@ function ClubCardBuilderGetDeckName(Deck) {
 }
 
 /**
- * Enters in deck rename mode
- * @param {number} Deck - The deck #
+ * Returns TRUE if the deck being edited has a valid number of cards
+ * @returns {boolean}
+ */
+function ClubCardBuilderDeckIsValid() {
+	return (ClubCardBuilderDeckCurrent.length >= ClubCardBuilderMinDeckSize) && (ClubCardBuilderDeckCurrent.length <= ClubCardBuilderMaxDeckSize);
+}
+
+/**
+ * Adds the card to the deck being edited, or removes it if it's already in
+ * @param {ClubCard} Card - The card to add or remove
  * @returns {void} - Nothing
  */
-function ClubCardBuilderRenameMode(Deck) {
-	ClubCardBuilderRenameIndex = Deck;
-	ElementCreateInput("InputName", "text", "", "20");
+function ClubCardBuilderToggleCard(Card) {
+	const Index = ClubCardBuilderDeckCurrent.indexOf(Card.ID);
+	if (Index >= 0) ClubCardBuilderDeckCurrent.splice(Index, 1);
+	else ClubCardBuilderDeckCurrent.push(Card.ID);
 }
 
 /**
- * Runs the club card deck builder
- * @type {ScreenRunHandler}
+ * Creates a card button with its "selected" marker
+ * @param {ClubCard} Card - The card to show
+ * @param {null | ClubCardElementOptions} [Options] - Display options of the card
+ * @returns {HTMLButtonElement}
  */
-function ClubCardBuilderRun() {
-	let Index = null;
-	// Makes sure the captions are loaded
-	ClubCardLoadCaption();
-
-	// In deck rename mode
-	if (ClubCardBuilderRenameIndex >= 0) {
-		DrawText(TextGet("RenameThisDeck"), 1000, 70, "White", "Black");
-		DrawButton(1885, 25, 90, 90, "", "White", "Icons/Cancel.png", TextGet("UndoChanges"));
-		DrawButton(1770, 25, 90, 90, "", "White", "Icons/Accept.png", TextGet("SaveChanges"));
-		DrawText(ClubCardBuilderGetDeckName(ClubCardBuilderRenameIndex), 1000, 400, "White", "Black");
-		ElementPosition("InputName", 1000, 500, 500);
-		return;
-	}
-
-	// In CardBack mode
-	if (ClubCardBuilderCustomizationIndex == "CardBack") {
-		Index = (ClubCardBuilderOffset * -1);
-		for (let i = 0; i <= ClubCardBuilderCardBackCount; i++) {
-			if ((Index >= 0) && (Index <= 29)) {
-				let PosX = (Index % 10) * 154 + 5;
-				let PosY = Math.floor(Index / 10) * 305 + 80;
-				DrawImageResize("Screens/MiniGame/ClubCard/Sleeve/" + i + ".png", PosX+2, PosY+2, 146, 296);
-				DrawImageResize("Screens/MiniGame/ClubCard/Frame/SleeveBorder.png", PosX, PosY, 150, 300);
-				if (MouseIn(PosX, PosY, 150, 300)) ClubCardBuilderCardBackFocus = i;
-				if (ClubCardBuilderSelectedCardBack == i) DrawImageResize("Screens/MiniGame/ClubCardBuilder/Selected.png", PosX + 110, PosY + 40, 40, 40);
-			}
-			Index++;
-		}
-		DrawButton(1895, 5, 90, 90, "", "White", "Icons/Cancel.png", TextGet("UndoChanges"));
-		DrawButton(1780, 5, 90, 90, "", "White", "Icons/Accept.png", TextGet("SaveCardBack"));
-
-		DrawImageResize("Screens/MiniGame/ClubCard/Sleeve/" + ClubCardBuilderCardBackFocus + ".png", 1549, 109, 437, 882);
-		DrawImageResize("Screens/MiniGame/ClubCard/Frame/SleeveBorder.png", 1545, 105, 445, 890);
-		if (ClubCardBuilderCardBackFocus == ClubCardBuilderSelectedCardBack) DrawImageResize("Screens/MiniGame/ClubCardBuilder/Selected.png", 1870, 200, 120, 120);
-
-		return;
-	}
-
-	// In deck selection mode
-	if (ClubCardBuilderDeckIndex == -1) {
-
-		// Draws the 10 decks buttons
-		DrawText(TextGet("SelectDeck"), 940, 70, "White", "Black");
-		for (let Deck = 0; Deck < 10; Deck++) {
-			DrawButton(150 + (Deck % 5) * 350, 300 + Math.floor(Deck / 5) * 300, 300, 60, ClubCardBuilderGetDeckName(Deck), "White");
-			DrawButton(150 + (Deck % 5) * 350, 390 + Math.floor(Deck / 5) * 300, 300, 60, TextGet("RenameDeck"), "White");
-		}
-		DrawButton(1885, 25, 90, 90, "", "White", "Icons/Exit.png", TextGet("Exit"));
-		DrawButton(1770, 25, 90, 90, "", "White", "Icons/ClubCard.png", TextGet("ChangeCardBack"));
-		DrawButton(1655, 25, 90, 90, "", "White", "Icons/Preference.png", TextGet("ChangeCardBackGround"));
-		return;
-
-	}
-
-	// In card selection mode, we draw the cards in a 3x10 grid
-	Index = (ClubCardBuilderOffset * -1);
-	for (let Card of ClubCardBuilderList) {
-		if ((Index >= 0) && (Index <= 29)) {
-			let PosX = (Index % 10) * 154 + 5;
-			let PosY = Math.floor(Index / 10) * 305 + 80;
-			ClubCardRenderCard(Card, PosX, PosY, 150);
-			if (MouseIn(PosX, PosY, 150, 300)) ClubCardBuilderFocus = Card;
-			if (ClubCardBuilderDeckCurrent.indexOf(Card.ID) >= 0) DrawImageResize("Screens/MiniGame/ClubCardBuilder/Selected.png", PosX + 110, PosY + 40, 40, 40);
-		}
-		Index++;
-	}
-
-	// Draw the text, the zoomed card and buttons
-	if (ClubCardBuilderFocus) {
-		ClubCardRenderCard(ClubCardBuilderFocus, 1545, 105, 445);
-		if ((ClubCardBuilderDeckCurrent.indexOf(ClubCardBuilderFocus.ID) >= 0)) DrawImageResize("Screens/MiniGame/ClubCardBuilder/Selected.png", 1870, 200, 120, 120);
-	}
-	const cardName = ClubCardBuilderGetDeckName(ClubCardBuilderDeckIndex) + " (" + ClubCardBuilderDeckCurrent.length + " / " + ClubCardBuilderMinDeckSize.toString() + "-" + ClubCardBuilderMaxDeckSize.toString() + ")";
-	const decksCountInvalid = (ClubCardBuilderDeckCurrent.length >= ClubCardBuilderMinDeckSize && ClubCardBuilderDeckCurrent.length <= ClubCardBuilderMaxDeckSize);
-	DrawText(cardName, 1235, 37, decksCountInvalid ? "White" : "Pink", "Black");
-	if (!ClubCardBuilderFocus) DrawTextWrap(TextGet("ClickCard"), 1560, 400, 430, 300, "White");
-	ElementPositionFix("CardsTagsDropdown", 36, 5, 5, 305, 61);
-	ElementPositionFix("CardsSearchFilter", 36, 312, 5, 305, 61);
-	ElementPositionFix("DefaultDecksDropdown", 36, 619, 5, 150, 60);
-	DrawButton(1895, 5, 90, 90, "", "White", "Icons/Cancel.png", TextGet("UndoChanges"));
-	DrawButton(1780, 5, 90, 90, "", "White", "Icons/Accept.png", TextGet("SaveChanges"));
-	DrawButton(1665, 5, 90, 90, "", "White", "Icons/Next.png", TextGet("NextCards"));
-	DrawButton(1550, 5, 90, 90, "", "White", "Icons/Prev.png", TextGet("PreviousCards"));
-	DrawButton(773, 5, 150, 60, TextGet("Clear"), "White", "", TextGet("ClearHover"));
+function ClubCardBuilderCreateSlot(Card, Options = null) {
+	return ElementButton.Create(null, null, { noStyling: true }, {
+		button: {
+			classList: ["club-card-builder-slot"],
+			children: [
+				ClubCardCreateCardElement(Card, Options),
+				{ tag: "img", classList: ["club-card-builder-selected"], attributes: { src: "Screens/MiniGame/ClubCardBuilder/Selected.png", alt: "" } },
+			],
+		},
+	});
 }
 
 /**
- * Handles clicks during the club card game
+ * Returns the card button of an event
+ * @param {Event} ev
+ * @returns {null | HTMLButtonElement}
+ */
+function ClubCardBuilderGetSlot(ev) {
+	return (ev.target instanceof Element) ? ev.target.closest("button.club-card-builder-slot") : null;
+}
+
+/**
+ * Returns the card of a card button
+ * @param {null | Element} Slot
+ * @returns {null | ClubCard}
+ */
+function ClubCardBuilderGetSlotCard(Slot) {
+	const Elem = /** @type {null | undefined | HTMLElement} */ (Slot?.querySelector(".club-card"));
+	return (Elem ? ClubCardElementState.get(Elem)?.card : null) ?? null;
+}
+
+/**
+ * Builds the current view, called when the view changes
+ * @returns {void} - Nothing
+ */
+function ClubCardBuilderShowView() {
+	const Root = document.getElementById(ClubCardBuilderIDs.root);
+	if (!Root) return;
+	Root.replaceChildren();
+	if (ClubCardBuilderCustomizationIndex == "CardBack") {
+		Root.append(ClubCardBuilderCreateCardBack());
+		ClubCardBuilderRefreshCardBack();
+	} else if (ClubCardBuilderRenameIndex >= 0) {
+		Root.append(ClubCardBuilderCreateRename());
+		document.getElementById(ClubCardBuilderIDs.renameInput)?.focus();
+	} else if (ClubCardBuilderDeckIndex == -1) {
+		Root.append(ClubCardBuilderCreateDeckSelect());
+	} else {
+		Root.append(ClubCardBuilderCreateDeckEdit());
+		ClubCardBuilderRebuildCardGrid();
+	}
+	ClubCardFitLabels(Root);
+}
+
+/**
+ * Creates the deck selection view: 10 decks with their rename buttons
+ * @returns {HTMLElement}
+ */
+function ClubCardBuilderCreateDeckSelect() {
+	return ElementCreate({
+		tag: "section",
+		children: [
+			{ tag: "h1", classList: ["club-card-builder-title"], children: [TextGet("SelectDeck")] },
+			{
+				tag: "div",
+				attributes: { id: ClubCardBuilderIDs.deckList },
+				children: CommonRange(0, 9).map(Deck => ({
+					tag: "div",
+					classList: ["club-card-builder-deck"],
+					children: [
+						ElementButton.Create(null, () => { ClubCardBuilderLoadDeck(Deck); ClubCardBuilderShowView(); }, { label: ClubCardBuilderGetDeckName(Deck) }),
+						ElementButton.Create(null, () => { ClubCardBuilderRenameIndex = Deck; ClubCardBuilderShowView(); }, { label: TextGet("RenameDeck") }),
+					],
+				})),
+			},
+			{
+				tag: "div",
+				classList: ["club-card-builder-toolbar"],
+				children: [
+					ElementButton.Create(null, () => {
+						if (ClubCardBuilderReturnToChatroom) CommonSetScreen("Online", "ChatRoom");
+						else CommonSetScreen("Room", "ClubCardLounge");
+					}, { image: "Icons/Exit.png", tooltip: TextGet("Exit") }),
+					ElementButton.Create(null, () => {
+						ClubCardBuilderCardBackFocus = Player.Game.ClubCard?.CardBack ?? 0;
+						ClubCardBuilderSelectedCardBack = Player.Game.ClubCard?.CardBack ?? 0;
+						ClubCardBuilderCustomizationIndex = "CardBack";
+						ClubCardBuilderShowView();
+					}, { image: "Icons/ClubCard.png", tooltip: TextGet("ChangeCardBack") }),
+					ElementButton.Create(null, () => {
+						const background = Player.Game?.ClubCard?.Background ?? "ClubCardPlayBoard1";
+						BackgroundSelectionMake(BackgroundsClubCardsTagList, background, (Name, setBackground) => {
+							if (setBackground && Player.Game.ClubCard) {
+								Player.Game.ClubCard.Background = Name;
+								ServerAccountUpdate.QueueData({ Game: Player.Game }, true);
+							}
+							CommonSetScreen("MiniGame", "ClubCardBuilder");
+						});
+					}, { image: "Icons/Preference.png", tooltip: TextGet("ChangeCardBackGround") }),
+				],
+			},
+		],
+	});
+}
+
+/**
+ * Creates the deck rename view
+ * @returns {HTMLElement}
+ */
+function ClubCardBuilderCreateRename() {
+	return ElementCreate({
+		tag: "section",
+		children: [
+			{ tag: "h1", classList: ["club-card-builder-title"], children: [TextGet("RenameThisDeck")] },
+			{ tag: "p", attributes: { id: ClubCardBuilderIDs.renameName }, children: [ClubCardBuilderGetDeckName(ClubCardBuilderRenameIndex)] },
+			{ tag: "input", attributes: { id: ClubCardBuilderIDs.renameInput, type: "text", maxlength: 20 } },
+			{
+				tag: "div",
+				classList: ["club-card-builder-toolbar"],
+				children: [
+					ElementButton.Create(null, () => { ClubCardBuilderSaveName(false); ClubCardBuilderShowView(); }, { image: "Icons/Cancel.png", tooltip: TextGet("UndoChanges") }),
+					ElementButton.Create(null, () => { ClubCardBuilderSaveName(true); ClubCardBuilderShowView(); }, { image: "Icons/Accept.png", tooltip: TextGet("SaveChanges") }),
+				],
+			},
+		],
+	});
+}
+
+/**
+ * Creates the card back selection view
+ * @returns {HTMLElement}
+ */
+function ClubCardBuilderCreateCardBack() {
+	return ElementCreate({
+		tag: "section",
+		eventListeners: { click: ClubCardBuilderClickCardBack, pointerover: ClubCardBuilderFocusCardBack },
+		children: [
+			{
+				tag: "div",
+				attributes: { id: ClubCardBuilderIDs.cardBackGrid },
+				classList: ["club-card-builder-grid"],
+				children: CommonRange(0, ClubCardBuilderCardBackCount).map(ClubCardBuilderCreateCardBackSlot),
+			},
+			{ tag: "div", attributes: { id: ClubCardBuilderIDs.cardBackFocus }, classList: ["club-card-builder-focus"] },
+			{
+				tag: "div",
+				classList: ["club-card-builder-toolbar"],
+				children: [
+					ElementButton.Create(null, () => { ClubCardBuilderCustomizationIndex = ""; ClubCardBuilderShowView(); }, { image: "Icons/Cancel.png", tooltip: TextGet("UndoChanges") }),
+					ElementButton.Create(null, () => { ClubCardBuilderSaveCardBack(ClubCardBuilderSelectedCardBack); ClubCardBuilderShowView(); }, { image: "Icons/Accept.png", tooltip: TextGet("SaveCardBack") }),
+				],
+			},
+		],
+	});
+}
+
+/**
+ * Creates a card back button
+ * @param {number} CardBack
+ * @returns {HTMLButtonElement}
+ */
+function ClubCardBuilderCreateCardBackSlot(CardBack) {
+	const Slot = ClubCardBuilderCreateSlot(ClubCardBuilderNoCard, { sleeve: CardBack });
+	Slot.dataset.cardBack = CardBack.toString();
+	Slot.setAttribute("aria-label", (CardBack + 1).toString());
+	return Slot;
+}
+
+/**
+ * Shows the hovered card back larger
+ * @param {Event} ev
+ */
+function ClubCardBuilderFocusCardBack(ev) {
+	const Slot = ClubCardBuilderGetSlot(ev);
+	if (!Slot || (Number(Slot.dataset.cardBack) === ClubCardBuilderCardBackFocus)) return;
+	ClubCardBuilderCardBackFocus = Number(Slot.dataset.cardBack);
+	ClubCardBuilderRefreshCardBack();
+}
+
+/**
+ * Selects the clicked card back
+ * @param {Event} ev
+ */
+function ClubCardBuilderClickCardBack(ev) {
+	const Slot = ClubCardBuilderGetSlot(ev);
+	if (!Slot) return;
+	ClubCardBuilderCardBackFocus = Number(Slot.dataset.cardBack);
+	ClubCardBuilderSelectedCardBack = ClubCardBuilderCardBackFocus;
+	ClubCardBuilderRefreshCardBack();
+}
+
+/**
+ * Refreshes the card back view
+ * @returns {void} - Nothing
+ */
+function ClubCardBuilderRefreshCardBack() {
+	const Focus = document.getElementById(ClubCardBuilderIDs.cardBackFocus);
+	if (!Focus) return;
+	const Shown = /** @type {null | HTMLElement} */ (Focus.firstElementChild);
+	if ((ClubCardBuilderCardBackFocus != null) && (Shown?.dataset.cardBack !== ClubCardBuilderCardBackFocus.toString()))
+		Focus.replaceChildren(ClubCardBuilderCreateCardBackSlot(ClubCardBuilderCardBackFocus));
+	for (const Slot of /** @type {NodeListOf<HTMLElement>} */ (document.querySelectorAll(`#${ClubCardBuilderIDs.root} .club-card-builder-slot`)))
+		ClubCardSyncAttribute(Slot, "aria-pressed", (Slot.dataset.cardBack === ClubCardBuilderSelectedCardBack.toString()).toString());
+}
+
+/**
+ * Creates the deck edition view, the card grid is filled by ClubCardBuilderRebuildCardGrid
+ * @returns {HTMLElement}
+ */
+function ClubCardBuilderCreateDeckEdit() {
+	return ElementCreate({
+		tag: "section",
+		eventListeners: {
+			click: ClubCardBuilderClickCard,
+			pointerover: ClubCardBuilderFocusCard,
+			bcTouchHold: ClubCardBuilderHoldCard,
+			pointerdown: ClubCardBuilderHideKeywords,
+			contextmenu: ClubCardBuilderContextMenu,
+		},
+		children: [
+			{
+				tag: "div",
+				attributes: { id: ClubCardBuilderIDs.filters },
+				children: [
+					ElementDropdown.Create(ClubCardBuilderIDs.tagsDropdown, Object.keys(ClubCardBuilderFilterGroupFilters), function () {
+						ClubCardBuilderSelectedTag = /** @type {ClubCardTag} */ (this.value);
+						ClubCardBuilderFilterLoad();
+						ClubCardBuilderRebuildCardGrid();
+					}),
+					ElementCreateSearchInput(
+						ClubCardBuilderIDs.searchInput,
+						() => ClubCardList.map(i => ClubCardTextGet(i.Name)),
+						{ onInput: () => { ClubCardBuilderInputChanged(); ClubCardBuilderRebuildCardGrid(); } },
+					),
+					ElementDropdown.Create(ClubCardBuilderIDs.defaultDecksDropdown, Object.keys(ClubCardBuilderDefaultDecksList), function () {
+						ClubCardBuilderDeckCurrent = ClubCardBuilderDefaultDecksList[/** @type {ClubCardDefaultDecks} */ (this.value)]?.slice();
+						ClubCardBuilderRefreshDeckEdit();
+					}),
+				],
+			},
+			ElementButton.Create(null, () => { ClubCardBuilderDeckCurrent = []; ClubCardBuilderRefreshDeckEdit(); }, { label: TextGet("Clear"), tooltip: TextGet("ClearHover"), tooltipPosition: "bottom" }, { button: { classList: ["club-card-builder-clear"] } }),
+			{ tag: "div", attributes: { id: ClubCardBuilderIDs.deckCount } },
+			{ tag: "div", attributes: { id: ClubCardBuilderIDs.cardGrid }, classList: ["club-card-builder-grid"] },
+			{ tag: "div", attributes: { id: ClubCardBuilderIDs.cardFocus }, classList: ["club-card-builder-focus"] },
+			{
+				tag: "div",
+				classList: ["club-card-builder-toolbar"],
+				children: [
+					ElementButton.Create(null, () => {
+						ClubCardBuilderFinishEdit();
+						ClubCardBuilderDeckIndex = -1;
+						ClubCardBuilderShowView();
+					}, { image: "Icons/Cancel.png", tooltip: TextGet("UndoChanges") }),
+					ElementButton.Create(ClubCardBuilderIDs.saveButton, () => {
+						if (!ClubCardBuilderDeckIsValid()) return;
+						ClubCardBuilderFinishEdit();
+						ClubCardBuilderSaveChanges();
+						ClubCardBuilderShowView();
+					}, { image: "Icons/Accept.png", tooltip: TextGet("SaveChanges") }),
+					ElementButton.Create(null, () => {
+						ClubCardBuilderOffset = ClubCardBuilderOffset + 30;
+						if (ClubCardBuilderOffset >= ClubCardBuilderList.length) ClubCardBuilderOffset = 0;
+						ClubCardBuilderRebuildCardGrid();
+					}, { image: "Icons/Next.png", tooltip: TextGet("NextCards") }),
+					ElementButton.Create(null, () => {
+						ClubCardBuilderOffset = ClubCardBuilderOffset - 30;
+						if (ClubCardBuilderOffset < 0) ClubCardBuilderOffset = Math.max(0, Math.floor((ClubCardBuilderList.length - 1) / 30) * 30);
+						ClubCardBuilderRebuildCardGrid();
+					}, { image: "Icons/Prev.png", tooltip: TextGet("PreviousCards") }),
+				],
+			},
+			{ tag: "div", attributes: { id: ClubCardBuilderIDs.keywords }, classList: ["club-card-keywords"] },
+		],
+	});
+}
+
+/**
+ * Rebuilds the card grid, after the card list or page changed
+ * @returns {void} - Nothing
+ */
+function ClubCardBuilderRebuildCardGrid() {
+	const Cards = ClubCardBuilderList.slice(ClubCardBuilderOffset, ClubCardBuilderOffset + 30);
+	document.getElementById(ClubCardBuilderIDs.cardGrid)?.replaceChildren(...Cards.map(Card => ClubCardBuilderCreateSlot(Card)));
+	ClubCardBuilderRefreshDeckEdit();
+}
+
+/**
+ * Shows the hovered card larger
+ * @param {Event} ev
+ */
+function ClubCardBuilderFocusCard(ev) {
+	const Card = ClubCardBuilderGetSlotCard(ClubCardBuilderGetSlot(ev));
+	if (!Card || (Card === ClubCardBuilderFocus)) return;
+	ClubCardBuilderFocus = Card;
+	ClubCardBuilderRefreshDeckEdit();
+}
+
+/**
+ * Adds or removes the clicked card
+ * @param {Event} ev
+ */
+function ClubCardBuilderClickCard(ev) {
+	const Card = ClubCardBuilderGetSlotCard(ClubCardBuilderGetSlot(ev));
+	if (!Card) return;
+	ClubCardBuilderFocus = Card;
+	ClubCardBuilderToggleCard(Card);
+	ClubCardBuilderRefreshDeckEdit();
+}
+
+/**
+ * Shows the keywords of a held card
+ * @param {Event} ev
+ */
+function ClubCardBuilderHoldCard(ev) {
+	if (!ClubCardBuilderGetSlot(ev)) return;
+	ClubCardBuilderFocusCard(ev);
+	document.getElementById(ClubCardBuilderIDs.keywords)?.toggleAttribute("data-held", true);
+}
+
+/** Hides the keywords of a held card */
+function ClubCardBuilderHideKeywords() {
+	document.getElementById(ClubCardBuilderIDs.keywords)?.removeAttribute("data-held");
+}
+
+/**
+ * Stops a long press from opening the browser's menu
+ * @param {Event} ev
+ */
+function ClubCardBuilderContextMenu(ev) {
+	if (ClubCardBuilderGetSlot(ev)) ev.preventDefault();
+}
+
+/**
+ * Refreshes the deck edition view
+ * @returns {void} - Nothing
+ */
+function ClubCardBuilderRefreshDeckEdit() {
+	const Focus = document.getElementById(ClubCardBuilderIDs.cardFocus);
+	const Count = document.getElementById(ClubCardBuilderIDs.deckCount);
+	if (!Focus || !Count) return;
+	if (!Focus.firstElementChild || (ClubCardBuilderGetSlotCard(Focus.firstElementChild) !== ClubCardBuilderFocus)) {
+		Focus.replaceChildren(ClubCardBuilderFocus
+			? ClubCardBuilderCreateSlot(ClubCardBuilderFocus, { detailed: true })
+			: ElementCreate({ tag: "p", children: [TextGet("ClickCard")] }));
+		document.getElementById(ClubCardBuilderIDs.keywords)?.replaceChildren(...ClubCardCreateKeywordBoxes(ClubCardBuilderFocus));
+	}
+	for (const Slot of document.querySelectorAll(`#${ClubCardBuilderIDs.root} .club-card-builder-slot`))
+		ClubCardSyncAttribute(Slot, "aria-pressed", ClubCardBuilderDeckCurrent.includes(ClubCardBuilderGetSlotCard(Slot)?.ID ?? -1).toString());
+	Count.textContent = ClubCardBuilderGetDeckName(ClubCardBuilderDeckIndex) + " (" + ClubCardBuilderDeckCurrent.length + " / " + ClubCardBuilderMinDeckSize + "-" + ClubCardBuilderMaxDeckSize + ")";
+	Count.toggleAttribute("data-invalid", !ClubCardBuilderDeckIsValid());
+	document.getElementById(ClubCardBuilderIDs.saveButton)?.setAttribute("aria-disabled", (!ClubCardBuilderDeckIsValid()).toString());
+}
+
+/** @type {ScreenRunHandler} */
+function ClubCardBuilderRun() {}
+
+/**
+ * Clicks are handled by the DOM elements
  * @type {MouseEventListener}
  */
-function ClubCardBuilderClick() {
+function ClubCardBuilderClick() {}
 
-	// In CardBack mode
-	if (ClubCardBuilderCustomizationIndex == "CardBack") {
-		if (MouseIn(1895, 5, 90, 90)) { ClubCardBuilderCustomizationIndex = ""; return; }
-		if (MouseIn(1780, 5, 90, 90)) return ClubCardBuilderSaveCardBack(ClubCardBuilderSelectedCardBack);
-
-		if (MouseIn(1665, 5, 90, 90)) {
-			ClubCardBuilderOffset = ClubCardBuilderOffset + 30;
-			if (ClubCardBuilderOffset > ClubCardBuilderCardBackCount) ClubCardBuilderOffset = 0;
-			return;
-		}
-		if (MouseIn(1550, 5, 90, 90)) {
-			ClubCardBuilderOffset = ClubCardBuilderOffset - 30;
-			if (ClubCardBuilderOffset < 0) ClubCardBuilderOffset = Math.floor(ClubCardBuilderCardBackCount / 30) * 30;
-			return;
-		}
-
-		// If the user clicks on the focused card back
-		if (MouseIn(1545, 105, 445, 890) && (ClubCardBuilderCardBackFocus != null)) { ClubCardBuilderSelectedCardBack = ClubCardBuilderCardBackFocus; return; }
-
-		// If the user clicks on the focused card back from the grid
-		for (let i = 0; i <= ClubCardBuilderCardBackCount; i++) {
-			let PosX = (i % 10) * 150 + 20;
-			let PosY = Math.floor(i / 10) * 300 + 95;
-			if (MouseIn(PosX, PosY, 150, 300)) {
-				ClubCardBuilderCardBackFocus = i;
-				ClubCardBuilderSelectedCardBack = i;
-				return;
-			}
-		}
-		return;
-	}
-
-	// In deck rename mode
-	if (ClubCardBuilderRenameIndex >= 0) {
-		if (MouseIn(1885, 25, 90, 90)) return ClubCardBuilderSaveName(false);
-		if (MouseIn(1770, 25, 90, 90)) return ClubCardBuilderSaveName(true);
-		return;
-	}
-
-	// If the user wants to exit
-	if ((ClubCardBuilderDeckIndex == -1) && MouseIn(1885, 25, 90, 90)) {
-		if (ClubCardBuilderReturnToChatroom) CommonSetScreen("Online", "ChatRoom");
-		else CommonSetScreen("Room", "ClubCardLounge");
-		return;
-	}
-	if ((ClubCardBuilderDeckIndex != -1) && MouseIn(1895, 5, 90, 90)) {
-		ClubCardBuilderFinishEdit();
-		ClubCardBuilderDeckIndex = -1;
-		return;
-	}
-	if ((ClubCardBuilderDeckIndex != -1) && MouseIn(1780, 5, 90, 90) && (ClubCardBuilderDeckCurrent.length >= ClubCardBuilderMinDeckSize) && (ClubCardBuilderDeckCurrent.length <= ClubCardBuilderMaxDeckSize)) {
-		ClubCardBuilderFinishEdit();
-		ClubCardBuilderSaveChanges();
-		return;
-	}
-
-	// if the click on change card back
-	if ((ClubCardBuilderDeckIndex == -1) && MouseIn(1770, 25, 90, 90)) {
-		ClubCardBuilderOffset = 0;
-		ClubCardBuilderCardBackFocus = (Player.Game.ClubCard?.CardBack ? Player.Game.ClubCard.CardBack : 0);
-		ClubCardBuilderCustomizationIndex = "CardBack";
-		ClubCardBuilderSelectedCardBack = Player.Game.ClubCard?.CardBack ?? 0;
-	}
-	// if the user click on change background
-	if ((ClubCardBuilderDeckIndex == -1) && MouseIn(1655, 25, 90, 90)) {
-		let background = Player.Game?.ClubCard?.Background ?? "ClubCardPlayBoard1";
-		BackgroundSelectionMake(BackgroundsClubCardsTagList, background, (Name, setBackground) => {
-			if (setBackground) {
-				if (Player.Game.ClubCard) {
-					Player.Game.ClubCard.Background = Name;
-					ServerAccountUpdate.QueueData({ Game: Player.Game }, true);
-				}
-			}
-			CommonSetScreen("MiniGame", "ClubCardBuilder");
-		});
-	}
-
-	// When we navigate through the cards
-	if ((ClubCardBuilderDeckIndex != -1) && MouseIn(1665, 5, 90, 90)) {
-		ClubCardBuilderOffset = ClubCardBuilderOffset + 30;
-		if (ClubCardBuilderOffset >= ClubCardBuilderList.length) ClubCardBuilderOffset = 0;
-		return;
-	}
-	if ((ClubCardBuilderDeckIndex != -1) && MouseIn(1550, 5, 90, 90)) {
-		ClubCardBuilderOffset = ClubCardBuilderOffset - 30;
-		if (ClubCardBuilderOffset < 0) ClubCardBuilderOffset = Math.floor((ClubCardBuilderList.length - 1) / 30) * 30;
-		return;
-	}
-
-	// When we need to clear all the cards or reset to the default deck
-	if ((ClubCardBuilderDeckIndex != -1) && MouseIn(773, 5, 150, 60)) ClubCardBuilderDeckCurrent = [];
-
-	// If the user clicks to select a deck
-	if (ClubCardBuilderDeckIndex == -1)
-		for (let Deck = 0; Deck < 10; Deck++) {
-			if (MouseIn(150 + (Deck % 5) * 350, 300 + Math.floor(Deck / 5) * 300, 300, 60)) return ClubCardBuilderLoadDeck(Deck);
-			if (MouseIn(150 + (Deck % 5) * 350, 390 + Math.floor(Deck / 5) * 300, 300, 60)) return ClubCardBuilderRenameMode(Deck);
-		}
-
-	// If the user clicks on the focused card
-	if ((ClubCardBuilderDeckIndex != -1) && MouseIn(1545, 105, 445, 890) && (ClubCardBuilderFocus != null)) {
-		if (ClubCardBuilderDeckCurrent.indexOf(ClubCardBuilderFocus.ID) >= 0) ClubCardBuilderDeckCurrent.splice(ClubCardBuilderDeckCurrent.indexOf(ClubCardBuilderFocus.ID), 1);
-		else ClubCardBuilderDeckCurrent.push(ClubCardBuilderFocus.ID);
-		return;
-	}
-
-	// In card selection mode, we can pick a card from the 3x10 grid
-	if (ClubCardBuilderDeckIndex != -1) {
-		let Index = (ClubCardBuilderOffset * -1);
-		for (let Card of ClubCardBuilderList) {
-			if ((Index >= 0) && (Index <= 29)) {
-				let PosX = (Index % 10) * 150 + 20;
-				let PosY = Math.floor(Index / 10) * 300 + 95;
-				if (MouseIn(PosX, PosY, 150, 300)) {
-					ClubCardBuilderFocus = Card;
-					if (ClubCardBuilderDeckCurrent.indexOf(Card.ID) >= 0) ClubCardBuilderDeckCurrent.splice(ClubCardBuilderDeckCurrent.indexOf(Card.ID), 1);
-					else ClubCardBuilderDeckCurrent.push(Card.ID);
-					return;
-				}
-			}
-			Index++;
-		}
-	}
-
+/** @type {ScreenResizeHandler} */
+function ClubCardBuilderResize() {
+	ElementPositionFixed(ClubCardBuilderIDs.root, 0, 0, 2000, 1000);
 }
 
 /** @type {ScreenUnloadHandler} */
 function ClubCardBuilderUnload() {
 	ClubCardBuilderFinishEdit();
+	ElementRemove(ClubCardBuilderIDs.root);
 }

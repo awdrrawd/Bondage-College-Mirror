@@ -211,7 +211,7 @@
 	background-color: var(--accent-color);
 }
 
-.progress-bar {
+.toast-progress-bar {
 	position: absolute;
 	bottom: 0px;
 	left: 0px;

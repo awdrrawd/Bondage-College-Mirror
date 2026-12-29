@@ -1,8 +1,5 @@
 "use strict";
 var ClubCardBackground = "ClubCardPlayBoard1";
-var ClubCardColor = ["#808080", "#FFFFFF", "#C6C6C6", "#D0FFD0", "#D0D0FF", "#FFD0D0", "#FFE080"];
-var ClubCardFameTextColor = "#5A73FF";
-var ClubCardMoneyTextColor = "#228B22";
 /** @type {Character} */
 var ClubCardOpponent = /** @type {never} */ (null);
 /** @type {number[]} */
@@ -15,11 +12,6 @@ var ClubCardInspection = false;
 var ClubCardOptionSelection = false;
 /** @type {boolean} */
 var ClubCardGameEnded = false;
-/**
- *  The variable allows to capture the mouse hovering over the card from the handler inside the ClubCardRenderCard function.
- * @type {null | ClubCard}
- */
-var ClubCardHover = null;
 /**
  * Variable through which the current card selected by the player is rendered as a large card.
  * @type {null | ClubCard}
@@ -61,38 +53,82 @@ let ClubCardUniqueIDCounter = 0;
  */
 let ClubCardRandomCardName = "";
 
-// #region Card Animations
+const ClubCardIDs = Object.freeze({
+	root: "club-card-game",
+	log: "CCLog",
+	chat: "CCChat",
+	popup: "club-card-popup",
+	table: "club-card-table",
+	panel: "club-card-panel",
+	buttons: "club-card-buttons",
+	status: "club-card-status",
+	playerInfo0: "club-card-player-info-0",
+	playerInfo1: "club-card-player-info-1",
+	concede: "club-card-concede",
+	info: "club-card-info",
+	discardPile: "club-card-discard-pile",
+	cancel: "club-card-cancel",
+	closeInfo: "club-card-close-info",
+	tier: "club-card-random-tier-",
+	bankrupt: "club-card-bankrupt",
+	draw: "club-card-draw",
+	levelUp: "club-card-level-up",
+	cardAction: "club-card-card-action",
+	side0: "club-card-side-0",
+	side1: "club-card-side-1",
+	board0: "club-card-board-0",
+	board1: "club-card-board-1",
+	hand0: "club-card-hand-0",
+	hand1: "club-card-hand-1",
+	focus: "club-card-focus",
+	keywords: "club-card-keywords",
+	pending: "club-card-pending",
+	discardPile0: "club-card-discard-pile-0",
+	discardPile1: "club-card-discard-pile-1",
+	searchPool: "club-card-search-pool",
+});
+
 /**
- * Variable to check if the code associated with animations will work or if it will be disabled.
- * @type {boolean}
+ * What each card element shows
+ * @type {WeakMap<HTMLElement, { card: ClubCard, key: string, glowTimer: null | number, glowAnimation: null | Animation }>}
  */
+const ClubCardElementState = new WeakMap();
+
+/** Keyword IDs, with their word forms ("Keyword X", split by |) and explanation ("KeywordInfo X") in the text file */
+const ClubCardKeywords = ["Steal", "Ally", "Streets", "Rival", "DrawAction", "Drawn", "Summon", "Negate", "Discard", "Visible", "Active"];
+
+/**
+ * Keyword IDs by lower case word
+ * @type {Map<string, string>}
+ */
+const ClubCardKeywordWords = new Map();
+
+/**
+ * Matches any keyword
+ * @type {null | RegExp}
+ */
+let ClubCardKeywordRegex = null;
+
+/** Whether the cards slide when they move */
 let ClubCardIsAnimationOn = true;
 
-/**
- * Stores active card animations, updated each frame in ClubCardUpdateCardAnimations().
- * @type {ClubCardActiveAnimation[]}
- */
-let ClubCardActiveAnimations = [];
+/** Whether the hands and the played cards slide too */
+let ClubCardIsHandAnimationOn = false;
 
-const ClubCardFocusPosition = { x: 725, y: 250, w: 250 };
-const ClubCardPendingPosition = { x: 995, y: 400, w: 100 };
-const ClubCardDiscardPosition = { x: 0, y: 500, w: 0 };
-
-// #endregion
+/** @type {Record<ClubCardPopupType["Mode"], (Popup: ClubCardPopupType) => HTMLOptions<any>["children"]>} */
+const ClubCardPopupContent = {
+	TEXT: ClubCardCreateMessagePopup,
+	YESNO: ClubCardCreateMessagePopup,
+	DECK: ClubCardCreateDeckPopup,
+	TIERSELECTION: ClubCardCreateTierPopup,
+	TifaActive: ClubCardCreateTifaPopup,
+	INFO: ClubCardCreateInfoPopup,
+	DISCARDPILE: ClubCardCreateDiscardPilePopup,
+	SEARCH: ClubCardCreateSearchPopup,
+};
 
 //#region Chat Log variable
 
-var ClubCardLogScroll = false;
-/**
- * Storage for all processed and displayed log messages
- * @type {ClubCardMessage[]}
- */
-let ClubCardLog = [];
-/**
- * Temporary buffer used for rendering messages before final log update
- * @type {ClubCardMessage[]}
- */
-let ClubCardRenderLog = [];
 /**
  * Message storage to accumulate messages before processing and sending
  * @type {ClubCardMessage[]}
@@ -126,6 +162,14 @@ const ClubCardImmediateMessageTypes = [
 	ClubCardMessageType.PLAYERSDISCONNECTED,
 	ClubCardMessageType.PREREQUISTITE,
 	ClubCardMessageType.SYSTEM
+];
+
+/** @type {readonly ClubCardMessageType[]} */
+const ClubCardMessageTypesOutsideTurn = [
+	ClubCardMessageType.SYSTEM,
+	ClubCardMessageType.PLAYERSMESSAGE,
+	ClubCardMessageType.PREREQUISTITE,
+	ClubCardMessageType.PLAYERSDISCONNECTED,
 ];
 
 const ClubCardStartTurnType = Object.freeze({
@@ -1061,8 +1105,8 @@ var ClubCardList = [
 		Name: "Talent Agent",
 		Group: ["Porn"],
 		OnPlay: function(CCPlayer) {
-			CCPlayer.Hand.push(ClubCardGetCopyCardByName("Porn Amateur"));
-			CCPlayer.Hand.push(ClubCardGetCopyCardByName("Porn Amateur"));
+			ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName("Porn Amateur"));
+			ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName("Porn Amateur"));
 		},
 		BeforeTurnEnd: function(CCPlayer) {
 			if (ClubCardGroupInDiscardPileCount(CCPlayer, "Video") > 2) ClubCardPlayerAddFame(CCPlayer, 1);
@@ -1243,7 +1287,7 @@ var ClubCardList = [
 			if (ClubCardSelection) {
 				const sel = ClubCardSelection;
 				CCPlayer.DiscardPile.splice(CCPlayer.DiscardPile.findIndex(value => value.ID === sel.ID), 1);
-				CCPlayer.Hand.push(ClubCardGetCopyCardByName(ClubCardSelection.Name));
+				ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName(ClubCardSelection.Name));
 			} else {
 				ClubCardPlayCard(CCPlayer, this, false);
 			}
@@ -1384,9 +1428,9 @@ var ClubCardList = [
 			for (const C of cardsToReturn) {
 				const cardToAdd = ClubCardGetCopyCardByName(C.Name);
 				if (ClubCardIsLiability(C)) {
-					opponent.Hand.push(cardToAdd);
+					ClubCardAddToHand(opponent, cardToAdd);
 				} else {
-					CCPlayer.Hand.push(cardToAdd);
+					ClubCardAddToHand(CCPlayer, cardToAdd);
 				}
 				ClubCardRemoveFromBoard(CCPlayer, C, true);
 			}
@@ -1394,9 +1438,9 @@ var ClubCardList = [
 			for (const C of opponentCardsToReturn) {
 				const cardToAdd = ClubCardGetCopyCardByName(C.Name);
 				if (ClubCardIsLiability(C)) {
-					CCPlayer.Hand.push(cardToAdd);
+					ClubCardAddToHand(CCPlayer, cardToAdd);
 				} else {
-					opponent.Hand.push(cardToAdd);
+					ClubCardAddToHand(opponent, cardToAdd);
 				}
 				ClubCardRemoveFromBoard(opponent, C, true);
 			}
@@ -1999,7 +2043,7 @@ var ClubCardList = [
 			if (!ClubCardSelection) return;
 			ClubCardPlayerAddMoney(CCPlayer, -16);
 			const cardToAdd =  ClubCardGetCopyCardByName(ClubCardSelection.Name);
-			CCPlayer.Hand.push(cardToAdd);
+			ClubCardAddToHand(CCPlayer, cardToAdd);
 		}
 	},
 	{
@@ -2020,7 +2064,7 @@ var ClubCardList = [
 			this.EffectKey = undefined;
 			this.ExtraPlay = 0;
 			if (CommonIsNumeric(this.Time) && this.Time < 1) {
-				CCPlayer.Hand.push(ClubCardGetCopyCardByName(this.Name));
+				ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName(this.Name));
 			}
 		}
 	},
@@ -2174,7 +2218,7 @@ var ClubCardList = [
 			if (ClubCardSelection) {
 				const sel = ClubCardSelection;
 				CCPlayer.Deck.splice(CCPlayer.Deck.findIndex(value => value.ID === sel.ID), 1);
-				CCPlayer.Hand.push(ClubCardSelection);
+				ClubCardAddToHand(CCPlayer, ClubCardSelection);
 				CCPlayer.Hand[CCPlayer.Hand.length - 1].Revealed = true;
 				if ((sel.RequiredLevel ?? 0) > 4) {
 					ClubCardPlayerAddMoney(CCPlayer, 3);
@@ -2248,10 +2292,6 @@ var ClubCardList = [
 			ClubCardPlayerAddMoney(CCPlayer, -3);
 			ClubCardPending = ClubCardFocus;
 			ClubCardFocus = CCPlayer.Deck[0];
-			if (ClubCardIsAnimationOn) {
-				ClubCardPending.IsVisible = false;
-				ClubCardMoveCardToPending(ClubCardPending);
-			}
 			const index = this.ArrayIndex;
 			if (!CommonIsNumeric(index)) return;
 			CCPlayer.Board[index].CanActive = false;
@@ -2330,8 +2370,9 @@ var ClubCardList = [
 		Revealed: true,
 		RewardMemberNumber: 153856,
 		MoneyPerTurn: 1,
-		onRender: function(CCPlayer, X, Y, W) {
-			DrawImageResize("Screens/MiniGame/ClubCard/" + (CCPlayer.Deck[0]?.Type ?? "Member") + "/" + CCPlayer.Deck[0]?.Name + ".png", X + W * 0.1, Y + W * 0.40, W * 0.3, W * 0.6);
+		onRender: function(CCPlayer) {
+			const Top = CCPlayer.Deck[0];
+			return Top ? `Screens/MiniGame/ClubCard/${Top.Type ?? "Member"}/${Top.Name}.png` : null;
 		}
 	},
 	{
@@ -2346,10 +2387,6 @@ var ClubCardList = [
 		OnActive: function(CCPlayer) {
 			if (!ClubCardFocus) return;
 			ClubCardPending = ClubCardFocus;
-			if (ClubCardIsAnimationOn) {
-				ClubCardPending.IsVisible = false;
-				ClubCardMoveCardToPending(ClubCardPending, null);
-			}
 			ClubCardFocus = null;
 			ClubCardCreatePopup("SEARCH", { CardsPool: ClubCardShuffle(CCPlayer.Deck.filter(card => card.Type !== "Event")), });
 		},
@@ -2808,7 +2845,7 @@ var ClubCardList = [
 		RequiredLevel: 2,
 		MoneyPerTurn: 1,
 		OnPlay: function(CCPlayer) {
-			if (CCPlayer.Board.length < ClubCardGetOpponent(CCPlayer).Board.length) CCPlayer.Hand.push(ClubCardGetCopyCardByName("Pack Member"));
+			if (CCPlayer.Board.length < ClubCardGetOpponent(CCPlayer).Board.length) ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName("Pack Member"));
 		}
 	},
 	{
@@ -2871,7 +2908,7 @@ var ClubCardList = [
 		MoneyPerTurn: 2,
 		OnPlay: function(CCPlayer) {
 			ClubCardPlayerAddFame(ClubCardGetOpponent(CCPlayer), 2, this.Name);
-			CCPlayer.Hand.push(ClubCardGetCopyCardByName("Cute Bunny"));
+			ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName("Cute Bunny"));
 		},
 		onPlayedCard: function(CCPlayer) {
 			if (ClubCardNameCountOnBoard(CCPlayer, "Cute Bunny") > CCPlayer.Level) ClubCardRemoveFromBoard(CCPlayer, this);
@@ -2952,7 +2989,7 @@ var ClubCardList = [
 		OnPlay: function(CCPlayer) {
 			this.EffectKey ??= 0;
 			for (let i = CCPlayer.Board.length; i > 5; i -= 6) {
-				CCPlayer.Hand.push(ClubCardGetCopyCardByName("Exotic Dancer"));
+				ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName("Exotic Dancer"));
 				ClubCardPlayerAddMoney(CCPlayer, -2);
 				this.EffectKey += 6;
 			}
@@ -2960,7 +2997,7 @@ var ClubCardList = [
 		onPlayedCard: function(CCPlayer) {
 			this.EffectKey ??= 0;
 			if (CCPlayer.Board.length == this.EffectKey + 6) {
-				CCPlayer.Hand.push(ClubCardGetCopyCardByName("Exotic Dancer"));
+				ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName("Exotic Dancer"));
 				ClubCardPlayerAddMoney(CCPlayer, -2);
 				this.EffectKey += 6;
 			}
@@ -2968,7 +3005,7 @@ var ClubCardList = [
 		onOpponentPlayedCard: function(CCPlayer) {
 			this.EffectKey ??= 0;
 			if (CCPlayer.Board.length == this.EffectKey + 6) {
-				CCPlayer.Hand.push(ClubCardGetCopyCardByName("Exotic Dancer"));
+				ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName("Exotic Dancer"));
 				ClubCardPlayerAddMoney(CCPlayer, -2);
 				this.EffectKey += 6;
 			}
@@ -3053,7 +3090,7 @@ var ClubCardList = [
 		turnStart: function (CCPlayer) {
 			this.Time ??= 0;
 			if (this.Time < 1) {
-				CCPlayer.Hand.push(ClubCardGetCopyCardByName(this.Name));
+				ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName(this.Name));
 				ClubCardPlayerDrawCard(CCPlayer, 1);
 				ClubCardPlayerDrawCard(ClubCardGetOpponent(CCPlayer), 1);
 			}
@@ -4036,13 +4073,14 @@ var ClubCardList = [
 			let availablePets =  CCPlayer.DiscardPile.filter(value => ClubCardCardHasGroup(value, "Pet"));
 			for (const card of availablePets) card.Location = "PlayerDiscardPile";
 			availablePets = availablePets.concat(CCPlayer.Deck.filter(value => ClubCardCardHasGroup(value, "Pet")));
+			if (availablePets.length === 0) return;
 			const petToAdd = availablePets[Math.floor(Math.random() * availablePets.length)];
 			if (petToAdd.Location == "PlayerDiscardPile") {
 				CCPlayer.DiscardPile.splice(CCPlayer.DiscardPile.findIndex(value => value.ID === petToAdd.ID), 1);
 			} else {
 				CCPlayer.Deck.splice(CCPlayer.Deck.findIndex(value => value.ID === petToAdd.ID), 1);
 			}
-			CCPlayer.Hand.push(ClubCardGetCopyCardByName(petToAdd.Name));
+			ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName(petToAdd.Name));
 			if ((petToAdd.RequiredLevel ? petToAdd.RequiredLevel : 0) <= CCPlayer.Level) this.ExtraPlay = 1;
 		}
 	},
@@ -4056,7 +4094,7 @@ var ClubCardList = [
 		OnPlay: function(CCPlayer) {
 			if (ClubCardSelection == null) return;
 			ClubCardRemoveFromBoard(CCPlayer, ClubCardSelection, true);
-			CCPlayer.Hand.push(ClubCardGetCopyCardByName(ClubCardSelection.Name));
+			ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName(ClubCardSelection.Name));
 			ClubCardPlayerDrawCard(CCPlayer, 1);
 			this.ExtraPlay = 1;
 		},
@@ -4078,7 +4116,7 @@ var ClubCardList = [
 				let cardToReturn = pornOnBoard[Math.floor(Math.random() * pornOnBoard.length)];
 				pornOnBoard.splice(pornOnBoard.findIndex(value => value.ID === cardToReturn.ID), 1);
 				ClubCardRemoveFromBoard(CCPlayer, cardToReturn, true);
-				CCPlayer.Hand.push(ClubCardGetCopyCardByName(cardToReturn.Name));
+				ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName(cardToReturn.Name));
 			}
 		},
 		CanPlay: function(CCPlayer) {
@@ -4100,7 +4138,7 @@ var ClubCardList = [
 				let cardToReturn = pornOnBoard[Math.floor(Math.random() * pornOnBoard.length)];
 				pornOnBoard.splice(pornOnBoard.findIndex(value => value.ID === cardToReturn.ID), 1);
 				ClubCardRemoveFromBoard(CCPlayer, cardToReturn, true);
-				CCPlayer.Hand.push(ClubCardGetCopyCardByName(cardToReturn.Name));
+				ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName(cardToReturn.Name));
 			}
 		},
 		CanPlay: function(CCPlayer) {
@@ -4117,7 +4155,7 @@ var ClubCardList = [
 			const VideosFromStreets = CCPlayer.DiscardPile.filter(value => ClubCardCardHasGroup(value, "Video"));
 			const randomVideo = VideosFromStreets[Math.floor(Math.random() * VideosFromStreets.length)];
 			ClubCardPlayerAddFame(CCPlayer, randomVideo.RequiredLevel ? randomVideo.RequiredLevel : 1);
-			CCPlayer.Hand.push(ClubCardGetCopyCardByName(randomVideo.Name));
+			ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName(randomVideo.Name));
 			const indexToRemove = CCPlayer.DiscardPile.findIndex(c => c.ID === randomVideo.ID);
 			CCPlayer.DiscardPile.splice(indexToRemove, 1);
 			ClubCardMessageAdd(ClubCardMessageType.CARDEFFECT, "Effect Re-Run", {[ClubCardPlaceholderKeys.CARDNAME]: randomVideo.Name, [ClubCardPlaceholderKeys.AMOUNT]: randomVideo.RequiredLevel ? randomVideo.RequiredLevel : 1}, CCPlayer);
@@ -4137,7 +4175,7 @@ var ClubCardList = [
 			const removedActresses = CCPlayer.Board.filter(card => card.Group?.includes("PornActress"));
 			removedActresses.forEach(card => ClubCardRemoveFromBoard(CCPlayer, card, true));
 			const copiedActresses = removedActresses.map(card => ClubCardGetCopyCardByID(card.ID));
-			CCPlayer.Hand.push(...copiedActresses);
+			ClubCardAddToHand(CCPlayer, copiedActresses);
 
 			const pornRelatedCount = CCPlayer.Hand.filter(card=> (card.Group?.includes("PornActress") || card.Group?.includes("Porn")) && card.Type !== "Event");
 			pornRelatedCount.forEach(card => {
@@ -4401,7 +4439,7 @@ var ClubCardList = [
 			} else {
 				const selection = ClubCardSelection;
 				CCPlayer.DiscardPile.splice(CCPlayer.DiscardPile.findIndex(value => value.ID === selection.ID), 1);
-				CCPlayer.Hand.push(ClubCardGetCopyCardByName(ClubCardSelection.Name));
+				ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName(ClubCardSelection.Name));
 			}
 		},
 		CanPlay: function(CCPlayer) {
@@ -4540,7 +4578,7 @@ function ClubCardMessageAdd(MessageType, TextGetKey, placeholders = {}, TargetPl
 }
 
 /**
- * Sends a message to the render log and synchronizes it with other players.
+ * Adds a message to the log and synchronizes it with other players.
  * This method is used for immediate messages and for sending processed messages from storage.
  *
  * @param {ClubCardMessage} message - The message object to be sent
@@ -4548,10 +4586,7 @@ function ClubCardMessageAdd(MessageType, TextGetKey, placeholders = {}, TargetPl
  */
 function ClubCardMessageSend(message, Push = true) {
 	if (message) {
-		// Add message to render log for display in the UI
-		ClubCardRenderLog.push(message);
-		// Enable auto-scrolling for the chat log
-		ClubCardLogScroll = true;
+		ClubCardCreateLogMessage(message);
 
 		// Synchronize message with other players if online
 		if (Push && ClubCardIsOnline() && message.MessageType != ClubCardMessageType.PREREQUISTITE)
@@ -4722,19 +4757,27 @@ function ClubCardMessagesMergeSteal(stealMoneyMessages, stealFameMessages) {
  * @returns {(string | HTMLElement)[]} MessageText
  */
 function ClubCardMessageGetHTML(message) {
+	if (typeof message?.TextGetKey !== "string") return [];
 	let messageText = TextGet(message.TextGetKey);
-	if (messageText.startsWith(TEXT_NOT_FOUND_PREFIX)) return [];
+	if (typeof messageText !== "string" || messageText.startsWith(TEXT_NOT_FOUND_PREFIX)) return [];
 
 	const playerNumber = CommonParseInt(message.PlayerId);
 	const player = ClubCardPlayer.find(p => playerNumber !== null ? p.Character.MemberNumber === playerNumber : p.Control === "AI")?.Character;
 	if (!player) return [];
 
 	/** @type {Record<string, string | HTMLElement>} */
-	const placeholders = { ...message.Placeholders };
+	const placeholders = {};
+	if (CommonIsObject(message.Placeholders)) {
+		for (const [key, value] of Object.entries(message.Placeholders)) {
+			if (typeof value === "string" || typeof value === "number") {
+				placeholders[key] = `${value}`;
+			}
+		}
+	}
 	placeholders.TURNNUMBER ??= `${message.TurnCounter}`;
 	placeholders.PLAYERNAME ??= CharacterNickname(player);
 	if (placeholders.CARDNAME) {
-		const name = message.Placeholders.CARDNAME;
+		const name = placeholders.CARDNAME;
 		const card = ClubCardList.find(c => c.Name === name);
 		if (!card) {
 			delete placeholders.CARDNAME;
@@ -4749,9 +4792,7 @@ function ClubCardMessageGetHTML(message) {
 		const amountStr = `${amount > 0 ? "+" : ""}${amount}`;
 		placeholders.FAMELABEL = ElementCreate({
 			tag: "span",
-			style: {
-				color: ClubCardFameTextColor,
-			},
+			classList: ["club-card-log-fame"],
 			children: [`${amountStr} ${TextGet("Fame")}`],
 		});
 	}
@@ -4762,9 +4803,7 @@ function ClubCardMessageGetHTML(message) {
 		const amountStr = `${amount > 0 ? "+" : ""}${amount}`;
 		placeholders.MONEYLABEL = ElementCreate({
 			tag: "span",
-			style: {
-				color: ClubCardMoneyTextColor,
-			},
+			classList: ["club-card-log-money"],
 			children: [`${amountStr} ${TextGet("Money")}`],
 		});
 	}
@@ -4775,30 +4814,11 @@ function ClubCardMessageGetHTML(message) {
 
 }
 
-/**
- * Updated the text by mask, for InnerHTML
- * The function finds the necessary words from the arrays and adds color labels to them.
- * @param {string} text -Normal Card Text
- * @returns {string} -  Updated for InnerHTML Card Text
- */
-function ClubCardGetFormatTextForInnerHTML(text) {
-	const ClubcardLanguageFame = ["fame","Славы","声望"];
-	const ClubcardLanguageMoney = ["money", "Денег", "金钱"];
-	const fameRegex = new RegExp(`[+-]?\\d*\\s*(${ClubcardLanguageFame.join("|")})`, "gi");
-	const moneyRegex = new RegExp(`[+-]?\\d*\\s*(${ClubcardLanguageMoney.join("|")})`, "gi");
-
-	const formattedText = text
-		.replace(fameRegex, (match) => `<span style='color: ${ClubCardFameTextColor};'>${match}</span>`)
-		.replace(moneyRegex, (match) => `<span style='color: ${ClubCardMoneyTextColor};'>${match}</span>`);
-
-	return formattedText;
-}
-
 // #endregion ClubCard New Chat Stuff
 
 /**
  * Creates a copy of a card from the ClubCardList based on its name.
- * Assigns a new UniqueID and makes the card visible.
+ * Assigns a new UniqueID.
  * @param {string} cardName - The name of the card to copy.
  * @returns {ClubCard} - A new card object if found, otherwise null.
  */
@@ -4809,14 +4829,12 @@ function ClubCardGetCopyCardByName(cardName) {
 	return {
 		...originalCard, // Copy all properties of the original card
 		UniqueID: ClubCardGenerateUniqueID(originalCard.ID), // Generate a new unique identifier
-		IsVisible: true, // Ensure the copied card is visible
-		AnimationState: "idle"
 	};
 }
 
 /**
  * Creates a copy of a card from the ClubCardList based on its id.
- * Assigns a new UniqueID and makes the card visible.
+ * Assigns a new UniqueID.
  * @param {number} cardId - The id of the card to copy.
  * @returns {ClubCard} - A new card object if found, otherwise null.
  */
@@ -4827,8 +4845,6 @@ function ClubCardGetCopyCardByID(cardId) {
 	return {
 		...originalCard, // Copy all properties of the original card
 		UniqueID: ClubCardGenerateUniqueID(originalCard.ID), // Generate a new unique identifier
-		IsVisible: true, // Ensure the copied card is visible
-		AnimationState: "idle"
 	};
 }
 
@@ -4850,8 +4866,8 @@ function ClubCardGenerateUniqueID(cardID) {
  * @param {string|undefined} [options.Text] - The text to display
  * @param {string|undefined} [options.Button1] - The label of the first button
  * @param {string|undefined} [options.Button2] - The label of the second button
- * @param {string|undefined} [options.Function1] - The function of the first button
- * @param {string|undefined} [options.Function2] - The function of the second button
+ * @param {(() => void)|undefined} [options.Function1] - The function of the first button
+ * @param {(() => void)|undefined} [options.Function2] - The function of the second button
  * @param {ClubCard[] | undefined} [options.CardsPool]
  * @returns {void} - Nothing
  */
@@ -4867,6 +4883,7 @@ function ClubCardCreatePopup(Mode, options) {
 		Function2: options?.Function2,
 		CardsPool: options?.CardsPool,
 	};
+	ClubCardCreatePopupElement();
 }
 
 /**
@@ -4878,6 +4895,7 @@ function ClubCardDestroyPopup() {
 	ClubCardOptionSelection = false;
 	ClubCardInspection = false;
 	ClubCardGameEnded = false;
+	ElementRemove(ClubCardIDs.popup);
 }
 
 /**
@@ -5092,10 +5110,11 @@ function ClubCardActiveEffect(CCPlayer, Card, SkipActivation = false) {
 	if (!MiniGameEnded) if (ClubCardCheckVictory(CCPlayer)) { ClubCardEndGameSyncAndMessage(CCPlayer); return; }
 	if (!MiniGameEnded) if (ClubCardCheckVictory(opponent)) { ClubCardEndGameSyncAndMessage(opponent); return; }
 	if (MiniGameEnded) return;
-	if (!SkipActivation && (ClubCardIsAnimationOn === false || ClubCardFocus?.AnimationState != "moving")) ClubCardClickResetFocusCard();
+	if (!SkipActivation) ClubCardFocus = null;
 	ClubCardPending = null;
 	ClubCardMessageSendAll();
 	if (ClubCardTurnCardPlayed >= ClubCardTurnPlayableCardCount(CCPlayer)) return ClubCardEndTurn();
+	GameClubCardSyncOnlineData();
 	ClubCardMessageAdd(ClubCardMessageType.ACTIONSEPARATOR, "PlayAnotherCard");
 
 	ClubCardAIStart();
@@ -5287,17 +5306,17 @@ function ClubCardGetMaxEffectFromCard(Card, fame) {
 }
 
 /**
- * Adds a card to a players hand
+ * Adds cards to a player's hand and sets their location: every card entering a hand must go through here
  * @param {ClubCardPlayer} CCPlayer - The club card player
- * @param {ClubCard} Card - The card object to add
+ * @param {ClubCard | ClubCard[]} Cards - The card or cards to add
  * @returns {void} - Nothing
  */
-function ClubCardAddToHand(CCPlayer, Card) {
-	if (CCPlayer === null || CCPlayer.Hand === null || Card === null) {
-		return;
+function ClubCardAddToHand(CCPlayer, Cards) {
+	if (CCPlayer == null || CCPlayer.Hand == null || Cards == null) return;
+	for (const Card of Array.isArray(Cards) ? Cards : [Cards]) {
+		Card.Location = (CCPlayer.Index == 0) ? "PlayerHand" : "OpponentHand";
+		CCPlayer.Hand.push(Card);
 	}
-
-	CCPlayer.Hand.push(Card);
 }
 
 /**
@@ -5420,7 +5439,7 @@ function ClubCardPlayerDrawCard(CCPlayer, Amount = 1) {
 	while (Amount > 0) {
 		if (CCPlayer.Deck.length > 0) {
 			if (FocusCard) ClubCardSetGlow(CCPlayer.Deck[0], "#00FFFF");
-			CCPlayer.Hand.push(CCPlayer.Deck[0]);
+			ClubCardAddToHand(CCPlayer, CCPlayer.Deck[0]);
 			CCPlayer.Deck.splice(0, 1);
 			if (CCPlayer.Hand[CCPlayer.Hand.length - 1].WhenDrawn) CCPlayer.Hand[CCPlayer.Hand.length - 1].WhenDrawn?.(CCPlayer);
 			ClubCardCheckDraw(CCPlayer);
@@ -5450,7 +5469,7 @@ function ClubCardPlayerDrawGroupCard(CCPlayer, groups, level) {
 	const card = groupCardsInDeck[Math.floor(Math.random() * groupCardsInDeck.length)];
 	ClubCardSetGlow(card, "#00FFFF");
 
-	CCPlayer.Hand.push(card);
+	ClubCardAddToHand(CCPlayer, card);
 	const cardIndex = CCPlayer.Deck.findIndex(value => value.ID === card.ID);
 	CCPlayer.Deck.splice(cardIndex, 1);
 
@@ -5479,7 +5498,7 @@ function ClubCardPlayerDrawTypeCard(CCPlayer, types, level) {
 	const card = typeCardsInDeck[Math.floor(Math.random() * typeCardsInDeck.length)];
 	ClubCardSetGlow(card, "#00FFFF");
 
-	CCPlayer.Hand.push(card);
+	ClubCardAddToHand(CCPlayer, card);
 	const cardIndex = CCPlayer.Deck.findIndex(value => value.ID === card.ID);
 	CCPlayer.Deck.splice(cardIndex, 1);
 
@@ -5563,6 +5582,7 @@ function ClubCardSummonCard(CCPlayer, card) {
 			CCPlayer.DiscardPile.push(card);
 		}
 	}
+	card.Location = (Target.Index == 0) ? "PlayerBoard" : "OpponentBoard";
 
 	if (card.OnPlay != null) {
 		card.OnPlay(CCPlayer);
@@ -5693,7 +5713,7 @@ function ClubCardTifaSelection(CCPlayer, Selection) {
 	} else ClubCardMessageAdd(ClubCardMessageType.CARDEFFECT, "Effect Tifa Draw", {}, CCPlayer);
 	ClubCardPlayerDrawCard(CCPlayer, 1);
 	ClubCardFocus = null;
-	ClubCardClickResetPendingCard();
+	ClubCardPending = null;
 	ClubCardDestroyPopup();
 	ClubCardActiveEffect(CCPlayer, null, true);
 }
@@ -5705,7 +5725,6 @@ function ClubCardTifaSelection(CCPlayer, Selection) {
  * @returns {void} - Nothing
  */
 function ClubCardClareSelection(CCPlayer, Card) {
-	if (ClubCardIsAnimationOn === false || ClubCardFocus?.AnimationState != "moving") ClubCardClickResetFocusCard();
 	ClubCardFocus = null;
 	const index = ClubCardPending?.ArrayIndex ?? 0;
 	CCPlayer.Board[index].CanActive = false;
@@ -5713,7 +5732,7 @@ function ClubCardClareSelection(CCPlayer, Card) {
 	CCPlayer.Board[index].ExtraPlay++;
 	ClubCardPlayerSteal(CCPlayer, Card.RequiredLevel ?? 1, 0);
 	ClubCardDiscardCard(CCPlayer, CCPlayer.Deck.findIndex(c => c.ID === Card.ID), "Deck");
-	ClubCardClickResetPendingCard();
+	ClubCardPending = null;
 	ClubCardDestroyPopup();
 	ClubCardActiveEffect(CCPlayer, ClubCardGetCopyCardByName("Clare"), true);
 }
@@ -5809,7 +5828,6 @@ function ClubCardGetPlayerIndex() {
  * @returns {void} - The resulting deck
  */
 function ClubCardLoadDeckNumber(DeckNum) {
-	ElementRemove("DefaultDecksDropdown");
 	// Invalid decks cannot be loaded, we get the default one if that's the case
 	/** @type {number[]} */
 	let Deck = [];
@@ -5846,12 +5864,12 @@ function ClubCardLoadDeckNumber(DeckNum) {
 	if (!ClubCardIsOnline()) {
 		const textGetKey = "Start" + ((ClubCardTurnIndex == 0) ? "Player" : "Opponent");
 		ClubCardMessageAdd(ClubCardMessageType.SYSTEM, textGetKey);
-		ClubCardPlayer[0].Hand.push(ClubCardGetCopyCardByName("Tips"));
-		ClubCardPlayer[1].Hand.push(ClubCardGetCopyCardByName("Tips"));
+		ClubCardAddToHand(ClubCardPlayer[0], ClubCardGetCopyCardByName("Tips"));
+		ClubCardAddToHand(ClubCardPlayer[1], ClubCardGetCopyCardByName("Tips"));
 		ClubCardPlayerDrawCard(ClubCardPlayer[0], (ClubCardTurnIndex == 0) ? 5 : 6);
 		ClubCardPlayerDrawCard(ClubCardPlayer[1], (ClubCardTurnIndex == 1) ? 5 : 6);
 	} else {
-		ClubCardPlayer[Index].Hand.push(ClubCardGetCopyCardByName("Tips"));
+		ClubCardAddToHand(ClubCardPlayer[Index], ClubCardGetCopyCardByName("Tips"));
 		ClubCardPlayerDrawCard(ClubCardPlayer[Index], (ClubCardTurnIndex == Index) ? 5 : 6);
 	}
 	// Syncs online data
@@ -5885,9 +5903,9 @@ function ClubCardLoadDeckNumber(DeckNum) {
 	// Show the winnable card or start the game right away
 	if (ClubCardReward != null) {
 		if (ClubCardReward.Type == null) ClubCardReward.Type = "Member";
-		ClubCardFocus = { ...ClubCardReward, Location: 'Reward' , AnimationState: 'idle'};
-		if (ClubCardPlayer[1].Control === "AI") ClubCardPlayer[1].Hand.push({ ...ClubCardReward });
-		ClubCardCreatePopup("TEXT", { Text: TextGet("CanWinNewCard") + " " + ClubCardReward.Title, Button1: TextGet("Play"), Function1: "ClubCardAIStart()" });
+		ClubCardFocus = { ...ClubCardReward, Location: "Reward" };
+		if (ClubCardPlayer[1].Control === "AI") ClubCardAddToHand(ClubCardPlayer[1], ClubCardGetCopyCardByID(ClubCardReward.ID));
+		ClubCardCreatePopup("TEXT", { Text: TextGet("CanWinNewCard") + " " + ClubCardReward.Title, Button1: TextGet("Play"), Function1: ClubCardAIStart });
 		ClubCardOptionSelection = true;
 	} else ClubCardAIStart();
 
@@ -5911,7 +5929,6 @@ function ClubCardAddPlayer(Char, Cont, Cards) {
 		Hand: [],
 		Board: [],
 		Event: [],
-		RenderFullBoard: [],
 		DiscardPile: [],
 		Level: 1,
 		Money: 5,
@@ -5933,7 +5950,7 @@ function ClubCardGetReward() {
 		ClubCardFocus = ClubCardReward;
 		Object.assign(Player.Game.ClubCard ?? {}, { Reward: (Player.Game.ClubCard?.Reward ?? "") + Char });
 		ServerAccountUpdate.QueueData({ Game: Player.Game }, true);
-		ClubCardCreatePopup("TEXT", { Text: TextGet("WonNewCard") + " " + ClubCardReward.Title, Button1: TextGet("Return"), Function1: "ClubCardEndGame()" });
+		ClubCardCreatePopup("TEXT", { Text: TextGet("WonNewCard") + " " + ClubCardReward.Title, Button1: TextGet("Return"), Function1: ClubCardEndGame });
 	}
 }
 
@@ -6192,14 +6209,11 @@ function ClubCardDefocusCardIfRemoved() {
 	const playerIndex = ClubCardGetPlayerIndex();
 	if (playerIndex === -1) return;
 	if (!focus.Location || focus.Location !== "PlayerBoard") return;
-	if (!ClubCardPlayer[playerIndex].Board.find(c => c.UniqueID === focus.UniqueID)) {
+	if (![...ClubCardPlayer[playerIndex].Board, ...ClubCardPlayer[playerIndex].Event].find(c => c.UniqueID === focus.UniqueID)) {
 		ClubCardFocus = null;
 		return;
 	}
-	if (focus.CanActive) {
-		ClubCardReturnCardFromPreview({ ...focus });
-		ClubCardFocus = null;
-	}
+	if (focus.CanActive) ClubCardFocus = null;
 }
 
 /**
@@ -6214,7 +6228,7 @@ function ClubCardCheckVictory(CCPlayer) {
 		MiniGameEnded = true;
 		let Msg = TextGet("VictoryFor" + CCPlayer.Control);
 		if (ClubCardIsOnline()) Msg = TextGet("VictoryOnline").replace("PLAYERNAME", CharacterNickname(CCPlayer.Character));
-		ClubCardCreatePopup("TEXT", { Text: Msg, Button1: TextGet("Return"), Function1: "ClubCardEndGame()" });
+		ClubCardCreatePopup("TEXT", { Text: Msg, Button1: TextGet("Return"), Function1: ClubCardEndGame });
 		ClubCardGameEnded = true;
 		if (MiniGameVictory && (ClubCardReward != null)) ClubCardGetReward();
 		GameClubCardReset();
@@ -6312,7 +6326,7 @@ function ClubCardCanPlayCard(CCPlayer, Card) {
 	if (!ClubCardCanPlayEffectsLimitation(CCPlayer, Card)) return false;
 	// Jennifer removes a card on her board before entering so should therefor be playable on a full board.
 	const boardFull = Target.Board.length >= ClubCardLevelLimit[Target.Level] && Card.Name !== "Jennifer";
-	if ((Target.Board != null) && (Card.Type == "Member") && (Target.Level != null) && boardFull) return false;
+	if ((Target.Board != null) && (Card.Type != "Event") && (Target.Level != null) && boardFull) return false;
 	if (ClubCardIsLiability(Card) && ClubCardGroupOnBoardCount(Target, "Liability") >= ClubCardLiabilityLimit[Target.Level]) return false;
 	if ((Card.RequiredLevel != null) && (Target.Level != null) && (Card.RequiredLevel > targetLevel)) return false;
 	if ((Card.Prerequisite === "SelectOwnMember") && (CCPlayer.Board.length <= 0)) return false;
@@ -6412,10 +6426,6 @@ function ClubCardPlayCard(CCPlayer, Card, triggerOnPlay = true) {
 	if (Card.Prerequisite === "SearchACard" && ClubCardSelection == null && (CCPlayer.Control == "Player") && ClubCardPending == null) {
 		ClubCardFocus = null;
 		ClubCardPending = Card;
-		if (ClubCardIsAnimationOn) {
-			Card.IsVisible = false;
-			ClubCardMoveCardToPending(Card);
-		}
 		Card.OnPlay?.(CCPlayer);
 		return;
 	}
@@ -6424,10 +6434,6 @@ function ClubCardPlayCard(CCPlayer, Card, triggerOnPlay = true) {
 	if ((Card.Prerequisite != null) && Card.Prerequisite != "SelectATier" && Card.Prerequisite != "SearchACard" && (ClubCardSelection == null) && (CCPlayer.Control == "Player")) {
 		ClubCardFocus = null;
 		ClubCardPending = Card;
-		if (ClubCardIsAnimationOn) {
-			Card.IsVisible = false;
-			ClubCardMoveCardToPending(Card);
-		}
 
 		const textGetKeyPrereq = "Prerequisite " + Card.Name;
 		ClubCardMessageAdd(ClubCardMessageType.PREREQUISTITE, textGetKeyPrereq);
@@ -6503,7 +6509,7 @@ function ClubCardPlayCard(CCPlayer, Card, triggerOnPlay = true) {
 				Target.DiscardPile.push(Card);
 		}
 
-		Card.Location = (CCPlayer.Index == 0) ? "PlayerBoard" : "OpponentBoard";
+		Card.Location = (Target.Index == 0) ? "PlayerBoard" : "OpponentBoard";
 		ClubCardSetGlow(Card, (ClubCardTurnIndex == 0) ? "#FFFF00" : "#FF0000");
 
 		ClubCardUpdateBoardCardsIndex(Target);
@@ -6541,6 +6547,7 @@ function ClubCardPlayCard(CCPlayer, Card, triggerOnPlay = true) {
 	ClubCardMessageSendAll();
 	if (ClubCardTurnCardPlayed >= ClubCardTurnPlayableCardCount(CCPlayer))
 		return ClubCardEndTurn();
+	GameClubCardSyncOnlineData();
 
 	// If that player can play more than one card per turn, we announce it
 	ClubCardMessageAdd(ClubCardMessageType.ACTIONSEPARATOR, "PlayAnotherCard");
@@ -6640,13 +6647,19 @@ function ClubCardAIPlay() {
 
 }
 
+/** Plays the AI's move */
+function ClubCardAITurn() {
+	ClubCardAIPlay();
+	ClubCardRefresh();
+}
+
 /**
- * When the opponent (AI) starts it's turn, gives 3 seconds before it's move
+ * When the opponent (AI) starts it's turn, gives 1 second before it's move
  * @returns {void} - Nothing
  */
 function ClubCardAIStart() {
 	ClubCardDestroyPopup();
-	if (!MiniGameEnded && ClubCardPlayer[ClubCardTurnIndex].Control == "AI") setTimeout(ClubCardAIPlay, 1000);
+	if (!MiniGameEnded && ClubCardPlayer[ClubCardTurnIndex].Control == "AI") setTimeout(ClubCardAITurn, 1000);
 }
 
 /**
@@ -6685,10 +6698,11 @@ function ClubCardPlayerConceded(ID) {
 		const Dictionary = new DictionaryBuilder().sourceCharacter(Player).targetCharacter(CCP.Character).build();
 		ServerSend("ChatRoomChat", { Content: "ClubCardGameConcede", Type: "Action" , Dictionary: Dictionary});
 	}
-	ClubCardCreatePopup("TEXT", { Text: Msg, Button1: TextGet("Return"), Function1: "ClubCardEndGame()" });
+	ClubCardCreatePopup("TEXT", { Text: Msg, Button1: TextGet("Return"), Function1: ClubCardEndGame });
 	ClubCardGameEnded = true;
 	if (MiniGameVictory && (ClubCardReward != null)) ClubCardGetReward();
 	GameClubCardReset();
+	ClubCardRefresh();
 }
 
 /**
@@ -6708,7 +6722,7 @@ function ClubCardBankrupt() {
 	CCPlayer.Event = [];
 	CCPlayer.Hand = [];
 	CCPlayer.Deck = ClubCardShuffle(CCPlayer.FullDeck.map(card => ({ ...card})));
-	CCPlayer.Hand.push(ClubCardGetCopyCardByName("Tips"));
+	ClubCardAddToHand(CCPlayer, ClubCardGetCopyCardByName("Tips"));
 	ClubCardTurnCardPlayed = 0;
 	ClubCardPlayerDrawCard(CCPlayer, 5);
 
@@ -6728,13 +6742,10 @@ function ClubCardBankrupt() {
 
 /**
  * When the game ends
- * @param {boolean} Victory - TRUE if the player is victorious
+ * @param {null | boolean} [Victory] - TRUE if the player is victorious
  * @returns {void} - Nothing
  */
 function ClubCardEndGame(Victory) {
-	ElementRemove("CCLog");
-	ElementRemove("CCChat");
-	ElementRemove("DefaultDecksDropdown");
 	MiniGameEnded = true;
 	if (Victory != null) MiniGameVictory = Victory;
 	ClubCardOpponentDeck = [];
@@ -6754,39 +6765,20 @@ function ClubCardTextGet(Text) {
 	return !str.startsWith(TEXT_NOT_FOUND_PREFIX) ? str : "";
 }
 
-/**
- * Prepares the card titles, texts and initialize the log if needed
- * @returns {void} - Nothing
- */
-function ClubCardLoadCaption() {
-	if ((ClubCardList[0].Title == null) && (ClubCardTextGet("Title Kinky Neighbor") != "")) {
-		for (let Card of ClubCardBuilderList) {
-			Card.Title = ClubCardTextGet("Title " + Card.Name);
-			Card.Text = ClubCardTextGet("Text " + Card.Name);
-		}
-		for (let Card of ClubCardList) {
-			Card.Title = ClubCardTextGet("Title " + Card.Name);
-			Card.Text = ClubCardTextGet("Text " + Card.Name);
-		}
-		for (let P of ClubCardPlayer) {
-			for (let Card of P.Hand) {
-				Card.Title = ClubCardTextGet("Title " + Card.Name);
-				Card.Text = ClubCardTextGet("Text " + Card.Name);
-			}
-			for (let Card of P.Board) {
-				Card.Title = ClubCardTextGet("Title " + Card.Name);
-				Card.Text = ClubCardTextGet("Text " + Card.Name);
-			}
-			for (let Card of P.Deck) {
-				Card.Title = ClubCardTextGet("Title " + Card.Name);
-				Card.Text = ClubCardTextGet("Text " + Card.Name);
-			}
-			for (let Card of P.FullDeck) {
-				Card.Title = ClubCardTextGet("Title " + Card.Name);
-				Card.Text = ClubCardTextGet("Text " + Card.Name);
-			}
-		}
+/** Loads the card texts and the keywords */
+async function ClubCardLoadCaption() {
+	await TextPrefetchFile(ScreenFileGetTranslation("MiniGame", "ClubCard", "ClubCard")).loadedPromise;
+	for (const Card of ClubCardList) {
+		Card.Title = ClubCardTextGet("Title " + Card.Name);
+		Card.Text = ClubCardTextGet("Text " + Card.Name);
 	}
+	ClubCardKeywordWords.clear();
+	for (const Keyword of ClubCardKeywords)
+		for (const Word of ClubCardTextGet("Keyword " + Keyword).split("|"))
+			if (Word.trim() != "") ClubCardKeywordWords.set(Word.trim().toLowerCase(), Keyword);
+	// Longest first, some words contain others
+	const Escaped = [...ClubCardKeywordWords.keys()].sort((A, B) => B.length - A.length).map(Word => Word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+	ClubCardKeywordRegex = (Escaped.length > 0) ? new RegExp(Escaped.join("|"), "giu") : null;
 }
 
 /**
@@ -6797,7 +6789,6 @@ function ClubCardCommonLoad() {
 	if (Player.Game == null) Player.Game = {};
 	if (Player.Game.ClubCard == null) Player.Game.ClubCard = { Deck: [] };
 	if (Player.Game.ClubCard.Reward == null) Player.Game.ClubCard.Reward = "";
-	ClubCardList[0].Title = undefined;
 	TextPrefetchFile(ScreenFileGetTranslation("MiniGame", "ClubCard", "ClubCard"));
 }
 
@@ -6807,15 +6798,14 @@ function ClubCardCommonLoad() {
  */
 async function ClubCardLoad() {
 	ClubCardCommonLoad();
+	await ClubCardLoadCaption();
 	ClubCardOnlinePlayerMemberNumber1 = -1;
 	ClubCardOnlinePlayerMemberNumber2 = -1;
 	ClubCardTurnCardPlayed = 0;
 	ClubCardIsStartTurn = false;
 	ClubCardMessageStorage = [];
 	ClubCardFocus = null;
-	ClubCardLogScroll = false;
-	ClubCardLog = [];
-	ClubCardRenderLog = [];
+	ClubCardPending = null;
 	ClubCardTurnIndex = Math.floor(Math.random() * 2);
 	ClubCardPlayer = [];
 	ClubCardUniqueIDCounter = 0;
@@ -6827,30 +6817,40 @@ async function ClubCardLoad() {
 		Player.Game.ClubCard.Settings ??= {};
 		Player.Game.ClubCard.Settings.IsAnimation ??= true;
 		ClubCardIsAnimationOn = Player.Game.ClubCard.Settings.IsAnimation;
+		ClubCardIsHandAnimationOn = Player.Game.ClubCard.Settings.IsHandAnimation ?? false;
 	}
+	ClubCardBackground = Player.Game.ClubCard?.Background || "ClubCardPlayBoard1";
 
+	ElementCreate({
+		tag: "div",
+		attributes: { id: ClubCardIDs.root, "screen-generated": CurrentScreen },
+		classList: ["HideOnPopup"],
+		// Runs after the handlers of the buttons and cards
+		eventListeners: { click: ClubCardRefresh, bcTouchHold: ClubCardRefresh },
+		parent: document.body,
+		children: [ClubCardCreateTable(), ClubCardCreatePanel()],
+	});
+	// Before fitting the labels
+	ClubCardResize(true);
 	ClubCardCreatePopup("DECK");
-	if (ClubCardPopup?.Mode == "DECK") {
-		ElementDropdown.Create("DefaultDecksDropdown", Object.keys(ClubCardBuilderDefaultDecksList), function () {
-			ClubCardDefaultSelection = /** @type {ClubCardDefaultDecks} */ (this.value);
-		});
-	}
+	ClubCardRefresh();
 }
 
-/**
- * Draw the club card player hand on screen, show only sleeves if not controlled by player
- * @param {number|null} Value - The card to draw
- * @param {number} X - The X on screen position
- * @param {number} Y - The Y on screen position
- * @param {number} W - The width of the card
- * @param {string} Image - The buble
- * @returns {number} - The next bubble Y position
- */
-function ClubCardRenderBubble(Value, X, Y, W, Image) {
-	DrawImageResize("Screens/MiniGame/ClubCard/Bubble/" + Image + ".png", X, Y - W / 20, W, W);
-	if (Value != null) DrawTextWrap(Value.toString(), X, Y, W, W, "Black");
-	return Y + W * 1.5;
+/** @type {ScreenResizeHandler} */
+function ClubCardResize() {
+	ElementPositionFixed(ClubCardIDs.root, 0, 0, 2000, 1000);
 }
+
+/** @type {ScreenUnloadHandler} */
+function ClubCardUnload() {
+	ElementRemove(ClubCardIDs.root);
+}
+
+/** @type {ScreenRunHandler} */
+function ClubCardRun() {}
+
+/** Clicks are handled by the DOM elements */
+function ClubCardClick() {}
 
 /**
  * Returns the text description of all groups, separated by commas
@@ -6865,1392 +6865,1018 @@ function ClubCardGetGroupText(Group) {
 	return Text;
 }
 
-
-// #region Animation Card ### ### ### ###
-
-/**
- * Returns a reference to the original card based on its UniqueID.
- * @param {string} uniqueID - A copy of the card for which the original needs to be found.
- * @param {Map<string, ClubCard> | null} [allMap] - an attempt to reduce the waste of resources on calculations
- * @returns {ClubCard|null} - The original card or null if not found.
- */
-function ClubCardGetOriginalCardByUniqueID(uniqueID, allMap = null) {
-	return (allMap ?? ClubCardCreateMapCurrentGameState()).get(uniqueID) ?? null;
-}
+// #region DOM card component
 
 /**
- * Creates a map of all cards in the current game by their UniqueID.
- * Useful for quick lookup by ID.
- * @returns {Map<string, ClubCard>} Map of UniqueID to card
+ * Creates a card image, hidden if it fails to load
+ * @param {string} src - The image path
+ * @param {string} className - The CSS class of the image
+ * @returns {HTMLImageElement} - The image element
  */
-function ClubCardCreateMapCurrentGameState() {
-	const all = [];
-
-	for (const player of ClubCardPlayer) {
-		all.push(...player.Hand);
-		all.push(...player.Board);
-		all.push(...player.Event);
-		all.push(...player.DiscardPile);
-		all.push(...player.Deck);
-	}
-
-	/** @type {Map<string, ClubCard>} */
-	const map = new Map();
-	for (const card of all)
-		if (card.UniqueID)
-			map.set(card.UniqueID, card);
-	return map;
-}
-
-
-/**
- * Updates the positions of all active card animations.
- *
- * This function is called every frame within `ClubCardRun()` to animate cards smoothly.
- * It updates the position of each animated card based on the elapsed time and removes
- * completed animations from the `activeAnimations` array.
- *
- * @param {number} Timestamp - The current timestamp provided by `GameRun()`, ensuring synchronization with the game loop.
- *
- * **How it works:**
- * 1. Loops through all active animations in `activeAnimations`.
- * 2. Calculates the progress (0 to 1) of the animation based on elapsed time.
- * 3. Applies an ease-in-out effect for smoother movement.
- * 4️. Updates the card's position (`CurrentX`, `CurrentY`, `CurrentW`).
- * 5️. Once the animation is complete:
- *     - Restores the card’s visibility and state.
- *     - Restores the original card’s visibility if needed.
- *     - Calls `onComplete()` if provided.
- *     - Removes the animation from `activeAnimations`.
- */
-function ClubCardUpdateCardAnimations(Timestamp) {
-	ClubCardActiveAnimations = ClubCardActiveAnimations.filter(animation => {
-		let elapsed = Timestamp - animation.StartTime;
-		let progress = Math.min(elapsed / animation.Duration, 1);
-
-		let easedProgress = progress < 0.5
-			? 2 * progress * progress
-			: 1 - Math.pow(-2 * progress + 2, 2) / 2;
-
-		let currentX = animation.StartPosition.x + (animation.EndPosition.x - animation.StartPosition.x) * easedProgress;
-		let currentY = animation.StartPosition.y + (animation.EndPosition.y - animation.StartPosition.y) * easedProgress;
-		let currentW = animation.StartPosition.w + (animation.EndPosition.w - animation.StartPosition.w) * easedProgress;
-
-		ClubCardRenderCard(animation.Card, currentX, currentY, currentW, null, null, true);
-
-		if (progress >= 1) {
-			clearTimeout(animation.SafetyTimeout);
-
-			animation.Card.IsVisible = true;
-			animation.Card.AnimationState = "idle";
-
-			if (animation.OriginalCard && !animation.KeepOriginalHidden) {
-				animation.OriginalCard.IsVisible = true;
-				animation.OriginalCard.AnimationState = "idle";
-			}
-
-			if (typeof animation.OnComplete === "function") animation.OnComplete(animation.Card);
-			return false;
-		}
-
-		return true;
-	});
-}
-
-
-/**
- * Moves a card between predefined positions (Preview, Hand, Pending).
- * Handles both animation of a copy and visibility of the original card.
- * @param {ClubCard} card - The card being moved.
- * @param {number} priority - Animation rendering level priority
- * @param {ClubCardPosition} startPosition - The starting position {x, y, w}.
- * @param {ClubCardPosition} endPosition - The target position {x, y, w}.
- * @param {boolean} hideOriginal - Whether to hide the original card during animation.
- * @param {boolean} keepOriginalHidden - If true, the original card stays hidden after animation.
- * @param {(() => void) | null} [onStart] - Function called before the animation starts.
- * @param {((card: ClubCard) => void)|null} [onComplete] - Function called after the animation completes.
- * @param {number} [duration] - Animation duration in milliseconds.
- */
-function ClubCardMoveCard(card, priority, startPosition, endPosition, hideOriginal = false, keepOriginalHidden = false, onStart = null, onComplete = null, duration = 150) {
-	if (ClubCardIsAnimationOn == false) return;
-	if (!card || (card.AnimationState && card.AnimationState == "moving")) return;
-	card.AnimationState = "moving";
-	card.IsVisible = false;
-
-	const originalCard = ClubCardGetOriginalCardByUniqueID(card.UniqueID ?? "");
-
-	if (hideOriginal && originalCard) {
-		originalCard.IsVisible = false;
-		originalCard.AnimationState = "moving";
-	}
-
-	if (typeof onStart === "function") onStart();
-
-	const safetyTimeout = setTimeout(() => {
-		console.error(`⚠️ Fallback: Restore ${card.Name} state manually!`);
-		if (originalCard && !keepOriginalHidden) {
-			originalCard.IsVisible = true;
-			originalCard.AnimationState = "idle";
-		}
-		card.AnimationState = "idle";
-	}, duration + 100);
-
-	ClubCardActiveAnimations.push({
-		Card: card,
-		Priority: priority,
-		OriginalCard: originalCard,
-		StartTime: performance.now(),
-		Duration: duration,
-		StartPosition: startPosition,
-		EndPosition: endPosition,
-		HideOriginal: hideOriginal,
-		KeepOriginalHidden: keepOriginalHidden,
-		SafetyTimeout: safetyTimeout,
-		OnComplete: onComplete ?? undefined
+function ClubCardCreateCardImage(src, className) {
+	return ElementCreate({
+		tag: "img",
+		classList: [className],
+		// "sync" avoids flickering
+		attributes: { src, alt: "", decoding: "sync", draggable: "false" },
+		eventListeners: { error: ClubCardImageError },
 	});
 }
 
 /**
- * Moves a card to the preview position (original card stays hidden after).
- * @param {ClubCard} card
- * @param {(() => void) | null} [onStart]
- * @param {((card: ClubCard) => void) | null} [onComplete]
- * @param {number} [duration]
+ * Marks an image that failed to load
+ * @this {HTMLImageElement}
  */
-function ClubCardMoveCardToPreview(card, onStart = null, onComplete = null, duration = 150) {
-	if (card.CurrentX === undefined || card.CurrentY === undefined || card.CurrentW === undefined) return;
-	ClubCardMoveCard(card,
-		1,
-		{ x: card.CurrentX, y: card.CurrentY, w: card.CurrentW },
-		ClubCardFocusPosition,
-		true,
-		true,
-		onStart,
-		onComplete,
-		duration);
+function ClubCardImageError() {
+	this.toggleAttribute("data-missing", true);
 }
 
 /**
- * Returns a card from preview back to its original position.
- * @param {ClubCard} card
- * @param {(() => void) | null} [onStart]
- * @param {((card: ClubCard) => void) | null} [onComplete]
- * @param {number} [duration]
+ * Builds the card face (everything except the glow and target borders)
+ * @param {ClubCard} card - The card to build
+ * @param {object} params
+ * @param {null | number} params.sleeve - The sleeve to show instead of the card face, if any
+ * @param {ClubCardType} params.type - The card type
+ * @param {number} params.level - The card level (1 to 5)
+ * @param {boolean} params.onBoard - If the card is on one of the boards
+ * @param {null | string} params.renderImage - The image from the card's onRender, if any
+ * @param {boolean} params.detailed - If the icons get tooltips
+ * @returns {HTMLElement[]} - The child elements of the card face
  */
-function ClubCardReturnCardFromPreview(card, onStart = null, onComplete = null, duration = 150) {
-	const originalCard = ClubCardGetOriginalCardByUniqueID(card.UniqueID ?? "");
-
-	if (!originalCard) {
-		ClubCardFocus = null;
-		return;
+function ClubCardBuildCardFace(card, { sleeve, type, level, onBoard, renderImage, detailed }) {
+	if (sleeve != null) {
+		return [
+			ClubCardCreateCardImage(`Screens/MiniGame/ClubCard/Sleeve/${sleeve}.png`, "club-card-sleeve"),
+			ClubCardCreateCardImage("Screens/MiniGame/ClubCard/Frame/SleeveBorder.png", "club-card-frame"),
+		];
 	}
-	if (originalCard.CurrentX === undefined || originalCard.CurrentY === undefined || originalCard.CurrentW === undefined) return;
-	let endPosition = { x: originalCard.CurrentX, y: originalCard.CurrentY, w: originalCard.CurrentW };
 
-	ClubCardMoveCard(card,
-		1,
-		ClubCardFocusPosition,
-		endPosition,
-		false,
-		false,
-		onStart,
-		onComplete,
-		duration);
+	/** @type {HTMLElement[]} */
+	const children = [
+		ClubCardCreateCardImage(`Screens/MiniGame/ClubCard/Frame/${type}${(card.Reward != null) ? "Reward" : ""}${level}.png`, "club-card-frame"),
+	];
+	if (renderImage) children.push(ClubCardCreateCardImage(renderImage, "club-card-render-image"));
+	children.push(ClubCardCreateCardImage(`Screens/MiniGame/ClubCard/${type}/${card.Name}.png`, "club-card-art"));
+
+	if (onBoard && (card.Time != null)) {
+		children.push(ElementCreate({ tag: "div", classList: ["club-card-time"], children: [card.Time.toString()] }));
+	}
+
+	if (card.Title) {
+		children.push(ElementCreate({ tag: "div", classList: ["club-card-title"], children: [card.Title] }));
+	}
+
+	/** @type {[string, null | number][]} */
+	const bubbles = [["Level", level]];
+	if (card.FamePerTurn != null) bubbles.push(["Fame", card.FamePerTurn]);
+	if (card.MoneyPerTurn != null) bubbles.push(["Money", card.MoneyPerTurn]);
+	if (ClubCardIsLiability(card)) bubbles.push(["Liability", null]);
+	if (card.Revealed) bubbles.push(["Revealed", null]);
+	if (card.Negated) bubbles.push(["Negated", null]);
+	children.push(ElementCreate({
+		tag: "div",
+		classList: ["club-card-bubbles"],
+		children: bubbles.map(([bubble, value]) => ({
+			tag: "div",
+			classList: ["club-card-bubble"],
+			children: [
+				ClubCardCreateCardImage(`Screens/MiniGame/ClubCard/Bubble/${bubble}.png`, "club-card-bubble-image"),
+				(value != null) ? { tag: "span", classList: ["club-card-bubble-value"], children: [value.toString()] } : null,
+				detailed ? { tag: "span", classList: ["club-card-tooltip"], children: [ClubCardTextGet("Tooltip " + bubble)] } : null,
+			],
+		})),
+	}));
+
+	if (card.Text != null) {
+		let groupText = ClubCardGetGroupText(card.Group ?? []);
+		if (groupText != "" && card.RewardMemberNumber && groupText.includes(ClubCardTextGet("GroupPlayer"))) {
+			const playerText = ClubCardTextGet("GroupPlayer");
+			groupText = groupText.replace(playerText, `${playerText} #${card.RewardMemberNumber}`);
+		}
+		const isFlavor = card.Text.startsWith("<F>");
+		children.push(ElementCreate({ tag: "div", classList: ["club-card-text-box"] }));
+		if (groupText != "") {
+			children.push(ElementCreate({ tag: "div", classList: ["club-card-groups"], children: [groupText] }));
+		}
+		children.push(ElementCreate({
+			tag: "div",
+			classList: ["club-card-text"],
+			dataAttributes: { flavor: isFlavor, hasGroups: groupText != "" },
+			// One span, so the keywords wrap with the text in the flex box
+			children: [{
+				tag: "span",
+				children: isFlavor ? [card.Text.replace("<F>", "")] : ClubCardSplitKeywords(card.Text).map(Part => (Part.Keyword != null) ? { tag: "span", classList: ["club-card-keyword"], children: [Part.Text] } : Part.Text),
+			}],
+		}));
+	}
+	return children;
 }
 
 /**
- * Returns a card from pending state back to its original position.
- * @param {ClubCard} card
- * @param {(() => void) | null} [onStart]
- * @param {((card: ClubCard) => void) | null} [onComplete]
- * @param {number} [duration]
+ * Splits a card text into plain parts and keywords (whole words, except in Chinese)
+ * @param {string} Text - The card text
+ * @returns {{ Text: string, Keyword: null | string }[]} - The parts, with their keyword ID if any
  */
-function ClubCardReturnCardFromPending(card, onStart = null, onComplete = null, duration = 150) {
-	const originalCard = ClubCardGetOriginalCardByUniqueID(card.UniqueID ?? "");
-	if (originalCard?.CurrentX === undefined || originalCard.CurrentY === undefined || originalCard.CurrentW === undefined) return;
-
-	ClubCardMoveCard(card,
-		1,
-		ClubCardPendingPosition,
-		{ x: originalCard.CurrentX, y: originalCard.CurrentY, w: originalCard.CurrentW },
-		false,
-		false,
-		onStart,
-		onComplete,
-		duration);
+function ClubCardSplitKeywords(Text) {
+	if (!ClubCardKeywordRegex) return [{ Text, Keyword: null }];
+	const Letter = /[\p{L}\p{N}]/u;
+	/** @type {{ Text: string, Keyword: null | string }[]} */
+	const Parts = [];
+	let Last = 0;
+	for (const Match of Text.matchAll(ClubCardKeywordRegex)) {
+		const Start = Match.index ?? 0;
+		const End = Start + Match[0].length;
+		if (!/\p{Script=Han}/u.test(Match[0]) && (Letter.test(Text.charAt(Start - 1)) || Letter.test(Text.charAt(End)))) continue;
+		if (Start > Last) Parts.push({ Text: Text.slice(Last, Start), Keyword: null });
+		Parts.push({ Text: Match[0], Keyword: ClubCardKeywordWords.get(Match[0].toLowerCase()) ?? null });
+		Last = End;
+	}
+	if (Last < Text.length) Parts.push({ Text: Text.slice(Last), Keyword: null });
+	return Parts;
 }
 
 /**
- * Moves a card from preview to pending state.
- * @param {ClubCard} card - The card to be moved.
- * @param {(() => void)|null} [onStart] - A function called before the animation starts.
- * @param {((card: ClubCard) => void)|null} [onComplete] - A function called after the animation completes.
- * @param {number} [duration] - The animation duration in milliseconds.
+ * Creates a box explaining each keyword in a card's text
+ * @param {null | ClubCard} Card - The card
+ * @returns {HTMLElement[]} - The boxes
  */
-function ClubCardMoveCardToPending(card, onStart = null, onComplete = null, duration = 150) {
-	ClubCardMoveCard(card,
-		1,
-		ClubCardFocusPosition,
-		ClubCardPendingPosition,
-		false,
-		true,
-		onStart,
-		onComplete,
-		duration);
+function ClubCardCreateKeywordBoxes(Card) {
+	if (!Card?.Text || Card.Text.startsWith("<F>")) return [];
+	/** @type {string[]} */
+	const Found = [];
+	for (const Part of ClubCardSplitKeywords(Card.Text))
+		if ((Part.Keyword != null) && !Found.includes(Part.Keyword)) Found.push(Part.Keyword);
+	return Found.map(Keyword => ElementCreate({
+		tag: "div",
+		classList: ["club-card-keyword-box"],
+		children: [
+			// "Active (once/turn)" shows "Active"
+			{ tag: "b", children: [ClubCardTextGet("Keyword " + Keyword).split("|")[0].split(" (")[0] + ":"] },
+			" " + ClubCardTextGet("KeywordInfo " + Keyword),
+		],
+	}));
 }
 
-// #endregion ### ### ### ### ### ### ###
+/**
+ * Creates a card element. Its CSS width sets its size, everything inside scales with it.
+ * @param {ClubCard} card - The card to show
+ * @param {null | ClubCardElementOptions} [options] - Display options
+ * @returns {HTMLDivElement} - The card element
+ */
+function ClubCardCreateCardElement(card, options = null) {
+	const element = ElementCreate({
+		tag: "div",
+		classList: ["club-card"],
+		children: [
+			{ tag: "div", classList: ["club-card-face"] },
+			{ tag: "div", classList: ["club-card-glow"], attributes: { "aria-hidden": "true" } },
+			{ tag: "div", classList: ["club-card-target"], attributes: { "aria-hidden": "true" } },
+		],
+	});
+	ClubCardUpdateCardElement(element, card, options);
+	return element;
+}
 
 /**
- * Draw the club card player hand on screen, show only sleeves if not controlled by player
- * @param {ClubCard} Card - The card to draw
- * @param {number} X - The X on screen position
- * @param {number} Y - The Y on screen position
- * @param {number} W - The width of the card
- * @param {number|null} Sleeve - The sleeve image to draw instead of the card
- * @param {string|null} Source - The source from where it's called
- * @param {boolean} [isIgnoreIsVisibility]
+ * Updates a card element, rebuilding its face only when something shown changed
+ * @param {HTMLElement} element - The card element
+ * @param {ClubCard} card - The card to show
+ * @param {null | ClubCardElementOptions} [options] - Display options
  * @returns {void} - Nothing
  */
-function ClubCardRenderCard(Card, X, Y, W, Sleeve = null, Source = null, isIgnoreIsVisibility = false) {
-	if (!Card) return;
+function ClubCardUpdateCardElement(element, card, options = null) {
+	options ??= {};
+	const state = CommonMapGetOrInsert(ClubCardElementState, element, { card, key: "", glowTimer: null, glowAnimation: null });
+	state.card = card;
 
-	//Save Current Card coordinates
-	if (Card.CurrentX !== X || Card.CurrentY !== Y || Card.CurrentW !== W) {
-		Card.CurrentX = X;
-		Card.CurrentY = Y;
-		Card.CurrentW = W;
+	const location = options.location ?? card.Location ?? "";
+	const sleeve = options.sleeve ?? null;
+	const type = card.Type ?? "Member";
+	const level = Math.max(card.RequiredLevel ?? 1, 1);
+	const onBoard = (location === "PlayerBoard") || (location === "OpponentBoard");
+	const renderImage = (card.onRender && (location === "PlayerBoard") && !card.Negated) ? card.onRender(ClubCardPlayer[0]) : null;
+	const detailed = !!options.detailed;
+
+	ClubCardSyncAttribute(element, "data-unique-id", card.UniqueID ?? null);
+	ClubCardSyncAttribute(element, "data-level", level.toString());
+	element.toggleAttribute("data-negated", !!card.Negated);
+	element.toggleAttribute("data-targetable", !!options.targetable);
+	element.toggleAttribute("data-playable", !!options.playable);
+
+	// Rebuild the face only if something it shows changed
+	const key = JSON.stringify([
+		card.Name, type, level, card.Reward ?? null, sleeve, card.Title ?? null, card.Text ?? null, card.Group ?? null,
+		card.RewardMemberNumber ?? null, card.FamePerTurn ?? null, card.MoneyPerTurn ?? null, ClubCardIsLiability(card),
+		!!card.Revealed, !!card.Negated, onBoard ? (card.Time ?? null) : null, renderImage, detailed,
+	]);
+	if (key !== state.key) {
+		state.key = key;
+		element.querySelector(".club-card-face")?.replaceChildren(...ClubCardBuildCardFace(card, { sleeve, type, level, onBoard, renderImage, detailed }));
 	}
 
-	if (Source && Card.Location !== Source) {
-		Card.Location = Source;
-	}
-
-	//Check isVisibility
-	if (isIgnoreIsVisibility == false)
-		if (Card.IsVisible == false)
-			return;
-	// Draw the sleeved version if required
-	if (Sleeve != null) {
-		DrawImageResize("Screens/MiniGame/ClubCard/Sleeve/" + Sleeve + ".png", X+2, Y+2, W-4, W * 2 -4);
-		DrawImageResize("Screens/MiniGame/ClubCard/Frame/SleeveBorder.png", X, Y, W, W * 2);
-		return;
-	}
-
-	// Keeps the hover card
-	if (Card.AnimationState != "moving" && Source) {
-		if (MouseIn(X, Y, W, W * 2)) {
-			ClubCardHover = { ...Card };
-			ClubCardHover.Location = Source;
-		}
-	}
-
-	// Gets the text and frame color
-	let Level = ((Card.RequiredLevel == null) || (Card.RequiredLevel <= 1)) ? 1 : Card.RequiredLevel;
-	let Color = ClubCardColor[Level];
-	if (Card.Type == null) Card.Type = "Member";
-
-	// Draw the images and texts on the screen
-	DrawImageResize("Screens/MiniGame/ClubCard/Frame/" + Card.Type + ((Card.Reward != null) ? "Reward" : "") + Level.toString() + ".png", X, Y, W, W * 2);
-	if (Card.Location === "PlayerBoard" && Card.onRender && !Card.Negated) Card.onRender(ClubCardPlayer[0], X, Y, W);
-	DrawImageResize("Screens/MiniGame/ClubCard/" + Card.Type + "/" + Card.Name + ".png", X + W * 0.05, Y + W * 0.16, W * 0.9, W * 1.8);
-	if ((Card.Time != null) && ((Card.Location === "PlayerBoard") || (Card.Location === "OpponentBoard"))) {
-		MainCanvas.font = "bold " + Math.round(W / 1.5) + "px arial";
-		DrawText(Card.Time.toString(), X + W * 0.5, Y + W * 0.9, "Black", "Silver");
-	}
-	MainCanvas.font = "bold " + Math.round(W / 12) + "px arial";
-	if (Card.Title) {
-		DrawTextWrap(Card.Title, X + W * 0.05, Y + W * 0.05, W * 0.9, W * 0.1, "Black", undefined, undefined, Math.round(W / 22));
-	}
-	let BubblePos = Y + W * 0.2;
-	let WModifier = 0.125; // Modifier for adjusting fame, money, level, liability icons
-	if (Level >= 1) BubblePos = ClubCardRenderBubble(Level, X + W * 0.05, BubblePos, W * WModifier, "Level");
-	if (Card.FamePerTurn != null) BubblePos = ClubCardRenderBubble(Card.FamePerTurn, X + W * 0.05, BubblePos, W * WModifier, "Fame");
-	if (Card.MoneyPerTurn != null) BubblePos = ClubCardRenderBubble(Card.MoneyPerTurn, X + W * 0.05, BubblePos, W * WModifier, "Money");
-	if (ClubCardIsLiability(Card)) BubblePos = ClubCardRenderBubble(null, X + W * 0.05, BubblePos, W * WModifier, "Liability");
-	if (Card.Revealed) BubblePos = ClubCardRenderBubble(null, X + W * 0.05, BubblePos, W * WModifier, "Revealed");
-	if (Card.Negated) ClubCardRenderBubble(null, X + W * 0.05, BubblePos, W * WModifier, "Negated");
-	if (Card.Text != null) {
-		DrawRect(X + W * 0.05, Y + W * 1.41, W * 0.9, W * 0.58, Color + "A0");
-		let GroupText = ClubCardGetGroupText(Card.Group ?? []);
-		if (GroupText != "") {
-			if (Card.RewardMemberNumber && GroupText.includes(ClubCardTextGet("GroupPlayer"))) {
-				const playerText = ClubCardTextGet("GroupPlayer");
-				GroupText = GroupText.replace(playerText, `${playerText} #${Card.RewardMemberNumber}`);
-			}
-			MainCanvas.font = "bold " + Math.round(W / 16) + "px arial";
-			DrawTextWrap(GroupText, X + W * 0.05, Y + W * 1.44, W * 0.925, W * 0.1, "Black", undefined, undefined, Math.round(W / 22));
-			MainCanvas.font = ((Card.Text.startsWith("<F>")) ? "italic " : "bold ") + Math.round(W / 16) + "px arial";
-			if (Card.Negated && !Card.Text.startsWith("<F>")) DrawTextWrap(Card.Text.replace("<F>", ""), X + W * 0.05, Y + W * 1.585, W * 0.925, W * 0.38, "Grey", undefined, undefined, Math.round(W / 22));
-			else DrawTextWrap(Card.Text.replace("<F>", ""), X + W * 0.05, Y + W * 1.585, W * 0.925, W * 0.38, "Black", undefined, undefined, Math.round(W / 22));
-		} else {
-			MainCanvas.font = ((Card.Text.startsWith("<F>")) ? "italic " : "bold ") + Math.round(W / 16) + "px arial";
-			if (Card.Negated && !Card.Text.startsWith("<F>")) DrawTextWrap(Card.Text.replace("<F>", ""), X + W * 0.05, Y + W * 1.5, W * 0.925, W * 0.48, "Grey", undefined, undefined, Math.round(W / 22));
-			else DrawTextWrap(Card.Text.replace("<F>", ""), X + W * 0.05, Y + W * 1.5, W * 0.925, W * 0.48, "Black", undefined, undefined, Math.round(W / 22));
-		}
-	}
-	MainCanvas.font = CommonGetFont(36);
-
-	// If the card has a glowing border, we draw it
-	let Time = CommonTime();
-	if ((Card.GlowTimer != null) && (Card.GlowTimer > Time))
-		DrawEmptyRect(X + (W * 0.005), Y + (W * 0.01), W - (W * 0.01), W * 2 - (W * 0.02), Card.GlowColor + Math.round((Card.GlowTimer - Time) / 40).toString(16), Math.round(W / 50));
-
-}
-
-/**
- * Draw the club card player board on screen
- * @param {ClubCardPlayer} CCPlayer - The club card player that draws the cards
- * @param {number} X - The X on screen position
- * @param {number} Y - The Y on screen position
- * @param {number} W - The width of the game board
- * @param {number} H - The height of the game board
- * @param {boolean} Mirror - If the board should be rendered bottom to top
- * @returns {void} - Nothing
- */
-function ClubCardRenderBoard(CCPlayer, X, Y, W, H, Mirror) {
-
-	// Draws the money, fame and level
-	MainCanvas.font = CommonGetFont(Math.round(H / 20));
-	let TextY = Mirror ? Y + H * 0.895 : Y + H * 0.01;
-	if (CCPlayer.Character != null) DrawTextWrap(CharacterNickname(CCPlayer.Character), X + W * 0.016, TextY, W * 0.19, H * 0.1, "White");
-	if (CCPlayer.Fame != null) DrawTextWrap(TextGet("Fame") + ": " + CCPlayer.Fame + (((CCPlayer.LastFamePerTurn != null) && (CCPlayer.LastFamePerTurn != 0)) ? " (" + ((CCPlayer.LastFamePerTurn > 0) ? "+" : "") + CCPlayer.LastFamePerTurn.toString() + ")" : ""), X + W * 0.21, TextY, W * 0.19, H * 0.1, (CCPlayer.Fame >= 0) ? "White" : "Pink");
-	if (CCPlayer.Money != null) DrawTextWrap(TextGet("Money") + ": " + CCPlayer.Money + (((CCPlayer.LastMoneyPerTurn != null) && (CCPlayer.LastMoneyPerTurn != 0)) ? " (" + ((CCPlayer.LastMoneyPerTurn > 0) ? "+" : "") + CCPlayer.LastMoneyPerTurn.toString() + ")" : ""), X + W * 0.61, TextY, W * 0.19, H * 0.1, (CCPlayer.Money >= 0) ? "White" : "Pink");
-	if (CCPlayer.Level != null) {
-		if (ClubCardGroupIsOnBoard(CCPlayer, "Liability")) {
-			DrawTextWrap(TextGet("Level" + CCPlayer.Level) + " (" + CCPlayer.Board.length + " / " + ClubCardLevelLimit[CCPlayer.Level] + ")", X + W * 0.765, TextY, W * 0.19, H * 0.1, ClubCardColor[CCPlayer.Level]);
-			DrawImageResize("Screens/MiniGame/ClubCard/Bubble/Liability" + CCPlayer.Level + ".png", X + W * 0.935, TextY * 1.015, W * 0.02, H * 0.058);
-			DrawTextWrap(" (" + ClubCardGroupOnBoardCount(CCPlayer, "Liability") + " / " + ClubCardLiabilityLimit[CCPlayer.Level] + ")", X + W * 0.88, TextY, W * 0.19, H * 0.1, ClubCardColor[CCPlayer.Level]);
-		} else {
-			DrawTextWrap(TextGet("Level" + CCPlayer.Level) + " (" + CCPlayer.Board.length + " / " + ClubCardLevelLimit[CCPlayer.Level] + ")", X + W * 0.80, TextY, W * 0.19, H * 0.1, ClubCardColor[CCPlayer.Level]);
-		}
-	}
-	if (CCPlayer.CardsPlayedThisTurn != null && !Mirror) DrawTextWrap("Play: " + ClubCardTurnCardPlayed + " / " + ClubCardTurnPlayableCardCount(CCPlayer), X + W * 0.398, TextY, W * 0.19, H * 0.1, "White");
-
-	// Draws the played cards
-	if (!CCPlayer || !CCPlayer.Board) return;
-
-	let FullBoard = [...CCPlayer.Board, ...(CCPlayer.Event || [])];
-	const isEqualBoard = CCPlayer.RenderFullBoard.length === FullBoard.length
-		&& CCPlayer.RenderFullBoard.every((card, index) => card.UniqueID === FullBoard[index].UniqueID);
-
-	/** @type {ClubCard[]} */
-	let remainingCards = [];
-	if (!isEqualBoard) {
-		remainingCards = CCPlayer.RenderFullBoard
-			.filter(oldCard => FullBoard.some(newCard => newCard.UniqueID === oldCard.UniqueID))
-			.map(oldCard => ({ ...oldCard }));
-	}
-
-	let PosX = Math.round(X + (W / 2) - (FullBoard.length * W / 20));
-	let IncX = Math.round(W / 10);
-	if (PosX < X) {
-		PosX = X;
-		IncX = Math.round(W / FullBoard.length);
-	}
-
-	for (let C of FullBoard) {
-		let PosY = Mirror ? Y + H - (H * 0.65) : Y + (H * 0.1);
-		C.CurrentX = PosX + 5;
-		C.CurrentY = PosY;
-		C.CurrentW = (W / 12) - 5;
-		PosX += IncX;
-	}
-
-	if (!isEqualBoard && ClubCardIsAnimationOn) {
-		//########### Record animations for the new card positions
-		remainingCards.forEach(copyCard => {
-			const originalCard = ClubCardGetOriginalCardByUniqueID(copyCard.UniqueID ?? "");
-			if (!originalCard) return;
-
-			const startPosition = { x: copyCard.CurrentX ?? 0, y: copyCard.CurrentY ?? 0, w: copyCard.CurrentW ?? 0 };
-			const endPosition = { x: originalCard.CurrentX ?? 0, y: originalCard.CurrentY ?? 0, w: originalCard.CurrentW ?? 0 };
-
-			ClubCardMoveCard(copyCard, 0, startPosition, endPosition, true, false, null, null, 100);
-		});
-	}
-
-	CCPlayer.RenderFullBoard = [...FullBoard];
-
-	for (let C of CCPlayer.RenderFullBoard) {
-		if (C.CurrentX === undefined || C.CurrentY === undefined || C.CurrentW === undefined) return;
-		ClubCardRenderCard(C, C.CurrentX, C.CurrentY, C.CurrentW, null, (CCPlayer.Control === "Player") ? "PlayerBoard" : "OpponentBoard");
-	}
-
-	// Puts a shadow over the board if not playing
-	MainCanvas.font = CommonGetFont(36);
-	if (CCPlayer.Index != ClubCardTurnIndex) DrawRect(X, Y, W, H, "#0000007F");
-}
-
-/**
- * Draw the club card player hand on screen, show only sleeves if not controlled by player
- * @param {ClubCardPlayer} CCPlayer - The club card player that draws it's hand
- * @param {number} X - The X on screen position
- * @param {number} Y - The Y on screen position
- * @param {number} W - The width of the game board
- * @param {number} H - The height of the game board
- * @returns {void} - Nothing
- */
-function ClubCardRenderHand(CCPlayer, X, Y, W, H) {
-	if ((CCPlayer == null) || (CCPlayer.Hand == null)) return;
-	const deckSelected = ClubCardGetOpponent(CCPlayer).FullDeck?.length > 1;
-	let PosX = Math.round(X + (W / 2) - (CCPlayer.Hand.length * W / 16));
-	let IncX = Math.round(W / 8);
-	if (PosX < X) {
-		PosX = X;
-		IncX = Math.round(W / CCPlayer.Hand.length);
-	}
-	for (let C of CCPlayer.Hand) {
-		const isSleeve = (CCPlayer.Control == "Player") ? null : (C.Revealed && deckSelected) ? null : ((CCPlayer.Control == "AI") ? 0 : CCPlayer.Sleeve);
-		const source = (CCPlayer.Control == "Player") ? "PlayerHand" : "OpponentHand";
-		ClubCardRenderCard(C, PosX + 5, Y + 5 + (H * 0.1), (W / 10) - 5, isSleeve, source);
-		PosX = PosX + IncX;
-	}
-}
-
-/**
- * Draw the discard pile on screen
- * @param {ClubCardPlayer} CCPlayer - The club card player that draws it's discard pile
- * @param {number} X - The X on screen position
- * @param {number} Y - The Y on screen position
- * @param {number} W - The width of the discard pile window
- * @param {number} H - The height of the discard pile window
- * @returns {void} - Nothing
- */
-function ClubCardRenderDiscardPile(CCPlayer, X, Y, W, H) {
-	if ((CCPlayer == null) || (CCPlayer.DiscardPile == null)) return;
-	let PosX = Math.round(X + (W / 2) - (CCPlayer.DiscardPile.length * W / 16));
-	let IncX = Math.round(W / 8);
-	if (PosX < X) {
-		PosX = X;
-		IncX = Math.round(W / CCPlayer.DiscardPile.length);
-	}
-	for (let C of CCPlayer.DiscardPile) {
-		ClubCardRenderCard(C, PosX + 5, Y + 5 + (H * 0.1), (W / 10) - 5, null, (CCPlayer.Control == "Player") ? "PlayerDiscardPile" : "OpponentDiscardPile");
-		PosX = PosX + IncX;
-	}
-}
-
-/**
- * Shows the status text on the bottom right
- * @param {string} Text - The status text to show
- * @returns {void} - Nothing
- */
-function ClubCardStatusText(Text) {
-	MainCanvas.font = CommonGetFont((ClubCardPopup == null) ? 26 : 32);
-	if (ClubCardPopup?.Mode == "DISCARDPILE" || ClubCardPending != null || ClubCardPopup?.Mode == "TIERSELECTION") {
-		DrawTextWrap(TextGet(Text), 1715, 900, 280, 100, "White");
-	} else if (Text == "OpponentPlaying" || Text == "WatchingGame") {
-		DrawTextWrap(TextGet(Text), 1715, 900, (ClubCardPopup == null) ? 190 : 280, 100, "White");
-	} else {
-		DrawTextWrap(TextGet(Text), 1715, 850, (ClubCardPopup == null) ? 190 : 280, 100, "White");
-	}
-	MainCanvas.font = CommonGetFont(36);
-}
-
-/**
- * Renders the right side panel
- * @returns {void} - Nothing
- */
-function ClubCardRenderPanel() {
-
-	// Draws the focused card, panel and log
-	DrawRect(1702, 0, 298, 1000, "#404040");
-	DrawRect(1700, 0, 2, 1000, "White");
-	if (ClubCardFocus != null) ClubCardRenderCard(ClubCardFocus, ClubCardFocusPosition.x, ClubCardFocusPosition.y, ClubCardFocusPosition.w);
-	if (document.getElementById("CCLog") == null) {
-		ElementCreateDiv("CCLog");
-		let Elem = document.getElementById("CCLog");
-		if (Elem) {
-			Elem.style.backgroundColor = "#000000";
-			Elem.style.overflowY = "auto";
-			Elem.style.whiteSpace = "pre-wrap";
-		}
-	} else {
-		if (ClubCardLog.length == 0) {
-			const Elem = document.getElementById("CCLog");
-			if (Elem) {
-				Elem.replaceChildren();
-			}
-		}
-	}
-	if (document.getElementById("CCChat") == null) {
-		ElementCreateInput("CCChat", "text", "", "100");
-		let Elem = document.getElementById("CCChat");
-		if (Elem) {
-
-			Elem.style.backgroundColor = "#FFFFFF";
-			Elem.style.color = "#000000";
-			Elem.setAttribute("placeholder", TextGet("ChatHere"));
-		}
-	}
-
-	ElementPositionFix("CCLog", 20, 1705, 5, 285, 725);
-	//old
-	//ElementPositionFix("CCLog", 20, 1705, (ClubCardFocus == null) ? 5 : 590, 285, (ClubCardFocus == null) ? 825 : 240);
-	ElementPosition("CCChat", 1849, 765, 286);
-
-	if (ClubCardRenderLog.length > 0) {
-		for (let messageLogItem of ClubCardRenderLog) {
-			// one style for all these types message
-			const isOneDivContainer = messageLogItem.MessageType == ClubCardMessageType.SYSTEM
-				|| messageLogItem.MessageType == ClubCardMessageType.PLAYERSMESSAGE
-				|| messageLogItem.MessageType == ClubCardMessageType.PREREQUISTITE
-				|| messageLogItem.MessageType == ClubCardMessageType.PLAYERSDISCONNECTED;
-			if (isOneDivContainer) {
-				ClubCardCreateOneDivContainer(messageLogItem);
-			}  else {
-				ClubCardCreateTurnDivContainer(messageLogItem);
-			}
-		}
-
-		ClubCardLog.push(...ClubCardRenderLog);
-		//Clear ClubCardRenderLog
-		ClubCardRenderLog = [];
-	}
-
-
-
-	if (ClubCardLogScroll) {
-		ElementScrollToEnd("CCLog");
-		ClubCardLogScroll = false;
-	}
-
-	// In deck popup mode
-	if ((ClubCardPopup != null) && (ClubCardPopup.Mode == "DECK")) {
-		ClubCardStatusText("SelectDeck");
-		return;
-	}
-
-	// If there's a pending card with a prerequisite
-	if (ClubCardPending != null) {
-		ClubCardRenderCard(ClubCardPending, 995, 400, 100);
-		if (ClubCardPopup?.Mode == "TifaActive") {
-			DrawButton(745, 475, 215, 50, TextGet("DrawThisCard"), "White");
-			DrawButton(745, 535, 215, 50, TextGet("SendToStreets"), "White");
-			ClubCardStatusText("SelectOption");
-			return;
-		}
-		ClubCardStatusText("SelectPrerequisite");
-		DrawButton(1805, 805, 90, 90, "", "White", "Screens/MiniGame/ClubCard/Button/CancelPending.png", TextGet("CancelPending"));
-
-		if (ClubCardCanSelectCard(ClubCardPlayer[ClubCardTurnIndex], ClubCardFocus))
-			if(!ClubCardIsAnimationOn || ClubCardFocus?.IsVisible) DrawButton(745, 505, 215, 50, TextGet("SelectCard"), "White");
-		return;
-	}
-
-	// Can concede/exit out of popup mode
-	if (ClubCardPopup == null && ClubCardPending == null) DrawButton(1905, 905, 90, 90, "", "White", "Screens/MiniGame/ClubCard/Button/Concede.png", TextGet(ClubCardIsPlaying() ? "Concede" : "StopWatch"));
-	if (ClubCardPopup == null && ClubCardPending == null) DrawButton(1905, 805, 90, 90, "", "White", "Icons/Introduction.png", TextGet("Info"));
-
-
-	// If we are waiting for deck selection
-	if(ClubCardGameEnded) {
-		ClubCardStatusText("GameEnded");
-	} else if ((ClubCardPlayer[0].FullDeck == null) || (ClubCardPlayer[0].FullDeck.length == 0) || (ClubCardPlayer[1].FullDeck == null) || (ClubCardPlayer[1].FullDeck.length == 0)) {
-		ClubCardStatusText("WaitingSelectDeck");
-		return;
-	}
-
-	// Draw the discard and bottom buttons and texts
-	if  (!ClubCardPopup) DrawButton(1805, 805, 90, 90, "", "White", "Screens/MiniGame/ClubCard/Button/DiscardPile.png", TextGet("DiscardPile"));
-	if ((ClubCardPopup == null) && (ClubCardPlayer[ClubCardTurnIndex].Control == "Player")) {
-		DrawButton(1805, 905, 90, 90, "", "White", "Screens/MiniGame/ClubCard/Button/Bankrupt.png", TextGet("Bankrupt"));
-		ClubCardDrawButton();
-		if (ClubCardFocus && ClubCardCanPlayCard(ClubCardPlayer[ClubCardTurnIndex], ClubCardFocus))
-			if(ClubCardFocus.IsVisible != false) DrawButton(745, 505, 215, 50, TextGet("PlayCard"), "White");
-		if (ClubCardFocus && ClubCardCanActiveEffect(ClubCardPlayer[ClubCardTurnIndex], ClubCardFocus))
-			if(ClubCardFocus.IsVisible != false) DrawButton(745, 505, 215, 50, TextGet("ActiveEffect"), "White");
-	} else if(ClubCardOptionSelection) {
-		ClubCardStatusText("SelectOption");
-	} else if(ClubCardInspection) {
-		ClubCardStatusText("InspectPile");
-		DrawButton(1805, 805, 90, 90, "", "White", "Screens/MiniGame/ClubCard/Button/CancelPending.png", TextGet("Close"));
-	} else if(ClubCardGameEnded) {
-		ClubCardStatusText("GameEnded");
-	} else if(ClubCardPopup?.Mode == "INFO") {
-		DrawButton(1705, 805, 90, 90, "", ClubCardColor[1], "", "Random Appartment Card");
-		DrawTextFit("t1", 1750, 850, 90, "Black", "Black");
-		DrawButton(1805, 805, 90, 90, "", ClubCardColor[2], "", "Random Cottage Card");
-		DrawTextFit("t2", 1850, 850, 90, "Black", "Black");
-
-		DrawButton(1905, 805, 90, 90, "", "White", "Screens/MiniGame/ClubCard/Button/CancelPending.png", TextGet("Close"));
-
-		DrawButton(1705, 905, 90, 90, "", ClubCardColor[3], "", "Random House Card");
-		DrawTextFit("t3", 1750, 950, 90, "Black", "Black");
-		DrawButton(1805, 905, 90, 90, "", ClubCardColor[4], "", "Random Mansion Card");
-		DrawTextFit("t4", 1850, 950, 90, "Black", "Black");
-
-		DrawButton(1905, 905, 90, 90, "", ClubCardColor[5], "", "Random Manor Card");
-		DrawTextFit("t5", 1950, 950, 90, "Black", "Black");
-
-
-	} else if (ClubCardPopup?.Mode == "TIERSELECTION") {
-		ClubCardStatusText("SelectOption");
-		DrawButton(1805, 805, 90, 90, "", "White", "Screens/MiniGame/ClubCard/Button/CancelPending.png", TextGet("CancelPending"));
-	} else if (!MiniGameEnded) {
-		ClubCardStatusText(ClubCardIsPlaying() ? "OpponentPlaying" : "WatchingGame");
-	}
-}
-
-/**
- * Function to display the Card Draw button
- * @returns {void} - Nothing
- */
-function ClubCardDrawButton() {
-	if (ClubCardTurnCardPlayed == 0 && ClubCardPlayer[0].Deck.length > 0) {
-		DrawButton(1705, 805, 90, 190, "", "White", "", TextGet("Draw"));
-		DrawImageResize("Screens/MiniGame/ClubCard/Sleeve/" + ClubCardPlayer[0].Sleeve + ".png", 1708, 808, 84, 184);
-		DrawImageResize("Screens/MiniGame/ClubCard/Frame/SleeveBorder.png", 1707, 807, 86, 186);
-		DrawImageResize("Screens/MiniGame/ClubCard/Frame/CountDisplay.png", 1706, 806, 88, 188);
-		if (ClubCardPlayer[0].Deck.length < 10) {
-			DrawTextFit("0"+ClubCardPlayer[0].Deck.length.toString(), 1750, 850, 25, "#c3facf");
-		} else {
-			DrawTextFit(ClubCardPlayer[0].Deck.length.toString(), 1750, 850, 25, "#c3facf");
-		}
-	} else {
-		DrawButton(1705, 805, 90, 190, "", "White", "", TextGet("CannotDraw"));
-		if (ClubCardPlayer[0].Deck.length > 0) {
-			DrawImageResize("Screens/MiniGame/ClubCard/Button/CancelPending.png", 1690, 836, 120, 136);
-		} else {
-			DrawImageResize("Icons/ClubCard/PlayerSlot0.png", 1675, 808, 148, 185);
+	// Fading glow, restarted on each new glow timer
+	const now = CommonTime();
+	const glowTimer = ((sleeve == null) && (card.GlowTimer != null) && (card.GlowTimer > now)) ? card.GlowTimer : null;
+	if (glowTimer !== state.glowTimer) {
+		state.glowTimer = glowTimer;
+		state.glowAnimation?.cancel();
+		state.glowAnimation = null;
+		const glow = /** @type {null | HTMLElement} */ (element.querySelector(".club-card-glow"));
+		if (glow && glowTimer != null) {
+			const remaining = glowTimer - now;
+			glow.style.setProperty("--glow-color", card.GlowColor ?? "#FFFFFF");
+			state.glowAnimation = glow.animate(
+				[{ opacity: Math.min(1, remaining / 10200) }, { opacity: 0 }],
+				{ duration: remaining, fill: "forwards" },
+			);
 		}
 	}
 }
 
+// #endregion
+
+// #region DOM refresh
+
+/** Updates the screen, must be called after any change to the game (clicks already do it) */
+function ClubCardRefresh() {
+	if (!document.getElementById(ClubCardIDs.root)) return;
+	const OldPlaces = ClubCardIsAnimationOn ? ClubCardGetCardPlaces() : null;
+	ClubCardSyncCards();
+	ClubCardSyncPanel();
+	if (OldPlaces) ClubCardSlideCards(OldPlaces);
+}
+
 /**
- * Function to create and add system or player messages to document.getElementById(“CCLog”).
- * @param {ClubCardMessage} MessageItem - Message
+ * Returns the cards on screen and their places, by UniqueID
+ * @returns {Map<string, { Elem: HTMLElement, Rect: DOMRect, Zone: null | HTMLElement, Location: undefined | string }>}
  */
-function ClubCardCreateOneDivContainer(MessageItem) {
-	const systemMessageBackground = "#04122a";
-	const playerMessageBackground = "#15171A";
-	const playersDisconnectedBackground = "#8B0000";
-	let divName = null;
-	let counter = 1;
-
-	if (MessageItem.MessageType == ClubCardMessageType.PREREQUISTITE) {
-		divName = "OneMessagePrerequisite";
-		const existingElement = document.getElementById(divName);
-		if (existingElement) existingElement.remove();
-	} else {
-		while (true) {
-			divName = `OneMessageDiv_Turn${MessageItem.TurnCounter}_${counter}`;
-			if (document.getElementById(divName) == null) break;
-			counter++;
-		}
+function ClubCardGetCardPlaces() {
+	/** @type {ReturnType<typeof ClubCardGetCardPlaces>} */
+	const Places = new Map();
+	const Cards = /** @type {NodeListOf<HTMLElement>} */ (document.querySelectorAll(`#${ClubCardIDs.root} .club-card[data-unique-id]`));
+	for (const Elem of Cards) {
+		if (Elem.closest("[data-away], [hidden]")) continue;
+		const Zone = /** @type {null | HTMLElement} */ (Elem.closest("[data-location]"));
+		Places.set(Elem.dataset.uniqueId ?? "", { Elem, Rect: Elem.getBoundingClientRect(), Zone, Location: Zone?.dataset.location });
 	}
+	return Places;
+}
 
-	/** @type {Partial<Record<ClubCardMessageType, string>>} */
-	const backgroundColors = {
-		[ClubCardMessageType.SYSTEM]: systemMessageBackground,
-		[ClubCardMessageType.PLAYERSDISCONNECTED]: playersDisconnectedBackground,
-	};
+/**
+ * Slides the cards that moved
+ * @param {ReturnType<typeof ClubCardGetCardPlaces>} OldPlaces
+ */
+function ClubCardSlideCards(OldPlaces) {
+	// Restarts unfinished slides
+	for (const { Elem } of OldPlaces.values())
+		for (const Slide of Elem.getAnimations()) Slide.cancel();
+	for (const [UniqueID, { Elem, Rect, Zone, Location }] of ClubCardGetCardPlaces()) {
+		const OldPlace = OldPlaces.get(UniqueID);
+		const Old = OldPlace?.Rect;
+		if (!Old || !Rect.width || ((Old.left == Rect.left) && (Old.top == Rect.top) && (Old.width == Rect.width))) continue;
+		const IsHandMove = (OldPlace.Zone == Zone) ? !Zone?.classList.contains("club-card-board") : (OldPlace.Location != Location);
+		if (IsHandMove && !ClubCardIsHandAnimationOn) continue;
+		Elem.animate([
+			{ transform: `translate(${Old.left - Rect.left}px, ${Old.top - Rect.top}px) scale(${Old.width / Rect.width})`, zIndex: 1 },
+			{ transform: "none", zIndex: 1 },
+		], { duration: 150, easing: "ease-in-out" });
+		// These wait for the focused card
+		if (Zone?.id == ClubCardIDs.focus)
+			for (const ID of [ClubCardIDs.cardAction, ClubCardIDs.keywords]) document.getElementById(ID)?.animate({ visibility: ["hidden", "hidden"] }, 150);
+		// Tifa's buttons wait for her
+		if ((Zone?.id == ClubCardIDs.pending) && (ClubCardPopup?.Mode == "TifaActive"))
+			document.getElementById(ClubCardIDs.popup)?.animate({ visibility: ["hidden", "hidden"] }, 150);
+	}
+}
 
+/**
+ * Sets an element's text if it changed
+ * @param {null | Element} Elem
+ * @param {string} Text
+ */
+function ClubCardSyncText(Elem, Text) {
+	if (Elem && (Elem.textContent !== Text)) Elem.textContent = Text;
+}
+
+/**
+ * Sets an attribute if it changed, null removes it
+ * @param {null | Element} Elem
+ * @param {string} Name
+ * @param {null | string} Value
+ */
+function ClubCardSyncAttribute(Elem, Name, Value) {
+	if (!Elem || (Elem.getAttribute(Name) === Value)) return;
+	if (Value == null) Elem.removeAttribute(Name);
+	else Elem.setAttribute(Name, Value);
+}
+
+/**
+ * Shrinks the button labels that are too long, they must be visible
+ * @param {Element} Root
+ */
+function ClubCardFitLabels(Root) {
+	Root.querySelectorAll(".button-label").forEach(ElementFitText);
+}
+
+/**
+ * Sets a button's label if it changed
+ * @param {null | HTMLElement} Button
+ * @param {string} Text
+ */
+function ClubCardSyncLabel(Button, Text) {
+	const Label = Button?.querySelector(".button-label");
+	if (!Label || (Label.textContent === Text)) return;
+	Label.textContent = Text;
+	Label.removeAttribute("style"); // Previous fitted size
+	ElementFitText(Label);
+}
+
+// #endregion
+
+// #region DOM log
+
+/**
+ * Adds a message to the log
+ * @param {ClubCardMessage} Message
+ */
+function ClubCardCreateLogMessage(Message) {
+	const Log = document.getElementById(ClubCardIDs.log);
+	if (!Log) return;
+
+	// Only the last prerequisite is shown
+	if (Message.MessageType == ClubCardMessageType.PREREQUISTITE) Log.querySelector(`[data-type="${Message.MessageType}"]`)?.remove();
+
+	/** @type {HTMLElement} */
+	let Parent = Log;
+	if (!ClubCardMessageTypesOutsideTurn.includes(Message.MessageType)) {
+		const Turn = `${Message.TurnCounter}_${Message.PlayerId}`;
+		const Turns = /** @type {NodeListOf<HTMLElement>} */ (Log.querySelectorAll(".club-card-log-turn"));
+		Parent = [...Turns].find(Elem => Elem.dataset.turn === Turn)
+			?? ElementCreate({ tag: "div", classList: ["club-card-log-turn"], dataAttributes: { turn: Turn }, parent: Log });
+	}
 	ElementCreate({
 		tag: "div",
-		style: {
-			"color": "white",
-			"background-color": backgroundColors[MessageItem.MessageType] ?? playerMessageBackground,
-			"margin-top": "2px",
-			"margin-bottom": "2px",
-			"border-top": "1px solid white",
-			"border-bottom": "1px solid white",
-			"border-radius": "5px",
-			"line-height": "1.4",
-			"overflow-wrap": "break-word",
+		classList: ["club-card-log-message"],
+		dataAttributes: { type: Message.MessageType },
+		children: ClubCardMessageGetHTML(Message),
+		parent: Parent,
+	});
+	ElementScrollToEnd(Log);
+}
+
+// #endregion
+
+// #region DOM popups
+
+/**
+ * Creates the current popup's elements
+ * @returns {void} - Nothing
+ */
+function ClubCardCreatePopupElement() {
+	ElementRemove(ClubCardIDs.popup);
+	const Table = document.getElementById(ClubCardIDs.table);
+	const Popup = ClubCardPopup;
+	if (!Table || !Popup) return;
+	const PopupElement = ElementCreate({
+		tag: "div",
+		attributes: { id: ClubCardIDs.popup, role: "dialog", "aria-label": Popup.Text },
+		// Messages go beside the focused card
+		dataAttributes: { mode: Popup.Mode, beside: (Popup.Mode == "TEXT") && (ClubCardFocus != null) },
+		children: ClubCardPopupContent[Popup.Mode](Popup),
+	});
+	const Under = (Popup.Mode == "DISCARDPILE") || (Popup.Mode == "SEARCH");
+	Table.insertBefore(PopupElement, Under ? document.getElementById(ClubCardIDs.focus) : null);
+	ClubCardFitLabels(PopupElement);
+}
+
+/**
+ * Creates the TEXT (one button) or YESNO (two buttons) popup
+ * @param {ClubCardPopupType} Popup - The popup to show
+ * @returns {HTMLOptions<any>["children"]}
+ */
+function ClubCardCreateMessagePopup(Popup) {
+	const Buttons = [ElementButton.Create(null, () => Popup.Function1?.(), { label: Popup.Button1 ?? "" })];
+	if (Popup.Mode == "YESNO") Buttons.push(ElementButton.Create(null, () => Popup.Function2?.(), { label: Popup.Button2 ?? "" }));
+	return [{
+		tag: "div",
+		classList: ["club-card-popup-box", "club-card-popup-message"],
+		children: [
+			{ tag: "p", children: [Popup.Text ?? ""] },
+			{ tag: "div", classList: ["club-card-popup-buttons"], children: Buttons },
+		],
+	}];
+}
+
+/**
+ * Creates the DECK popup, to pick a deck before the game starts
+ * @returns {HTMLOptions<any>["children"]}
+ */
+function ClubCardCreateDeckPopup() {
+	return [
+		{
+			tag: "div",
+			classList: ["club-card-popup-box", "club-card-popup-default-decks"],
+			children: [
+				{ tag: "h2", children: [TextGet("Default Decks")] },
+				ElementDropdown.Create(null, Object.keys(ClubCardBuilderDefaultDecksList), function () {
+					ClubCardDefaultSelection = /** @type {ClubCardDefaultDecks} */ (this.value);
+				}),
+				ElementButton.Create(null, () => { ClubCardUsePrecon = true; ClubCardLoadDeckNumber(-1); }, { label: TextGet("Play Precon") }),
+			],
 		},
-		attributes: {
-			id: divName,
+		{
+			tag: "div",
+			classList: ["club-card-popup-box", "club-card-popup-decks"],
+			children: [
+				{ tag: "h2", children: [TextGet("Your Decks")] },
+				{
+					tag: "div",
+					classList: ["club-card-popup-deck-list"],
+					children: CommonRange(0, 9).map(Deck => ElementButton.Create(null, () => ClubCardLoadDeckNumber(Deck), { label: ClubCardBuilderGetDeckName(Deck) })),
+				},
+			],
 		},
-		children: ClubCardMessageGetHTML(MessageItem),
-		parent: ElementWrap("CCLog"),
+	];
+}
+
+/**
+ * Creates the TIERSELECTION popup (SelectATier prerequisite)
+ * @returns {HTMLOptions<any>["children"]}
+ */
+function ClubCardCreateTierPopup() {
+	return [{
+		tag: "div",
+		classList: ["club-card-popup-box", "club-card-popup-tiers"],
+		children: CommonRange(1, 5).map(Tier => ({
+			tag: "div",
+			classList: ["club-card-popup-tier"],
+			children: [
+				{ tag: "img", attributes: { src: `Screens/MiniGame/ClubCard/Frame/Member${Tier}.png`, alt: "" } },
+				ElementButton.Create(null, () => {
+					ClubCardTierSelection = Tier;
+					ClubCardDestroyPopup();
+					ClubCardClickPlayCard(false);
+				}, { label: TextGet("SelectTier").replace("NUMBER", Tier.toString()) }),
+			],
+		})),
+	}];
+}
+
+/**
+ * Creates the TifaActive popup: draw the top deck card or send it to the streets
+ * @returns {HTMLOptions<any>["children"]}
+ */
+function ClubCardCreateTifaPopup() {
+	return [
+		ElementButton.Create(null, () => ClubCardTifaSelection(ClubCardPlayer[ClubCardTurnIndex], "Draw"), { label: TextGet("DrawThisCard") }),
+		ElementButton.Create(null, () => ClubCardTifaSelection(ClubCardPlayer[ClubCardTurnIndex], "Streets"), { label: TextGet("SendToStreets") }),
+	];
+}
+
+/**
+ * Picks a random card of a tier for the INFO popup
+ * @param {number} Tier - The tier (1 to 5), tier 1 also includes the cards without a required level
+ * @returns {void} - Nothing
+ */
+function ClubCardInfoPickRandomCard(Tier) {
+	const Cards = ClubCardList.filter(Card => (Tier == 1) ? ((Card.RequiredLevel === undefined) || (Card.RequiredLevel <= 1)) : (Card.RequiredLevel == Tier));
+	ClubCardRandomCardName = Cards[Math.floor(Math.random() * Cards.length)].Name;
+}
+
+/**
+ * Creates the INFO popup
+ * @returns {HTMLOptions<any>["children"]}
+ */
+function ClubCardCreateInfoPopup() {
+	if (!ClubCardRandomCardName) ClubCardInfoPickRandomCard(1);
+	const Card = ClubCardGetCopyCardByName(ClubCardRandomCardName);
+
+	/** @type {[image: string, value: undefined | number, title: string, descriptions: string[]][]} */
+	const Rows = [
+		["Fame", Card.FamePerTurn || undefined, "InfoFameTitle", ["InfoFameDescription1", "InfoFameDescription2", "InfoFameDescription3"]],
+		["Money", Card.MoneyPerTurn || undefined, "InfoMoneyTitle", ["InfoMoneyDescription1", "InfoMoneyDescription2"]],
+		["Level", CommonIsNumeric(Card.RequiredLevel) ? Card.RequiredLevel : undefined, "InfoBuildingTiersTitle", ["InfoBuildingTiersDescription1", "InfoBuildingTiersDescription2", "InfoBuildingTiersDescription3"]],
+		["Liability", undefined, "InfoLiabilitiesTitle", ["InfoLiabilitiesDescription1"]],
+		["DiscardPile", undefined, "InfoStreetsTitle", ["InfoStreetsDescription1"]],
+	];
+
+	return [{
+		tag: "div",
+		classList: ["club-card-popup-box", "club-card-popup-info", "club-card-tier"],
+		dataAttributes: { level: Card.RequiredLevel ?? 1 },
+		children: [
+			{
+				tag: "div",
+				classList: ["club-card-popup-info-rows"],
+				children: [
+					{ tag: "h2", children: [TextGet("InfoPopupTitle")] },
+					...Rows.flatMap(([Image, Value, Title, Descriptions]) => /** @type {HTMLOptions<any>[]} */ ([
+						{
+							tag: "div",
+							classList: ["club-card-popup-info-icon"],
+							children: [
+								{ tag: "img", attributes: { src: `Screens/MiniGame/ClubCard/Info/${Image}.png`, alt: "" } },
+								(Value != null) ? { tag: "span", children: [Value.toString()] } : null,
+							],
+						},
+						{ tag: "h3", children: [TextGet(Title) + ":"] },
+						{ tag: "div", children: Descriptions.map(Description => TextGet(Description)).filter(Text => Text).map(Text => ({ tag: "p", children: [Text] })) },
+					])),
+				],
+			},
+			{ tag: "div", classList: ["club-card-popup-info-card"], children: [ClubCardCreateCardElement(Card, { location: "Popup" })] },
+		],
+	}];
+}
+
+/**
+ * Creates the DISCARDPILE popup
+ * @returns {HTMLOptions<any>["children"]}
+ */
+function ClubCardCreateDiscardPilePopup() {
+	/** @type {(Text: string, CCPlayer: ClubCardPlayer) => string} */
+	const GetTitle = (Text, CCPlayer) => TextGet(ClubCardIsPlaying() ? Text : "PlayerStreets").replace("PLAYERNAME", CharacterNickname(CCPlayer.Character));
+	return [
+		{ tag: "div", classList: ["club-card-popup-box", "club-card-popup-streets"], children: [
+			{ tag: "h2", children: [GetTitle("OpponentStreets", ClubCardPlayer[1])] },
+			{ tag: "div", attributes: { id: ClubCardIDs.discardPile1 }, classList: ["club-card-zone"] },
+		] },
+		{ tag: "div", classList: ["club-card-popup-box", "club-card-popup-streets"], children: [
+			{ tag: "h2", children: [GetTitle("YourStreets", ClubCardPlayer[0])] },
+			{ tag: "div", attributes: { id: ClubCardIDs.discardPile0 }, classList: ["club-card-zone"] },
+		] },
+	];
+}
+
+/**
+ * Creates the SEARCH popup
+ * @returns {HTMLOptions<any>["children"]}
+ */
+function ClubCardCreateSearchPopup() {
+	return [{
+		tag: "div",
+		classList: ["club-card-popup-box", "club-card-popup-search"],
+		children: [{ tag: "div", attributes: { id: ClubCardIDs.searchPool }, classList: ["club-card-zone"] }],
+	}];
+}
+
+// #endregion
+
+// #region DOM panel
+
+/**
+ * Creates the side panel
+ * @returns {HTMLOptions<"div">}
+ */
+function ClubCardCreatePanel() {
+	return {
+		tag: "div",
+		attributes: { id: ClubCardIDs.panel },
+		children: [
+			{ tag: "div", attributes: { id: ClubCardIDs.log, role: "log" } },
+			{ tag: "input", attributes: { id: ClubCardIDs.chat, type: "text", maxlength: 100, placeholder: TextGet("ChatHere"), "aria-label": TextGet("ChatHere") } },
+			{ tag: "div", attributes: { id: ClubCardIDs.buttons }, children: ClubCardCreatePanelButtons() },
+		],
+	};
+}
+
+/**
+ * Creates the panel buttons and the status text
+ * @returns {HTMLOptions<any>["children"]}
+ */
+function ClubCardCreatePanelButtons() {
+	return [
+		{ tag: "p", attributes: { id: ClubCardIDs.status, role: "status" } },
+		// The deck with its card count, or a "can't draw" image
+		ElementButton.Create(ClubCardIDs.draw, () => ClubCardStartTurn(ClubCardStartTurnType.DRAWENDTURN), { tooltip: "" }, {
+			button: {
+				children: [
+					{ tag: "img", classList: ["club-card-draw-sleeve"], attributes: { alt: "" } },
+					{ tag: "img", classList: ["club-card-draw-border"], attributes: { src: "Screens/MiniGame/ClubCard/Frame/SleeveBorder.png", alt: "" } },
+					{ tag: "img", classList: ["club-card-draw-count-display"], attributes: { src: "Screens/MiniGame/ClubCard/Frame/CountDisplay.png", alt: "" } },
+					{ tag: "span", classList: ["club-card-draw-count"] },
+					{ tag: "img", classList: ["club-card-draw-cannot"], attributes: { src: "Screens/MiniGame/ClubCard/Button/CancelPending.png", alt: "" } },
+					{ tag: "img", classList: ["club-card-draw-empty"], attributes: { src: "Icons/ClubCard/PlayerSlot0.png", alt: "" } },
+				],
+			},
+		}),
+		ElementButton.Create(ClubCardIDs.discardPile, () => {
+			ClubCardFocus = null;
+			ClubCardCreatePopup("DISCARDPILE");
+		}, { image: "Screens/MiniGame/ClubCard/Button/DiscardPile.png", tooltip: TextGet("DiscardPile") }),
+		ElementButton.Create(ClubCardIDs.cancel, ClubCardClickCancel, { image: "Screens/MiniGame/ClubCard/Button/CancelPending.png", tooltip: "" }),
+		ElementButton.Create(ClubCardIDs.info, () => ClubCardCreatePopup("INFO"), { image: "Icons/Introduction.png", tooltip: TextGet("Info") }),
+		ElementButton.Create(ClubCardIDs.closeInfo, ClubCardDestroyPopup, { image: "Screens/MiniGame/ClubCard/Button/CancelPending.png", tooltip: TextGet("Close") }),
+		ElementButton.Create(ClubCardIDs.bankrupt, () => {
+			ClubCardCreatePopup("YESNO", { Text: TextGet("ConfirmBankrupt"), Button1: TextGet("Yes"), Button2: TextGet("No"), Function1: ClubCardStartTurn, Function2: ClubCardDestroyPopup });
+		}, { image: "Screens/MiniGame/ClubCard/Button/Bankrupt.png", tooltip: TextGet("Bankrupt") }),
+		ElementButton.Create(ClubCardIDs.concede, () => {
+			ClubCardCreatePopup("YESNO", { Text: TextGet(ClubCardIsPlaying() ? "ConfirmConcede" : "ConfirmExit"), Button1: TextGet("Yes"), Button2: TextGet("No"), Function1: ClubCardConcede, Function2: ClubCardDestroyPopup });
+		}, { image: "Screens/MiniGame/ClubCard/Button/Concede.png", tooltip: "" }),
+		// INFO popup
+		...CommonRange(1, 5).map(Tier => ElementButton.Create(ClubCardIDs.tier + Tier, () => {
+			ClubCardInfoPickRandomCard(Tier);
+			ClubCardCreatePopupElement();
+		}, { label: "t" + Tier, tooltip: TextGet("RandomTierCard").replace("TIER", TextGet("Level" + Tier)) }, {
+			button: { classList: ["club-card-tier"], dataAttributes: { level: Tier } },
+		})),
+	];
+}
+
+/**
+ * Creates the name, fame, cards played, money and level shown above a player's board
+ * @param {string} id - The row ID
+ * @returns {HTMLOptions<"div">}
+ */
+function ClubCardCreatePlayerInfo(id) {
+	return {
+		tag: "div",
+		attributes: { id },
+		classList: ["club-card-player-info", "club-card-tier"],
+		children: [
+			{ tag: "div", children: [{ tag: "span", classList: ["club-card-player-info-name"] }] },
+			{ tag: "div", children: [{ tag: "span", classList: ["club-card-player-info-fame"] }] },
+			{ tag: "div", children: [{ tag: "span", classList: ["club-card-player-info-play"] }] },
+			{ tag: "div", children: [{ tag: "span", classList: ["club-card-player-info-money"] }] },
+			{ tag: "div", children: [
+				{ tag: "span", classList: ["club-card-player-info-level"] },
+				{ tag: "img", classList: ["club-card-player-info-liability-icon"], attributes: { alt: "" } },
+				{ tag: "span", classList: ["club-card-player-info-liability"] },
+			] },
+		],
+	};
+}
+
+/**
+ * Updates the panel and the player info rows
+ * @returns {void} - Nothing
+ */
+function ClubCardSyncPanel() {
+	const Popup = ClubCardPopup?.Mode;
+	const TurnPlayer = ClubCardPlayer[ClubCardTurnIndex];
+	const DecksPicked = ClubCardDecksPicked();
+	const NoPopupOrPending = (ClubCardPopup == null) && (ClubCardPending == null);
+	const MyTurn = NoPopupOrPending && DecksPicked && (TurnPlayer.Control == "Player");
+
+	ElementWrap(ClubCardIDs.concede)?.toggleAttribute("hidden", !NoPopupOrPending);
+	ClubCardSyncText(document.getElementById(ClubCardIDs.concede + "-tooltip"), TextGet(ClubCardIsPlaying() ? "Concede" : "StopWatch"));
+	ElementWrap(ClubCardIDs.info)?.toggleAttribute("hidden", !NoPopupOrPending);
+	ElementWrap(ClubCardIDs.discardPile)?.toggleAttribute("hidden", !(NoPopupOrPending && DecksPicked));
+	const CanCancel = (ClubCardPending != null) ? ((Popup == null) || (Popup == "SEARCH")) : ((Popup == "DISCARDPILE") || (Popup == "TIERSELECTION"));
+	ElementWrap(ClubCardIDs.cancel)?.toggleAttribute("hidden", !CanCancel);
+	ClubCardSyncText(document.getElementById(ClubCardIDs.cancel + "-tooltip"), TextGet((Popup == "DISCARDPILE") ? "Close" : "CancelPending"));
+	ElementWrap(ClubCardIDs.bankrupt)?.toggleAttribute("hidden", !MyTurn);
+	ElementWrap(ClubCardIDs.closeInfo)?.toggleAttribute("hidden", Popup != "INFO");
+	for (const Tier of CommonRange(1, 5)) ElementWrap(ClubCardIDs.tier + Tier)?.toggleAttribute("hidden", Popup != "INFO");
+	ClubCardSyncDrawButton(MyTurn);
+
+	// Homeroom stops players leveling up
+	const CanLevelUp = DecksPicked && (ClubCardPopup == null) && (TurnPlayer.Control == "Player")
+		&& (TurnPlayer.Level < ClubCardLevelCost.length - 1) && (TurnPlayer.Money >= ClubCardCalculateLevelCost(TurnPlayer))
+		&& !(ClubCardEventNameIsInEvents(ClubCardPlayer[0], "Homeroom") || ClubCardEventNameIsInEvents(ClubCardPlayer[1], "Homeroom"));
+	const LevelUp = ElementWrap(ClubCardIDs.levelUp);
+	LevelUp?.toggleAttribute("hidden", !CanLevelUp);
+	if (CanLevelUp) ClubCardSyncLabel(LevelUp, TextGet("UpgradeToLevel" + (TurnPlayer.Level + 1).toString()).replace("MONEYAMOUNT", ClubCardCalculateLevelCost(TurnPlayer).toString()));
+
+	ClubCardSyncCardAction(MyTurn);
+	ClubCardSyncStatus(DecksPicked);
+	ClubCardSyncPlayerInfo(ClubCardIDs.playerInfo0, ClubCardPlayer[0], false);
+	ClubCardSyncPlayerInfo(ClubCardIDs.playerInfo1, ClubCardPlayer[1], true);
+}
+
+/**
+ * Updates the draw button: the deck and its count, or a "can't draw" image
+ * @param {boolean} Shown - Whether the button is shown
+ * @returns {void} - Nothing
+ */
+function ClubCardSyncDrawButton(Shown) {
+	const Button = ElementWrap(ClubCardIDs.draw);
+	Button?.toggleAttribute("hidden", !Shown);
+	if (!Button || !Shown) return;
+	const Deck = ClubCardPlayer[0].Deck;
+	const CanDraw = (ClubCardTurnCardPlayed == 0) && (Deck.length > 0);
+	Button.dataset.state = CanDraw ? "draw" : (Deck.length > 0) ? "cannot" : "empty";
+	ClubCardSyncText(document.getElementById(ClubCardIDs.draw + "-tooltip"), TextGet(CanDraw ? "Draw" : "CannotDraw"));
+	ClubCardSyncAttribute(Button.querySelector(".club-card-draw-sleeve"), "src", `Screens/MiniGame/ClubCard/Sleeve/${ClubCardPlayer[0].Sleeve}.png`);
+	ClubCardSyncText(Button.querySelector(".club-card-draw-count"), Deck.length.toString().padStart(2, "0"));
+}
+
+/**
+ * Updates the card action button: Select Card for a pending card, else Play Card or Activate Effect
+ * @param {boolean} MyTurn - Whether it's the player's turn, with no popup and no pending card
+ * @returns {void} - Nothing
+ */
+function ClubCardSyncCardAction(MyTurn) {
+	const Focus = ClubCardFocus;
+	const TurnPlayer = ClubCardPlayer[ClubCardTurnIndex];
+	/** @type {null | "SelectCard" | "PlayCard" | "ActiveEffect"} */
+	let Action = null;
+	if (Focus && ClubCardPending && ((ClubCardPopup == null) || (ClubCardPopup.Mode == "SEARCH"))) {
+		if (ClubCardCanSelectCard(TurnPlayer, Focus)) Action = "SelectCard";
+	} else if (Focus && MyTurn) {
+		if (ClubCardCanPlayCard(TurnPlayer, Focus)) Action = "PlayCard";
+		else if (ClubCardCanActiveEffect(TurnPlayer, Focus)) Action = "ActiveEffect";
+	}
+	const Button = ElementWrap(ClubCardIDs.cardAction);
+	Button?.toggleAttribute("hidden", Action == null);
+	ClubCardSyncAttribute(Button, "data-action", Action);
+	if (Action) ClubCardSyncLabel(Button, TextGet(Action));
+}
+
+/**
+ * Updates the status text, placed and sized depending on the buttons and popup shown
+ * @param {boolean} DecksPicked - Whether both players have picked their deck
+ * @returns {void} - Nothing
+ */
+function ClubCardSyncStatus(DecksPicked) {
+	const Popup = ClubCardPopup?.Mode;
+	let Status = "";
+	if (Popup == "DECK") Status = "SelectDeck";
+	else if (ClubCardPending) Status = (Popup == "TifaActive") ? "SelectOption" : "SelectPrerequisite";
+	else if (ClubCardGameEnded) Status = "GameEnded";
+	else if (!DecksPicked) Status = "WaitingSelectDeck";
+	else if ((Popup == null) && (ClubCardPlayer[ClubCardTurnIndex].Control == "Player")) Status = "";
+	else if (ClubCardOptionSelection) Status = "SelectOption";
+	else if (ClubCardInspection) Status = "InspectPile";
+	else if (Popup == "TIERSELECTION") Status = "SelectOption";
+	else if ((Popup != "INFO") && !MiniGameEnded) Status = ClubCardIsPlaying() ? "OpponentPlaying" : "WatchingGame";
+
+	const Elem = document.getElementById(ClubCardIDs.status);
+	const BelowButton = (Popup == "DISCARDPILE") || (ClubCardPending != null) || (Popup == "TIERSELECTION");
+	ClubCardSyncText(Elem, Status ? TextGet(Status) : "");
+	Elem?.toggleAttribute("data-low", BelowButton || (Status == "OpponentPlaying") || (Status == "WatchingGame"));
+	Elem?.toggleAttribute("data-wide", BelowButton || (ClubCardPopup != null));
+	Elem?.toggleAttribute("data-large", ClubCardPopup != null);
+}
+
+/**
+ * Updates a player's info row
+ * @param {string} ID - The row ID
+ * @param {ClubCardPlayer} CCPlayer - The player
+ * @param {boolean} Mirror - Whether it's the top board (the cards played only show on the bottom one)
+ * @returns {void} - Nothing
+ */
+function ClubCardSyncPlayerInfo(ID, CCPlayer, Mirror) {
+	const Row = document.getElementById(ID);
+	if (!Row) return;
+	/** @param {undefined | number} Value */
+	const PerTurn = (Value) => ((Value != null) && (Value != 0)) ? " (" + ((Value > 0) ? "+" : "") + Value.toString() + ")" : "";
+	const Fame = Row.querySelector(".club-card-player-info-fame");
+	const Money = Row.querySelector(".club-card-player-info-money");
+	const Level = Row.querySelector(".club-card-player-info-level");
+	const LiabilityText = Row.querySelector(".club-card-player-info-liability");
+	const LiabilityIcon = Row.querySelector(".club-card-player-info-liability-icon");
+	const Liability = ClubCardGroupIsOnBoard(CCPlayer, "Liability");
+	const MaxTier = CCPlayer.Level >= ClubCardLevelCost.length - 1;
+
+	Row.dataset.level = CCPlayer.Level.toString();
+	ClubCardSyncText(Row.querySelector(".club-card-player-info-name"), CharacterNickname(CCPlayer.Character));
+	ClubCardSyncText(Fame, TextGet("Fame") + ": " + CCPlayer.Fame + PerTurn(CCPlayer.LastFamePerTurn));
+	Fame?.toggleAttribute("data-negative", CCPlayer.Fame < 0);
+	ClubCardSyncText(Row.querySelector(".club-card-player-info-play"), Mirror ? "" : TextGet("CardsPlayed") + ": " + ((CCPlayer.Index == ClubCardTurnIndex) ? ClubCardTurnCardPlayed : 0) + " / " + ClubCardTurnPlayableCardCount(CCPlayer));
+	ClubCardSyncText(Money, TextGet("Money") + ": " + CCPlayer.Money + PerTurn(CCPlayer.LastMoneyPerTurn));
+	Money?.toggleAttribute("data-negative", CCPlayer.Money < 0);
+	ClubCardSyncAttribute(Money, "data-tip", MaxTier ? TextGet("TooltipMaxTier") : TextGet("TooltipNextTierCost").replace("MONEYAMOUNT", ClubCardCalculateLevelCost(CCPlayer).toString()));
+	ClubCardSyncText(Level, TextGet("Level" + CCPlayer.Level) + " (" + CCPlayer.Board.length + " / " + ClubCardLevelLimit[CCPlayer.Level] + ")");
+	ClubCardSyncAttribute(Level, "data-tip", MaxTier ? TextGet("TooltipMaxTier") : TextGet("TooltipNextTierSlots").replace("AMOUNT", ClubCardLevelLimit[CCPlayer.Level + 1].toString()));
+
+	LiabilityText?.toggleAttribute("hidden", !Liability);
+	LiabilityIcon?.toggleAttribute("hidden", !Liability);
+	if (!Liability) return;
+	ClubCardSyncAttribute(LiabilityIcon, "src", `Screens/MiniGame/ClubCard/Bubble/Liability${CCPlayer.Level}.png`);
+	ClubCardSyncText(LiabilityText, "(" + ClubCardGroupOnBoardCount(CCPlayer, "Liability") + " / " + ClubCardLiabilityLimit[CCPlayer.Level] + ")");
+	ClubCardSyncAttribute(LiabilityText, "data-tip", TextGet("TooltipLiabilityLimit"));
+}
+
+// #endregion
+
+// #region DOM cards
+
+/**
+ * Returns TRUE if both players have picked their deck
+ * @returns {boolean}
+ */
+function ClubCardDecksPicked() {
+	return (ClubCardPlayer[0].FullDeck?.length > 0) && (ClubCardPlayer[1].FullDeck?.length > 0);
+}
+
+/**
+ * Returns TRUE if the card is focused or pending
+ * @param {ClubCard} Card
+ * @returns {boolean}
+ */
+function ClubCardIsShownLarger(Card) {
+	return [ClubCardFocus, ClubCardPending].some(Shown => (Shown != null) && (Shown.UniqueID === Card.UniqueID));
+}
+
+/**
+ * Creates the table, in stacking order
+ * @returns {HTMLOptions<"div">}
+ */
+function ClubCardCreateTable() {
+	return {
+		tag: "div",
+		attributes: { id: ClubCardIDs.table },
+		children: [
+			{ tag: "div", attributes: { id: ClubCardIDs.side1 }, classList: ["club-card-side"], children: [
+				{ tag: "div", attributes: { id: ClubCardIDs.hand1 }, classList: ["club-card-zone", "club-card-hand"] },
+				{ tag: "div", attributes: { id: ClubCardIDs.board1 }, classList: ["club-card-zone", "club-card-board"] },
+				ClubCardCreatePlayerInfo(ClubCardIDs.playerInfo1),
+			] },
+			{ tag: "div", attributes: { id: ClubCardIDs.side0 }, classList: ["club-card-side"], children: [
+				ClubCardCreatePlayerInfo(ClubCardIDs.playerInfo0),
+				{ tag: "div", attributes: { id: ClubCardIDs.board0 }, classList: ["club-card-zone", "club-card-board"] },
+				{ tag: "div", attributes: { id: ClubCardIDs.hand0 }, classList: ["club-card-zone", "club-card-hand"] },
+			] },
+			ElementButton.Create(ClubCardIDs.levelUp, () => ClubCardStartTurn(ClubCardStartTurnType.UPGRADELEVEL), { label: "" }),
+			ElementButton.Create(ClubCardIDs.focus, ClubCardClickFocusCard, { noStyling: true }),
+			{ tag: "div", attributes: { id: ClubCardIDs.keywords }, classList: ["club-card-keywords"] },
+			{ tag: "div", attributes: { id: ClubCardIDs.pending } },
+			ElementButton.Create(ClubCardIDs.cardAction, ClubCardClickCardAction, { label: "" }),
+		],
+	};
+}
+
+/**
+ * Updates all the cards
+ * @returns {void} - Nothing
+ */
+function ClubCardSyncCards() {
+	ClubCardSyncSide(ClubCardIDs.side0, ClubCardIDs.board0, ClubCardIDs.hand0, ClubCardPlayer[0]);
+	ClubCardSyncSide(ClubCardIDs.side1, ClubCardIDs.board1, ClubCardIDs.hand1, ClubCardPlayer[1]);
+	if (ClubCardPopup?.Mode == "DISCARDPILE") {
+		ClubCardSyncZone(ClubCardIDs.discardPile0, ClubCardPlayer[0].DiscardPile, (ClubCardPlayer[0].Control == "Player") ? "PlayerDiscardPile" : "OpponentDiscardPile");
+		ClubCardSyncZone(ClubCardIDs.discardPile1, ClubCardPlayer[1].DiscardPile, (ClubCardPlayer[1].Control == "Player") ? "PlayerDiscardPile" : "OpponentDiscardPile");
+	}
+	if (ClubCardPopup?.Mode == "SEARCH") ClubCardSyncZone(ClubCardIDs.searchPool, ClubCardPopup.CardsPool ?? [], "Popup");
+	ClubCardSyncCardHolder(ClubCardIDs.focus, ClubCardFocus, { detailed: true });
+	ClubCardSyncCardHolder(ClubCardIDs.pending, ClubCardPending);
+	document.getElementById(ClubCardIDs.keywords)?.replaceChildren(...ClubCardCreateKeywordBoxes(ClubCardFocus));
+}
+
+/**
+ * Updates a player's board and hand
+ * @param {string} SideID
+ * @param {string} BoardID
+ * @param {string} HandID
+ * @param {ClubCardPlayer} CCPlayer
+ */
+function ClubCardSyncSide(SideID, BoardID, HandID, CCPlayer) {
+	const IsPlayer = CCPlayer.Control == "Player";
+	// No shadow while selecting a card, it can be on both sides
+	document.getElementById(SideID)?.toggleAttribute("data-shadow", (CCPlayer.Index != ClubCardTurnIndex) && (ClubCardPending == null));
+	ClubCardSyncZone(BoardID, [...CCPlayer.Board, ...CCPlayer.Event], IsPlayer ? "PlayerBoard" : "OpponentBoard");
+	const RevealedShown = ClubCardGetOpponent(CCPlayer).FullDeck?.length > 1;
+	const Sleeve = IsPlayer ? null : (CCPlayer.Control == "AI") ? 0 : CCPlayer.Sleeve;
+	ClubCardSyncZone(HandID, CCPlayer.Hand, IsPlayer ? "PlayerHand" : "OpponentHand", (Card) => (Card.Revealed && RevealedShown) ? null : Sleeve);
+}
+
+/**
+ * Shows a row of cards in a zone, keeping the elements already shown (matched by UniqueID)
+ * @param {string} ID - The zone ID
+ * @param {readonly ClubCard[]} Cards - The cards to show
+ * @param {string} Location - Where the cards are, given to the clicked card
+ * @param {null | ((Card: ClubCard) => null | number)} [GetSleeve] - Returns the sleeve to show, if any
+ * @returns {void} - Nothing
+ */
+function ClubCardSyncZone(ID, Cards, Location, GetSleeve = null) {
+	const Zone = document.getElementById(ID);
+	if (!Zone) return;
+	Zone.dataset.location = Location;
+
+	/** @type {Map<undefined | string, HTMLElement>} */
+	const OldSlots = new Map();
+	for (const Slot of /** @type {HTMLCollectionOf<HTMLElement>} */ (Zone.children)) OldSlots.set(Slot.dataset.slot, Slot);
+	const Slots = Cards.map(Card => {
+		const Slot = OldSlots.get(Card.UniqueID) ?? ClubCardCreateZoneSlot(Card);
+		OldSlots.delete(Card.UniqueID);
+		return Slot;
+	});
+	if ((Slots.length != Zone.children.length) || Slots.some((Slot, Index) => Slot !== Zone.children[Index])) Zone.replaceChildren(...Slots);
+
+	const TurnPlayer = ClubCardPlayer[ClubCardTurnIndex];
+	// Highlights the valid targets of the pending card
+	const Targeting = (ClubCardPending != null) && (ClubCardPopup == null);
+	// Highlights the cards the player can play on their turn
+	const Playing = (Location == "PlayerHand") && (ClubCardPopup == null) && (ClubCardPending == null) && ClubCardDecksPicked() && (TurnPlayer.Control == "Player");
+	Cards.forEach((Card, Index) => {
+		const Button = /** @type {HTMLButtonElement} */ (Slots[Index].firstElementChild);
+		const Sleeve = GetSleeve ? GetSleeve(Card) : null;
+		// Leaves an empty place to slide back to
+		Slots[Index].toggleAttribute("data-away", ClubCardIsAnimationOn && ClubCardIsShownLarger(Card));
+		Button.disabled = Sleeve != null;
+		ClubCardUpdateCardElement(/** @type {HTMLElement} */ (Button.firstElementChild), Card, {
+			location: Location,
+			sleeve: Sleeve,
+			targetable: Targeting && (Sleeve == null) && ClubCardCanSelectCard(TurnPlayer, { ...Card, Location }),
+			playable: Playing && ClubCardCanPlayCard(TurnPlayer, { ...Card, Location }),
+		});
 	});
 }
 
 /**
- * Function for creating and filling a container with all objects for a stroke by index.
- * @param {ClubCardMessage} MessageItem - Message
+ * Creates a card's place in a zone
+ * @param {ClubCard} Card
+ * @returns {HTMLDivElement}
  */
-function ClubCardCreateTurnDivContainer(MessageItem) {
-	//const MainTurnContainerBackgound = "#15171A";
-	const ActionSeparatorBackgound = "#2E2E2E";
-	const StartTurnTextColor = "#FF9999";
-
-	const turnDivName = `TurnDiv_Turn${MessageItem.TurnCounter}_${MessageItem.PlayerId}`;
-	if (document.getElementById(turnDivName) == null) {
-		ElementCreate({
-			tag: "div",
-			style: {
-				"margin-top": "10px",
-				"margin-bottom": "10px",
-				"border-top": "1px solid white",
-				"border-bottom": "1px solid white",
-				"border-radius": "10px",
+function ClubCardCreateZoneSlot(Card) {
+	return ElementCreate({
+		tag: "div",
+		classList: ["club-card-slot"],
+		dataAttributes: { slot: Card.UniqueID },
+		children: [ElementButton.Create(null, ClubCardClickCard, { noStyling: true }, {
+			button: {
+				// Long presses don't click
+				eventListeners: { bcTouchHold: ClubCardClickCard },
+				children: [ClubCardCreateCardElement(Card)],
 			},
-			attributes: {
-				id: turnDivName,
-			},
-			parent: ElementWrap("CCLog"),
-		});
-	}
-
-	const commonStyles = {
-		"color": "white",
-		"margin-top": "2px",
-		"margin-bottom": "2px",
-		"line-height": "1.4",
-		"overflow-wrap": "break-word",
-	};
-
-	if (MessageItem.MessageType == ClubCardMessageType.STARTTURNINFO) {
-		ElementCreate({
-			"tag": "div",
-			style: {
-				...commonStyles,
-				"font-weight": "bold",
-				"color": StartTurnTextColor,
-				"text-align": "center"
-			},
-			children: ClubCardMessageGetHTML(MessageItem),
-			parent: ElementWrap(turnDivName),
-		});
-	} else if (MessageItem.MessageType == ClubCardMessageType.ACTIONSEPARATOR) {
-		ElementCreate({
-			"tag": "div",
-			style: {
-				...commonStyles,
-				"background-color": ActionSeparatorBackgound,
-				"border-top": "1px solid white",
-				"border-bottom": "1px solid white",
-			},
-			children: ClubCardMessageGetHTML(MessageItem),
-			parent: ElementWrap(turnDivName),
-		});
-	} else if (MessageItem.MessageType === ClubCardMessageType.PLAYERSMESSAGE) {
-		ElementCreate({
-			"tag": "div",
-			style: {
-				...commonStyles,
-				"background-color": ActionSeparatorBackgound,
-				"border-top": "1px solid white",
-				"border-bottom": "1px solid white",
-			},
-			children: ClubCardMessageGetHTML(MessageItem),
-			parent: ElementWrap(turnDivName),
-		});
-	} else {
-		ElementCreate({
-			"tag": "div",
-			style: {
-				...commonStyles,
-			},
-			children: ClubCardMessageGetHTML(MessageItem),
-			parent: ElementWrap(turnDivName),
-		});
-	}
+		})],
+	});
 }
 
 /**
- * Renders the popup on the top of the game board
- * @param {number} Timestamp - The current timestamp from GameRun(), used for animation timing.
+ * Shows the focused or pending card, hidden when null
+ * @param {string} ID - The element ID of the place
+ * @param {null | ClubCard} Card - The card to show
+ * @param {null | ClubCardElementOptions} [Options] - Display options
  * @returns {void} - Nothing
  */
-function ClubCardRenderPopup(Timestamp) {
-
-	// Exit on no popup
-	if (ClubCardPopup == null) return;
-
-	// In deck mode, we draw 10 deck buttons
-	if (ClubCardPopup.Mode == "DECK") {
-		DrawRect(548, 228, 604, 474, "White");
-		DrawRect(550, 230, 600, 470, "Black");
-		DrawTextWrap(TextGet("Your Decks"), 550, 235, 600, 61, "White");
-		DrawRect(218, 228, 320, 234, "White");
-		DrawRect(220, 230, 316, 230, "Black");
-		DrawTextWrap(TextGet("Default Decks"), 230, 235, 292, 61, "White");
-		DrawButton(230, 390, 296, 60, TextGet("Play Precon"), "White");
-		ElementPositionFix("DefaultDecksDropdown", 36, 230, 310, 296, 60);
-		for (let Deck = 0; Deck < 10; Deck++)
-			DrawButton(560 + Math.floor(Deck / 5) * 300, 310 + (Deck % 5) * 80, 280, 60, ClubCardBuilderGetDeckName(Deck), "White");
-		return;
-	}
-
-	// Draw the discard pile popup
-	if (ClubCardPopup.Mode == "DISCARDPILE") {
-		DrawRect(48, 18, 1604, 404, "White");
-		DrawRect(50, 20, 1600, 400, "Black");
-		DrawTextWrap("Opponent's Streets", 670, 40, 370, 26, "White");
-		ClubCardRenderDiscardPile(ClubCardPlayer[1], 52, 52, 1516, 428);
-
-		DrawRect(48, 578, 1604, 404, "White");
-		DrawRect(50, 580, 1600, 400, "Black");
-		DrawTextWrap("Your Streets", 670, 600, 370, 26, "White");
-		ClubCardRenderDiscardPile(ClubCardPlayer[0], 52, 612, 1516, 428);
-		if (ClubCardFocus != null) ClubCardRenderCard(ClubCardFocus, ClubCardFocusPosition.x, ClubCardFocusPosition.y, ClubCardFocusPosition.w);
-		ClubCardUpdateCardAnimations(Timestamp);
-		return;
-	}
-
-	// Draw the search popup
-	if (ClubCardPopup.Mode == "SEARCH") {
-		const pool = ClubCardPopup.CardsPool ?? [];
-		DrawRect(18, 648, 1664, 334, "White");
-		DrawRect(20, 650, 1660, 330, "Black");
-		let PosX = Math.round(52 + (1516 / 2) - (pool.length * 1516 / 16));
-		let IncX = Math.round(1516 / 8);
-		if (PosX < 52) {
-			PosX = 52;
-			IncX = Math.round(1516 / pool.length);
-		}
-		for (let C of pool) {
-			ClubCardRenderCard(C, PosX + 5, 620 + 5 + (428 * 0.1), (1516 / 10) - 5, null, "Popup");
-			PosX = PosX + IncX;
-		}
-		if (ClubCardFocus) {
-			ClubCardRenderCard(ClubCardFocus, ClubCardFocusPosition.x, ClubCardFocusPosition.y, ClubCardFocusPosition.w);
-			if (ClubCardCanSelectCard(ClubCardPlayer[ClubCardTurnIndex], ClubCardFocus))
-				if (!ClubCardIsAnimationOn || ClubCardFocus.IsVisible)
-					DrawButton(745, 505, 215, 50, TextGet("SelectCard"), "White");
-		}
-		ClubCardUpdateCardAnimations(Timestamp);
-		return;
-	}
-
-	// Draw the tier selection popup
-	if (ClubCardPopup.Mode == "TIERSELECTION"){
-		DrawRect(213, 248, 1274, 504, "White");
-		DrawRect(215, 250, 1270, 500, "Black");
-		for (let i = 1; i <= 5; i++) {
-			DrawImageResize("Screens/MiniGame/ClubCard/Frame/Member" + i + ".png", 235 + (i * 250) - 250, 270, 230, 460);
-			DrawButton(255 + (i * 250) - 250, 475, 190, 50, TextGet("SelectTier").replace("NUMBER", i.toString()), "White");
-		}
-		return;
-	}
-
-	if (ClubCardPopup.Mode == "TifaActive") return;
-
-	// Draw the info popup
-	if (ClubCardPopup.Mode == "INFO") {
-		// Pick a random low-tier card
-		if (ClubCardRandomCardName == null || ClubCardRandomCardName == "") {
-			ClubCardRandomCardName = (() => {
-				let tier1 = ClubCardList.filter(card => card.RequiredLevel === undefined || card.RequiredLevel <= 1);
-				return tier1[~~(Math.random() * tier1.length)].Name;
-			})();
-		}
-		let DrawnRandomCard = ClubCardGetCopyCardByName(ClubCardRandomCardName);
-
-		// Get the demo card object using its name
-		let demoCard = ClubCardGetCopyCardByName(ClubCardRandomCardName);
-
-		// Determine the color based on the tier of the demo card
-		let demoCardTier = demoCard.RequiredLevel ?? 1;
-		let buttonColor = ClubCardColor[demoCardTier];
-
-		DrawRect(213, 248, 1274, 504, buttonColor);
-		DrawRect(215, 250, 1270, 500, "Black");
-
-		// Render the card at the right side
-		ClubCardRenderCard(DrawnRandomCard, 1235, 250, 250, null, "Popup");
-
-		// Draw in the buttons on the left side
-		// - Fame Icon
-		DrawButton(225, 346, 44, 44, "", buttonColor, "Screens/MiniGame/ClubCard/Info/Fame.png", "");
-		if (DrawnRandomCard.FamePerTurn && DrawnRandomCard.FamePerTurn !== 0) {
-			DrawTextFit(DrawnRandomCard.FamePerTurn.toString(), 247, 370, 22, "Black", "Black");
-		}
-		// - Money Icon
-		DrawButton(225, 432, 44, 44, "", buttonColor, "Screens/MiniGame/ClubCard/Info/Money.png", "");
-		if (DrawnRandomCard.MoneyPerTurn && DrawnRandomCard.MoneyPerTurn !== 0) {
-			DrawTextFit(DrawnRandomCard.MoneyPerTurn.toString(), 247, 456, 22, "Black", "Black");
-		}
-		// - House/Tier Icon
-		DrawButton(225, 520, 44, 44, "", buttonColor, "Screens/MiniGame/ClubCard/Info/Level.png", "");
-		if (CommonIsNumeric(DrawnRandomCard.RequiredLevel)) {
-			DrawTextFit(`${DrawnRandomCard.RequiredLevel}`, 247, 544, 22, "Black", "Black");
-		}
-		// - Liab Icon
-		DrawButton(225, 608, 44, 44, "", buttonColor, "Screens/MiniGame/ClubCard/Info/Liability.png", "");
-		// - Discard Icon
-		DrawButton(225, 696, 44, 44, "", buttonColor, "Screens/MiniGame/ClubCard/Info/DiscardPile.png", "");
-
-		// Tutorial text
-		const leftMargin = 280; // Keep text moved to the right
-		let startY = 300;
-
-		// Create columns for more compact layout
-		const col1X = leftMargin;        // Title column X position
-		const col2X = leftMargin + 180;  // Description column X position
-		const col3X = 750;               // Main title X position
-
-		// Base Y positions
-		const baseY = 346;  // Base Y aligned with first icon
-
-		// Y positioning for each row - align with the button icons
-		const rowY = [
-			baseY + 25,         // Fame row
-			baseY + 110,    // Money row
-			baseY + 199,   // Building tiers row
-			baseY + 287,   // Liabilities row
-			baseY + 375    // Streets row
-		];
-
-		// Column widths
-		const col1Width = 300;
-		const col2Width = 800;
-		const col3Width = 200;
-
-		// Main title - Column 3
-		ClubCardInfoDrawText(TextGet("InfoPopupTitle"), col3X, startY - 10, 32, buttonColor, "Black", col3Width);
-
-		// Row 1: Fame
-		ClubCardInfoDrawText(TextGet("InfoFameTitle")+":", col1X, rowY[0], 32, buttonColor, "Black", col1Width);
-		let textY = rowY[0] - 25; // Adjust to vertically center with icon/title
-		textY = ClubCardInfoDrawText(TextGet("InfoFameDescription1"), col2X, textY, 22, buttonColor, null, col2Width);
-		textY = ClubCardInfoDrawText(TextGet("InfoFameDescription2"), col2X, textY, 22, buttonColor, null, col2Width);
-		ClubCardInfoDrawText(TextGet("InfoFameDescription3"), col2X, textY, 22, buttonColor, null, col2Width);
-
-		// Row 2: Money
-		ClubCardInfoDrawText(TextGet("InfoMoneyTitle")+":", col1X, rowY[1], 32, buttonColor, "Black", col1Width);
-		textY = rowY[1] - 10; // Adjust for vertical centering
-		textY = ClubCardInfoDrawText(TextGet("InfoMoneyDescription1"), col2X, textY, 22, buttonColor, null, col2Width);
-		ClubCardInfoDrawText(TextGet("InfoMoneyDescription2"), col2X, textY, 22, buttonColor, null, col2Width);
-
-		// Row 3: Building tiers
-		ClubCardInfoDrawText(TextGet("InfoBuildingTiersTitle")+":", col1X, rowY[2], 32, buttonColor, "Black", col1Width);
-		textY = rowY[2] - 25; // Adjust for vertical centering
-		textY = ClubCardInfoDrawText(TextGet("InfoBuildingTiersDescription1"), col2X, textY, 22, buttonColor, null, col2Width);
-		textY =ClubCardInfoDrawText(TextGet("InfoBuildingTiersDescription2"), col2X, textY, 22, buttonColor, null, col2Width);
-		ClubCardInfoDrawText(TextGet("InfoBuildingTiersDescription3"), col2X, textY, 22, buttonColor, null, col2Width);
-
-		// Row 4: Liabilities
-		ClubCardInfoDrawText(TextGet("InfoLiabilitiesTitle")+":", col1X, rowY[3], 32, buttonColor, "Black", col1Width);
-		textY = rowY[3]; // Adjust for vertical centering
-		ClubCardInfoDrawText(TextGet("InfoLiabilitiesDescription1"), col2X, textY, 22, buttonColor, null, col2Width);
-
-		// Row 5: Streets
-		ClubCardInfoDrawText(TextGet("InfoStreetsTitle")+":", col1X, rowY[4], 32, buttonColor, "Black", col1Width);
-		textY = rowY[4]; // Adjust for vertical centering
-		ClubCardInfoDrawText(TextGet("InfoStreetsDescription1"), col2X, textY, 22, buttonColor, null, col2Width);
-
-		return;
-	}
-
-
-	// Draw the yes/no/text popups
-	DrawRect(648, 348, 404, 304, "White");
-	DrawRect(650, 350, 400, 300, "Black");
-	DrawTextWrap(ClubCardPopup.Text ?? "", 670, 360, 370, 210, "White");
-	if (ClubCardPopup.Mode == "TEXT") DrawButton(700, 570, 300, 60, ClubCardPopup.Button1 ?? "", "White");
-	if (ClubCardPopup.Mode == "YESNO") {
-		DrawButton(660, 570, 180, 60, ClubCardPopup.Button1 ?? "", "White");
-		DrawButton(860, 570, 180, 60, ClubCardPopup.Button2 ?? "", "White");
-	}
-
+function ClubCardSyncCardHolder(ID, Card, Options = null) {
+	const Holder = ElementWrap(ID);
+	Holder?.toggleAttribute("hidden", Card == null);
+	if (!Holder || !Card) return;
+	Holder.dataset.location = Card.Location ?? "";
+	const Elem = Holder.firstElementChild;
+	if (Elem instanceof HTMLElement) ClubCardUpdateCardElement(Elem, Card, Options);
+	else Holder.append(ClubCardCreateCardElement(Card, Options));
 }
 
-/**
- * Draws a text element with a specified font size on the canvas, wrapping within a max width
- * Always aligns text to the left starting from the X coordinate
- * @param {string} Text - Text to draw
- * @param {number} X - X position (left edge of text)
- * @param {number} Y - Y position
- * @param {number} Size - Font size (e.g., 24 for normal, 36 for titles)
- * @param {string} Color - Text color
- * @param {string|null} [BackColor] - Optional background color for shadow effect
- * @param {number} [MaxWidth] - Optional maximum width before wrapping
- * @returns {number} - Returns new Y position after drawing
- */
-function ClubCardInfoDrawText(Text, X, Y, Size, Color, BackColor, MaxWidth = 1200) {
-	if (!Text) return Y;
-	const oldFont = MainCanvas.font;
+// #endregion
 
-	// Check if this is a heading (typically larger font size)
-	const isHeading = Size >= 26;
-
-	// Set canvas text alignment to left (this ensures text always starts at X position)
-	const oldAlign = MainCanvas.textAlign;
-	MainCanvas.textAlign = "left";
-
-	// Apply font styling
-	if (isHeading) {
-		MainCanvas.font = "bold " + Size + "px Arial";
-	} else {
-		MainCanvas.font = Size + "px Arial";
-	}
-
-	// For very short text, no need for word wrapping
-	if (MainCanvas.measureText(Text).width <= MaxWidth) {
-		// Add a subtle shadow effect for headings
-		if (isHeading && BackColor) {
-			MainCanvas.fillStyle = BackColor;
-			MainCanvas.fillText(Text, X + 2, Y + 2);
-		} else if (BackColor != null && BackColor !== "") {
-			MainCanvas.fillStyle = BackColor;
-			MainCanvas.fillText(Text, X + 1, Y + 1);
-		}
-
-		MainCanvas.fillStyle = Color;
-		MainCanvas.fillText(Text, X, Y);
-		MainCanvas.font = oldFont;
-		MainCanvas.textAlign = oldAlign;
-		return Y + Size * 1.2;
-	}
-
-	// Standard word wrapping for longer text
-	const words = Text.split(' ');
-	let line = "";
-	let lineHeight = Size * 1.2;
-
-	for (let n = 0; n < words.length; n++) {
-		let testLine = line + words[n] + " ";
-		let metrics = MainCanvas.measureText(testLine);
-		let testWidth = metrics.width;
-		if (testWidth > MaxWidth && n > 0) {
-			// Draw current line
-			if (BackColor != null && BackColor !== "") {
-				MainCanvas.fillStyle = BackColor;
-				MainCanvas.fillText(line, X + 1, Y + 1);
-			}
-			MainCanvas.fillStyle = Color;
-			MainCanvas.fillText(line, X, Y);
-			line = words[n] + " ";
-			Y += lineHeight;
-		} else {
-			line = testLine;
-		}
-	}
-
-	// Draw last line
-	if (line !== "") {
-		if (BackColor != null && BackColor !== "") {
-			MainCanvas.fillStyle = BackColor;
-			MainCanvas.fillText(line, X + 1, Y + 1);
-		}
-		MainCanvas.fillStyle = Color;
-		MainCanvas.fillText(line, X, Y);
-		Y += lineHeight;
-	}
-
-	// Restore original settings
-	MainCanvas.font = oldFont;
-	MainCanvas.textAlign = oldAlign;
-	return Y;
-}
+// #region Click Handlers
 
 /**
- * Runs the club card game, draws all the controls
- * @param {number} Timestamp - The current timestamp from GameRun(), used for animation timing.
+ * Focuses a clicked card. With a popup open, only DISCARDPILE (nothing pending) and SEARCH cards can be focused.
+ * @this {HTMLButtonElement}
  * @returns {void} - Nothing
  */
-function ClubCardRun(Timestamp) {
-	ClubCardHover = null;
-	ClubCardLoadCaption();
-	ClubCardRenderBoard(ClubCardPlayer[0], 0, 500, 1700, 500, false);
-	ClubCardRenderBoard(ClubCardPlayer[1], 0, 0, 1700, 500, true);
-	DrawRect(0, 499, 1700, 2, "White");
-	ClubCardRenderHand(ClubCardPlayer[0], 0, 800, 1700, 300);
-	ClubCardRenderHand(ClubCardPlayer[1], 0, -200, 1700, 300);
-	ClubCardUpdateCardAnimations(Timestamp);
-	ClubCardRenderPanel();
-
-	ClubCardBackground = Player.Game.ClubCard?.Background ? Player.Game.ClubCard.Background : "ClubCardPlayBoard1";
-	const isLvlUpButtonRender = ClubCardPopup == null &&
-		(ClubCardPlayer[ClubCardTurnIndex].Control == "Player") &&
-		(ClubCardPlayer[ClubCardTurnIndex].Level < ClubCardLevelCost.length - 1) &&
-		(ClubCardPlayer[ClubCardTurnIndex].Money >= ClubCardCalculateLevelCost(ClubCardPlayer[ClubCardTurnIndex])) &&
-		// Homeroom stops players leveling up
-		!(ClubCardEventNameIsInEvents(ClubCardPlayer[0], "Homeroom") || ClubCardEventNameIsInEvents(ClubCardPlayer[1], "Homeroom"));
-
-	if (isLvlUpButtonRender) {
-		const buttonText = TextGet("UpgradeToLevel" + (ClubCardPlayer[ClubCardTurnIndex].Level + 1).toString());
-		DrawButton(
-			1356,
-			388,
-			340,
-			60,
-			buttonText.replace("MONEYAMOUNT", ClubCardCalculateLevelCost(ClubCardPlayer[ClubCardTurnIndex]).toString()),
-			"White"
-		);
-	}
-
-	ClubCardRenderPopup(Timestamp);
-}
-
-//#############################################
-//#region Click Handlers
-/**
- * Handles clicks during the club card game
- * @returns {void} - Nothing
- */
-function ClubCardClick() {
-	// In popup mode, no other clicks can be done but the popup buttons
+function ClubCardClickCard() {
+	const Card = ClubCardElementState.get(/** @type {HTMLElement} */ (this.firstElementChild))?.card;
+	const Location = /** @type {null | HTMLElement} */ (this.closest(".club-card-zone"))?.dataset.location;
+	if (!Card) return;
 	if (ClubCardPopup != null) {
-		if ((ClubCardPopup.Mode == "TEXT") && MouseIn(700, 570, 300, 60) && ClubCardPopup.Function1) {
-			CommonDynamicFunction(ClubCardPopup.Function1);
-			return;
-		}
-		if ((ClubCardPopup.Mode == "YESNO") && MouseIn(660, 570, 180, 60) && ClubCardPopup.Function1) {
-			CommonDynamicFunction(ClubCardPopup.Function1);
-			return;
-		}
-		if ((ClubCardPopup.Mode == "YESNO") && MouseIn(860, 570, 180, 60) && ClubCardPopup.Function2) {
-			CommonDynamicFunction(ClubCardPopup.Function2);
-			return;
-		}
-		if (ClubCardPopup.Mode == "DISCARDPILE" && ClubCardPending == null) {
-			//Focus Card reset handler in ClubCardPopup.Mode == “DISCARDPILE”
-			if (MouseIn(720, 245, 260, 510) && ClubCardFocus != null) return ClubCardClickResetFocusCard();
-			//Close “DISCARDPILE” popup - here
-			if (MouseIn(1805, 805, 90, 90)) {
-				return ClubCardFocus != null
-					? ClubCardClickResetFocusCard(ClubCardDestroyPopup)
-					: ClubCardDestroyPopup();
-			}
-			//Set Focus card in ClubCardPopup.Mode == “DISCARDPILE”
-			if(ClubCardHover && (ClubCardHover.Location == "OpponentDiscardPile" || ClubCardHover.Location == "PlayerDiscardPile"))
-				return ClubCardClickSetFocusCard();
-		}
-		if (ClubCardPopup.Mode == "SEARCH") {
-			if (MouseIn(1805, 805, 90, 90)) {
-				if(ClubCardFocus != null) ClubCardClickResetFocusCard(ClubCardDestroyPopup);
-				else ClubCardDestroyPopup();
-				ClubCardClickResetPendingCard();
-				return;
-			}
-			if (ClubCardHover && ClubCardHover.Location == "Popup") {
-				ClubCardClickSetFocusCard();
-				return;
-			}
-			if (ClubCardPending && MouseIn(745, 505, 215, 50) && ClubCardFocus && ClubCardCanSelectCard(ClubCardPlayer[ClubCardTurnIndex], ClubCardFocus)) {
-				if (ClubCardPending.Name == "Clare") {
-					return (ClubCardClareSelection(ClubCardPlayer[ClubCardTurnIndex], ClubCardFocus), ClubCardDestroyPopup());
-				} else {
-					return (ClubCardDestroyPopup(), ClubCardClickPlayCard(true));
-				}
-			}
-			if (MouseIn(720, 245, 260, 510) && ClubCardFocus) {
-				ClubCardClickResetFocusCard();
-				return;
-			}
-		}
-		if (ClubCardPopup.Mode == "TIERSELECTION") {
-			if (MouseIn(1805, 805, 90, 90)) {
-				ClubCardClickResetFocusCard();
-				ClubCardDestroyPopup();
-				return;
-			}
-			for (let i = 1; i <= 5; i++) {
-				if (MouseIn(255 + (i * 250) - 250, 475, 190, 50)) {
-					ClubCardTierSelection = i;
-					ClubCardDestroyPopup();
-					ClubCardClickPlayCard(false);
-					return;
-				}
-			}
-		}
-		if (ClubCardPopup.Mode == "INFO") {
-			if (MouseIn(1705, 805, 90, 90)) {
-				ClubCardRandomCardName = (() => {
-					let tier1 = ClubCardList.filter(card => card.RequiredLevel === undefined || card.RequiredLevel <= 1);
-					return tier1[~~(Math.random() * tier1.length)].Name;
-				})();
-				return;
-			}
-			if (MouseIn(1805, 805, 90, 90)) {
-				ClubCardRandomCardName = (() => {
-					let tier1 = ClubCardList.filter(card => card.RequiredLevel == 2);
-					return tier1[~~(Math.random() * tier1.length)].Name;
-				})();
-				return;
-			}
-			if (MouseIn(1905, 805, 90, 90)) {
-				ClubCardDestroyPopup();
-				return;
-			}
-			if (MouseIn(1705, 905, 90, 90)) {
-				ClubCardRandomCardName = (() => {
-					let tier1 = ClubCardList.filter(card => card.RequiredLevel == 3);
-					return tier1[~~(Math.random() * tier1.length)].Name;
-				})();
-				return;
-			}
-			if (MouseIn(1805, 905, 90, 90)) {
-				ClubCardRandomCardName = (() => {
-					let tier1 = ClubCardList.filter(card => card.RequiredLevel == 4);
-					return tier1[~~(Math.random() * tier1.length)].Name;
-				})();
-				return;
-			}
-			if (MouseIn(1905, 905, 90, 90)) {
-				ClubCardRandomCardName = (() => {
-					let tier1 = ClubCardList.filter(card => card.RequiredLevel == 5);
-					return tier1[~~(Math.random() * tier1.length)].Name;
-				})();
-				return;
-			}
-		}
-		if (ClubCardPopup?.Mode == "TifaActive") {
-			if (MouseIn(745, 475, 215, 50)) {
-				ClubCardTifaSelection(ClubCardPlayer[ClubCardTurnIndex], "Draw");
-				return;
-			}
-			if (MouseIn(745, 535, 215, 50)) {
-				ClubCardTifaSelection(ClubCardPlayer[ClubCardTurnIndex], "Streets");
-				return;
-			}
-			return;
-		}
-		if (ClubCardPopup.Mode == "DECK") {
-			if (MouseIn(242, 390, 296, 60)) {
-				ClubCardUsePrecon = true;
-				ClubCardLoadDeckNumber(-1);
-			}
-			for (let Deck = 0; Deck < 10; Deck++) {
-				if (MouseIn(560 + Math.floor(Deck / 5) * 300, 310 + (Deck % 5) * 80, 280, 60))
-					ClubCardLoadDeckNumber(Deck);
-			}
-		}
-		return;
-	}
-
-	// If there's a pending card with a prerequisite, there are extra buttons
-	if (ClubCardPending && ClubCardFocus && MouseIn(745, 505, 215, 50) && ClubCardCanSelectCard(ClubCardPlayer[ClubCardTurnIndex], ClubCardFocus))
-		return ClubCardClickPlayCard(true);
-	if ((ClubCardPending != null) && MouseIn(1805, 805, 90, 90))
-		return ClubCardClickResetPendingCard();
-
-	// Can always concede/exit
-	if (MouseIn(1905, 905, 90, 90) && !ClubCardPending)
-		return ClubCardCreatePopup("YESNO", { Text: TextGet(ClubCardIsPlaying() ? "ConfirmConcede" : "ConfirmExit"), Button1: TextGet("Yes"), Button2: TextGet("No"), Function1: "ClubCardConcede()", Function2: "ClubCardDestroyPopup()" });
-
-	// If we are waiting for deck selection
-	if ((ClubCardPlayer[0].FullDeck == null) || (ClubCardPlayer[0].FullDeck.length == 0) || (ClubCardPlayer[1].FullDeck == null) || (ClubCardPlayer[1].FullDeck.length == 0)) return;
-
-	// ==============================
-	//  Runs the basic game buttons
-	// ==============================
-	//Play Card
-	if (MouseIn(745, 505, 215, 50) && !ClubCardPending && (ClubCardPlayer[ClubCardTurnIndex].Control == "Player") && ClubCardFocus && ClubCardCanPlayCard(ClubCardPlayer[ClubCardTurnIndex], ClubCardFocus))
-		return ClubCardClickPlayCard(false);
-	// Active card effect
-	if (MouseIn(745, 505, 215, 50) && !ClubCardPending && (ClubCardPlayer[ClubCardTurnIndex].Control == "Player") && ClubCardFocus && ClubCardCanActiveEffect(ClubCardPlayer[ClubCardTurnIndex], ClubCardFocus))
-		return ClubCardActiveEffect(ClubCardPlayer[ClubCardTurnIndex], ClubCardFocus);
-	// Click on an empty space to reset the focus of the selected Card.
-	if (MouseIn(720, 245, 260, 510) && ClubCardFocus != null)
-		if (ClubCardIsAnimationOn === false || ClubCardFocus.AnimationState != "moving")
-			return ClubCardClickResetFocusCard();
-	// Draw card and end turn
-	if (MouseIn(1705, 805, 90, 190) && (ClubCardPlayer[ClubCardTurnIndex].Control == "Player") && !ClubCardPending)
-		return ClubCardStartTurn(ClubCardStartTurnType.DRAWENDTURN);
-	// Open Bankrupt window and bind function close and bankrupt in yes and no
-	if (MouseIn(1805, 905, 90, 90) && (ClubCardPlayer[ClubCardTurnIndex].Control == "Player") && !ClubCardPending)
-		return ClubCardCreatePopup("YESNO", { Text: TextGet("ConfirmBankrupt"), Button1: TextGet("Yes"), Button2: TextGet("No"), Function1: "ClubCardStartTurn()", Function2: "ClubCardDestroyPopup()" });
-	// Upgrade lvl Club
-	if (MouseIn(1356, 388, 340, 60) && (ClubCardPlayer[ClubCardTurnIndex].Control == "Player")
-		&& (ClubCardPlayer[ClubCardTurnIndex].Level < ClubCardLevelCost.length - 1)
-		&& (ClubCardPlayer[ClubCardTurnIndex].Money >= ClubCardCalculateLevelCost(ClubCardPlayer[ClubCardTurnIndex])))
-		return ClubCardStartTurn(ClubCardStartTurnType.UPGRADELEVEL);
-
-	//Open DISCARDPILE Popup
-	if (MouseIn(1805, 805, 90, 90)) {
-		const openDiscardPilePopup = () => ClubCardCreatePopup("DISCARDPILE", { Button1: TextGet("Close"), Function1: "ClubCardDestroyPopup()" });
-		if (ClubCardIsAnimationOn && ClubCardFocus && ClubCardFocus.AnimationState !== "moving")
-			return ClubCardClickResetFocusCard(openDiscardPilePopup);
-		else
-			return (ClubCardFocus = null, openDiscardPilePopup());
-	}
-
-	if (MouseIn(1905, 805, 90, 90)) return ClubCardCreatePopup("INFO");
-
-	// Sets the focus card if nothing else was clicked
-	ClubCardClickSetFocusCard();
+		const InDiscardPile = (ClubCardPopup.Mode == "DISCARDPILE") && (ClubCardPending == null) && ((Location == "PlayerDiscardPile") || (Location == "OpponentDiscardPile"));
+		const InSearch = (ClubCardPopup.Mode == "SEARCH") && (Location == "Popup");
+		if (!InDiscardPile && !InSearch) return;
+	} else if (!ClubCardDecksPicked()) return;
+	if (ClubCardIsShownLarger(Card)) return;
+	ClubCardFocus = { ...Card, Location };
 }
+
+/**
+ * Handles a click on the focused card: resets the focus
+ * @returns {void} - Nothing
+ */
+function ClubCardClickFocusCard() {
+	if (ClubCardPopup != null) {
+		if ((ClubCardPopup.Mode != "SEARCH") && ((ClubCardPopup.Mode != "DISCARDPILE") || (ClubCardPending != null))) return;
+	} else if (!ClubCardDecksPicked()) return;
+	ClubCardFocus = null;
+}
+
+/**
+ * Handles a click on the card action button
+ * @this {HTMLButtonElement}
+ */
+function ClubCardClickCardAction() {
+	const TurnPlayer = ClubCardPlayer[ClubCardTurnIndex];
+	if (!ClubCardFocus) return;
+	if (this.dataset.action == "PlayCard") ClubCardClickPlayCard(false);
+	else if (this.dataset.action == "ActiveEffect") ClubCardActiveEffect(TurnPlayer, ClubCardFocus);
+	else if (ClubCardPending?.Name == "Clare") ClubCardClareSelection(TurnPlayer, ClubCardFocus);
+	else {
+		if (ClubCardPopup?.Mode == "SEARCH") ClubCardDestroyPopup();
+		ClubCardClickPlayCard(true);
+	}
+}
+
 /**
  * Plays the selected card
  * @param {boolean} isPending - Whether a card requiring a target has already been selected and a second card is being selected.
  */
 function ClubCardClickPlayCard(isPending) {
-	if (isPending) {
-		//PlayCard with Pending Card
-		if (ClubCardIsAnimationOn) {
-			//### Play Select card when Pending Card is Active
-			const originalCard = ClubCardGetOriginalCardByUniqueID(ClubCardFocus?.UniqueID ?? "");
-			if (originalCard) {
-				originalCard.IsVisible = true;
-				originalCard.AnimationState = "idle";
-			}
-			//###
-		}
-		if (ClubCardFocus)
-			ClubCardSelectCard(ClubCardFocus);
-	} else {
-		//Just PlayCard
-		ClubCardStartTurn(ClubCardStartTurnType.PLAYCARD);
-	}
+	if (!isPending) ClubCardStartTurn(ClubCardStartTurnType.PLAYCARD);
+	else if (ClubCardFocus) ClubCardSelectCard(ClubCardFocus);
 }
-/**
- * Sets the focus card if nothing else was clicked
- * @returns {void}
- */
-function ClubCardClickSetFocusCard() {
-	if (!ClubCardHover) return;
 
-	if (ClubCardPending?.UniqueID === ClubCardHover.UniqueID ||
-		ClubCardFocus?.UniqueID === ClubCardHover.UniqueID) return;
-
-
-	if (ClubCardIsAnimationOn) {
-		const oldFocusCard = ClubCardFocus ? { ...ClubCardFocus } : null;
-		const newFocusCard = { ...ClubCardHover };
-		if (ClubCardHover.AnimationState === "moving") return;
-		if (oldFocusCard && oldFocusCard.AnimationState !== "idle") return;
-
-		if (oldFocusCard)
-			ClubCardReturnCardFromPreview(oldFocusCard);
-
-		ClubCardMoveCardToPreview(newFocusCard);
-		ClubCardFocus = newFocusCard;
-	} else ClubCardFocus = { ...ClubCardHover };
-}
-/**
- * Click on an empty space to reset the focus of the selected Card.
- * @param {((card: ClubCard) => void)|null} [onComplete] - Function called after the animation completes.
- */
-function ClubCardClickResetFocusCard(onComplete = null) {
-	if (ClubCardFocus) {
-		if (ClubCardIsAnimationOn && ClubCardFocus.AnimationState !== "moving") {
-			ClubCardReturnCardFromPreview({ ...ClubCardFocus }, null, onComplete);
-		} else {
-			onComplete?.(ClubCardFocus);
-		}
-	}
-
-	ClubCardFocus = null;
-}
-/**
- * Cancels the current Pending and Focus cards.
- */
-function ClubCardClickResetPendingCard() {
-	if (ClubCardIsAnimationOn) {
-		if (ClubCardFocus) {
-			if (ClubCardFocus.AnimationState != "idle") return;
-			const focusCard = { ...ClubCardFocus };
-			ClubCardReturnCardFromPreview(focusCard);
-		}
-
-		if (ClubCardPending) {
-			const pendingCard = { ...ClubCardPending };
-			ClubCardReturnCardFromPending(pendingCard);
-		}
-	}
+/** Cancels the pending card or closes the popup */
+function ClubCardClickCancel() {
 	ClubCardFocus = null;
 	ClubCardPending = null;
-	// If there is a card currently in focus, return it to the hand
+	ClubCardDestroyPopup();
 }
-//#endregion
-//#############################################
+
+// #endregion
 
 /**
  * Keyboard event handler for the Club Card game chat

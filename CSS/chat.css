@@ -169,6 +169,7 @@
 	display: grid;
 	gap: var(--gap-size);
 	grid-template-columns: auto min-content;
+	min-height: 1.6em;
 }
 
 #chat-room-reply-indicator > * {
@@ -188,6 +189,7 @@
 
 #chat-room-reply-indicator-close {
 	aspect-ratio: 1;
+	align-self: center;
 }
 
 #chat-room-reply-indicator-close::before {
@@ -895,15 +897,6 @@
 .chat-room-struggle-progress {
 	flex: 1 1 0;
 	height: 1.8em;
-	border: var(--border-width) solid white;
-	box-sizing: border-box;
-	background-color: red;
-}
-
-.chat-room-struggle-progress-fill {
-	height: 100%;
-	background-color: #66ff66;
-	width: 0%;
 }
 
 .chat-room-struggle-actions {

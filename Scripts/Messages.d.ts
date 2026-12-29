@@ -946,6 +946,7 @@ interface ServerChatRoomGameCardGameData {
     DiscardPile: string;
     CardsPlayedThisTurn: Record<number, ClubCard[]>;
 	ClubCardTurnCounter: number;
+	TurnCardPlayed: number;
 	Sleeve: number;
 }
 

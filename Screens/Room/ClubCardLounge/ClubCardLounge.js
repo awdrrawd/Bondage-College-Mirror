@@ -20,7 +20,6 @@ async function ClubCardLoungeLoad() {
  * @returns {void} - Nothing
  */
 function ClubCardLoungeRun() {
-	ClubCardLoadCaption();
 	DrawCharacter(Player, 500, 0, 1);
 	DrawCharacter(ClubCardLoungeTutor, 1000, 0, 1);
 	DrawButton(1885, 25, 90, 90, "", "White", "Icons/Exit.png", TextGet("Exit"));

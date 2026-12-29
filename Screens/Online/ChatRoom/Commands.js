@@ -1483,6 +1483,47 @@ var CommandsModsList = {
 	},
 
 	/**
+	 * @param {unknown} repository
+	 * @returns {string | undefined}
+	 */
+	_SafeModRepository(repository) {
+		if (typeof repository !== "string" || repository === "") return undefined;
+		try {
+			const url = new URL(repository);
+			return (url.protocol === "http:" || url.protocol === "https:") ? repository : undefined;
+		} catch {
+			return undefined;
+		}
+	},
+
+	/**
+	 * Accept only string-typed ModSDKModInfo fields from untrusted remote JSON.
+	 * @param {unknown} mods
+	 * @returns {ModSDKModInfo[] | null}
+	 */
+	_SanitizeRemoteMods(mods) {
+		if (!Array.isArray(mods)) return null;
+		/** @type {ModSDKModInfo[]} */
+		const sanitized = [];
+		for (const mod of mods) {
+			if (!CommonIsObject(mod)
+				|| !("name" in mod) || typeof mod.name !== "string"
+				|| !("fullName" in mod) || typeof mod.fullName !== "string"
+				|| !("version" in mod) || typeof mod.version !== "string"
+				|| ("repository" in mod && mod.repository != null && typeof mod.repository !== "string")) {
+				return null;
+			}
+			sanitized.push({
+				name: mod.name,
+				fullName: mod.fullName,
+				version: mod.version,
+				repository: this._SafeModRepository("repository" in mod ? mod.repository : undefined),
+			});
+		}
+		return sanitized;
+	},
+
+	/**
 	 * @param {ModSDKModInfo[]} mods
 	 * @param {Character} char
 	 */
@@ -1571,15 +1612,18 @@ var CommandsModsList = {
 			tag: "ul",
 			children: mods.length === 0
 				? [{ tag: "li", classList: ["chat-room-mods-list-no-mods", "no-select"], children: [TextGet("CommandModsRemoteNoMods")] }]
-				: mods.map(mod => ({
-					tag: "li",
-					attributes: { title: mod.fullName },
-					children: [
-						{ tag: "strong", classList: ["chat-room-mods-list-name"], children: [mod.name] },
-						{ tag: "span", classList: ["chat-room-mods-list-version"], children: [TextSubstitute("CommandModsVersionFormat", { $version: mod.version }).join("")] },
-						mod.repository ? { tag: "a", classList: ["chat-room-mods-list-repository", "no-select"], attributes: { href: mod.repository, target: "_blank" }, children: [TextGet("CommandModsRepositoryLink")] } : null,
-					],
-				})),
+				: mods.map(mod => {
+					const repository = this._SafeModRepository(mod.repository);
+					return {
+						tag: "li",
+						attributes: { title: String(mod.fullName ?? "") },
+						children: [
+							{ tag: "strong", classList: ["chat-room-mods-list-name"], children: [String(mod.name ?? "")] },
+							{ tag: "span", classList: ["chat-room-mods-list-version"], children: [TextSubstitute("CommandModsVersionFormat", { $version: String(mod.version ?? "") }).join("")] },
+							repository ? { tag: "a", classList: ["chat-room-mods-list-repository", "no-select"], attributes: { href: repository, target: "_blank" }, children: [TextGet("CommandModsRepositoryLink")] } : null,
+						],
+					};
+				}),
 		});
 	},
 
@@ -1736,10 +1780,10 @@ var CommandsModsList = {
 			active.results.set(senderCharacter.MemberNumber, { status: payload.Status });
 		} else {
 			try {
-				const mods = payload.ModsJson ? JSON.parse(payload.ModsJson) : [];
+				const mods = this._SanitizeRemoteMods(payload.ModsJson ? JSON.parse(payload.ModsJson) : []);
 				active.results.set(
 					senderCharacter.MemberNumber,
-					Array.isArray(mods) ? { status: "ok", mods: /** @type {ModSDKModInfo[]} */(mods) } : { status: "error" },
+					mods ? { status: "ok", mods } : { status: "error" },
 				);
 			} catch {
 				active.results.set(senderCharacter.MemberNumber, { status: "error" });

@@ -17,6 +17,9 @@ var PreferenceMessage = "";
  */
 var PreferenceSubscreen;
 
+/** @type {ScreenSpecifier | undefined} */
+var PreferenceReturnScreen = undefined;
+
 /**
  * All the base settings screens
  * @type {PreferenceSubscreen[]}
@@ -283,7 +286,7 @@ function PreferenceExit() {
 		...ServerPackItemPermissions(Player.PermissionItems),
 	};
 	ServerAccountUpdate.QueueData(P);
-	CommonSetScreen("Character", "InformationSheet");
+	CommonPromiseCatch(CommonSetScreen(...(PreferenceReturnScreen ?? ["Character", "InformationSheet"])));
 }
 
 /**
@@ -304,6 +307,11 @@ function PreferenceResize(onLoad) {
 /** @type {KeyboardEventListener} */
 function PreferenceKeyUp(event) {
 	return PreferenceSubscreen?.keyUp?.(event) ?? false;
+}
+
+function PreferenceOpen() {
+	PreferenceReturnScreen = CommonGetScreen();
+	CommonPromiseCatch(CommonSetScreen("Character", "Preference"));
 }
 
 /**

@@ -275,7 +275,7 @@ class _ToastManager {
 				},
 				_.progress && _.duration > 0 ? {
 					tag: 'progress',
-					classList: ['progress-bar'],
+					classList: ['toast-progress-bar'],
 					attributes: { max: _.duration }
 				} : null
 			],
