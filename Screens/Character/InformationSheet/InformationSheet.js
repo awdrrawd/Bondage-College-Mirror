@@ -542,7 +542,7 @@ function InformationSheetOwnership(C) {
 				tag: "p",
 				classList: ["information-sheet-owner"],
 				children: [
-					...TextSubstitute(`${stageText}By`, { $name: InformationSheetCopy(C.OwnerName()) }),
+					...TextSubstitute(`${stageText}By`, { $name: InformationSheetCopy(C.OwnerName()) }, { cloneNodes: false }),
 					ownerNumber !== -1 ? " (" : null,
 					ownerNumber !== -1 ? InformationSheetCopy(ownerNumber.toString()) : null,
 					ownerNumber !== -1 ? ")" : null,
@@ -641,7 +641,7 @@ function InformationSheetLoverEntry(name, stage, start, memberNumber) {
 				tag: "p",
 				classList: ["information-sheet-lover"],
 				children: [
-					...TextSubstitute(`${stageKey}With`, { $name: InformationSheetCopy(name) }),
+					...TextSubstitute(`${stageKey}With`, { $name: InformationSheetCopy(name) }, { cloneNodes: false }),
 					memberNumber != null ? " (" : null,
 					memberNumber != null ? InformationSheetCopy(memberNumber.toString()) : null,
 					memberNumber != null ? ")" : null,

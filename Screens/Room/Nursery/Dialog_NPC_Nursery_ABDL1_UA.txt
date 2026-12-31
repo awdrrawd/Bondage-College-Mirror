@@ -1,0 +1,70 @@
+Heehee   you sound funny.
+Хі-хі, Ви смішно звучите.
+(She accepts the gag, giggles and tests its effects.)  Teehee.  This makes my voice sound funny
+(Вона приймає кляп, хихоче і перевіряє, як він діє.)  Ті-хі.  Від цього мій голос звучить смішно.
+(You remove her gag while she stretches her mouth.)  It seems kind of funny for a baby to be able to talk.
+(Ви знімаєте їй кляп, поки вона розтягує рота.)  Доволі кумедно, що немовля вміє говорити.
+(She wriggles nervously while you restrain her arms.)  It looks like my arms won't get to play for a while.
+(Вона нервово совається, поки Ви зв'язуєте їй руки.)  Схоже, мої руки якийсь час не пограються.
+(You free her arms and she nods happily.)  Thank you.  We could play all sorts of games now.
+(Ви звільняєте їй руки, і вона радісно киває.)  Дякую.  Тепер ми могли б грати в усякі ігри.
+(She submits to you while you restrain her legs securely.)  I don't need to move anyway.
+(Вона підкоряється Вам, поки Ви надійно сковуєте їй ноги.) Мені все одно не треба рухатися.
+(You release her legs from the restraint.)  Let me know if I can help you Miss.
+(Ви звільняєте її ноги від пут.) Скажіть, якщо я можу Вам допомогти, міс.
+(She looks puzzled as you restrain her feet.)  I'll stay on guard here Miss.
+(Вона виглядає спантеличеною, коли Ви сковуєте їй ступні.) Я лишуся тут на варті, міс.
+(You release her feet and she wiggles them.)  Thanks Miss, it was troublesome.
+(Ви відпускаєте їй ступні, і вона ними ворушить.) Дякую, міс, це було клопітно.
+(You strap the collar on her while she blushes.)  You're quite a Dominant Miss.
+(Ви застібаєте на ній ошийник, поки вона червоніє.) Ви справжня домінантка, міс.
+(You remove the collar around her neck.)  Thanks Miss.
+(Ви знімаєте ошийник з її шиї.) Дякую, міс.
+(You snap the belt around her waist and crotch while she sighs.)  No more fun for the crew.
+(Ви застібаєте пояс навколо її талії й промежини, поки вона зітхає.) Більше ніяких розваг для команди.
+(You unlock the belt from her waist and she smiles.)  Thanks a lot Miss DialogPlayerName.
+(Ви відмикаєте пояс у неї на талії, і вона усміхається.)  Щиро дякую, Міс DialogPlayerName.
+(You strap the device on her head as she nods slowly.)  This will not make my job easier Miss.
+(Ви надягаєте пристрій їй на голову, і вона повільно киває.) Це не полегшить мені роботу, міс.
+(You remove the device and she nods rapidly.)  Thanks a million, this is much better.
+(Ви знімаєте пристрій, і вона швидко киває.) Безмежно дякую, так набагато краще.
+(She jumps from the searing pain on her breast.)  Ouch!  Miss Head Maid!
+(Вона підстрибує від пекучого болю в грудях.) Ой! Міс головна покоївко!
+(You whip her breast with the leather crop as she whimpers and bows her head.)
+(Ви хльоскаєте її по грудях шкіряним стеком, поки вона скиглить і схиляє голову.)
+(You whip her butt hard as she sighs.)  I promise I'll work harder Miss Head Maid.
+(Ви сильно б’єте її по сідницях, коли вона зітхає.) Обіцяю, я працюватиму старанніше, міс головна покоївко.
+(She grumbles as you strike her butt with the crop.)  A maid's work is never easy.
+(Вона бурчить, коли Ви б'єте її по дупі стеком.)  Праця покоївки ніколи не буває легкою.
+Welcome to the Nursery.  How can I help you?
+Ласкаво просимо до ясел.  Чим я можу Вам допомогти?
+My name's DialogPlayerName.  Whats yours?
+Мене звати DialogPlayerName.  А як Ваше?
+I'm DialogCharacterName. Would you like to play?
+Я DialogCharacterName. Хочете погратися?
+What is there to do here?
+Що тут можна робити?
+There isn't a lot to do at the moment, but the nurse will come along later with bottles full of milk.
+Зараз тут не так багато справ, але пізніше прийде медсестра з пляшечками, повними молока.
+Your dress looks pretty.
+Ваша сукня гарна.
+(She blushes and fiddles with the hem of her dress.)  If you want to try a different dress, you could try asking the nurse.
+(Вона червоніє і теребить поділ сукні.)  Якщо хочете спробувати іншу сукню, можете спитати медсестру.
+(Show her your restraints.)
+(Показати їй свої пута.)
+(She giggles and shakes her head.)
+(Вона хихоче і хитає головою.)
+I can't stay to chat.  (Leave her.)
+Я не можу лишитися побалакати. (Залишити її.)
+Milk, is that all?
+Молоко, і це все?
+I'm not sure it's just milk either.  We tend to need these diapers shortly afterwards.
+Я теж не певна, що це просто молоко.  Невдовзі після нього нам зазвичай потрібні ці підгузки.
+Can we play any games now?
+Чи можемо ми зараз у щось пограти?
+I'm not sure what games we could play.  The nurse will organise some fun and games for us later.
+Не знаю, в які ігри ми могли б грати.  Пізніше медсестра влаштує для нас розваги й ігри.
+Is that all?
+І це все?
+For the time being.  The nursery is still under development.
+Поки що.  Ясла ще в розробці.

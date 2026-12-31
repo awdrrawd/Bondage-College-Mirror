@@ -1,0 +1,166 @@
+SelectMove
+Виберіть Ваш хід
+OpponentMove
+Ходи суперниці
+BruteForce
+Груба сила
+Domination
+Домінування
+Sneakiness
+Хитрощі
+Meditation
+Медитація
+Surrender
+Здатися
+Passive
+Пасивно
+Lost
+втрачає
+Willpower
+сили волі
+NoLost
+не втрачає сили волі
+UpperHand
+має перевагу
+UpperHandMove
+Ходи з перевагою:
+SuddenDeath
+Раптова смерть
+Cancel
+Скасувати
+Wins
+Перемоги
+Cloth
+Зняти її одяг
+ItemNeck
+Використати ошийник
+ItemFeet
+Зв'язати їй ноги
+ItemMouth
+Використати кляп
+UndoCloth
+Знову одягнутися
+UndoItemNeck
+Зняти Ваш ошийник
+UndoItemFeet
+Звільнити Ваші ноги
+UndoItemMouth
+Зняти Ваш кляп
+Mercy
+Змилуватися
+SelectItemToUse
+Виберіть предмет, який застосувати до неї
+UpperHandCloth
+(Скориставшись перевагою, вона силоміць знімає Ваш одяг.)
+UpperHandItemNeck
+(Вона дістає ошийник і силоміць надягає його Вам на шию.)
+UpperHandItemFeet
+(Вона швидко користується перевагою, щоб скувати Ваші ноги.)
+UpperHandItemMouth
+(Вона користується перевагою, щоб змусити Вас замовкнути за допомогою кляпа.)
+UpperHandUndoCloth
+(Вона користується перевагою над Вами, щоб знову одягнутися.)
+UpperHandUndoItemNeck
+(Скориставшись перевагою, вона знімає свій ошийник.)
+UpperHandUndoItemFeet
+(Вона користується нагодою, щоб звільнити свої ноги.)
+UpperHandUndoItemMouth
+(Поки вона має перевагу, їй вдається зняти свій кляп.)
+UpperHandMercy
+(Вона дивиться на Ваше становище і виявляє до Вас трохи милосердя.)
+PlayerBruteForceOpponentBruteForceAction
+(Ви намагаєтеся міцно схопити її, але вона опирається і відштовхує Вас.)
+PlayerBruteForceOpponentBruteForcePlayer
+Бийся по-справжньому, дівчино!
+PlayerBruteForceOpponentBruteForceOpponent
+Невже це справді все, на що ти здатна?
+PlayerBruteForceOpponentDominationAction
+(Вона усміхається і дивиться на Вас пихато, коли Ви щипаєте її соски й приголомшуєте болем.)
+PlayerBruteForceOpponentDominationPlayer
+Навчіться насолоджуватися болем.
+PlayerBruteForceOpponentDominationOpponent
+Ой!  Це справді боляче.
+PlayerBruteForceOpponentSneakinessAction
+(Ви мчите на неї, наче бик.  Вона ухиляється і збиває Вас на підлогу.)
+PlayerBruteForceOpponentSneakinessPlayer
+Отак ти б'єшся, стерво?
+PlayerBruteForceOpponentSneakinessOpponent
+Сподіваюся, тобі сподобалася подорож. Не забудь надіслати листа!
+PlayerBruteForceOpponentMeditationAction
+(Вона отямлюється, коли Ви б'єте її коліном у живіт, і вона втрачає подих.)
+PlayerBruteForceOpponentMeditationPlayer
+Відпочиваєш — страждай.
+PlayerBruteForceOpponentMeditationOpponent
+(Вона повільно переводить подих.)
+PlayerDominationOpponentBruteForceAction
+(Ви усміхаєтеся і вказуєте на підлогу, але вона хапає Вашу руку і викручує її.)
+PlayerDominationOpponentBruteForcePlayer
+Ой!  Чому б ти не здалася?
+PlayerDominationOpponentBruteForceOpponent
+Тепер ти почуваєшся розумною?
+PlayerDominationOpponentDominationAction
+(Ви обоє сперечаєтеся, хто має стати навколішки перед іншим, але ніхто не поступається.)
+PlayerDominationOpponentDominationPlayer
+На коліна, дівчино!
+PlayerDominationOpponentDominationOpponent
+Ні!  Це ти стаєш на коліна!
+PlayerDominationOpponentSneakinessAction
+(Вона намагається Вас залоскотати, але завмирає від Вашої присутності й стає перед Вами навколішки.)
+PlayerDominationOpponentSneakinessPlayer
+Ось твоє місце: на колінах.
+PlayerDominationOpponentSneakinessOpponent
+Що ж, цей трюк не спрацював.
+PlayerDominationOpponentMeditationAction
+(Вона намагається розслабитися, але загіпнотизована й паралізована Вашим пронизливим поглядом.)
+PlayerDominationOpponentMeditationPlayer
+Дівчино, ти знаєш, що належиш мені.
+PlayerDominationOpponentMeditationOpponent
+(Вона повільно киває і медитує.)
+PlayerSneakinessOpponentBruteForceAction
+(Вона намагається сильно вдарити Вас, але Ви перехоплюєте її руку прийомом дзюдо і кидаєте її на підлогу.)
+PlayerSneakinessOpponentBruteForcePlayer
+Ти така передбачувана.
+PlayerSneakinessOpponentBruteForceOpponent
+Ще побачиш!
+PlayerSneakinessOpponentDominationAction
+(Ви намагаєтеся збити її з ніг, але вона залякує Вас грізним поглядом.)
+PlayerSneakinessOpponentDominationPlayer
+(Ви тремтите і намагаєтеся відвести погляд.)
+PlayerSneakinessOpponentDominationOpponent
+Я ніколи не вклонюся перед тобою.
+PlayerSneakinessOpponentSneakinessAction
+(Ви хапаєте одне одного, намагаючись звалити іншу, але обоє падаєте на землю.)
+PlayerSneakinessOpponentSneakinessPlayer
+Потворний рух, Bruce Lea.
+PlayerSneakinessOpponentSneakinessOpponent
+Ти нікудишна, Jackie Shauna.
+PlayerSneakinessOpponentMeditationAction
+(Ви демонструєте їй своє сексуальне тіло, поки вона намагається медитувати.)
+PlayerSneakinessOpponentMeditationPlayer
+Ти хочеш це тіло, чи не так?
+PlayerSneakinessOpponentMeditationOpponent
+Зосередся, дівчино!  Важко зосередитися.
+PlayerMeditationOpponentBruteForceAction
+(Ви намагаєтеся отямитися, коли вона смикає Вас за волосся і здобуває перевагу.)
+PlayerMeditationOpponentBruteForcePlayer
+Нечесно!  Невже мені не можна перерву?
+PlayerMeditationOpponentBruteForceOpponent
+Якщо ти не можеш зосередитися, я тебе розчавлю.
+PlayerMeditationOpponentDominationAction
+(Вона клацає пальцями і вказує на підлогу.  Ви стаєте навколішки і водночас відпочиваєте.)
+PlayerMeditationOpponentDominationPlayer
+Так, господине.  Авжеж, господине.
+PlayerMeditationOpponentDominationOpponent
+Гарна дівчинко, скоро ти станеш моєю рабинею.
+PlayerMeditationOpponentSneakinessAction
+(Ви медитуєте, а вона швидко заходить Вам за спину, щоб Вас залоскотати.)
+PlayerMeditationOpponentSneakinessPlayer
+Ііііахахаха!  Дай мені розслабитися!
+PlayerMeditationOpponentSneakinessOpponent
+Посмійся ще, дівчино.
+PlayerMeditationOpponentMeditationAction
+(Ви обоє берете коротку перерву, щоб відновити сили й перевести подих.)
+PlayerMeditationOpponentMeditationPlayer
+Це ще не кінець.
+PlayerMeditationOpponentMeditationOpponent
+Ти краща, ніж я думала.

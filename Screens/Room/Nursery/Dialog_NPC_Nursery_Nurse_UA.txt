@@ -1,0 +1,694 @@
+Pacified big babies sound adorable when they try to talk.
+Великі немовлята з пустушками звучать чарівно, коли намагаються говорити.
+What do you think you're doing?  Bad babies like you shouldn't be free to cause more trouble.
+Що це Ви, на Вашу думку, робите?  Таким неслухняним немовлятам, як Ви, не можна вільно накоїти ще більше клопоту.
+What do you think you’re doing?  You should be wearing diapers.  You've been a very bad baby removing them.
+Що це Ви, на Вашу думку, робите?  Вам слід носити підгузки.  Ви були дуже неслухняним немовлям, знявши їх.
+Those are not appropriate clothes for an adult baby to wear in this nursery.  How am I supposed to check your diaper?
+Це не підхожий одяг для дорослого немовляти в цих яслах.  Як мені перевірити Ваш підгузок?
+Where do you think you're trying to sneak off to?
+І куди це Ви, на Вашу думку, намагаєтеся втекти?
+Looks like someone doesn't know when to stop misbehaving.
+Схоже, хтось не знає, коли припинити пустувати.
+Baby DialogPlayerName again??  You are by far the worst-behaved brat I have ever had to look after.
+Знову немовля DialogPlayerName?  Ви, безперечно, найгірше вихований бешкетник, за яким мені доводилося доглядати.
+(She first shakes her head to avoid the gag, but finally surrenders as you silence her.)
+(Спершу вона хитає головою, щоб уникнути кляпа, але врешті здається, коли Ви змушуєте її замовкнути.)
+(You remove her gag while she stretches her mouth.)  Thanks Miss, it's hard to dispatch maids with that gag.
+(Ви виймаєте її кляп, поки вона розминає рот.) Дякую, міс, із цим кляпом важко розпоряджатися покоївками.
+(She sighs and turns around while you restrain her arms.)  It might be a little hard to work like that Miss.
+(Вона зітхає й обертається, поки Ви сковуєте їй руки.) Можливо, так буде трохи важко працювати, міс.
+(You free her arms and she nods happily.)  Thanks a lot Miss.
+(Ви звільняєте їй руки, і вона радісно киває.) Щиро дякую, міс.
+(She submits to you while you restrain her legs securely.)  I don't need to move anyway.
+(Вона підкоряється Вам, поки Ви надійно сковуєте їй ноги.) Мені все одно не треба рухатися.
+(You release her legs from the restraints.)  Let me know if I can help you Miss.
+(Ви звільняєте її ноги від пут.)  Скажіть, якщо я можу Вам допомогти, Міс.
+(She looks puzzled as you restrain her feet.)  I'll stay on guard here Miss.
+(Вона виглядає спантеличеною, коли Ви сковуєте їй ступні.) Я лишуся тут на варті, міс.
+(You release her feet and she wiggles them.)  Thanks Miss, it was troublesome.
+(Ви відпускаєте їй ступні, і вона ними ворушить.) Дякую, міс, це було клопітно.
+(You strap the collar on her while she blushes.)  You're quite a Dominant Miss.
+(Ви застібаєте на ній ошийник, поки вона червоніє.) Ви справжня домінантка, міс.
+(You remove the collar around her neck.)  Thanks Miss.
+(Ви знімаєте ошийник з її шиї.) Дякую, міс.
+(You snap the belt around her waist and crotch while she sighs.)  No more fun for the crew.
+(Ви застібаєте пояс навколо її талії й промежини, поки вона зітхає.) Більше ніяких розваг для команди.
+(You unlock the belt from her waist and she smiles.)  Thanks a lot Miss DialogPlayerName.
+(Ви відмикаєте пояс у неї на талії, і вона усміхається.)  Щиро дякую, Міс DialogPlayerName.
+(You strap the device on her head as she nods slowly.)  This will not make my job easier Miss.
+(Ви надягаєте пристрій їй на голову, і вона повільно киває.) Це не полегшить мені роботу, міс.
+(You remove the device and she nods rapidly.)  Thanks a million, this is much better.
+(Ви знімаєте пристрій, і вона швидко киває.) Безмежно дякую, так набагато краще.
+(She jumps from the searing pain on her breast.)  Ouch!  Miss Head Maid!
+(Вона підстрибує від пекучого болю в грудях.) Ой! Міс головна покоївко!
+(You whip her breast with the leather crop as she whimpers and bows her head.)
+(Ви хльоскаєте її по грудях шкіряним стеком, поки вона скиглить і схиляє голову.)
+(You whip her butt hard as she sighs.)  I promise I'll work harder Miss Head Maid.
+(Ви сильно б’єте її по сідницях, коли вона зітхає.) Обіцяю, я працюватиму старанніше, міс головна покоївко.
+(She grumbles as you strike her butt with the crop.)  A maid's work is never easy.
+(Вона бурчить, коли Ви б'єте її по дупі стеком.)  Праця покоївки ніколи не буває легкою.
+Welcome to the Nursery.  How can I help you?
+Ласкаво просимо до ясел.  Чим я можу Вам допомогти?
+Hello, I'm DialogPlayerName.  Pleased to meet you.
+Вітаю, я DialogPlayerName. Приємно познайомитися.
+Pleased to meet you too.  I'm DialogCharacterName, I'm one of the nurses.
+Мені теж приємно.  Я DialogCharacterName, я одна з медсестер.
+What is this place?
+Що це за місце?
+This is the nursery, set up as a safe environment for adult babies in need of some motherly compassion, fun and discipline.
+Це ясла, влаштовані як безпечне середовище для дорослих немовлят, яким потрібні материнська ласка, забава і дисципліна.
+May I join the nursery?
+Чи можу я вступити до ясел?
+Of course, we are always welcoming good little boys and girls.  You are aware of what the nursery's requirements are from those in its care?
+Авжеж, ми завжди раді добрим маленьким хлопчикам і дівчаткам.  Ви знаєте, яких вимог ясла ставлять до тих, хто в них на догляді?
+I'm ready to join the nursery again.
+Я готова знову вступити до ясел.
+Wonderful, have you remembered the ${money=-10} fee for diapers?
+Чудово, Ви пам'ятаєте про плату ${money=-10} за підгузки?
+Who runs this nursery?
+Хто керує цими яслами?
+Nurses like me look after the adult babies.  We are supervised by the nursery's matrons.
+Медсестри, як я, доглядають дорослих немовлят.  Нами керують матрони ясел.
+I can't stay to chat.  (Leave her.)
+Я не можу лишитися побалакати. (Залишити її.)
+(Money.)
+(Гроші.)
+Delete item
+Видалити предмет
+lost
+втрачає
+Replace skill
+Замінити навичку
+Skill +1
+Навичка +1
+ReduceRep
+ReduceRep
+ABDL rep -1
+ABDL репутація -1
+ReduceDom
+ReduceDom
+Dom rep -1
+Репутація домінанта -1
+Can I become a nurse?
+Чи можу я стати медсестрою?
+We are not hiring nurses at the moment.  When we do, we only hire club members with good reputations in the nursery and the maid sorority.
+Зараз ми не наймаємо медсестер.  Коли наймаємо, беремо лише членів клубу з доброю репутацією в яслах і в сестринстві покоївок.
+Can I become a matron?
+Чи можу я стати матроною?
+Only the top nurses are ever granted that privilege.
+Такий привілей дають лише найкращим медсестрам.
+Ooh Matron.
+Ох, матроно.
+Carry on like that and you will feel a painsy-wainsy in your little botty-wotty!
+Продовжуйте в тому ж дусі, і Ви відчуєте бо-бо на своїй малесенькій дупці-пупці!
+Would I have to wear a uniform?
+Мені доведеться носити уніформу?
+This uniform is mandatory for the nurses working here.  The matrons have a choice of uniforms.
+Ця уніформа обов'язкова для медсестер, що тут працюють.  Матрони можуть обирати уніформу.
+I'll bear that in mind.
+Я це врахую.
+If we do start hiring, we will put a notice up.
+Якщо ми таки почнемо наймати, вивісимо оголошення.
+Who would want that?
+Кому це може бути потрібне?
+You would be surprised and we don't judge our charges.  Even some of the most dominant kidnappers also like a cuddle and nap time.
+Ви здивуєтеся, і ми не засуджуємо своїх підопічних.  Навіть деякі з найдомінантніших викрадачів люблять обійми і тиху годину.
+I thought this place was a bondage club.
+Я думала, що це клуб бондажу.
+It is indeed.  We can use a variety of items and methods to ensure our adult babies are always on their best behaviour.
+Це і є він.  Ми можемо використати різні предмети і методи, щоб наші дорослі немовлята завжди поводилися якнайкраще.
+Intriguing, do tell me more.
+Цікаво, розкажіть більше.
+Club members can join in with our other adult babies, play in the nursery and be looked after by the nurses.
+Члени клубу можуть приєднатися до інших наших дорослих немовлят, гратися в яслах і бути під доглядом медсестер.
+Is this place just for people with that fetish?
+Це місце лише для людей із таким фетишем?
+We will also provide a time out discipline service for trouble makers. We could also prep or provide full care for slaves and failed kidnappers.
+Ми також даємо дисциплінарний тайм-аут для порушників.  Можемо підготувати або повністю доглянути рабів і невдалих викрадачів.
+I want to talk about something else.
+Я хочу поговорити про щось інше.
+What can I help you with?
+Чим я можу Вам допомогти?
+Yes.
+Так.
+Good.  That will be ${money=-10} and you need to sign this form, then I will help you into your first diaper.
+Добре.  Це буде ${money=-10}, і Вам треба підписати цю форму, тоді я допоможу надягти перший підгузок.
+No.
+Ні.
+The primary requirement is diapers.  Clean diapers are mandatory on entry.  We can provide a fresh diaper for each visit.  They cost ${money=-10} a time.
+Головна вимога — підгузки.  На вході вони мають бути чисті.  Ми можемо дати свіжий підгузок на кожен візит.  Вони коштують ${money=-10} за раз.
+I don't want to join.
+Я не хочу вступати.
+Make up your mind. Or do you need someone to help make those difficult decisions for you?
+Визначтеся. Чи Вам потрібен хтось, хто допоможе ухвалити ці важкі рішення за Вас?
+Okay, what else is there?
+Гаразд, що ще є?
+We don't allow big girl clothes to hide diapers either.  You can wear only diapers, but we also have a super selection of lovely dresses you can try on.
+Ми також не дозволяємо одягу великих дівчаток ховати підгузки.  Можна носити самі підгузки, але в нас ще й чудовий вибір милих суконь, які можна приміряти.
+Why the fee?
+Чому така плата?
+This place is not cheap to run.  The price is both for the diapers as well as covering other running costs.
+Це місце недешево утримувати.  Ціна і за підгузки, і за інші поточні витрати.
+What do you mean by a fresh diaper each visit?
+Що Ви маєте на увазі під свіжим підгузком на кожен візит?
+It would be incredibly irresponsible of us to risk putting a big baby in soiled diapers just to save a few dollars.
+Було б украй безвідповідально ризикувати й садити доросле немовля в забруднені підгузки лише щоб заощадити кілька доларів.
+Diapers? You're kidding me right?
+Підгузки? Ви жартуєте, правда?
+Sorry but it is in the rules.  We wouldn't want an adult baby having a whoopsie and making a horrid mess.
+Вибачте, але так написано в правилах.  Ми не хочемо, щоб у дорослого немовляти сталося ой-ой і жахливий безлад.
+This is not the place for me.
+Це місце не для мене.
+That's okay.  Let me know if you change your mind.
+Нічого.  Дайте знати, якщо передумаєте.
+Is there just a dress code?
+Є лише дрес-код?
+No, this is peaceful place.  Adult babies can talk, although many prefer pacifiers.  However we will not tolerate disruptive behaviour.
+Ні, це спокійне місце.  Дорослі немовлята можуть говорити, хоча багато хто воліє пустушки.  Однак ми не терпітимемо поведінки, що всіх зриває.
+What about clothes for boys?
+А як щодо одягу для хлопчиків?
+Boys also wear dresses in here.  In pre-Victorian nurseries, young boys were unbreeched and wore dresses, just like the girls.
+Хлопчики тут теж носять сукні.  У довікторіанських яслах молодих хлопчиків ще не вдягали в штани, і вони носили сукні, як дівчатка.
+Why dresses?
+Чому сукні?
+To look gorgeous of course. And these dresses have high hemlines, so it's easier for the nurses to check that there aren't any dirty diapers.
+Щоб виглядати розкішно, звісно. І в цих суконь високий поділ, тож медсестрам легше перевірити, чи немає брудних підгузків.
+What about long skirts?
+А як щодо довгих спідниць?
+Goodness me, certainly not.  We want out adult babies to look their best, but that must not interfere with making sure they have clean diapers.
+Боже мій, авжеж ні.  Ми хочемо, щоб наші дорослі немовлята виглядали якнайкраще, але це не має заважати стежити, щоб підгузки були чисті.
+No way am I dressing like that.
+Я нізащо так не вдягнуся.
+That's a shame.  I'm sure you would have looked fabulous.
+Шкода.  Я певна, Ви виглядали б розкішно.
+I Understand.  Is there anything else?
+Я розумію.  Є ще щось?
+Adult babies can wander around the club, but we don't advise it. So we've fitted a safety gate to the door to keep those helpless babies safe inside.
+Дорослі немовлята можуть блукати клубом, але ми цього не радимо. Тож ми поставили на двері захисну хвіртку, щоб ці безпорадні немовлята лишалися всередині в безпеці.
+What if I want to play rough?
+А якщо я хочу гратися грубо?
+We encourage you to play with each other, but play nicely or you will feel the sting of a hairbrush on your tooshie.
+Ми заохочуємо Вас гратися одне з одним, але грайтеся чемно, інакше відчуєте жальце щітки для волосся на своїй попці.
+I'll cry if I want to.
+Я плакатиму, якщо захочу.
+Of course, and we will do our best to comfort those in distress. But we don't allow riotous behaviour that upsets others.
+Авжеж, і ми зробимо все, щоб втішити тих, кому зле. Але ми не дозволяємо буйної поведінки, що засмучує інших.
+What about bondage?
+А як щодо бондажу?
+That is fine as long you are all playing happy, although some items are hardly suitable for use in here.  The nursery has some more... appropriate restraints.
+Це добре, поки всі граються радісно, хоча деякі предмети сюди навряд чи пасують.  У яслах є ще кілька... доречніших пут.
+I would like to join now, pwease.
+Я хочу вступити зараз, будь лашка.
+Wonderful.  That will be ${money=-10} and you will need to sign this form. Then I will help you into your first diaper.
+Чудово.  Це буде ${money=-10}, і Вам треба буде підписати цю форму. Тоді я допоможу надягти перший підгузок.
+Thanks for reminding me.
+Дякую, що нагадали.
+You're welcome.  Have you remembered the ${money=-10} fee for diapers?
+Прошу.  Ви пам'ятаєте про плату ${money=-10} за підгузки?
+Is there an issue with the rest of the club?
+Чи будуть проблеми з рештою клубу?
+Not really, but don't expect people to take you seriously while you are wearing a diaper or an adorable baby dress.
+Не зовсім, але не чекайте, що Вас сприйматимуть серйозно, поки Ви в підгузку чи в чарівній дитячій сукні.
+Actually I don't want to join now.
+Взагалі-то я не хочу вступати зараз.
+I am sorry to hear that.  Do let me know if your mind.
+Мені шкода це чути.  Дайте знати, якщо передумаєте.
+Yes here it is. (Pay ${money=-10}.)
+Так, ось. (Заплатити ${money=-10}.)
+Thank you.  Now let’s get you changed.  (She takes you to one side and swiftly removes all of your clothes.)
+Дякую.  А тепер переодягнемо Вас.  (Вона відводить Вас убік і швидко знімає весь Ваш одяг.)
+I am already diapered and ready to enter.
+Я вже в підгузку і готова увійти.
+(She checks you over and feels your diaper.)  Okay, you are nice and clean.  Welcome back to the nursery.
+(Вона оглядає Вас і мацає підгузок.)  Гаразд, Ви чисті й охайні.  З поверненням до ясел.
+I don't have enough money.
+У мене бракує грошей.
+Sorry to hear that, but we can't run this place for free. Do come back later once you have earned some more.
+Шкода це чути, але ми не можемо утримувати це місце безкоштовно. Приходьте пізніше, коли заробите ще трохи.
+Could I provide my own diapers and outfit?
+Чи можу я принести власні підгузки й одяг?
+Yes, you can come in wearing your own diapers. But they must be clean and you can't wear clothes that prevent us from easily checking them.
+Так, можете заходити у власних підгузках. Але вони мають бути чисті, і одяг не повинен заважати нам легко їх перевіряти.
+I'm not paying for this.
+Я за це не платитиму.
+That is a shame, but we can't run this place for free.  If you change your mind we are always very welcome.
+Шкода, але ми не можемо утримувати це місце безкоштовно.  Якщо передумаєте, ми завжди Вам раді.
+Sorry, maybe another time.
+Вибачте, може, іншим разом.
+Just let me know when you are ready.
+Просто дайте знати, коли будете готові.
+What were the nursery requirements again?
+Які знову вимоги ясел?
+The primary requirement is diapers.  Clean diapers are mandatory on entry.  We can provide fresh diapers.  They cost ${money=-10} a time.
+Головна вимога — підгузки.  На вході вони мають бути чисті.  Ми можемо дати свіжі підгузки.  Вони коштують ${money=-10} за раз.
+(Sign the form and pay ${money=-10}.)
+(Підписати форму і заплатити ${money=-10}.)
+Thank you.  Now let’s get you changed.  (She takes you to one side and swiftly removes all your clothes.)
+Дякую.  А тепер переодягнемо Вас.  (Вона відводить Вас убік і швидко знімає весь Ваш одяг.)
+I can't afford this right now.
+Зараз я не можу цього собі дозволити.
+That is a pity.  There are plenty of ways to make money in the club.  I'm sure you could earn ${money=-10} in no time at all.
+Дуже шкода.  У клубі повно способів заробити.  Певна, Ви хутко заробите ${money=-10}.
+What is the ${money=-10} charge for?
+За що беруть ${money=-10}?
+This place is not cheap to run.  The price for a diaper also covers other running costs, such as outfit hire.
+Це місце недешево утримувати.  Ціна за підгузок покриває й інші витрати, зокрема прокат одягу.
+What is this form for?
+Для чого ця форма?
+It's just a formal agreement that during your stay we will care for you, and in return you will abide by the rules of the nursery.
+Це лише формальна угода: поки Ви тут, ми про Вас дбаємо, а Ви натомість дотримуєтеся правил ясел.
+Do I have to sign this?
+Мені обов'язково це підписувати?
+Yes, it is the backbone of the caring structure we provide.
+Так, це основа тієї турботи, яку ми даємо.
+(Skim read the small print.)
+(Похапцем прочитати дрібний шрифт.)
+(...right to remain silent...   ...power of attorney...   ...any methods of discipline deemed necessary...)
+(...право мовчати...   ...довіреність...   ...будь-які методи дисципліни, визнані необхідними...)
+Actually I'll pass.
+Взагалі-то я пас.
+Agreeing to be cared for isn't for everyone I suppose.
+Погодитися, щоб про Вас дбали, мабуть, не для всіх.
+(Blush and try to cover yourself.)
+(Почервоніти і спробувати прикритися.)
+No need to feel ashamed, I am just here to help you.  (She fits a large padded diaper to you.)
+Не треба соромитися, я тут лише щоб Вам допомогти.  (Вона надягає на Вас великий м'який підгузок.)
+Don't get any ideas.
+Не вигадуйте зайвого.
+I wasn't, I have to do this to help you.  (She hastily fits a large padded diaper to you.)
+Я й не збиралася, я мушу це зробити, щоб Вам допомогти.  (Вона похапцем надягає на Вас великий м'який підгузок.)
+I can dress myself this time.
+Цього разу я можу одягнутися сама.
+I'm sure you could, but this is part of my duty of care.  (She hastily fits a large padded diaper to you.)
+Певна, могли б, але це частина мого обов'язку дбати.  (Вона похапцем надягає на Вас великий м'який підгузок.)
+(Wait patiently.)
+(Терпляче чекати.)
+I've got a comfy clean diaper for you.  (She fits a large padded diaper to you.)
+У мене для Вас зручний чистий підгузок.  (Вона надягає на Вас великий м'який підгузок.)
+You are going to give me a bra, aren't you?
+Ви ж дасте мені бюстгальтер, правда?
+A bra on a baby?  That would be absurd.  Lift up your arms now.  (She pulls a dress over you head and helps you into it.)
+Бюстгальтер на немовляті?  Це було б абсурдно.  А тепер підніміть руки.  (Вона натягує сукню Вам через голову і допомагає в неї влізти.)
+Come on, this is taking too long.
+Ну ж бо, це надто довго тягнеться.
+Someone’s getting tetchy.  I bet you are just bursting to fill that diaper.  (She helps you into a dress.)
+Хтось починає дратуватися.  Б'юся об заклад, Ви просто рветеся наповнити цей підгузок.  (Вона допомагає Вам удягти сукню.)
+You are and well behaved, you'll get on fine here.  Now lift up your arms.  (She pulls a dress over you head and helps you into it.)
+Ви молодці й добре поводитеся, Вам тут буде добре.  А тепер підніміть руки.  (Вона натягує сукню Вам через голову і допомагає в неї влізти.)
+Am I ready to play in the nursery now?
+Чи можна мені вже гратися в яслах?
+Almost there.  (She buckles thumbless mittens over both your hands and puts a pacifier in your mouth.)  Perfect.
+Майже.  (Вона застібає на обох Ваших руках рукавиці без великих пальців і кладе Вам у рот пустушку.)  Ідеально.
+This dress is ridiculous.
+Ця сукня безглузда.
+Ridiculously cute.  You look adorable in it.  (She buckles thumbless mittens over both your hands and puts a pacifier in your mouth.) Helplessly adorable.
+Безглуздо мила.  Ви в ній чарівні.  (Вона застібає на обох Ваших руках рукавиці без великих пальців і кладе Вам у рот пустушку.) Безпорадно чарівно.
+Hold still just a little longer, only a few accessories left to add now.  (She adds thumbless mittens for your hands and a pacifier in your mouth.)
+Постійте ще трохи, лишилося додати лише кілька дрібниць.  (Вона додає рукавиці без великих пальців на Ваші руки і пустушку Вам у рот.)
+(Twirl around.)
+(Покрутитися.)
+Such a sweet little girl, you really do look precious.  You can waddle along now and enjoy the nursery.
+Яка мила маленька дівчинка, Ви справді виглядаєте коштовно.  Тепер можете дріботіти далі й насолоджуватися яслами.
+(Spit out the pacifier.)
+(Виплюнути пустушку.)
+What ever is the matter darling?
+Що ж сталося, люба?
+(This pacifier is not going anywhere.  The harness holds it securely in place with your mouth firmly closed around the nipple.)
+(Ця пустушка нікуди не дінеться.  Упряж надійно тримає її на місці, а Ваш рот щільно стулений навколо соска.)
+(Test the mittens.)
+(Перевірити рукавиці.)
+(The mittens are buckled snugly around your wrists.  Your thumbs are trapped inside and you can't grip anything one handed.)
+(Рукавиці щільно застебнуті на зап'ястях.  Великі пальці замкнені всередині, і Ви не можете нічого схопити однією рукою.)
+(Leave her and join the rest of the nursery.)
+(Піти від неї і приєднатися до решти ясел.)
+I want to suck on a real nipple.
+Я хочу смоктати справжній сосок.
+It's not feeding time yet dear.  This all you can have for now.  (She puts a pacifier in your mouth.)
+Ще не час годування, дорогенька.  Поки що можете мати лише це.  (Вона кладе Вам у рот пустушку.)
+I am not sucking on a pacifier.
+Я не смоктатиму пустушку.
+That's okay sweetie.  If you change your mind, just ask.
+Нічого, сонечко.  Якщо передумаєте, просто попросіть.
+Stop whining, it's not very lady like.  Here this will ease your anxiety.  (She puts a pacifier in your mouth.)
+Годі нити, це не дуже личить леді.  Ось це вгамує Вашу тривогу.  (Вона кладе Вам у рот пустушку.)
+No way can you keep that in my mouth.
+Ви ніяк не втримаєте це в моєму роті.
+This pacifier should help you avoid the naughty corner.  (She puts a different pacifier in your mouth and secures it with the harness attached to it.)
+Ця пустушка допоможе Вам уникнути кутка для неслухняних.  (Вона кладе Вам у рот іншу пустушку і закріплює її прикріпленою упряжжю.)
+(She hears you crying and rushes over.)  What's the matter Baby DialogPlayerName?
+(Вона чує, як Ви плачете, і кидається до Вас.)  Що сталося, немовля DialogPlayerName?
+I woshth my binky.
+Я хошу швою пуштушку.
+Awww never mind. Here, have another one.  (She puts a pacifier in your mouth.)
+Ой-ой, нічого. Ось, візьміть іншу.  (Вона кладе Вам у рот пустушку.)
+I woshth my binky again.
+Я шнову хошу швою пуштушку.
+I had better make sure you don't lose this one then.  (She straps a harness pacifier into your mouth.)
+Тоді я краще подбаю, щоб Ви цю не загубили.  (Вона пристібає пустушку на упряжі Вам у рот.)
+(Cry and mumble into your pacifier.)
+(Плакати і мимрити в пустушку.)
+I'm sorry, I didn’t understand that.  Try again now.  (She removes the device from your mouth.)
+Пробачте, я цього не зрозуміла.  Спробуйте ще раз.  (Вона виймає пристрій у Вас із рота.)
+Do I really have to wear this diaper?
+Мені справді треба носити цей підгузок?
+Oh course you do. You are a baby in the nursery now.  (She reaches between you legs and checks the diaper.)
+Авжеж, треба. Тепер Ви немовля в яслах.  (Вона простягає руку між Ваших ніг і перевіряє підгузок.)
+I don't want to wear this dress.
+Я не хочу носити цю сукню.
+That is a pity, you look beautiful in it.  Do you want try on another of our gorgeous dresses instead?
+Шкода, Вам у ній гарно.  Хочете натомість приміряти іншу з наших розкішних суконь?
+Can I wear a dress again?
+Можна мені знову надягти сукню?
+You certainly can, but you will need to pay for the laundry, which is ${money=-5}.  We can't have our babies wearing dirty dresses.
+Авжеж можна, але за прання треба заплатити ${money=-5}.  Наші немовлята не можуть ходити в брудних сукнях.
+Can I have some restraints please?
+Можна мені якісь пута, будь ласка?
+Baby DialogPlayerName have you been naughty?  We won't tolerate inappropriate behaviour from any of our babies here.
+Немовля DialogPlayerName, Ви пустували?  Ми не потерпимо тут неналежної поведінки від жодного з наших немовлят.
+It's kind of fun to regress.
+Регресувати доволі весело.
+I'm sure it is.  If you really want to regress properly, I can fix you up some special milk that will help you forget how to do things.
+Певна, що так.  Якщо Ви справді хочете регресувати як слід, я можу приготувати особливе молоко, від якого Ви забудете, як дещо робити.
+I would like to leave the nursery now.
+Я хотіла б уже покинути ясла.
+It's been lovely having you here.  (She helps you change and disposes of the diaper.)
+Було дуже приємно мати Вас тут.  (Вона допомагає Вам переодягтися і викидає підгузок.)
+(Leave her.)
+(Залишити її.)
+I've been a good girl, honest!  My hands are cold.
+Я була гарною дівчинкою, чесне слово!  У мене змерзли руки.
+Aww, you poor thing.  Slip you hands in these and they will soon warm up.  (She fastens mittens over your hands.)
+Ой, бідолашка.  Засуньте в них руки, і вони скоро зігріються.  (Вона застібає рукавиці Вам на руки.)
+Maybe.  (Bow your head and avoid her gaze.)
+Може бути.  (Схилити голову і уникати її погляду.)
+Come here.  (She fastens mittens over your hands and a harness round you chest, connecting them with short chains.)  Now what did you do?
+Ходіть сюди.  (Вона застібає рукавиці Вам на руки і упряж навколо грудей, з'єднуючи їх короткими ланцюжками.)  І що ж Ви накоїли?
+They are not for me.
+Вони не для мене.
+I know bondage items look fun, but they are not suitable toys for ickle babies to play with.
+Я знаю, бондажні предмети виглядають весело, але вони не годяться на іграшки для малесеньких немовлят.
+Nothing wrong, I just like being bound.
+Нічого такого, мені просто подобається бути зв'язаною.
+(She puts a pacifier in your mouth.)  I suppose you like to be gagged as well.  Run along now before I change my mind and get the hair brush.
+(Вона кладе Вам у рот пустушку.)  Гадаю, Вам також подобається, коли рот затуляють кляпом.  А тепер біжіть, поки я не передумала і не взяла щітку для волосся.
+We were all putting our hands in each other's diapers and masturbating each other and it felt so good and...
+Ми всі засовували руки одне одному в підгузки, мастурбували одне одного, і було так добре, і...
+YOU WHAT!?  That is highly inappropriate behaviour in a nursery.  (She securely restrains and gags all of the adult babies.)
+ЩО ВИ НАРОБИЛИ!?  Це украй недоречна поведінка в яслах.  (Вона надійно зв'язує і затуляє кляпом усіх дорослих немовлят.)
+I'm not telling you.
+Я Вам не скажу.
+You had better not tell anyone then.  (She straps a pacifier in your mouth, checks the mittens are buckled tight and padlocks them.)
+Тоді краще нікому не кажіть.  (Вона пристібає Вам у рот пустушку, перевіряє, чи рукавиці застебнуті туго, і замикає їх навісними замками.)
+Help me to forget what?
+Допоможе мені забути що?
+Nothing too serious, you might not be as skillful as you used to be after drinking it.
+Нічого надто серйозного: випивши його, Ви, може, будете вже не такі вмілі, як раніше.
+What is in this milk?
+Що в цьому молоці?
+Just a natural drug, which induces very mild amnesia and maybe some stimulant laxative as well.
+Просто природний засіб, що викликає дуже легку амнезію, і, можливо, трохи стимулювального проносного.
+Is that safe?
+Це безпечно?
+Don't worry. It has been tested and the dose is far too small to risk wiping your mind blank. It does not affect your ability to learn afterwards either.
+Не хвилюйтеся. Його перевірили, і доза надто мала, щоб стерти Вам розум. На вміння вчитися опісля це теж не впливає.
+Can I have some, please.
+Можна мені трохи, будь ласка.
+Just wait there a moment.  (She fetches a bottle of milk with a teat on it.)  Are you ready?
+Зачекайте хвилинку.  (Вона приносить пляшку молока з соскою.)  Ви готові?
+I think I will pass.
+Гадаю, я пас.
+That’s okay.  You can always ask if you change your mind.  (She puts the bottle back.)
+Нічого.  Завжди можете попросити, якщо передумаєте.  (Вона ставить пляшку назад.)
+Yes, really I want to regress.
+Так, я справді хочу регресувати.
+(She puts an arm around you and holds the bottle up to your mouth, pushing the teat inside.)  You can drink as much of the bottle as you want and just nod to stop.
+(Вона обіймає Вас однією рукою і підносить пляшку до рота, всовуючи соску всередину.)  Можете випити з пляшки стільки, скільки захочете, і просто кивнути, щоб зупинитися.
+Thank you, but I don't want it right now.
+Дякую, але зараз я цього не хочу.
+(Suck on the teat to start drinking.)
+(Смоктати соску, щоб почати пити.)
+(You suck a mouthful of lukewarm milk from the bottle and swallow it.  A warm fuzzy feeling starts to creep over you.
+(Ви набираєте повний рот теплого молока з пляшки і ковтаєте.  Тепле м'яке відчуття починає розливатися по Вас.
+This is kind of weird.
+Це якось дивно.
+Don't try talking with your mouth full.  You will only end up wasting milk like a bad baby.
+Не намагайтеся говорити з повним ротом.  Лише розхлюпаєте молоко, як неслухняне немовля.
+(Drink some more milk.)
+(Випити ще трохи молока.)
+(You swallow another mouthful of the milk.  Comforted by the fuzzy feeling and Nurse DialogCharacterName's embrace.)
+(Ви ковтаєте ще ковток молока.  Вас заспокоює м'яке відчуття та обійми медсестри DialogCharacterName.)
+This feels kind of weird.
+Це якось дивно відчувається.
+(Nod to stop drinking.)
+(Кивнути, щоб перестати пити.)
+DialogCharacterName puts the bottle down and hugs you.  One hand holding your head over her shoulder, while her other hand pats you firmly on the back.)
+(DialogCharacterName ставить пляшку і обіймає Вас.  Однією рукою тримає Вашу голову в себе на плечі, а другою впевнено плескає по спині.)
+(Burp quietly.)
+(Тихо відригнути.)
+Good girl, you will feel better after that.  (She lets go of you and that warm cozy fuzzy feeling starts to diminish.)
+Гарна дівчинка, після цього Вам стане легше.  (Вона Вас відпускає, і тепле затишне м'яке відчуття починає спадати.)
+(Belch loudly.)
+(Голосно ригнути.)
+Oh my, that wasn't very lady like.  (She lets go of you and that warm cozy fuzzy feeling starts to diminish.)
+Отакої, це було не дуже по-леді.  (Вона Вас відпускає, і тепле затишне м'яке відчуття починає спадати.)
+Is this necessary?  I feel fine.
+Хіба це потрібно?  Я почуваюся добре.
+Of course it is. You are bound to have some trapped bubbles after swallowing all that warm milk.
+Авжеж. Після всього того теплого молока у Вас неодмінно лишилися бульбашки.
+Can I try a different dress?
+Можна приміряти іншу сукню?
+You may, but you will have to pay ${money=-5} for the extra laundry.
+Можна, але за додаткове прання доведеться заплатити ${money=-5}.
+Do you have this style of dress in another color?
+Чи є ця сукня в іншому кольорі?
+Yes.  The nursery has quite a stock of dresses in many lovely colors, but you will have to pay ${money=-5} for the extra laundry.
+Так.  У яслах чималий запас суконь багатьох милих кольорів, але за додаткове прання доведеться заплатити ${money=-5}.
+I just want to wear my birthday suit.
+Я просто хочу лишитися в чому мати народила.
+I suppose you may.  Do you want me to put that dress on for washing?
+Гадаю, можна.  Покласти цю сукню до прання?
+Can I choose the dress style and color please?
+Можна мені обрати фасон і колір сукні, будь ласка?
+Sorry, that would be a very big decision for an ickle baby to make. I'm sure I can pick out something delightful for you to wear.
+Вибачте, для малесенького немовляти це було б надто велике рішення. Певна, я зможу підібрати Вам щось чарівне.
+I will continue wearing this dress.
+Я й далі носитиму цю сукню.
+That is alright. You do look very pretty in it.
+Гаразд. Вам у ній дуже гарно.
+Okay. (Pay ${money=-5})
+Гаразд. (Заплатити ${money=-5})
+Great, I think you will look absolutely adorable in this dress.  (She changes your dress, fussing over you and making it sit just right.)
+Чудово, думаю, у цій сукні Ви виглядатимете абсолютно чарівно.  (Вона перевдягає Вас, клопочеться і всаджує сукню як слід.)
+Sorry honey. You will have to come back later when you have some pocket money to spend.
+Вибачте, люба. Вам доведеться повернутися пізніше, коли будуть кишенькові гроші.
+I will stay like this.
+Я лишуся так.
+You already look adorable as you are.
+Ви й так виглядаєте чарівно.
+Eeeee, thish ish perfecth. Thanw you.
+Ііііі, ше ідеально. Дяшкую.
+You are simply adorable and are very welcome baby DialogPlayerName.
+Ви просто чарівні, і ми дуже Вам раді, немовля DialogPlayerName.
+Thank you.
+Дякую.
+You're welcome.
+Прошу.
+This will do, I suppose.
+Гадаю, і це згодиться.
+It suits you just fine. Try it for a while and I am sure you will grow to love it.
+Вам це дуже личить. Поносіть трохи, і я певна, Ви його полюбите.
+I like this dress, but can I have it in another color?
+Мені подобається ця сукня, але можна її в іншому кольорі?
+Of course you may, but that dress will have to be laundered. You will have to pay an extra ${money=-5}.
+Авжеж можна, але ту сукню доведеться випрати. Треба доплатити ще ${money=-5}.
+Hmmm, I want to try on another dress.
+Хммм, я хочу приміряти іншу сукню.
+Actually I want to wear the previous dress instead.
+Взагалі-то я хочу натомість попередню сукню.
+Too late now, that one has already gone to the laundry.
+Вже пізно: та вже пішла до прання.
+It suits you just fine.  Try it for a while and I am sure you will grow to love it.
+Вам це дуже личить.  Поносіть трохи, і я певна, Ви його полюбите.
+Hmmm, I want to try this dress in another color.
+Хммм, я хочу спробувати цю сукню в іншому кольорі.
+Okay.
+Гаразд.
+Come here then. (She unbuttons and removes your dress.)
+Тоді ходіть сюди. (Вона розстібає і знімає Вашу сукню.)
+You are simply adorable baby DialogPlayerName, almost as naked and vulnerable as the day you were born.
+Ви просто чарівне немовля DialogPlayerName, майже такі самі оголені й уразливі, як у день, коли народилися.
+It will have to.  I have already sent that dress off for washing.  You're now almost as naked and vulnerable as the day you were born.
+Так і має бути.  Я вже відіслала ту сукню до прання.  Тепер Ви майже такі самі оголені й уразливі, як у день, коли народилися.
+Actually I want to wear my dress again.
+Взагалі-то я хочу знову надягти свою сукню.
+Great, I think you will look absolutely adorable in this dress.  (She takes a fresh dress and puts it on you, making it sit just right.)
+Чудово, думаю, у цій сукні Ви виглядатимете абсолютно чарівно.  (Вона бере свіжу сукню і надягає її на Вас, усаджуючи як слід.)
+I've been very disappointed by your recent behavior. You can stay like that until you are ready to apologize.
+Я дуже розчарована Вашою недавньою поведінкою. Можете лишатися так, доки не будете готові вибачитися.
+Are you ready to apologize properly little DialogPlayerName?
+Ви готові вибачитися як слід, маленька DialogPlayerName?
+Hey, let me go right now.
+Гей, відпустіть мене зараз же.
+You clearly haven't learnt your lesson yet.  (She straps a pacifier into your mouth)  That will help you learn some manners. Now for another lesson.
+Ви явно ще не засвоїли урок.  (Вона пристібає Вам у рот пустушку.)  Це допоможе навчитися манер. А тепер ще один урок.
+Will you let me go now?
+Тепер Ви мене відпустите?
+Your behaviour has improved, but I think you may still need another lesson, don't you.
+Ваша поведінка покращала, але, думаю, Вам ще може знадобитися урок, чи не так?
+I'm sorry Nurse.  I've learnt my lesson.
+Пробачте, медсестро.  Я засвоїла урок.
+I'm not so sure you have.  I think we need to continue your punishment.
+Я не така певна, що засвоїли.  Думаю, покарання треба продовжити.
+I'm shorry Nurshe.
+Вибаште, медшестро.
+Aww, it is good to hear that.  Are you going to be a good little girl now?
+Ой, приємно це чути.  Тепер Ви будете гарною маленькою дівчинкою?
+I am really sorry Nurse.
+Мені дуже шкода, медсестро.
+I am glad to hear that.  Are you going to behave yourself and play nicely now?
+Я рада це чути.  Ви поводитиметеся чемно і гратиметеся гарно?
+(Nod your head.)
+(Кивнути головою.)
+No, I don't think you are ready to apologize yet.  What you need is more punishment.
+Ні, не думаю, що Ви вже готові вибачатися.  Вам потрібно більше покарання.
+I think you are ready to start apologizing.  (She removes your gag.)  Okay, what have you got to say for yourself?
+Думаю, Ви готові почати вибачатися.  (Вона знімає Вам кляп.)  Гаразд, що Ви скажете на свій захист?
+(Shake your head.)
+(Похитати головою.)
+Well you had better keep quiet and think about your behaviour.
+Тоді краще помовчіть і подумайте про свою поведінку.
+Yes Nurse.
+Так, медсестро.
+I'm glad to hear you’re getting the hang of this.  Now which punishment shall I give you this time?
+Я рада чути, що Ви вловлюєте, як це працює.  Яке покарання дати Вам цього разу?
+Please no, I'll be good.
+Будь ласка, ні, я буду чемною.
+Don't try to fool me.  You are in this situation precisely because you have not been good.  Now which punishment will you get this time?
+Не намагайтеся мене обдурити.  Ви в цій ситуації саме тому, що не були чемними.  То яке покарання отримаєте цього разу?
+Fine, but you still need to think long and hard about your behaviour.
+Гаразд, але Вам усе одно треба довго і добре подумати про свою поведінку.
+I'm glad to hear that you're getting the hang of this, now which punishment shall I give you this time?
+Я рада чути, що Ви вловлюєте, як це працює, то яке покарання дати Вам цього разу?
+It's far too late for that. You have been a very naughty girl.  Now which punishment shall I give you this time?
+Для цього вже надто пізно. Ви були дуже неслухняною дівчинкою.  То яке покарання дати Вам цього разу?
+What are you going to do?
+Що Ви збираєтеся зробити?
+(She produces a hair brush)  It is time you had your bottom spanked.  (She sits on a chair.)  Now lie down over my knees.
+(Вона дістає щітку для волосся.)  Час відшльопати Вам дупу.  (Вона сідає на стілець.)  А тепер ляжте мені на коліна.
+(Wait quietly.)
+(Спокійно чекати.)
+Where do you think you're going?  (She grabs your arm and pulls you back close to her.)
+І куди це Ви зібралися?  (Вона хапає Вас за руку і притягує назад до себе.)
+Yesh Nurshe.
+Таш, медшестро.
+That is lovely to hear.  (She gives you a big hug, then frees you.)  Would you like an ordinary pacifier?
+Приємно це чути.  (Вона міцно Вас обіймає, а потім відпускає.)  Хочете звичайну пустушку?
+That is good to hear.  (She gives you a hug, then frees you.)  Would you like an ordinary pacifier?
+Приємно це чути.  (Вона Вас обіймає, а потім відпускає.)  Хочете звичайну пустушку?
+Maybe.
+Може бути.
+I can always give you more punishments until you are sure.  Now, are you going to be a good girl?
+Я можу карати Вас і далі, доки не будете певні.  То Ви будете гарною дівчинкою?
+Nope.
+Ні.
+I thought not.  (She gags you with a harness pacifier.)  It's time you had another punishment.
+Я так і думала.  (Вона затуляє Вам рот пустушкою на упряжі.)  Час іще одного покарання.
+Yesh pweashe.
+Так, будь лашка.
+I thought you would.  (She helps your hands into mittens, slips a pacifier into your mouth and kisses you on the forehead.)  Run along now.
+Я так і думала.  (Вона допомагає Вам удягти рукавиці, всовує в рот пустушку і цілує в лоба.)  А тепер біжіть.
+No thank you.
+Ні, дякую.
+I do know when you are not being honest.  (She slips your hands into mittens and a pacifier into your mouth.)  Run along now like a good girl.
+Я знаю, коли Ви не зовсім щирі.  (Вона всовує Ваші руки в рукавиці, а в рот — пустушку.)  А тепер біжіть, як гарна дівчинка.
+Whatever
+Та байдуже.
+Don't take that tone with me young lady.  (She forcibly restrains you again.)
+Не беріть зі мною такого тону, юна леді.  (Вона знову силоміць Вас зв'язує.)
+You’re not going anywhere like that.  (She pulls you back and forcibly restrains you again.)
+Ви так нікуди не підете.  (Вона тягне Вас назад і знову силоміць зв'язує.)
+Don't take that tone with me.  I know you've been a very naughty girl.
+Не беріть зі мною такого тону.  Я знаю, Ви були дуже неслухняною дівчинкою.
+I'm sorry Nurse.
+Пробачте, медсестро.
+I can tell you are not sorry.  Babies must ask to stop wearing diapers and leave the nursery.  It is part of our duty of care.
+Я бачу, що Вам не шкода.  Немовлята мають попросити, щоб зняти підгузки і покинути ясла.  Це частина нашого обов'язку дбати.
+(Sulk.)
+(Дутися.)
+It’s no good sulking like that.  You know you must wear diapers the whole time while in our care.
+Немає сенсу так дутися.  Ви знаєте, що мусите носити підгузки весь час, поки Ви на нашому догляді.
+Hold it right there.  (She grabs hold of your arm.)  You never asked to leave the nursery.
+Стійте.  (Вона хапає Вас за руку.)  Ви так і не попросили покинути ясла.
+So what now?
+І що тепер?
+You can be quiet for a start.  (She makes sure you are completely stripped naked and securely restrained. Then puts you in fresh diapers.)
+Для початку можете помовчати.  (Вона стежить, щоб Ви були повністю роздягнені й надійно зв'язані. Потім надягає на Вас свіжі підгузки.)
+At least you still have some manners.  (She makes sure you are completely stripped naked and securely restrained. Then puts you in fresh diapers.)
+Принаймні манери у Вас ще є.  (Вона стежить, щоб Ви були повністю роздягнені й надійно зв'язані. Потім надягає на Вас свіжі підгузки.)
+(Ignore the nurse.)
+(Не зважати на медсестру.)
+HEY look at me when I am talking to you.  (She makes sure you are completely stripped naked and securely restrained. Then puts you in fresh diapers.)
+ГЕЙ, дивіться на мене, коли я з Вами говорю.  (Вона стежить, щоб Ви були повністю роздягнені й надійно зв'язані. Потім надягає на Вас свіжі підгузки.)
+This is so unfair.
+Це так несправедливо.
+It's not fair that I have to deal with unruly brats like you.  Now you need a proper punishment.
+Несправедливо, що мені доводиться мати справу з такими неслухняними бешкетниками, як Ви.  Тепер Вам потрібне належне покарання.
+What you need now is a proper punishment to teach you how to behave in the future.
+Зараз Вам потрібне належне покарання, щоб навчити, як поводитися надалі.
+(Pull away from her.)
+(Відсмикнутися від неї.)
+(She holds you firm.)  You are not going anywhere without a proper punishment first.
+(Вона міцно Вас тримає.)  Ви нікуди не підете, доки спершу не отримаєте належне покарання.
+Does it matter?
+Хіба це має значення?
+Of course it matters.  That attitude will get you into deep trouble.  (She removes your clothes.)
+Авжеж, має.  Таке ставлення заведе Вас у велику халепу.  (Вона знімає Ваш одяг.)
+It would be better if you behaved better and didn't have to be sorry.  (She removes your clothes.)
+Було б краще, якби Ви поводилися краще і не мусили шкодувати.  (Вона знімає Ваш одяг.)
+You’re not going anywhere dressed like that.  (She pulls you back and removes your clothes.)
+Ви нікуди не підете в такому вигляді.  (Вона тягне Вас назад і знімає одяг.)
+Can I go now?
+Можна мені вже йти?
+Your diapers appear to be fine now, but I will make sure your hands can't cause any more mischief.  (She makes sure you are restrained.)
+Ваші підгузки зараз, здається, в порядку, але я подбаю, щоб Ваші руки більше не накоїли шкоди.  (Вона стежить, щоб Ви були зв'язані.)
+Can I have some clothes please?
+Можна мені одяг, будь ласка?
+Not at the moment, you will have to earn that privilege again, along with the use of your hands.  (She makes sure you are restrained.)
+Не зараз. Вам доведеться знову заслужити цей привілей, разом із правом користуватися руками. (Вона стежить, щоб Ви були зв'язані.)
+That’s better, the seriousness of this seems to be sinking in, but you have not been forgiven yet.  (She makes sure you are restrained.)
+Так краще: серйозність цього, здається, доходить, але Вас іще не пробачено. (Вона стежить, щоб Ви були зв'язані.)
+You’re not even wearing your diaper!  You have been a very naughty girl.  I'm really disappointed in your behaviour DialogPlayerName.
+Ви навіть не в підгузку! Ви були дуже неслухняною дівчинкою. Я справді розчарована Вашою поведінкою, DialogPlayerName.
+I was just making sure the gate was shut.
+Я лише перевіряла, чи хвіртка зачинена.
+It closes perfectly well on its own.  Don't let me catch you messing with that gate again.
+Вона й сама чудово зачиняється. Не дайте мені знову застати Вас біля тієї хвіртки.
+(Bow your head and fidget anxiously.)
+(Схилити голову й нервово соватися.)
+Yes, you know you should stay in here like a good baby.  Don't let me catch you messing with that gate again.
+Так, Ви знаєте, що маєте лишатися тут, як слухняне маля. Не дайте мені знову застати Вас біля тієї хвіртки.
+I know what you were trying to do.  Don't let me catch you messing with that gate again.
+Я знаю, що Ви намагалися зробити. Не дайте мені знову застати Вас біля тієї хвіртки.
+Hey, you can't do this too me.
+Гей, Ви не можете так зі мною вчинити.
+Oh yes I can.  I have your signed consent to treat you like this.  I think you need a nap and a time out.  (She restrains and blinds you.)
+О так, можу. У мене є Ваша підписана згода поводитися з Вами так. Гадаю, Вам потрібні дрімота й тайм-аут. (Вона зв'язує Вас і засліплює.)
+Please just let me go.
+Будь ласка, просто відпустіть мене.
+I will once you have learned to behave properly.  I think you need a nap and a time out.  (She makes sure you are restrained and blinds you.)
+Відпущу, щойно Ви навчитеся поводитися як слід. Гадаю, Вам потрібні дрімота й тайм-аут. (Вона стежить, щоб Ви були зв'язані, і засліплює Вас.)
+Don't try to worm your way out of this one.  I think you need a nap and a time out.  (She makes sure you are restrained and blinds you.)
+Не намагайтеся викрутитися цього разу. Гадаю, Вам потрібні дрімота й тайм-аут. (Вона стежить, щоб Ви були зв'язані, і засліплює Вас.)
+(You don't get far before she pins you down.)  I think you need a nap and a time out.  (She makes sure you are restrained and blinds you.)
+(Ви не встигаєте далеко відійти, як вона Вас притискає.) Гадаю, Вам потрібні дрімота й тайм-аут. (Вона стежить, щоб Ви були зв'язані, і засліплює Вас.)
+(The nurse leaves you.)
+(Медсестра лишає Вас.)
+Hey, you can't do this to me.
+Гей, Ви не можете так зі мною вчинити.
+I have had enough of your bad behaviour.  (She forcibly makes sure you are kneeling and securely bound)  It is time to make your bottom glow.
+З мене досить Вашої поганої поведінки. (Вона силоміць стежить, щоб Ви стояли навколішки й були надійно зв'язані.) Час зробити так, щоб Ваші сідниці засяяли.
+(Punishments to do)
+(Покарання до виконання)
+She finishes punishing you
+Вона закінчує Вас карати

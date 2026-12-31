@@ -1,0 +1,828 @@
+Lovely gag.  Do you need help with it?  Nod if you do.
+Чудовий кляп. Вам потрібна з ним допомога? Кивніть, якщо так.
+Can you go check on the Introduction Class?  Sometimes new members get out of control.
+Чи можете Ви перевірити Вступне заняття? Іноді нові учасники виходять з-під контролю.
+I've heard rumors of trouble going on at the Shibari Dojo.  Can you make sure everyone is fine?
+Я чула чутки про колотнечу в Шибарі Доджо. Чи можете Ви перевірити, чи всі цілі?
+I think something went wrong at the store.  Can you go there to help the vendor?
+Гадаю, у магазині щось пішло не так. Чи можете Ви піти туди й допомогти продавчині?
+I think something went wrong at the Gambling Hall.  Can you go there to help the players?
+Гадаю, у Гральному залі щось пішло не так. Чи можете Ви піти туди й допомогти гравцям?
+Guard the prison cell so that nothing happens there.
+Охороняйте тюремну камеру, щоб там нічого не сталося.
+You must at least wear your maid hairband.
+Ви мусите принаймні носити обруч покоївки.
+You are either not wearing the dress, or covering too much.
+Ви або без сукні, або прикриваєте надто багато.
+Does your outfit look like mine?
+Ваше вбрання схоже на моє?
+(You come back to DialogCharacterName with an empty drink platter.)  Well done!
+(Ви повертаєтеся до DialogCharacterName з порожнім підносом для напоїв.) Гарна робота!
+(You come back to DialogCharacterName with spilled drinks all over your uniform.)
+(Ви повертаєтеся до DialogCharacterName, і розлиті напої по всій Вашій уніформі.)
+Hurry to the chat rooms girl!  The club members are thirsty.  (You need to serve drinks to 5 unique online players.)
+Мерщій до кімнат чату, дівчино! Учасники клубу хочуть пити. (Вам треба подати напої 5 різним гравцям онлайн.)
+What happened to your tray, girl?  The club members are thirsty! Here, have another one.  (You need to serve drinks to 5 unique online players.)
+Що сталося з Вашим підносом, дівчино? Учасники клубу хочуть пити! Ось, візьміть інший. (Вам треба подати напої 5 різним гравцям онлайн.)
+(She checks your empty tray.)  Well done!  Our members were satisfied?
+(Вона перевіряє Ваш порожній піднос.) Гарна робота! Наші учасники були задоволені?
+(DialogCharacterName gets you back to the maid quarters and smiles.)  You've done it!
+(DialogCharacterName повертає Вас до Приміщення покоївок і всміхається.) Ви це зробили!
+(DialogCharacterName gets you back to the maid quarters and frowns.)  You failed to clean up in time.
+(DialogCharacterName повертає Вас до Приміщення покоївок і хмуриться.) Ви не встигли прибрати вчасно.
+(DialogCharacterName hugs you and gropes your red butt.)  You're now a full maid my sister.
+(DialogCharacterName обіймає Вас і обмацує Ваші почервонілі сідниці.) Тепер Ви повноправна покоївка, сестро моя.
+I'm sorry Miss.  I cannot help you.
+Перепрошую, міс. Я не можу Вам допомогти.
+(She first shakes her head to avoid the gag, but finally surrenders as you silence her.)
+(Спершу вона хитає головою, щоб уникнути кляпа, але врешті здається, коли Ви змушуєте її замовкнути.)
+(You remove her gag while she stretches her mouth.)  Thanks Miss, it's hard to dispatch maids with that gag.
+(Ви виймаєте її кляп, поки вона розминає рот.) Дякую, міс, із цим кляпом важко розпоряджатися покоївками.
+(She grumbles while you push some earplugs in.) I can't hear you properly now.
+(Вона бурчить, поки Ви вставляєте їй беруші.) Тепер я погано Вас чую.
+(You pull the earplugs out.) That's better I can hear you clearly now.
+(Ви витягаєте беруші.) Так краще, тепер я чітко Вас чую.
+(She sighs and turns around while you restrain her arms.)  It might be a little hard to work like that Miss.
+(Вона зітхає й обертається, поки Ви сковуєте їй руки.) Можливо, так буде трохи важко працювати, міс.
+(You free her arms and she nods happily.)  Thanks a lot Miss.
+(Ви звільняєте їй руки, і вона радісно киває.) Щиро дякую, міс.
+(She submits to you while restrain you hands.)  You are a kinky one.
+(Вона підкоряється Вам, поки Ви сковуєте їй руки.) Ви та ще розпусниця.
+(You release her hands and she nods a little.)  Thank you Miss.
+(Ви відпускаєте їй руки, і вона ледь киває.) Дякую, міс.
+(She submits to you while you restrain her legs securely.)  I don't need to move anyway.
+(Вона підкоряється Вам, поки Ви надійно сковуєте їй ноги.) Мені все одно не треба рухатися.
+(You release her legs from the restraint.)  Let me know if I can help you Miss.
+(Ви звільняєте її ноги від пут.) Скажіть, якщо я можу Вам допомогти, міс.
+(She looks puzzled as you restrain her feet.)  I'll stay on guard here Miss.
+(Вона виглядає спантеличеною, коли Ви сковуєте їй ступні.) Я лишуся тут на варті, міс.
+(You release her feet and she wiggles them.)  Thanks Miss, it was troublesome.
+(Ви відпускаєте їй ступні, і вона ними ворушить.) Дякую, міс, це було клопітно.
+(You strap the collar on her while she blushes.)  You're quite a Dominant Miss.
+(Ви застібаєте на ній ошийник, поки вона червоніє.) Ви справжня домінантка, міс.
+(You remove the collar around her neck.)  Thanks Miss.
+(Ви знімаєте ошийник з її шиї.) Дякую, міс.
+(You snap the belt around her waist and crotch while she sighs.)  No more fun for the crew.
+(Ви застібаєте пояс навколо її талії й промежини, поки вона зітхає.) Більше ніяких розваг для команди.
+(You unlock the belt from her waist, and she smiles.)  Thanks a lot Miss DialogPlayerName.
+(Ви відмикаєте пояс на її талії, і вона усміхається.) Щиро дякую, міс DialogPlayerName.
+(You strap the device on her head as she nods slowly.)  This will not make my job easier Miss.
+(Ви надягаєте пристрій їй на голову, і вона повільно киває.) Це не полегшить мені роботу, міс.
+(You remove the device and she nods rapidly.)  Thanks a million, this is much better.
+(Ви знімаєте пристрій, і вона швидко киває.) Безмежно дякую, так набагато краще.
+(She jumps from the searing pain on her breast.)  Ouch!  Miss Head Maid!
+(Вона підстрибує від пекучого болю в грудях.) Ой! Міс головна покоївко!
+(You whip her breast with the leather crop as she whimpers and bows her head.)
+(Ви хльоскаєте її по грудях шкіряним стеком, поки вона скиглить і схиляє голову.)
+(You whip her butt hard as she sighs.)  I promise I'll work harder Miss Head Maid.
+(Ви сильно б’єте її по сідницях, коли вона зітхає.) Обіцяю, я працюватиму старанніше, міс головна покоївко.
+(She grumbles as you strike her butt with the crop.)  A maid work isn't easy.
+(Вона бурчить, коли Ви б’єте її стеком по сідницях.) Праця покоївки нелегка.
+Are you lost slave girl?  You should hurry back to the hall and please our customers.
+Ви заблукали, дівчино-рабиня? Вам треба мерщій повернутися до зали й догодити нашим відвідувачам.
+Can I work as a maid?
+Чи можу я працювати покоївкою?
+Finish your club slave contract first.  Then we can talk about work.
+Спершу завершіть свій контракт клубного раба. Тоді поговоримо про роботу.
+(Leave her.)
+(Залишити її.)
+Greetings head maid DialogPlayerName.  How can I help you?  (She does curtsies for you.)
+Вітаю, головна покоївко DialogPlayerName. Чим я можу Вам допомогти? (Вона робить Вам реверанс.)
+How pleasant to see you Mistress DialogPlayerName.  (She does curtsies for you.)
+Як приємно Вас бачити, господине DialogPlayerName. (Вона робить Вам реверанс.)
+(She giggles.) Welcome to the Maid Quarters naked girl.  How can I help you?
+(Вона хихоче.) Ласкаво просимо до Приміщення покоївок, гола дівчино. Чим я можу Вам допомогти?
+Welcome to the Maid Quarters.  How can I help you?
+Ласкаво просимо до Приміщення покоївок. Чим я можу Вам допомогти?
+You've done a lot for the maid sorority.  You should apply to become a full sister.
+Ви багато зробили для Товариства покоївок. Вам варто податися, щоб стати повноправною сестрою.
+It's great to see you sister!  How can I help you?
+Як радісно Вас бачити, сестро! Чим я можу Вам допомогти?
+(Present the tray)
+(Подати піднос)
+Aww, sweetie, I'll miss tying you up if you do it all by yourself.  Come on!  Our guests are waiting for your drinks.
+Ой, люба, якщо Ви зв'яжете себе самі, мені буде шкода, що не я це зробила. Ну ж бо! Наші гості чекають на Ваші напої.
+(Wave the duster gag with your head.)
+(Помахати кляпом-мітлою, рухаючи головою.)
+Aww, so pretty. You tied yourself for the cleaning chore.  I'll drag you to your workspace.
+Ой, як гарно. Ви зв'язали себе для прибирання. Я відтягну Вас на робоче місце.
+(Nod yes.)
+(Кивнути, що так.)
+(She removes your gag and smiles.)  Much better sweetie.  How can I help you?
+(Вона знімає з Вас кляп і всміхається.) Значно краще, люба. Чим я можу Вам допомогти?
+(She checks your locks and frowns.)  I cannot help you girl.  Go find your owner.
+(Вона перевіряє Ваші замки й хмуриться.) Я не можу Вам допомогти, дівчино. Знайдіть свого власника.
+(She chuckles) Not so fast girl. We can't help you until your time is up.
+(Вона посміюється.) Не так швидко, дівчино. Ми не можемо допомогти, доки Ваш час не спливе.
+Hello, I'm DialogPlayerName.  Pleased to meet you.
+Вітаю, я DialogPlayerName. Приємно познайомитися.
+Pleased to meet you too.  I'm DialogCharacterName, I'm responsible for finding work for maids.
+Мені теж приємно. Я DialogCharacterName, я відповідаю за пошук роботи для покоївок.
+What's going on in here?
+Що тут відбувається?
+Maids come here to get job assignments.  They can earn some money by working for the club.
+Покоївки приходять сюди по робочі доручення. Вони можуть заробити трохи грошей, працюючи на клуб.
+What kind of chores do maids do in the club?
+Які доручення виконують покоївки в клубі?
+Cleaning, serving drinks, testing new devices, rescuing helpless people and more.
+Прибирання, подавання напоїв, випробування нових пристроїв, порятунок безпорадних людей і ще багато чого.
+Can I become a maid?
+Чи можу я стати покоївкою?
+You could, if you're not afraid of work and you don't mind the uniform.
+Могли б, якщо не боїтеся роботи й Вас не бентежить уніформа.
+Do you have work for me?
+У Вас є для мене робота?
+Absolutely, these are the chores available for you.  (She shows you a list of maid tasks to complete.)
+Авжеж, ось доручення, доступні Вам. (Вона показує Вам список завдань покоївки.)
+No, you can't work for the maids if you are on the no-help list
+Ні, Ви не можете працювати на покоївок, якщо Ви у списку без допомоги
+I'd like to become a full maid in the sorority.
+Я хочу стати повноправною покоївкою в Товаристві.
+That's awesome!  We would be glad to have you.  You really have the maid calling?
+Це чудово! Ми будемо раді Вас мати. У Вас справді покликання покоївки?
+You need to prove yourself first.  Do more work for the sorority and we'll accept you.
+Спершу Вам треба себе показати. Зробіть більше роботи для Товариства, і ми Вас приймемо.
+Who are the leaders in the sorority?
+Хто очолює Товариство?
+The leaders are the head maids, they are dominant and experienced maids like you Miss.
+На чолі головні покоївки, вони домінантні й досвідчені покоївки, як Ви, міс.
+The leaders are the head maids, they are dominant and experienced maids.  Maybe someday you could be head maid if you work hard enough.
+На чолі головні покоївки, вони домінантні й досвідчені покоївки. Може, колись і Ви станете головною покоївкою, якщо досить старанно працюватимете.
+Tell me about the club.
+Розкажіть мені про клуб.
+The Bondage Club has a long history.  It was a secret club back then when BDSM was taboo and forbidden.
+Бондаж Клуб має довгу історію. Тоді це був таємний клуб, коли BDSM було табу і під забороною.
+As head maid, I have a task for you.
+Як головна покоївка, я маю для Вас завдання.
+Of course Miss.  What can I do for you?
+Звісно, міс. Що я можу для Вас зробити?
+Can I have a duster gag?
+Можна мені кляп-мітлу?
+You have lots of cleaning to do sister?  (She giggles.)  Of course, you can have one.  (She gives you a duster gag.)
+У Вас багато прибирання, сестро? (Вона хихоче.) Звісно, можете взяти. (Вона дає Вам кляп-мітлу.)
+Can I talk about the maids in the hall?
+Чи можу я поговорити про покоївок у залі?
+Of course. Have they been serving you well?
+Звісно. Вони добре Вам прислуговували?
+I can't stay to chat.  (Leave her.)
+Я не можу лишитися побалакати. (Залишити її.)
+There's a blond girl stuck in a reserved bedroom.
+У зарезервованій спальні застрягла білявка.
+Is that true?  I can send a maid to rescue her.  Who reserved the room?
+Це правда? Я можу послати покоївку її визволити. Хто зарезервував кімнату?
+Forget it.
+Забудьте про це.
+Very well.  Is there anything else I can do head maid DialogPlayerName?
+Гаразд. Чи можу я зробити ще щось, головна покоївко DialogPlayerName?
+It's reserved by Mistress Sophie.
+Її зарезервувала господиня Sophie.
+(Her eyes widen.)  The sorority cannot interfere then.  Please check with the club management.
+(Її очі розширюються.) Тоді Товариство не може втручатися. Будь ласка, зверніться до керівництва клубу.
+I've reserved it.  Send a maid now.
+Кімнату зарезервовано мною. Пришліть покоївку зараз.
+Yes Miss!  (She sends a maid to unlock Sarah.)  It shouldn't take long.  Is there anything else I can do?
+Так, міс! (Вона посилає покоївку відімкнути Sarah.) Це не має зайняти багато часу. Чи можу я зробити ще щось?
+Forget it, I'll do it myself.
+Облиште, я зроблю це самотужки.
+I love the uniform!
+Я обожнюю уніформу!
+Wonderful.  I'm sure we'll find your size.  After lots of work for us, you can earn a permanent uniform that you can keep.
+Чудово. Я певна, ми знайдемо Ваш розмір. Після довгої роботи на нас Ви можете заробити постійну уніформу, яку лишите собі.
+I'll need to dress like you?
+Мені треба буде вдягатися, як Ви?
+Only when you're doing a chore.  After lots of work for us, you can earn a permanent uniform that you can keep.
+Лише коли виконуєте доручення. Після довгої роботи на нас Ви можете заробити постійну уніформу, яку лишите собі.
+I'm not afraid of work.
+Я не боюся роботи.
+That's the spirit!  And after lots of work for us, you can earn a permanent uniform that you can keep.
+Оце настрій! І після довгої роботи на нас Ви можете заробити постійну уніформу, яку лишите собі.
+Not now, maybe another time.
+Не зараз, може, іншим разом.
+It's fine, how can I help you then?
+Гаразд, чим я тоді можу Вам допомогти?
+Very good, and you will give me work?
+Дуже добре, і Ви дасте мені роботу?
+Yes, I have a list of chores that needs to be done.  Simply pick one that you can do.
+Так, у мене є список доручень, які треба виконати. Просто оберіть те, що Вам під силу.
+How do I get work?
+Як мені отримати роботу?
+I have a list of chores that needs to be done.  Simply pick one that you can do.
+У мене є список доручень, які треба виконати. Просто оберіть те, що Вам під силу.
+Sign me in!  Can I see the list?
+Запишіть мене! Чи можу я побачити список?
+Welcome to the maid sorority, these are the chores available for you.  (She shows you a list of tasks.)
+Ласкаво просимо до Товариства покоївок, ось доручення, доступні Вам. (Вона показує Вам список завдань.)
+I'm ready for my first chore!
+Я готовий до свого першого доручення!
+Yes, I was born to serve.
+Так, я народжений, щоб служити.
+Perfect!  Your initiation can begin.  (She rings a bell and other maids comes in.)
+Чудово! Ваше посвячення може починатися. (Вона дзвонить у дзвоник, і заходять інші покоївки.)
+Yes, I love your sorority.
+Так, я люблю Ваше Товариство.
+Excellent!  Your initiation can begin.  (She rings a bell and other maids comes in.)
+Чудово! Ваше посвячення може починатися. (Вона дзвонить у дзвоник, і заходять інші покоївки.)
+I'm not sure, let me think about it.
+Я ще не впевнений, дайте мені подумати.
+No problem, you don't have to join now.
+Жодних проблем, Вам не обов'язково вступати зараз.
+What?  Nobody told me about an initiation!
+Що? Мені ніхто не казав про посвячення!
+It won't hurt... too much.  First, you need to get naked.  Strip for us.
+Болітиме... не надто. Спершу Вам треба роздягнутися. Роздягніться для нас.
+Very well Miss.  (Bow your head.)
+Гаразд, міс. (Схилити голову.)
+First, you need to get naked.  Strip for us.
+Спершу Вам треба роздягнутися. Роздягніться для нас.
+Alright, but don't try anything funky.  (Strip naked.)
+Добре, але без дивних витівок. (Роздягнутися догола.)
+Don't worry.  (She turns to the other maids.)  Sisters!  Today we introduce a new member in our sorority.
+Не хвилюйтеся. (Вона обертається до інших покоївок.) Сестри! Сьогодні ми представляємо нову учасницю нашого Товариства.
+You girls are so kinky.  (Strip naked.)
+Ви, дівчата, такі розпусні. (Роздягнутися догола.)
+(She smiles and turns to the other maids.)  Sisters!  Today we introduce a new member in our sorority.
+(Вона всміхається й обертається до інших покоївок.) Сестри! Сьогодні ми представляємо нову учасницю нашого Товариства.
+Sweet!  Who will fuck me first?  (Strip naked.)
+Солодко! Хто трахне мене першим? (Роздягнутися догола.)
+(She giggles and turns to the other maids.)  Sisters!  Today we introduce a new member in our sorority.
+(Вона хихоче й обертається до інших покоївок.) Сестри! Сьогодні ми представляємо нову учасницю нашого Товариства.
+No way!  Can't I stay clothed?
+Нізащо! Хіба я не можу лишитися в одязі?
+Strip girl, we've all done it before.
+Роздягайтеся, дівчино, ми всі це вже робили.
+I'll need some help to undress.
+Мені знадобиться допомога, щоб роздягнутися.
+Of course, sweetie.  (She releases you and gives you a thumbs up.)  Now get naked.
+Звісно, люба. (Вона звільняє Вас і показує великий палець.) А тепер роздягайтеся.
+We will rule the club together my sisters.
+Ми правитимемо клубом разом, сестри мої.
+You're quite ambitious, I like it.  Let the initiation begin!  We can restrain her.
+Ви досить амбітні, мені це до вподоби. Нехай почнеться посвячення! Ми можемо її зв'язати.
+I'm really happy to join you all.
+Мені дуже радісно приєднатися до вас усіх.
+We are happy to have you.  Let the initiation begin!  We can restrain her.
+Ми раді, що Ви з нами. Нехай почнеться посвячення! Ми можемо її зв'язати.
+Let's do our best to serve the club.
+Зробімо все, щоб служити клубу.
+That's the spirit.  Let the initiation begin!  We can restrain her.
+Оце настрій. Нехай почнеться посвячення! Ми можемо її зв'язати.
+Restrain me?  I'm already naked.  Isn't that enough?
+Зв'язати мене? Я вже гола. Хіба цього не досить?
+You're in the Bondage Club sweetie, it's a regular initiation.
+Ви в Бондаж Клубі, люба, це звичайне посвячення.
+Very well.  (Allow them to restrain you.)
+Гаразд. (Дозволити їм себе зв'язати.)
+(She grabs your arms and restrain them behind your back.)
+(Вона хапає Вас за руки й зв'язує їх за спиною.)
+You sure know how to do an initiation.
+Ви точно знаєте, як проводити посвячення.
+It's only the beginning.  (She quickly restrains your feet.)
+Це лише початок. (Вона швидко зв'язує Вам ступні.)
+(Struggle playfully.)
+(Борсатися грайливо.)
+(They all giggle looking at you while DialogCharacterName restrains your feet.)
+(Усі хихочуть, дивлячись на Вас, поки DialogCharacterName зв'язує Вам ступні.)
+I can still move my legs!
+Я все ще можу рухати ногами!
+Not for long.  (She restrains your legs and smiles.)
+Ненадовго. (Вона зв'язує Вам ноги й всміхається.)
+What's next?
+Що далі?
+I'm sure you can guess.  (She restrains your legs and smiles.)
+Я певна, Ви здогадуєтеся. (Вона зв'язує Вам ноги й всміхається.)
+I'm all bundled up now.
+Тепер мене щільно спеленато.
+Almost!  Open wide little sister.
+Майже! Відкрийте ширше, сестричко.
+This is so kinky, I love it.
+Це так розпусно, мені подобається.
+Great!  Now open wide little sister.
+Чудово! А тепер відкрийте ширше, сестричко.
+I can't wait to initiate other maids.
+Не терпиться посвячувати інших покоївок.
+It's your turn now.  Open wide little sister.
+Тепер Ваша черга. Відкрийте ширше, сестричко.
+Hey!  I can't talk during my own initiation?
+Гей! Я не можу говорити під час власного посвячення?
+(She quickly silences you with a gag and everyone cheers.)
+(Вона швидко затикає Вам рот кляпом, і всі вітають оплесками.)
+(Stay silent and open your mouth.)
+(Мовчати й відкрити рота.)
+(She silences you with a gag and everyone cheers.)
+(Вона затикає Вам рота кляпом, і всі аплодують.)
+(Blush and look down.)
+(Почервоніти й опустити погляд.)
+My sisters!  It's time to show your strength!  Bring the paddle!
+Мої сестри! Час показати вашу силу! Несіть паддл!
+(Look at them and wait.)
+(Подивитися на них і зачекати.)
+(Scream in your gag.)
+(Кричати у кляп.)
+(Struggle in your restraints.)
+(Борсатися у своїх путах.)
+(Try to look tough.)
+(Спробувати виглядати суворо.)
+(Nod happily.)
+(Радісно кивнути.)
+(She releases you and smiles.)  You will now get your own uniform to keep.
+(Вона звільняє Вас і всміхається.) Тепер Ви отримаєте власну уніформу, щоб лишити її собі.
+(Struggle to get out.)
+(Борсатися, щоб вибратись.)
+I will wear it with pride.
+Я носитиму її з гордістю.
+(You dress up in your own maid uniform while the maids clap their hands.)
+(Ви вдягаєте власну уніформу покоївки, а покоївки плещуть у долоні.)
+Thank you so much.
+Щиро дякую.
+I love you my sisters.
+Я люблю вас, мої сестри.
+(The other maids cheers and go back to work.)  This is great!  Do you want some chores now or simply chat?
+(Решта покоївок аплодує і повертається до роботи.) Це чудово! Хочете доручення зараз чи просто побалакати?
+I will start to climb up in the sorority ladder right now!
+Я почну підніматися драбиною Товариства покоївок просто зараз!
+I hope we will protect each other.
+Сподіваюся, ми захищатимемо одна одну.
+I'm ready to become head maid.
+Я готова стати головною покоївкою.
+You would be a wonderful head maid Miss.
+З Вас вийшла б чудова головна покоївка, міс.
+Can I become head maid?
+Чи можу я стати головною покоївкою?
+You'll need to have a perfect reputation in the sorority and be recognized as a dominant in the club first.
+Вам треба мати бездоганну репутацію в Товаристві покоївок і спершу бути визнаною домінанткою в клубі.
+Tell me of the head maids responsibilities.
+Розкажіть мені про обов'язки головних покоївок.
+The head maids have regular meetings with the club head Mistress.  They must make sure that the maids are working properly.
+Головні покоївки регулярно зустрічаються з головною господинею клубу. Вони мають стежити, щоб покоївки працювали як слід.
+Tell me of the head maids powers.
+Розкажіть мені про повноваження головних покоївок.
+They rule over the regular maids and can restrain them whenever they want.
+Вони керують звичайними покоївками і можуть зв'язувати їх, коли забажають.
+Let's talk about something else.
+Поговорімо про щось інше.
+Of course.  How can I help you?
+Звісно. Чим можу Вам допомогти?
+How does it work?
+Як це працює?
+Nothing special Miss.  All you need to do is sign a contract with the club.
+Нічого особливого, міс. Вам треба лише підписати контракт із клубом.
+Is there an initiation?
+Чи є посвята?
+No Miss, you're already in the sorority.  All you need to do is sign a contract with the club.
+Ні, міс, Ви вже в Товаристві покоївок. Вам треба лише підписати контракт із клубом.
+Perfect!  Give me that contract.  (Sign the contract.)
+Чудово! Дайте мені той контракт. (Підписати контракт.)
+(You sign the head maid contract.)  The sorority will grow stronger under your rule Miss.
+(Ви підписуєте контракт головної покоївки.) Під Вашим керівництвом Товариство покоївок стане сильнішим, міс.
+It might be too many responsibilities for me.
+Для мене це може бути забагато відповідальності.
+It's a lot of work and responsibilities indeed.  Think about it and let me know if you're ready someday.
+Справді, роботи й відповідальності багато. Подумайте і дайте знати, якщо колись будете готові.
+I will be a fair ruler.
+Я буду справедливою керівницею.
+I'm sure you will Miss.  Is there anything else I can do for you?
+Певна, так і буде, міс. Чи можу я зробити для Вас ще щось?
+I will rule with an iron first.
+Я правитиму залізною рукою.
+Excellent Miss.  Is there anything else I can do for you?
+Чудово, міс. Чи можу я зробити для Вас ще щось?
+(She shows you a list of chores.)  What kind of job are you looking for?
+(Вона показує Вам список доручень.) Яку роботу Ви шукаєте?
+Can you please release me so I can take a job?
+Будь ласка, звільніть мене, щоб я могла взятися за роботу.
+Poor thing, of course I can help you.  (She releases you and shows you the chores list again.)
+Бідолашко, звісно, я можу Вам допомогти. (Вона звільняє Вас і знову показує список доручень.)
+(She shakes her head no.)
+(Вона заперечно хитає головою.)
+I'll take a rescue mission.
+Я візьму рятувальну місію.
+Excellent!  We need to make sure our members are safe.
+Чудово! Треба переконатися, що наші учасниці в безпеці.
+I'll go serve drinks.
+Піду подавати напої.
+Nice!  Our guests are always thirsty.
+Гарно! Наші гості завжди хочуть пити.
+I'll take the cleaning chore.
+Я візьму доручення з прибирання.
+Awesome!  There's a lot of cleaning to do.
+Чудово! Прибирати треба багато.
+I'll play music.
+Я гратиму музику.
+Great! We always want some musician to play nice music.
+Чудово! Нам завжди потрібен хтось, хто зіграє гарну музику.
+Let's talk some more first.
+Спершу ще трохи поговорімо.
+Sure.  How can I help you?
+Звісно. Чим можу Вам допомогти?
+Give me a few minutes first.  (Leave her.)
+Дайте мені спершу кілька хвилин. (Залишити її.)
+I'm already dressed up.
+На мені вже ця форма.
+Perfect!  Let me restrain you then.
+Чудово! Тоді дозвольте Вас зв'язати.
+Is my outfit suitable to serve drinks?
+Чи пасує мій одяг, щоб подавати напої?
+I'll change first.  (Wear the maid uniform.)
+Спершу я перевдягнуся. (Вдягнути уніформу покоївки.)
+(You change into the maid uniform.)  Perfect!  Let me restrain you then.
+(Ви перевдягаєтеся в уніформу покоївки.) Чудово! Тоді дозвольте Вас зв'язати.
+I'll change first. (Leave her.)
+Спершу перевдягнуся. (Залишити її.)
+Are you ready? Our guests are thirsty.
+Ви готові? Наші гості хочуть пити.
+Mistress did that?
+Це зробила господиня?
+Yes, she called us to get you here.  You will work for her.
+Так, вона викликала нас, щоб доправити Вас сюди. Ви працюватимете на неї.
+What kind of work?
+Що за робота?
+Your owner wants you to serve drinks for herself and her friends.
+Ваша власниця хоче, щоб Ви подавали напої їй і її подругам.
+Will I get paid?
+Мені заплатять?
+No, she will get the profits.  Come back to work by yourself to get paid.
+Ні, прибуток отримає вона. Повертайтеся на роботу самі, щоб отримати платню.
+(Pout.)  I don't have any choice I guess.
+(Надути губи.) Мабуть, у мене немає вибору.
+No, you don't.  And our guests are always thirsty.
+Ні, не маєте. І наші гості завжди хочуть пити.
+It's an honor to work for my owner.
+Для мене честь працювати на свою власницю.
+Good girl!  Our guests are always thirsty.
+Хороша дівчинко! Наші гості завжди хочуть пити.
+Wait!  Restrain me?  Why?
+Стривайте! Зв'язати мене? Навіщо?
+You're in the Bondage Club sweetie.  Waitresses need to be restrained.
+Ви в Бондаж Клубі, люба. Офіціантки мають бути зв'язані.
+Very well Miss.  (Blush and allow her to restrain you.)
+Дуже добре, міс. (Почервоніти й дозволити їй Вас зв'язати.)
+Very good, first I will restrain your legs but not your feet.  You need to be able to walk around.
+Дуже добре, спершу я зв'яжу Вам ноги, але не ступні. Вам треба мати змогу ходити.
+I know the drill.  (Allow her to restrain you.)
+Я знаю, як це буває. (Дозволити їй Вас зв'язати.)
+I understand.
+Я розумію.
+Good.  (She restrains your legs and smiles.)  Next is your arms, you won't need them since your drink platter comes with straps.
+Добре. (Вона зв'язує Вам ноги і всміхається.) Далі руки: вони Вам не знадобляться, бо таця для напоїв кріпиться ременями.
+It won't be easy to walk.
+Ходити буде нелегко.
+Indeed.  (She restrains your legs and smiles.)  Next is your arms, you won't need them since your drink platter comes with straps.
+Справді. (Вона зв'язує Вам ноги і всміхається.) Далі руки: вони Вам не знадобляться, бо таця для напоїв кріпиться ременями.
+I can't serve drinks without my arms.
+Я не можу подавати напої без рук.
+Don't worry, our customers will simply pick them from your platter.
+Не хвилюйтеся, наші клієнти просто візьмуть їх із Вашої таці.
+Very well.
+Дуже добре.
+(She restrains your arms behind your back.)  I will now strap the drink platter on you.
+(Вона зв'язує Вам руки за спиною.) Тепер я пристебну до Вас тацю з напоями.
+This is so kinky.
+Це так розпусно.
+Yes please.
+Так, будь ласка.
+(She straps a drink platter on you.)  Get used to balancing the platter with your body, you don't want to make a mess.
+(Вона пристібає до Вас тацю з напоями.) Звикайте тримати тацю рівно тілом, Ви ж не хочете влаштувати безлад.
+Make sure it won't tip.
+Подбайте, щоб вона не перекинулася.
+(Practice a little.)
+(Трохи потренуватися.)
+(You practice keeping your balance with the drink platter.)  Are you ready now?
+(Ви тренуєтеся тримати рівновагу з тацею для напоїв.) Тепер Ви готові?
+I will be fine.
+Я впораюся.
+Of course you will.  Now open wide!
+Авжеж, впораєтеся. А тепер відкрийте рота ширше!
+I'm afraid I won't be able to do it Miss.
+Боюся, я не зможу цього зробити, міс.
+You will be fine.  You worry too much.  Now open wide!
+Усе буде гаразд. Ви надто хвилюєтеся. А тепер відкрийте рота ширше!
+Open wide?  Why?
+Відкрити рота ширше? Навіщо?
+(She gags you before you can finish your question.)  Your job is to serve, not to talk.
+(Вона затикає Вам рота кляпом, перш ніж Ви встигаєте договорити.) Ваша робота — служити, а не балакати.
+(Open your mouth.)
+(Відкрити рот.)
+(She silences you with a gag.)  Your job is to serve, not to talk.
+(Вона затикає Вам рота кляпом.) Ваша робота — служити, а не балакати.
+(Mumble in your gag.)
+(Мичати у кляп.)
+You're so cute when you try to talk with that gag.
+Ви такі милі, коли намагаєтеся говорити з цим кляпом.
+(Frown at her.)
+(Насупитися на неї.)
+Come sweetie!  Our guests are waiting for your drinks.
+Ходімо, люба! Наші гості чекають на Ваші напої.
+(Nod slowly.)
+(Повільно кивнути.)
+(Serve drinks slowly but safely.)
+(Подавати напої повільно, але безпечно.)
+(Serve drinks at a normal pace.)
+(Подавати напої у звичайному темпі.)
+(Serve drinks quickly for more tips.)
+(Подавати напої швидко, щоб отримати більше чайових.)
+(Serve drinks in online chat rooms.)
+(Подавати напої в онлайн-кімнатах чату.)
+Here's your share of the tips.  (She gives you $REPLACEMONEY.)
+Ось Ваша частка чайових. (Вона дає Вам $REPLACEMONEY.)
+(Bow your head.)
+(Схилити голову.)
+Nice try, but maybe you're not fit for that job.  I can't pay you.
+Гарна спроба, але, можливо, ця робота Вам не пасує. Я не можу Вам заплатити.
+Excellent!  Here's your salary.  (She gives you $REPLACEMONEY.)
+Чудово! Ось Ваша платня. (Вона дає Вам $REPLACEMONEY.)
+Excellent!  Go see your owner and give her this.  (She gives you a sealed envelope with $REPLACEMONEY for your owner.)
+Чудово! Ідіть до своєї власниці й віддайте їй це. (Вона дає Вам запечатаний конверт із $REPLACEMONEY для Вашої власниці.)
+(She releases you and helps you to get dressed.)  All set!  Are you ready for more chores?
+(Вона звільняє Вас і допомагає вдягнутися.) Усе готово! Ви готові до нових доручень?
+Thanks a lot!
+Щиро дякую!
+(She nods.)  Are you ready for more chores?
+(Вона киває.) Ви готові до нових доручень?
+You'll have to patrol around the club and release members that are stuck.  I'll give you a specific location to monitor.
+Вам доведеться патрулювати клуб і звільняти учасників, які застрягли. Я дам Вам конкретне місце для нагляду.
+Is my outfit suitable for a rescue missiong?
+Чи пасує мій одяг для рятувальної місії?
+I’ll change first. (Leave her.)
+Спершу я перевдягнуся. (Залишити її.)
+Are you ready ? I’ll give you a specific location to monitor.
+Ви готові? Я дам Вам конкретне місце для нагляду.
+Where should I go?
+Куди мені йти?
+Did you go to the Introduction Class?  Is there anything to report?
+Ви ходили на вступне заняття? Чи є про що доповісти?
+It's all better now.
+Тепер усе гаразд.
+Perfect!  Let me pay you for your efforts then.  (She gives you $REPLACEMONEY.)
+Чудово! Тоді дозвольте заплатити Вам за старання. (Вона дає Вам $REPLACEMONEY.)
+(You change into the maid uniform.)  Wonderful!  Make the sorority proud.
+(Ви перевдягаєтеся в уніформу покоївки.) Чудово! Зробіть так, щоб Товариство покоївок пишалося Вами.
+I'll go check the Introduction Class.  (Leave her.)
+Піду перевірити вступне заняття. (Залишити її.)
+I went there, but I couldn't do the rescue mission.
+Я була там, але не змогла виконати рятувальну місію.
+This is disappointing, but I can send someone else.  You understand that you won't get paid.  What happened?
+Це розчаровує, але я можу послати когось іншого. Ви ж розумієте, що Вам не заплатять. Що сталося?
+Have you inspected the Shibari Dojo?  Is everything alright?
+Ви оглянули Шибарі Доджо? Усе гаразд?
+I'll go check the Shibari Dojo.  (Leave her.)
+Піду перевірити Шибарі Доджо. (Залишити її.)
+What's going on at the Bondage Club store?  Did the vendor get in trouble?
+Що діється в магазині Бондаж Клубу? Невже продавець потрапив у халепу?
+I'll go check the Bondage Club store.  (Leave her.)
+Піду перевірити магазин Бондаж Клубу. (Залишити її.)
+What's going on at the Gambling Hall?  Did some players get in trouble?
+Що діється в Гральному залі? Невже хтось із гравців потрапив у халепу?
+I'll go check the Gambling Hall.  (Leave her.)
+Піду перевірити Гральний зал. (Залишити її.)
+Everything is there in its place?
+Там усе на своїх місцях?
+I'll go guard the Prison.  (Leave her.)
+Піду стерегти в'язницю. (Залишити її.)
+Everyone will be safe as long as I'm in control.
+Усі будуть у безпеці, поки я контролюю ситуацію.
+That's very comforting to hear.  Are you ready for more chores?
+Це дуже втішно чути. Ви готові до нових доручень?
+I'm happy I could serve the sorority Miss.
+Я рада, що змогла послужити Товариству покоївок, міс.
+You're such a sweet servant.  Are you ready for more chores?
+Ви така мила служниця. Ви готові до нових доручень?
+Don't mention it.
+Не варто дякувати.
+Excellent!  Are you ready for more chores?
+Чудово! Ви готові до нових доручень?
+I want a latex uniform for my hard labor.
+Я хочу латексну уніформу для тяжкої праці.
+I'm surprised you don't have one Miss.  I will solve this problem right now (she gives you a latex uniform and headband).  Are you ready for more chores?
+Дивно, що у Вас її немає, міс. Я зараз це виправлю (вона дає Вам латексну уніформу й обруч). Ви готові до нових доручень?
+I didn't have the proper tools or techniques.
+У мене не було належних інструментів чи прийомів.
+You still have a lot to learn, don't you?  I can give you another chore if you're up for it.
+Вам ще багато чого вчитися, чи не так? Я можу дати Вам ще одне доручення, якщо Ви готові.
+I'm sorry, I don't have any excuses.
+Пробачте, у мене немає жодних виправдань.
+It's alright girl, don't worry.  I can give you another chore if you're up for it.
+Усе гаразд, дівчино, не хвилюйтеся. Я можу дати Вам ще одне доручення, якщо Ви готові.
+The rescue was already done.
+Порятунок вже здійснено.
+Very well, it happens from time to time.  I can give you another chore if you're up for it.
+Гаразд, таке часом буває. Я можу дати Вам ще одне доручення, якщо Ви готові.
+Is my outfit suitable to clean?
+Чи пасує мій одяг для прибирання?
+Are you ready? There’s a lot of cleaning to do.
+Ви готові? Прибирання буде багато.
+I can't clean while being restrained.
+Я не можу прибирати, поки мене зв'язано.
+Don't worry sweetie, we have the perfect cleaning tools for you.
+Не хвилюйтеся, люба, у нас для Вас є ідеальні знаряддя для прибирання.
+I'll be happy to be restrained by you Miss.
+Я буду рада, якщо Ви мене зв'яжете, міс.
+To start, I will restrain your feet.  You won't need to move far.
+Спершу я зв'яжу Вам ступні. Далеко ходити Вам не доведеться.
+I guess I have no choice.  (Allow her to restrain you.)
+Мабуть, у мене немає вибору. (Дозволити їй Вас зв'язати.)
+How can I clean if I can't walk?
+Як мені прибирати, якщо я не можу ходити?
+You'll learn to hop around.  You won't need to leave the room anyway.
+Навчитеся стрибати. Вам усе одно не треба буде виходити з кімнати.
+Very well, you can tie my feet.
+Гаразд, можете зв'язати мені ступні.
+(She nods and restrains your feet.)  Next is your legs, for the complete effect.
+(Вона киває і зв'язує Вам ступні.) Далі ноги, для повного ефекту.
+I should have guessed.
+Треба було здогадатися.
+(She giggles and restrains your legs.)  Next is your arms, you won't need them either.
+(Вона хихоче і зв'язує Вам ноги.) Далі руки, вони Вам теж не знадобляться.
+You really enjoy your job, don't you?
+Вам справді до вподоби Ваша робота, чи не так?
+This is ridiculous!  How will I be able to clean?
+Це безглуздя! Як я зможу прибирати?
+You will understand soon.  Give me your arms girl.
+Скоро зрозумієте. Дайте мені руки, дівчино.
+Sure, you can tie my arms.
+Гаразд, можете зв'язати мені руки.
+(She restrains your arms behind your back.)  How does it feel to be restrained for work?
+(Вона зв'язує Вам руки за спиною.) Як воно — бути зв'язаною на роботі?
+This is crazy.  (Give your arms.)
+Це божевілля. (Дати їй руки.)
+I try to focus on the money.
+Я намагаюся думати про гроші.
+Go check the store after your shift.  Next is the gag, your cleaning tool, open wide!
+Після зміни завітайте до магазину. Далі кляп, Ваше знаряддя для прибирання, відкрийте рота ширше!
+I would rather restrain you.
+Я б воліла зв'язати Вас.
+Maybe it will happen soon.  (She smiles.)  Next is the gag, your cleaning tool, open wide!
+Можливо, скоро так і буде. (Вона всміхається.) Далі кляп, Ваше знаряддя для прибирання, відкрийте рота ширше!
+It's a dream job for me.
+Для мене це робота мрії.
+This club is perfect for you.  (She smiles.)  Next is the gag, your cleaning tool, open wide!
+Цей клуб Вам ідеально пасує. (Вона всміхається.) Далі кляп, Ваше знаряддя для прибирання, відкрийте рота ширше!
+Can we skip the gag?
+Можна без кляпа?
+Absolutely not, this is your cleaning tool after all.
+Аж ніяк, зрештою це ж Ваше знаряддя для прибирання.
+Very well, you can gag me.
+Гаразд, можете заткнути мені рота.
+(She gets a gag with a duster attached in front of it and straps it around your head.)  Ready to go?
+(Вона дістає кляп із мітелкою для пилу спереду і застібає його Вам на голові.) Готові починати?
+(She looks at you and laughs.)  You're learning the job pretty fast.  Are you ready now?
+(Вона дивиться на Вас і сміється.) Ви досить швидко опановуєте цю роботу. Тепер Ви готові?
+Come sweetie!  I'll drag you to your workspace.  You need to clean the room before I come to get you back.
+Ходімо, люба! Я відведу Вас на робоче місце. Вам треба прибрати кімнату, перш ніж я по Вас повернуся.
+Come sweetie!  I'll drag you to your workspace.  You need to clean your area before I come to get you back.
+Ходімо, люба! Я відведу Вас на робоче місце. Вам треба прибрати свою ділянку, перш ніж я по Вас повернуся.
+(Pick an easy place to clean.)
+(Обрати легке місце для прибирання.)
+(Let her choose your work area.)
+(Дозволити їй обрати Вашу робочу ділянку.)
+(Pick the dirtiest place to impress her.)
+(Обрати найбрудніше місце, щоб справити на неї враження.)
+Here's your pay for your hard work.  (She gives you $REPLACEMONEY.)
+Ось плата за Вашу тяжку працю. (Вона дає Вам $REPLACEMONEY.)
+I hope you understand why I can't reward you.  You can try again though.
+Сподіваюся, Ви розумієте, чому я не можу Вас винагородити. Утім, можете спробувати ще раз.
+Let me change first.
+Дозвольте мені спершу перевдягнутися.
+Sure. Do you want me to explain the work?
+Звісно. Хочете, щоб я пояснила роботу?
+I prefer in my own dress as it feels comfortable.
+Я волію власну сукню, у ній мені зручно.
+No thank you, I'm familiar with it already.
+Ні, дякую, я вже з нею знайома.
+Perfect! Now go ahead and select the song you are good at.
+Чудово! А тепер ідіть і оберіть пісню, яку добре вмієте.
+You should hit " S D K L " on your keyboard when the musical notes drop from the top to the bottom. Press and hold the key if it is a long note.
+Натискайте " S D K L " на клавіатурі, коли музичні ноти падають згори донизу. Натисніть і утримуйте клавішу, якщо нота довга.
+(Nod.)
+(Кивнути.)
+Each hit is judged with "PERFECT", "GREAT", or "MISS"; if you release your key early in case of a long note, you get an "END MISS".
+Кожне влучання оцінюється як "PERFECT", "GREAT" або "MISS"; якщо Ви відпустите клавішу зарано на довгій ноті, отримаєте "END MISS".
+You'll break your combo if you get a "MISS" or "END MISS", and the audience will eventually become unhappy.
+Ви зірвете комбо, якщо отримаєте "MISS" або "END MISS", і глядачі зрештою засмутяться.
+The audience will tie you up if they don't enjoy the music, because that's part of the entertainment for them.
+Глядачі зв'яжуть Вас, якщо музика їм не сподобається, бо для них це частина розваги.
+When you finish the play, you will be awarded based on your performance.
+Коли Ви закінчите виступ, Вас нагородять відповідно до гри.
+That's basically everything, and you will find out more during the play.
+Це, власне, все, а решту Ви дізнаєтеся під час гри.
+Thank you for the instructions.
+Дякую за пояснення.
+(Select song.)
+(Обрати пісню.)
+(List of songs)
+(Список пісень)
+見えない何かに怯える夜 (LV 2)
+見えない何かに怯える夜 (LV 2)
+見えない何かに怯える夜 (LV 5)
+見えない何かに怯える夜 (LV 5)
+見えない何かに怯える夜 (LV 7)
+見えない何かに怯える夜 (LV 7)
+(Want more songs?)
+(Хочете більше пісень?)
+(We're adding more content to this minigame. If you have royalty free songs or wish to create charts, you're welcome to contact the dev for more information.)
+(Ми додаємо до цієї мінігри більше вмісту. Якщо у Вас є пісні без роялті або Ви хочете створити карти, можете зв'язатися з розробником, щоб дізнатися більше.)
+(She releases you.)  All set!  Are you ready for more chores?
+(Вона звільняє Вас.) Усе готово! Ви готові до нових доручень?
+They've been getting in the way.
+Вони заважали.
+What?  This is unacceptable!
+Що? Це неприйнятно!
+Yes.  They are doing a fine job.  (Go back.)
+Так. Вони чудово працюють. (Повернутися.)
+(She giggles.)  Another satisfied customer!
+(Вона хихоче.) Ще один задоволений клієнт!
+It's not like that...  I just want to be helpless.
+Це не те... Я просто хочу бути безпорадною.
+(She relaxes her expression.)  Ah!  If that is the case, then there is a way we could serve you better...
+(Вона пом'якшує вираз обличчя.) А! Якщо так, то є спосіб послужити Вам краще...
+I am interested!
+Мені цікаво!
+We can suspend our maid service for a limited time.  We will still help you if your life is in danger of course.  But we will leave you helplessly bound regardless.
+Ми можемо на певний час призупинити послуги покоївок. Ми все одно допоможемо, якщо Вашому життю загрожуватиме небезпека. Але ми залишимо Вас безпорадно зв'язаними.
+Actually, never mind.  (Go back.)
+Власне, неважливо. (Повернутися.)
+(She giggles.)  Fair enough.  Stay kinky!
+(Вона хихоче.) Справедливо. Лишайтеся розпусною!
+So if I am stuck there really is no way out?
+То якщо я там застрягну, виходу справді немає?
+(She smiles.)  Yes!  For a time at least.
+(Вона всміхається.) Так! Принаймні на якийсь час.
+That sounds awful.  (Go back.)
+Звучить жахливо. (Повернутися.)
+(She nods) Everyone is different. There's no shame in that.
+(Вона киває.) Усі люди різні. У цьому немає нічого соромного.
+So there's a catch?
+То є заковика?
+Yes.  We will add your name to our no-help list.  You can set the amount of time it will be active for up to one hour.
+Так. Ми додамо Ваше ім'я до списку тих, кому не допомагаємо. Ви можете вказати, на який час він діятиме, аж до однієї години.
+Let me try this for 10 minutes and see how it feels.
+Дозвольте спробувати це на 10 хвилин і подивитися, як воно.
+You will be helpless for ten minutes, and the maids will not rescue you, nor will our associates in the photography club assist you.  Is this what you want?
+Десять хвилин Ви будете безпорадні, і покоївки Вас не врятують, як і наші колеги з фотоклубу Вам не допоможуть. Ви цього хочете?
+Give me half an hour.
+Дайте мені пів години.
+You will be helpless for 30 minutes, and the maids will not rescue you, nor will our associates in the photography club assist you.  Is this what you want?
+Тридцять хвилин Ви будете безпорадні, і покоївки Вас не врятують, як і наші колеги з фотоклубу Вам не допоможуть. Ви цього хочете?
+I want to be bound for one hour.
+Я хочу бути зв'язаною одну годину.
+You will be helpless for 1 hour, and the maids will not rescue you, nor will our associates in the photography club assist you.  Is this what you want?
+Одну годину Ви будете безпорадні, і покоївки Вас не врятують, як і наші колеги з фотоклубу Вам не допоможуть. Ви цього хочете?
+I was looking for something more... permanent.
+Я шукала щось більш... постійне.
+(She giggles.)  Legally we can only keep you so long.
+(Вона хихоче.) За законом ми можемо тримати Вас лише стільки.
+This seems too much for me.  (Go back.)
+Це для мене занадто. (Повернутися.)
+(She nods.) Everyone is different.  There's no shame in that.
+(Вона киває.) Усі люди різні. У цьому немає нічого соромного.
+Let me consider the other options first...
+Спершу я розгляну інші варіанти...
+We can add your name to our no-help list.  You can set the amount of time it will be active for up to one hour.
+Ми можемо додати Ваше ім'я до списку тих, кому не допомагаємо. Ви можете вказати, на який час він діятиме, аж до однієї години.
+No thanks.  (Go back.)
+Ні, дякую. (Повернутися.)
+(She nods.)  Everyone is different.  There's no shame in that.
+(Вона киває.) Усі люди різні. У цьому немає нічого соромного.
+Yes.  Write my name down.
+Так. Запишіть моє ім'я.
+(She nods.)  Very well.  The maids will not help you for 10 minutes.
+(Вона киває.) Гаразд. Покоївки не допомагатимуть Вам 10 хвилин.
+(She nods.)  Very well.  The maids will not help you for 30 minutes.
+(Вона киває.) Гаразд. Покоївки не допомагатимуть Вам 30 хвилин.
+(She nods.)  Very well.  The maids will not help you for 1 hour.
+(Вона киває.) Гаразд. Покоївки не допомагатимуть Вам 1 годину.
+(She nods.)  Very well.  The maids will not help you for 24 hours.
+(Вона киває.) Гаразд. Покоївки не допомагатимуть Вам 24 години.
+(She nods.)  Very well.  The maids will not help you for an entire week.
+(Вона киває.) Гаразд. Покоївки не допомагатимуть Вам цілий тиждень.
+Yes.  I want to be a helpless slave.
+Так. Я хочу бути безпорадною рабинею.
+(She nods.)  Very well.  Your fate is now sealed, girl.
+(Вона киває.) Гаразд. Вашу долю тепер запечатано, дівчино.
+(You come back to DialogCharacterName with a sparkling platter.)  Congratulations on your perfect work sister!
+(Ви повертаєтеся до DialogCharacterName із блискучою тацею.) Вітаю з бездоганною роботою, сестро!
+(Nod proudly.)
+(Гордо кивнути.)
+(She releases you and helps you to get dressed.)  Since you're such an awesome maid, I have a gift for you.
+(Вона звільняє Вас і допомагає вдягнутися.) Оскільки Ви така чудова покоївка, у мене для Вас є подарунок.
+(Catch your breath.)
+(Перевести подих.)
+What is the gift Miss?
+Що за подарунок, міс?
+(She hands you a latex maid outfit.)  Wear it proudly and serve the Bondage Club sister.
+(Вона вручає Вам латексне вбрання покоївки.) Носіть його з гордістю і служіть Бондаж Клубу, сестро.
+Thanks sister.
+Дякую, сестро.
+(Make a curious look.)
+(Подивитися з цікавістю.)
+That's very generous.
+Це дуже щедро.
+Don't mention it.  Are you ready for more chores?
+Не варто дякувати. Ви готові до нових доручень?
+The sorority will be proud of my work.
+Товариство покоївок пишатиметься моєю роботою.
+I'm sure we will.  Are you ready for more chores?
+Певна, будемо. Ви готові до нових доручень?
+(Take the latex maid outfit.)
+(Взяти латексне вбрання покоївки.)
+Are you ready for more chores?
+Ви готові до нових доручень?

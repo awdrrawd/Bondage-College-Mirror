@@ -1,0 +1,182 @@
+Well done, another satisfied customer.  Here's your commission.  (She gives you $MoneyAmount.)
+Молодець, ще одна задоволена клієнтка. Ось Ваша комісія. (Вона дає Вам $MoneyAmount.)
+Too bad, the customer left.
+Шкода, клієнтка пішла.
+This is the only store in town that receives gagged customers.
+Це єдиний магазин у місті, який приймає клієнток із кляпом.
+(She shakes her head no but you're able to gag and silence her.)
+(Вона хитає головою, але Вам вдається заткнути їй рота кляпом і змусити замовкнути.)
+(You remove her gag and she thanks you.)  Thanks a lot, my job requires me to speak.
+(Ви знімаєте з неї кляп, і вона дякує Вам.) Щиро дякую, моя робота вимагає, щоб я говорила.
+(You push some earplugs into place.) How am i going to hear the customers now?.
+(Ви вставляєте беруші на місце.) Як я тепер чутиму клієнток?
+(You pull the earplugs out.) Thank you i can hear you clearly again.
+(Ви виймаєте беруші.) Дякую, я знову чітко Вас чую.
+(She grumbles but complies as you restrain her arms.)  What about the store?
+(Вона бурчить, але скоряється, коли Ви зв'язуєте їй руки.) А як же магазин?
+(You free her arms and she gives you a thumbs up.)  The club thanks you Miss.
+(Ви звільняєте їй руки, і вона показує Вам великий палець.) Клуб дякує Вам, Міс.
+(She grumbles a little but soon complies as you start restraining her hands.)  What about the store Miss?
+(Вона трохи бурчить, але незабаром скоряється, коли Ви починаєте зв'язувати їй кисті.) А як же магазин, Міс?
+(You release her hands.)  The club thanks you Miss
+(Ви звільняєте їй кисті.) Клуб дякує Вам, Міс
+(She looks down as you restrain her legs securely.)  I'm not going out anyway.
+(Вона дивиться вниз, коли Ви надійно зв'язуєте їй ноги.) Я все одно нікуди не вийду.
+(You release her legs and she nods.)  Don't you want to buy something?
+(Ви звільняєте їй ноги, і вона киває.) Не хочете щось купити?
+(She giggles as you restrain her feet.)  That's why they call it a fixed job.
+(Вона хихоче, коли Ви зв'язуєте їй ступні.) Ось чому це називають нерухомою роботою.
+(You release her feet and she stretches them.)  I have the best customers in town.
+(Ви звільняєте їй ступні, і вона їх потягує.) У мене найкращі клієнтки в місті.
+(She struggles as you strap the collar around her neck.)  I'm not looking for an owner.
+(Вона опирається, коли Ви застібаєте ошийник навколо її шиї.) Я не шукаю власника.
+(You remove the collar from her neck.)  Yes!  This is much better.
+(Ви знімаєте ошийник з її шиї.) Так! Так набагато краще.
+(You snap the belt around her waist while she sighs.)  Damn it.  I can't sell anymore keys for these.
+(Ви застібаєте пояс їй на талії, поки вона зітхає.) Хай йому грець. Більше не зможу продавати до них ключі.
+(You unlock the belt from her waist, and she smiles.)  I owe you one.
+(Ви відмикаєте пояс з її талії, і вона всміхається.) Я Ваша боржниця.
+(You strap the device on her head as she complains.)  The store!  Think about the store!
+(Ви кріпите їй на голову пристрій, і вона скаржиться.) Магазин! Подумайте про магазин!
+(You remove the device and she looks relived.)  Thanks.  Nothing was stolen?
+(Ви знімаєте пристрій, і вона виглядає полегшено.) Дякую. Нічого не вкрали?
+(She whimpers as you whip her breast.)  Ouch!  You're whipping too hard.
+(Вона скиглить, коли Ви хльоскаєте її по грудях.) Ай! Ви хльоскаєте надто сильно.
+(You swing the crop on her torso as she grumbles.)  That's what they call trying the merchandise.
+(Ви б'єте стеком по її торсу, і вона бурчить.) Це називають пробою товару.
+(You whip her butt as she whimpers.)  Oooww.  Are you a satisfied customer?
+(Ви хльоскаєте її по сідницях, і вона скиглить.) О-о-ов. Ви задоволена клієнтка?
+(You lash the leather crop pretty hard on her butt.)  Damn it!  I need a better job.
+(Ви доволі сильно б'єте шкіряним стеком по її сідницях.) Хай йому грець! Мені потрібна краща робота.
+Greetings Mistress DialogPlayerName.  What are you looking for today?
+Вітаю, господине DialogPlayerName. Що Ви шукаєте сьогодні?
+(She looks at you and giggles.)  Are you looking for some clothes?
+(Вона дивиться на Вас і хихоче.) Ви шукаєте якийсь одяг?
+Welcome to the Bondage Club store.  How can I help you today?
+Ласкаво просимо до магазину Бондаж Клубу. Чим можу допомогти сьогодні?
+I'd like to browse the shop.
+Я хотіла б оглянути магазин.
+Of course! What are you looking for?
+Авжеж! Що Ви шукаєте?
+What are you selling?
+Що Ви продаєте?
+Look around, there are clothes of all kinds and lots of BDSM gear.
+Озирніться: тут одяг усілякого ґатунку і багато спорядження BDSM.
+Who owns this store?
+Кому належить цей магазин?
+It belongs to the Bondage Club.  All profits go back to the organization.
+Він належить Бондаж Клубу. Увесь прибуток повертається організації.
+Can I tie you up?
+Чи можу я Вас зв'язати?
+I'll make a deal with you.  If you buy everything from the store, I'll let you use the items on me.
+Запропоную Вам угоду. Якщо скупите все в магазині, я дозволю використати ці предмети на мені.
+Can you help me out?
+Ви можете мені допомогти?
+I'm not allowed to release you.  But I can help you to shop and pay.  I will be honest.
+Мені не дозволено Вас звільняти. Але можу допомогти вибрати і заплатити. Буду чесною.
+Do you have work for me?
+У Вас є для мене робота?
+Sure, I can give you a salary if you're willing to demonstrate the items we are selling.  Are you ready for that?
+Авжеж, можу дати Вам платню, якщо готові показувати предмети, які ми продаємо. Готові до цього?
+I need to run.  (Leave her.)
+Мені треба бігти. (Залишити її.)
+Check my items.  I've bought everything.
+Перевірте мої предмети. Я вже все купила.
+No way!  Well a deal is a deal.  You can strap me up if you want.
+Не може бути! Що ж, угода є угода. Можете мене затягнути, якщо хочете.
+I'll remember that deal.
+Я запам'ятаю цю угоду.
+Sure!  Do you have more questions for me?
+Авжеж! У Вас є ще запитання?
+What's the job?
+Що це за робота?
+Modelling gear so our customers can see that the items are secure and good looking.  You'd demonstrate and convince them.
+Показувати спорядження, щоб клієнтки бачили, що предмети надійні й гарно виглядають. Ви демонструватимете і переконуватимете їх.
+How much does it pay?
+Скільки це оплачується?
+I can give you 10% of the selling price, minimum $7, for each item you help me to sell.  It's a good commission.
+Можу дати Вам 10% від ціни продажу, мінімум $7, за кожен предмет, який Ви допоможете мені продати. Комісія добра.
+I'm ready!
+Я напоготові!
+Very well, let me find an item to promote.  (She checks on the shelves for an item to use on you.)
+Дуже добре, дайте знайти предмет для реклами. (Вона шукає на полицях предмет, який застосувати на Вас.)
+No you're not.  (She giggles.)  Get out of these restraints first.
+Ні, не так. (Вона хихоче.) Спершу виберіться з цих пут.
+Not right now.
+Не зараз.
+Alright, let me know when you're ready.  Is there anything else you need?
+Гаразд, скажіть, коли будете готові. Вам ще щось потрібно?
+(Let her restrain you.)
+(Дозволити їй Вас зафіксувати.)
+(She uses an item on you and smiles.)  You can wait for a customer right there.
+(Вона застосовує на Вас предмет і всміхається.) Можете чекати на клієнтку просто тут.
+Wait!  I've changed my mind.
+Стривайте! Я змінюю рішення.
+(Wait for a customer.)
+(Чекати на клієнтку.)
+Thanks a lot!
+Щиро дякую!
+My pleasure.  Is there anything else you need?
+Із задоволенням. Вам ще щось потрібно?
+(Nod happily.)
+(Радісно кивнути.)
+Can I do it again?
+Можу зробити це знову?
+(She giggles.)  You'll need to get out of those restraints before you can try again!
+(Вона хихоче.) Вам треба вибратись із цих пут, перш ніж спробувати ще раз!
+Sure!  Let me find an item to promote.  (She checks on the shelves for an item to use on you.)
+Авжеж! Дайте знайти предмет для реклами. (Вона шукає на полицях предмет, який застосувати на Вас.)
+I don't have time, there's too many customers.  Go find a maid if you can't struggle out.
+У мене немає часу, клієнток забагато. Знайдіть покоївку, якщо не можете виборсатися.
+I'm not a great saleswoman.
+Я не дуже добра продавчиня.
+Don't worry about it.  Is there anything else you need?
+Не переймайтеся. Вам ще щось потрібно?
+(Nod very slowly.)
+(Дуже повільно кивнути.)
+Can I try again?
+Можу спробувати ще раз?
+I'm afraid you'll need to get out of those restraints before you can try again
+Боюся, Вам треба вибратись із цих пут, перш ніж спробувати знову
+Alright.  Let me find an item to promote.  (She checks on the shelves for an item to use on you.)
+Гаразд. Дайте знайти предмет для реклами. (Вона шукає на полицях предмет, який можна застосувати на Вас.)
+(She struggles in her restraints.)  Help!
+(Вона борсається у своїх путах.) Допоможіть!
+(She gives you a thumbs up.)  Everything is back to normal, thanks to you and the sorority.
+(Вона показує Вам великий палець.) Усе знову як було, завдяки Вам і Товариству.
+Do you need help?
+Вам потрібна допомога?
+(She nods quickly.)  Yes, yes, yes!  Please help.
+(Вона швидко киває.) Так, так, так! Будь ласка, допоможіть.
+Was anything stolen?
+Щось украли?
+(She shrugs.)  I sure hope not.
+(Вона знизує плечима.) Дуже сподіваюся, що ні.
+Is everything alright now?
+Тепер усе гаразд?
+You've took care of everything.  Please send my regards to the maids of the sorority.
+Ви про все подбали. Будь ласка, передайте мої вітання покоївкам Товариства.
+What happened here?
+Що тут сталося?
+I've made a deal with a client that if she bought everything, she could use the items on me.  So, she did just that.
+Я домовилася з клієнткою: якщо вона скупить усе, то зможе використати предмети на мені. Тож вона так і зробила.
+A burglar surprised and restrained me.  The maids caught her and dragged her away.  I guess they sent you to help me.
+Грабіжниця захопила мене зненацька і зв'язала. Покоївки схопили її і потягли геть. Мабуть, вони послали Вас мені допомогти.
+I was bored and wanted to try a few items.  I think I got a little carried away.
+Мені було нудно, і я хотіла спробувати кілька предметів. Здається, трохи захопилася.
+There wasn't any customer and I fell asleep.  The Head Mistress caught me and restrained me like that until she called the maids.
+Клієнток не було, і я заснула. Головна господиня заскочила мене і зв'язала отак, доки не викликала покоївок.
+I'll go get help.  (Leave her.)
+Я піду по допомогу. (Залишити її.)
+I'm glad to be of service Miss.
+Рада бути до послуг, Міс.
+You maids are so sweet.  Would you like to buy something?
+Ви, покоївки, такі милі. Хочете щось купити?
+Will you give me a discount?
+Дасте мені знижку?
+Nice try, but I can't do that.  The sorority will pay you for your work though.  Would you like to buy something?
+Гарна спроба, але я не можу. Товариство все одно заплатить Вам за роботу. Хочете щось купити?
+The sorority will always protect you.
+Товариство завжди Вас захищатиме.
+It's great to feel protected.  Would you like to buy something?
+Приємно почуватися під захистом. Хочете щось купити?

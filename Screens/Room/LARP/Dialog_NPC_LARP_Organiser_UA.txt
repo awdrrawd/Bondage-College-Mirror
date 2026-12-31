@@ -1,0 +1,308 @@
+Let me guess, you've lost your last battle?   (She laughs.)
+Дайте вгадаю: Ви програли останній бій? (Вона сміється.)
+Well done, you're a card Mistress.  It's a good thing we haven't bet anything on that game.  (She winks at you.)
+Молодець, Ви справжня господиня карт. Добре, що ми ні на що не билися. (Вона Вам підморгує.)
+Good game girl!   Don't be sad for losing, my deck has been studied carefully.  Another match?
+Гарна партія, дівчино! Не сумуйте через поразку, мою колоду ретельно вивчено. Ще матч?
+It's an honor to see you DialogPlayerName.  Would you like to try a new class?
+Для мене честь бачити Вас, DialogPlayerName. Хочете спробувати новий клас?
+It's always a pleasure to see you DialogPlayerName.  Would you like to try a new class?
+Завжди приємно бачити Вас, DialogPlayerName. Хочете спробувати новий клас?
+Welcome to the Live Action Role Playing battles DialogPlayerName.  Do you need some explanations, or would you like to try a new class?
+Ласкаво просимо до боїв рольової гри наживо, DialogPlayerName. Вам потрібні пояснення чи хочете спробувати новий клас?
+Welcome to the Live Action Role Playing battles.  Would you like to join us?
+Ласкаво просимо до боїв рольової гри наживо. Хочете до нас приєднатися?
+Hi, I'm DialogPlayerName.
+Привіт, я DialogPlayerName.
+It's nice to meet you, I'm DialogCharacterName.  I organize the LARP battles and register the classes.
+Приємно познайомитися, я DialogCharacterName. Я організовую бої LARP і реєструю класи.
+Can you help me?
+Ви можете мені допомогти?
+Sorry, go find a maid for that.  I need to organize battles.
+Вибачте, з цим ідіть до покоївки. Мені треба організувати бої.
+I have some questions on LARP.
+У мене є кілька питань про LARP.
+What would you like to know?
+Що б Ви хотіли дізнатися?
+I have some questions on battles.
+У мене є кілька питань про бої.
+Tell me about the classes.
+Розкажіть про класи.
+Which class interests you?  I can give you some details.
+Який клас Вас цікавить? Можу розповісти подробиці.
+Tell me about the levelling system.
+Розкажіть про систему рівнів.
+What would you like to know about class levels?
+Що бажаєте знати про рівні класів?
+I'd like to join the LARP battles.
+Я хотіла б приєднатися до боїв LARP.
+This is great news!  First, we need to review the rules and you'll need to accept them.
+Чудова новина! Спершу треба переглянути правила, і Ви маєте їх прийняти.
+I'd like to select a new class.
+Я хотіла б обрати новий клас.
+Very good.  Which class would you like to select?
+Дуже добре. Який клас бажаєте обрати?
+Are you also a card player?
+Ви теж граєте в карти?
+Lots of LARP players also play Club Card.  Would you like to do a game?
+Багато гравчинь LARP також грають у Club Card. Хочете зіграти?
+I'm fine, thanks.  (Leave her.)
+У мене все гаразд, дякую. (Піти від неї.)
+What is LARP?
+Що таке LARP?
+LARP stands for Live Action Role Playing.  Everyone picks a class with special abilities and we battle each other.  The winners get paid.
+LARP означає рольову гру наживо. Кожна обирає клас з особливими вміннями, і ми б'ємося одна з одною. Переможниці отримують плату.
+How much money do winners get?
+Скільки грошей отримують переможниці?
+The battles bring lots of customers.  The money amount split by the winners increase with long battles and the number of participants.
+Бої приводять багато відвідувачок. Сума, яку ділять переможниці, зростає з тривалістю бою і кількістю учасниць.
+There's no cheating?
+Обману не буває?
+For a fun LARP, it's mandatory that everyone plays fair.  When someone loses a battle, they need to submit and go along with it.
+Щоб LARP був веселим, усі мають грати чесно. Коли хтось програє бій, треба скоритися і прийняти це.
+How do I join?
+Як мені приєднатися?
+You first need to agree to the rules and select a class.  After that, just join the battles from this room or create a new match.
+Спершу треба погодитися з правилами й обрати клас. Після цього просто долучайтеся до боїв із цієї кімнати або створіть новий матч.
+Can I team up with my friends?
+Чи можу я об'єднатися з подругами?
+Of course, you can make teams however you want it.  Simply select a color to pick a team.  You need at least two teams to play.
+Авжеж, команди можна складати як завгодно. Просто оберіть колір, щоб вибрати команду. Щоб грати, потрібні щонайменше дві команди.
+What if someone goes missing?
+Що, якщо хтось зникне?
+Each player has a twenty seconds delay to select what she does.  If nothing is selected, her turn is skipped automatically.
+У кожної гравчині є двадцять секунд, щоб обрати дію. Якщо нічого не обрано, її хід автоматично пропускається.
+What is a full cycle?
+Що таке повний цикл?
+In a LARP Battle, a full cycle means that everyone plays twice.  Everyone plays in order going forward, then backward and going back to the origin.
+У бою LARP повний цикл означає, що кожна грає двічі. Усі ходять по черзі вперед, потім назад, і черга повертається до початку.
+That's all I wanted to know.
+Це все, що я хотіла знати.
+Very well.  Are you ready to battle then?
+Дуже добре. Тоді Ви готові до бою?
+Who plays first?
+Хто ходить першою?
+We use a turn-based system to fight and restrain each other.  The turn order is random and reversed once everyone played.
+Ми б'ємося і зв'язуємо одна одну покроково. Порядок ходів випадковий і змінюється на зворотний, коли зіграли всі.
+What can I do when it's my turn?
+Що я можу робити у свій хід?
+You can always try to strip or restrain an opponent, there's a random chance it will work.  You can also use your class special abilities.
+Завжди можна спробувати роздягнути або зв'язати суперницю, і є випадковий шанс, що це спрацює. Також можна використати особливі вміння свого класу.
+What are the odds for restraining?
+Які шанси зв'язати?
+When you try to strip or restrain someone, the odds are 50% plus your offensive bonus, minus the opponent defensive bonus.
+Коли Ви намагаєтеся когось роздягнути або зв'язати, шанс становить 50% плюс Ваш бонус до атаки мінус бонус до захисту суперниці.
+What are the special abilities?
+Що таке особливі вміння?
+Each class has three special abilities that they can use once per battle.  They can give bonuses, hamper enemies, rescue allies and more.
+У кожного класу є три особливі вміння, які можна використати раз за бій. Вони можуть давати бонуси, заважати ворогиням, рятувати союзниць і не тільки.
+Do special bonuses stack?
+Чи складаються особливі бонуси?
+No, if you get multiple bonuses from special abilities, the biggest bonus applies.  It gets added to your class bonus.
+Ні. Якщо Ви отримуєте кілька бонусів від особливих умінь, діє найбільший. Він додається до бонусу Вашого класу.
+What happens if someone is restrained?
+Що буде, якщо когось зв'язано?
+Some abilities that requires walking or talking cannot be used when restrained.  If your arms are restrained, you can only try to struggle.
+Деякі вміння, для яких треба ходити або говорити, не можна використати у зв'язаному стані. Якщо зв'язано руки, лишається лише борсатися.
+How do you win a battle?
+Як виграти бій?
+If only one team can act, the fight is over, and the winning team is announced.  The winners can enjoy their restrained spoils of war.
+Якщо діяти може лише одна команда, бій закінчено, і оголошують команду-переможницю. Переможниці можуть насолодитися зв'язаними трофеями.
+The Matron class.
+Клас Матрона.
+What would you like to know on the Matron class?
+Що бажаєте знати про клас Матрона?
+The Seducer class.
+Клас Спокусниця.
+What would you like to know on the Seducer class?
+Що бажаєте знати про клас Спокусниця?
+The Trickster class.
+Клас Хитрунка.
+What would you like to know on the Trickster class?
+Що бажаєте знати про клас Хитрунка?
+The Artist class.
+Клас Художниця.
+What would you like to know on the Artist class?
+Що бажаєте знати про клас Художниця?
+The Servant class.
+Клас Служниця.
+What would you like to know on the Servant class?
+Що бажаєте знати про клас Служниця?
+The Protector class.
+Клас Захисниця.
+What would you like to know on the Protector class?
+Що бажаєте знати про клас Захисниця?
+Tell me of the bonuses.
+Розкажіть про бонуси.
+The Matron gets a 20% offensive bonus and no defensive bonus.
+Матрона отримує 20% бонусу до атаки і жодного бонусу до захисту.
+What is Charge?
+Що таке Натиск?
+If you use Charge, your team will get a 25% offensive bonus for a full cycle.  You must be able to walk.
+Якщо застосуєте Натиск, Ваша команда отримає 25% бонусу до атаки на повний цикл. Ви маєте могти ходити.
+What is Control?
+Що таке Контроль?
+If you use Control, nobody will be able to use special abilities for a full cycle.  You must be able to talk.
+Якщо застосуєте Контроль, ніхто не зможе користуватися особливими вміннями протягом повного циклу. Ви маєте могти говорити.
+What is Detain?
+Що таке Затримання?
+If you use Detain, it will work like a regular arm restraining without any random luck, it works automatically.
+Якщо застосуєте Затримання, воно спрацює як звичайне зв'язування рук, але без випадковості: воно діє автоматично.
+Let's talk about another class.
+Поговорімо про інший клас.
+Which class would you like to know about?
+Про який клас бажаєте дізнатися?
+The Seducer gets a 16% offensive bonus and a 4% defensive bonus.
+Спокусниця отримує 16% бонусу до атаки і 4% бонусу до захисту.
+What is Expose?
+Що таке Оголення?
+If you use Expose, it will work like a regular stripping without any random luck, it works automatically.
+Якщо застосуєте Оголення, воно спрацює як звичайне роздягання, але без випадковості: воно діє автоматично.
+What is Inspire?
+Що таке Натхнення?
+If you use Inspire, your target teammate will be able to use all her special abilities once again.  As if they were never used before.
+Якщо застосуєте Натхнення, обрана союзниця зможе знову використати всі свої особливі вміння. Наче їх іще не застосовували.
+What is Seduce?
+Що таке Спокуса?
+If you use Seduce, your target will be dazed with love and will need to pass her next turn to recover.  You must be able to talk.
+Якщо застосуєте Спокусу, Ваша ціль ошаліє від кохання і муситиме пропустити наступний хід, щоб отямитися. Ви маєте могти говорити.
+The Trickster gets a 12% offensive bonus and a 8% defensive bonus.
+Хитрунка отримує 12% бонусу до атаки і 8% бонусу до захисту.
+What is Confuse?
+Що таке Плутанина?
+If you use Confuse, your target won't be able to use special abilities for a full cycle.  You must be able to talk.
+Якщо застосуєте Плутанину, Ваша ціль не зможе користуватися особливими вміннями протягом повного циклу. Ви маєте могти говорити.
+What is Hide?
+Що таке Приховування?
+If you use Hide, you cannot get targeted by anyone from another team, until your next turn.
+Якщо застосуєте Приховування, Вас не зможе обрати ціллю ніхто з іншої команди аж до Вашого наступного ходу.
+What is Immobilize?
+Що таке Знерухомлення?
+If you use Immobilize, it will work like a regular leg restraining without any random luck, it works automatically.
+Якщо застосуєте Знерухомлення, воно спрацює як звичайне зв'язування ніг, але без випадковості: воно діє автоматично.
+The Artist gets a 8% offensive bonus and a 12% defensive bonus.
+Художниця отримує 8% бонусу до атаки і 12% бонусу до захисту.
+What is Cheer?
+Що таке Підбадьорення?
+If you use Cheer, your target gets a 25% offensive and defensive bonus for a full cycle.  You must be able to talk.
+Якщо застосуєте Підбадьорення, Ваша ціль отримає 25% бонусу до атаки і до захисту на повний цикл. Ви маєте могти говорити.
+What is Costume?
+Що таке Костюм?
+If you use Costume, a target teammate automatically dresses back with a selected cloth.  You must be able to walk.
+Якщо застосуєте Костюм, обрана союзниця автоматично знову вдягає обраний одяг. Ви маєте могти ходити.
+What is Evasion?
+Що таке Ухилення?
+If you use Evasion, you automatically remove your legs restraints, or arms restraints if they are restrained.
+Якщо застосуєте Ухилення, Ви автоматично знімаєте фіксатори ніг або рук, якщо їх зв'язано.
+The Servant gets a 4% offensive bonus and a 16% defensive bonus.
+Служниця отримує 4% бонусу до атаки і 16% бонусу до захисту.
+What is Rescue?
+Що таке Порятунок?
+If you use Rescue, you remove the legs or arms restraints from a target teammate.  You must be able to walk.
+Якщо застосуєте Порятунок, Ви знімаєте фіксатори ніг або рук з обраної союзниці. Ви маєте могти ходити.
+What is Silence?
+Що таке Мовчання?
+If you use Silence, it will work like a regular gagging without any random luck, it works automatically.
+Якщо застосуєте Мовчання, воно спрацює як звичайне затикання кляпом, але без випадковості: воно діє автоматично.
+What is Ungag?
+Що таке Зняття кляпа?
+If you use Ungag, you remove the gag from a target teammate.
+Якщо застосуєте Зняття кляпа, Ви знімаєте кляп з обраної союзниці.
+The Protector gets no offensive bonus and a 20% defensive bonus.
+Захисниця не отримує бонусу до атаки і отримує 20% бонусу до захисту.
+What is Cover?
+Що таке Прикриття?
+If you use Cover, your target cannot be targeted by anyone that's not in her team for a full cycle.  You must be able to walk.
+Якщо застосуєте Прикриття, Вашу ціль протягом повного циклу не зможе обрати ніхто, хто не в її команді. Ви маєте могти ходити.
+What is Dress?
+Що таке Вбрання?
+If you use Dress, you automatically dress back up with a selected cloth.
+Якщо застосуєте Вбрання, Ви автоматично знову вдягаєте обраний одяг.
+What is Support?
+Що таке Підтримка?
+If you use Support, your team will get a 25% defensive bonus for a full cycle.  You must be able to talk.
+Якщо застосуєте Підтримку, Ваша команда отримає 25% бонусу до захисту на повний цикл. Ви маєте могти говорити.
+What are the rules?
+Які правила?
+First rule, you must play fair and never cheat in battles.  Is that fine with you?
+Перше правило: грайте чесно і ніколи не шахраюйте в боях. Вас це влаштовує?
+Let's talk some more first.
+Спершу ще трохи поговорімо.
+Very well.  What would you like to know?
+Дуже добре. Що бажаєте знати?
+I will never cheat in LARP battles.
+Я ніколи не шахраюватиму в боях LARP.
+Second rule, if you lose, you must accept it and surrender to the winner.  Alright?
+Друге правило: якщо програєте, маєте це прийняти і здатися переможниці. Гаразд?
+I cannot promise that.
+Я не можу цього обіцяти.
+Sorry, I can't sign you in if that's the case.
+Вибачте, у такому разі я не можу Вас записати.
+I will submit when I lose.
+Я скорюся, коли програю.
+Third and last rule, if must select a class.  Which one will you pick?
+Третє й останнє правило: треба обрати клас. Який оберете?
+Alright!  You will be a Matron in your first battles.  Come back to me if you want to change your class.
+Гаразд! У перших боях Ви будете Матроною. Повертайтеся до мене, якщо захочете змінити клас.
+Alright!  You will be a Seducer in your first battles.  Come back to me if you want to change your class.
+Гаразд! У перших боях Ви будете Спокусницею. Повертайтеся до мене, якщо захочете змінити клас.
+Alright!  You will be a Trickster in your first battles.  Come back to me if you want to change your class.
+Гаразд! У перших боях Ви будете Хитрункою. Повертайтеся до мене, якщо захочете змінити клас.
+Alright!  You will be an Artist in your first battles.  Come back to me if you want to change your class.
+Гаразд! У перших боях Ви будете Художницею. Повертайтеся до мене, якщо захочете змінити клас.
+Alright!  You will be a Servant in your first battles.  Come back to me if you want to change your class.
+Гаразд! У перших боях Ви будете Служницею. Повертайтеся до мене, якщо захочете змінити клас.
+Alright!  You will be a Protector in your first battles.  Come back to me if you want to change your class.
+Гаразд! У перших боях Ви будете Захисницею. Повертайтеся до мене, якщо захочете змінити клас.
+I need to think about it.
+Мені треба це обміркувати.
+It's perfectly fine, let me know when you're ready.
+Це цілком нормально, скажіть, коли будете готові.
+Thanks a lot!
+Щиро дякую!
+My pleasure.  Check the battle lobby to find fights or create a battle of your own.  Good luck!
+Із задоволенням. Зазирніть у лобі боїв, щоб знайти бої або створити свій. Удачі!
+Very well, you will be a Matron in your next battles.  Come back to me if you want to change your class again.  Good luck and have fun.
+Дуже добре, у наступних боях Ви будете Матроною. Повертайтеся до мене, якщо знову захочете змінити клас. Удачі й веселої гри.
+Very well, you will be a Seducer in your next battles.  Come back to me if you want to change your class again.  Good luck and have fun.
+Дуже добре, у наступних боях Ви будете Спокусницею. Повертайтеся до мене, якщо знову захочете змінити клас. Удачі й веселої гри.
+Very well, you will be a Trickster in your next battles.  Come back to me if you want to change your class again.  Good luck and have fun.
+Дуже добре, у наступних боях Ви будете Хитрункою. Повертайтеся до мене, якщо знову захочете змінити клас. Удачі й веселої гри.
+Very well, you will be an Artist in your next battles.  Come back to me if you want to change your class again.  Good luck and have fun.
+Дуже добре, у наступних боях Ви будете Художницею. Повертайтеся до мене, якщо знову захочете змінити клас. Удачі й веселої гри.
+Very well, you will be a Servant in your next battles.  Come back to me if you want to change your class again.  Good luck and have fun.
+Дуже добре, у наступних боях Ви будете Служницею. Повертайтеся до мене, якщо знову захочете змінити клас. Удачі й веселої гри.
+Very well, you will be a Protector in your next battles.  Come back to me if you want to change your class again.  Good luck and have fun.
+Дуже добре, у наступних боях Ви будете Захисницею. Повертайтеся до мене, якщо знову захочете змінити клас. Удачі й веселої гри.
+I'll keep my current class.
+Я лишу свій теперішній клас.
+How does it work?
+Як це працює?
+Each level adds a 5% bonus to your class basic bonus.  At level zero there's no bonus, at level ten there's a 50% bonus.
+Кожен рівень додає 5% до базового бонусу Вашого класу. На нульовому рівні бонусу немає, на десятому він становить 50%.
+Give me an example.
+Наведіть приклад.
+The Trickster class gets a 12% offensive bonus and a 8% defensive bonus at level zero.  At level ten it will be 18% and 12%.
+Клас Хитрунка на нульовому рівні отримує 12% бонусу до атаки і 8% бонусу до захисту. На десятому рівні це буде 18% і 12%.
+How do I gain levels?
+Як мені здобувати рівні?
+Each class has it's own level.  Whenever you finish a LARP battle, whether you won or lost, you will progress toward your next level.
+У кожного класу свій рівень. Щоразу, коли Ви завершуєте бій LARP, чи виграли Ви, чи програли, Ви просуваєтеся до наступного рівня.
+Do I lose progress if I change class?
+Чи втрачу я прогрес, якщо зміню клас?
+(She shakes her head no.)  Each class level progress is kept on record.  You won't lose any progress if you pick a new class.
+(Вона хитає головою: ні.) Прогрес рівня кожного класу зберігається. Якщо оберете новий клас, прогресу не втратите.
+Let's talk about something else.
+Поговорімо про щось інше.
+How can I help you?
+Чим я можу Вам допомогти?
+Can I tie you up if I win?
+Чи можу я зв'язати Вас, якщо виграю?
+(She shakes her head no.)  I have a LARP session soon.  Let's play without stakes.
+(Вона хитає головою: ні.) У мене незабаром сесія LARP. Зіграймо без ставок.
+(Play Club Card with her.)
+(Зіграти з нею в клубні карти.)
+Let's focus on LARP games.  We can play cards later.
+Зосередьмося на іграх LARP. У карти зіграємо пізніше.
+(Check the battles.)
+(Переглянути бої.)

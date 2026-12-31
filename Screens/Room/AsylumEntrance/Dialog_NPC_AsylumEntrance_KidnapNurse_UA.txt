@@ -1,0 +1,140 @@
+Gagged patients are the best patients.
+Пацієнти з кляпом — найкращі пацієнти.
+(A nurse runs after you.)  Here you are patient DialogPlayerName!  You're going back to the asylum with me.
+(Медсестра біжить за Вами.) Ось Ви де, пацієнте DialogPlayerName! Ви повертаєтеся зі мною до психіатричної лікарні.
+(A nurse catches you by surprise.)  DialogPlayerName!  I'm bringing you back to the asylum, whether you want it or not.
+(Медсестра застає Вас зненацька.) DialogPlayerName! Я повертаю Вас до психіатричної лікарні, хочете Ви того чи ні.
+(A nurse is blocking your way.)  I'm here for your own good patient DialogPlayerName.  Come to the asylum with me.
+(Медсестра заступає Вам шлях.) Я тут для Вашого ж блага, пацієнте DialogPlayerName. Ходімо зі мною до психіатричної лікарні.
+(A nurse sees you and grins.)  This is too easy.  You're going back to the asylum patient DialogPlayerName.
+(Медсестра бачить Вас і шкіриться.) Це надто легко. Ви повертаєтеся до психіатричної лікарні, пацієнте DialogPlayerName.
+(A nurse grabs your arm.)  You always get in trouble, do you?  Come back to the asylum with me now.
+(Медсестра хапає Вас за руку.) Ви завжди встрягаєте в халепу, так? А тепер повертайтеся зі мною до психіатричної лікарні.
+(A nurse blocks your path and smiles.)  Struggling is futile patient DialogPlayerName.  You're coming back with me.
+(Медсестра заступає Вам шлях і посміхається.) Опір марний, пацієнте DialogPlayerName. Ви повертаєтеся зі мною.
+(She surrenders to you.)  You're too tough for me.  I can understand why you've escaped.
+(Вона здається Вам.) Ви надто сильні для мене. Я розумію, чому Ви втекли.
+(She crosses her arms and smiles.)  It's time to go back to the asylum girl.
+(Вона схрещує руки і посміхається.) Час повертатися до психіатричної лікарні, дівчино.
+(She looks around and takes the money.)  Don't cross my path again.  Run!
+(Вона озирається і бере гроші.) Більше не трапляйтеся мені на шляху. Біжіть!
+(She refuses the money.)  You cannot bribe me!  You're going back with me.
+(Вона відмовляється від грошей.) Ви не підкупите мене! Ви повертаєтеся зі мною.
+I don't understand.
+Я не розумію.
+Don't think you can fool me.  You escaped from the asylum and I'm brining you back.  I will use force if it's needed.
+Не думайте, що зможете мене обдурити. Ви втекли з психіатричної лікарні, і я повертаю Вас назад. Якщо знадобиться, я застосую силу.
+You're going down nurse!
+Вам кінець, медсестро!
+Wait!  Can we negotiate?
+Стривайте! Чи можемо ми домовитися?
+(She thinks for a few seconds.)  Negotiate?  How much do you value your freedom?
+(Вона думає кілька секунд.) Домовитися? Наскільки Ви цінуєте свою свободу?
+(Fight her.)
+(Битися з нею.)
+(Surrender.)
+(Здатися.)
+(You surrender without a fight as she grins.)  It's time to go back to the asylum girl.
+(Ви здаєтеся без бою, а вона шкіриться.) Час повертатися до психіатричної лікарні, дівчино.
+I'll give you ${money=-10}.
+Я дам Вам ${money=-10}.
+I'll give you ${money=-25}.
+Я дам Вам ${money=-25}.
+I'll give you ${money=-50}.
+Я дам Вам ${money=-50}.
+I'll give you ${money=-100}.
+Я дам Вам ${money=-100}.
+We could become friends.
+Ми могли б стати друзями.
+Forget it!  I'm bringing you back to the asylum.
+Забудьте! Я повертаю Вас до психіатричної лікарні.
+I won't knock you out if you run now.
+Я не вирубаю Вас, якщо Ви втечете зараз.
+You think you can scare me?  I'm bringing you back to the asylum.
+Думаєте, можете мене налякати? Я повертаю Вас до психіатричної лікарні.
+(Run away.)
+(Втекти.)
+NOEXIT
+NOEXIT
+You fought well.
+Ви добре билися.
+Thanks, but I still need to train.
+Дякую, але мені ще треба тренуватися.
+If I let you go, you need to forget about me.
+Якщо я Вас відпущу, Ви маєте забути про мене.
+(She grumbles.)  Fine, I won't track you anymore.
+(Вона бурчить.) Гаразд, я більше не вистежуватиму Вас.
+(Play with her.)
+(Погратися з нею.)
+(You get closer to play with her.)
+(Ви підходите ближче, щоб погратися з нею.)
+(Bring her to your room.)
+(Привести її до своєї кімнати.)
+(Let her go.)
+(Відпустити її.)
+(Tickle her.)
+(Лоскотати її.)
+(You tickle her on the ribs and tummy.  She thrashes in her bondage, failing to escape.)
+(Ви лоскочете її по ребрах і животі. Вона борсається у своєму бондажі й не може вирватися.)
+(Kiss her.)
+(Поцілувати її.)
+(She stares at you as you put your hands behind her head and pull her to your lips for a long French kiss.)
+(Вона дивиться на Вас, коли Ви кладете руки їй за потилицю і притягуєте її до своїх губ для довгого французького поцілунку.)
+(Fondle her.)
+(Ласкати її.)
+(You playfully fondle her breasts and butt as she grumbles and blushes lightly.)
+(Ви грайливо ласкаєте її груди й сідниці, а вона бурчить і злегка червоніє.)
+(Slap her.)
+(Дати їй ляпаса.)
+(She tries to avoid you as you slap her face swiftly.  She tries to stay strong but whimper a little.)
+(Вона намагається ухилитися, коли Ви швидко даєте їй ляпаса. Вона намагається триматися, але трохи скиглить.)
+(Spank her.)
+(Відшльопати її.)
+(She jumps a little as you spank her pretty hard on the butt.)
+(Вона здригається, коли Ви досить сильно ляскаєте її по сідницях.)
+(Stop playing with her.)
+(Припинити гратися з нею.)
+(You take a step back.)
+(Ви відступаєте на крок.)
+Fine, let's go.
+Гаразд, ходімо.
+(She drags you to the asylum and smiles.)  You will feel right at home.
+(Вона тягне Вас до психіатричної лікарні і посміхається.) Ви почуватиметеся як удома.
+Don't push me!
+Не тисніть на мене!
+(Go to the asylum.)
+(Іти до психіатричної лікарні.)
+We'll see about that.
+Це ми ще побачимо.
+(She nods and stares at you.) It's time to change patient DialogPlayerName.
+(Вона киває і дивиться на Вас.) Час перевдягтися, пацієнте DialogPlayerName.
+I guess it will be fun to go back.
+Гадаю, буде весело повернутися.
+(She nods happily and stares at you.) It's time to change patient DialogPlayerName.
+(Вона радісно киває і дивиться на Вас.) Час перевдягтися, пацієнте DialogPlayerName.
+One day I'll reverse the roles.
+Колись я поміняю нас ролями.
+(She grumbles and stares at you.) It's time to change patient DialogPlayerName.
+(Вона бурчить і дивиться на Вас.) Час перевдягтися, пацієнте DialogPlayerName.
+(Nod slowly.)
+(Повільно кивнути.)
+(She smiles and stares at you.) It's time to change patient DialogPlayerName.
+(Вона посміхається і дивиться на Вас.) Час перевдягтися, пацієнте DialogPlayerName.
+Very well.
+Дуже добре.
+(She helps you to change back as a patient.)  You also need to be restrained.
+(Вона допомагає Вам знову перевдягтися в пацієнта.) Вас також треба зафіксувати.
+I hate these clothes.
+Я ненавиджу цей одяг.
+(Nod and change.)
+(Кивнути і перевдягтися.)
+That's really necessary?
+Це справді необхідно?
+(She straps you up tightly in a straitjacket.)  Welcome back patient DialogPlayerName.  Carry on.
+(Вона туго застібає на Вас гамівну сорочку.) З поверненням, пацієнте DialogPlayerName. Ідіть далі.
+(Stay silent.)
+(Мовчати.)
+Bye-bye nurse.
+Па-па, медсестро.
+(Leave her.)
+(Залишити її.)

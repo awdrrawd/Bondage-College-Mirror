@@ -1,0 +1,70 @@
+PathExit
+Покинути Скриньку Пандори
+PathStairsUp
+Йти нагору
+PathStairsDown
+Йти вниз
+PathSearch
+Обшукати кімнату
+PathRest
+Відпочити, щоб з часом відновитися
+PathPaint
+Пофарбувати кімнату
+SearchStop
+Припинити обшук
+RestStop
+Припинити відпочинок
+AlreadyFound
+Ви вже знайшли TargetName. Забирайтеся негайно.
+FoundItem
+Ви знайшли TargetName. Забирайтеся, поки можете.
+FoundPandoraBoxClubCard
+Ви знайшли клубну картку Скриньки Пандори.
+NoPaint
+Спершу треба знайти фарбу.
+AlreadyPainted
+Цю кімнату вже пофарбовано.
+RoomEmptyToPaint
+Кімната має бути порожня.
+DirectionNorth
+Йти на північ (W)
+DirectionSouth
+Йти на південь (S)
+DirectionEast
+Йти на схід (D)
+DirectionWest
+Йти на захід (A)
+LevelNameUnderground
+підземний
+LevelNameGround
+наземний
+LevelNameSecond
+другий
+FirstDirectionNorth
+північ
+FirstDirectionSouth
+південь
+FirstDirectionWest
+захід
+FirstDirectionEast
+схід
+CatBurglarPunishment
+(Світло вмикається, і Вас швидко помічають. Домінатрикс конфіскують Ваші речі й тягнуть Вас до камери.) Я дам Вам урок, маленька грабіжнице.
+ReverseMaidProgress
+Робота:
+Graffiti0
+FTW
+Graffiti1
+Скринька — відстій
+Graffiti2
+Правила Бондаж Клубу
+Graffiti3
+З'їжте мої шорти
+Graffiti4
+BC > PB
+Graffiti5
+REDRUM
+Graffiti6
+Геть!
+Graffiti7
+BDSM НАЗАВЖДИ

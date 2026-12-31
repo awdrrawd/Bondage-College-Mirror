@@ -2297,18 +2297,21 @@ function CharacterHasItemWithAttribute(C, Attribute) {
  */
 function CharacterItemsForActivity(C, Activity) {
 	/** @type {null | Set<EffectName>} */
-	let effects = null;
+	let cachedEffects = null;
 	return C.Appearance.filter(item => {
 		if (InventoryGetItemProperty(item, "AllowActivity")?.includes(Activity)) {
 			return true;
 		}
 		switch (Activity) {
 			case "GagItem": {
-				const gagEffects = effects ??= new Set(CommonKeys(SpeechGagLevelLookup));
-				return InventoryGetItemProperty(item, "Effect")?.some(i => gagEffects.has(i));
+				const gagEffects = cachedEffects ??= new Set(CommonKeys(SpeechGagLevelLookup));
+				const itemEffects = [item.Property.Effect ?? [], item.Asset.Effect].flat();
+				return itemEffects.some(i => gagEffects.has(i));
 			}
-			case "MouthBlockedItem":
-				return InventoryGetItemProperty(item, "Effect")?.includes("BlockMouth");
+			case "MouthBlockedItem": {
+				const itemEffects = [item.Property.Effect ?? [], item.Asset.Effect].flat();
+				return itemEffects.includes("BlockMouth");
+			}
 			default:
 				return false;
 		}

@@ -1062,7 +1062,7 @@ function AppearanceRun() {
 				() => prevNextButtonHandler(false),
 				() => prevNextButtonHandler(true),
 				!canAccess,
-				Group.AllowNone || AppearancePreviewUseCharacter(Group) ? 65 : undefined);
+				AppearanceGroupHasGrid(Group) ? 65 : undefined);
 
 			const Color = ItemGetColor(C, Group.Name) ?? "Default";
 			const ColorButtonText = ItemColorGetColorButtonText(Color);
@@ -1099,7 +1099,8 @@ function AppearanceRun() {
 			const Hover = MouseIn(X, Y, 225, 275) && !CommonIsMobile;
 			const Background = AppearanceGetPreviewImageColor(C, Item, Hover);
 
-			if (CharacterAppearanceItemIsHidden(Item.Asset.Name, Item.Asset.Group.Name)) {
+			const hidden = CharacterAppearanceItemIsHidden(Item.Asset.Name, Item.Asset.Group.Name);
+			if (hidden) {
 				DrawPreviewBox(X, Y, "Icons/HiddenItem.png", Item.Asset.Description, { Background });
 			} else if (CharacterAppearanceSelectedGroup && AppearancePreviewUseCharacter(CharacterAppearanceSelectedGroup) && CharacterAppearanceSelectedGroup.PreviewZone) {
 				const Z = CharacterAppearanceSelectedGroup.PreviewZone;
@@ -1107,6 +1108,14 @@ function AppearanceRun() {
 				DrawCanvasPreview(X, Y, PreviewCanvas, Item.Asset.Description, { Background, Vibrating: Item.Vibrating, Icons: Item.Icons });
 			} else {
 				DrawItemPreview(Item, Player, X, Y, { Hover: true, Background });
+			}
+
+			// Expression groups also register extended items solely to store the expression.
+			const expressionOnly = Item.Asset.Archetype === ExtendedArchetype.NOARCH && Item.Asset.Group.HasExpression();
+			if (!hidden && Item.Asset.Extended && !expressionOnly && CharacterAppearanceMode === "Cloth") {
+				const size = 32;
+				const iconX = X + DrawAssetPreviewDefaultWidth - size - 6;
+				DrawImageResize("Icons/Use.png", iconX, Y + 6, size, size);
 			}
 
 			X = X + 250;
@@ -1199,8 +1208,8 @@ function AppearancePreviewBuild(C, focusGroup, buildCanvases) {
 	if (!focusGroup) return;
 
 	AppearancePreviews = [];
-	const inventory = AppearanceInventoryBuild();
-	if (AppearancePreviewUseCharacter(focusGroup) && inventory) {
+	if (AppearancePreviewUseCharacter(focusGroup)) {
+		const inventory = AppearanceInventoryBuild();
 		// Create a copy of the character appearance without items
 		let baseAppearance = buildCanvases ? C.Appearance.filter(A => A.Asset.Group.Category === "Appearance") : null;
 		// If the group being viewed is underwear, remove outer clothes
@@ -1236,7 +1245,15 @@ function AppearancePreviewCleanup() {
 }
 
 /**
- * Returns whether the the 3x3 grid "Cloth" appearance mode should include the character in the preview images
+ * Whether the center of the group selector opens the item grid.
+ * @param {AssetGroup} group
+ */
+function AppearanceGroupHasGrid(group) {
+	return group.HasPreviewImages || AppearancePreviewUseCharacter(group);
+}
+
+/**
+ * Returns whether the 3x3 grid "Cloth" appearance mode should include the character in the preview images
  * @param {AssetGroup | null} assetGroup - The group to check
  * @returns {boolean} - If TRUE the previews will be drawn with the character
  */
@@ -1476,33 +1493,18 @@ function AppearanceClick() {
 			// Handle the cloth selector
 			if (MouseIn(1210, 145 + (A - CharacterAppearanceOffset) * 95, 400, 65)) {
 				CharacterAppearanceSelectedGroup = null;
-				if (!Group.AllowNone && !AppearancePreviewUseCharacter(Group)) {
-					const asset = CharacterAppearanceNextItem(C, Group.Name, MouseX > 1410);
-					CharacterAppearanceSetItem(C, Group.Name, asset);
-					CharacterRefresh(C);
-					return;
-				}
-				else if (MouseXIn(1210, 65)) {
-					const asset = CharacterAppearanceNextItem(C, Group.Name, false);
-					CharacterAppearanceSetItem(C, Group.Name, asset);
-					CharacterRefresh(C);
-					return;
-				}
-				else if (MouseXIn(1545, 65)) {
-					const asset = CharacterAppearanceNextItem(C, Group.Name, true);
-					CharacterAppearanceSetItem(C, Group.Name, asset);
-					CharacterRefresh(C);
-					return;
-				}
-				else {
-					// Open the clothing group screen
+				if (AppearanceGroupHasGrid(Group) && !MouseXIn(1210, 65) && !MouseXIn(1545, 65)) {
 					CharacterAppearanceSelectedGroup = Group;
 					DialogInventoryBuild(C, Group, true, false);
 					AppearancePreviewBuild(C, Group, true);
 					CharacterAppearanceCloth = InventoryGet(C, Group.Name);
 					CharacterAppearanceMode = "Cloth";
-					return;
+				} else {
+					const asset = CharacterAppearanceNextItem(C, Group.Name, MouseX > 1410);
+					CharacterAppearanceSetItem(C, Group.Name, asset);
+					CharacterRefresh(C);
 				}
+				return;
 			}
 
 			if (MouseIn(1635, 145 + (A - CharacterAppearanceOffset) * 95, 65, 65)) {

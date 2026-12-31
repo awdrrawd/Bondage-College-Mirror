@@ -5896,11 +5896,11 @@ function DialogDraw() {
 
 			// Draw previews for the assets we're swapping/struggling
 			if (DialogStrugglePrevItem && DialogStruggleNextItem) {
-				DrawItemPreview(DialogStrugglePrevItem, C, 1200, 100);
-				DrawItemPreview(DialogStruggleNextItem, C, 1200, 100);
+				DrawItemPreview(DialogStrugglePrevItem, C, 1200, 120);
+				DrawItemPreview(DialogStruggleNextItem, C, 1575, 120);
 			} else if (DialogStrugglePrevItem || DialogStruggleNextItem) {
 				const item = /** @type {Item} */ (DialogStrugglePrevItem ?? DialogStruggleNextItem);
-				DrawItemPreview(item, C, 1387, 100);
+				DrawItemPreview(item, C, 1387, 120);
 			}
 
 			// Draw UI to select struggling minigame

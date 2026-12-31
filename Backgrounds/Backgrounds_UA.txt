@@ -1,0 +1,472 @@
+AbandonedBuilding
+Покинута будівля
+AbandonedSideRoom
+Покинута бічна кімната
+Agora1
+Палацова агора
+AlchemistOffice
+Кабінет алхіміка
+AncientRuins
+Стародавні руїни
+AsylumBedroom
+Спальня
+AsylumEntrance
+Вхід до дурки
+AsylumGGTSRoom
+Комп'ютерна кімната GGTS
+AsylumMeeting
+Кімната зустрічі
+AsylumTherapy
+Терапія
+BackAlley
+Задній провулок
+BalconyNight
+Балкон уночі
+BalletClass1
+Балетний клас
+BarRestaurant
+Бар-ресторан
+Bar2
+Невеликий бар
+BDSMRoomBlue
+Синя кімната BDSM
+BDSMRoomCage1
+Клітка в кімнаті BDSM
+BDSMRoomPurple
+Фіолетова кімната BDSM
+BDSMRoomRed
+Червона кімната BDSM 1
+BDSMRoomRed2
+Червона кімната BDSM 2
+BDSMRoomRed3
+Червона кімната BDSM 3
+Beach
+Пляж
+BeachCafe
+Кафе на пляжній променаді
+BeachHotel1
+Пляжний готель 1
+BeachHotel2
+Пляжний готель 2
+BeachSunset
+Захід сонця на пляжі
+Bedroom
+Спальня
+Bedroom2
+Японська спальня
+Bedroom3
+Хлопчача спальня
+Bedroom4
+Дівчача спальня 1
+Bedroom5
+Спальня Евелін
+Bedroom6
+Дівчача спальня 2
+BondageBedChamber
+Бондажна опочивальня
+Boudoir
+Будуар
+BoutiqueBack
+Примірочні магазину
+BoutiqueMain
+Бутік
+BoxingRing1
+Боксерський ринг
+CaptainCabin
+Каюта капітана
+Casino1
+Казино
+Castle
+Розкішний замок
+CastleHall1
+Кам'яна зала замку
+Cellar
+Підвал
+CeremonialVenue
+Місце церемонії
+ChillRoom
+Кімната відпочинку
+CollegeBuilding1
+Будівля коледжу
+CollegeCafeteria
+Їдальня 1
+CollegeCafeteria2
+Їдальня 2
+CollegeClass1
+Клас 1
+CollegeClass2
+Клас 2
+CollegeClass3
+Клас 3
+CollegeConcertStage
+Концертна сцена
+CollegeDetention
+Клас покарання
+CollegeEntrance
+Вхід до коледжу
+CollegeHall1
+Коридор коледжу 1
+CollegeHall2
+Коридор коледжу 2
+CollegeHall3
+Коридор коледжу 3
+CollegePool
+Басейн коледжу
+CollegeTeacherLounge2
+Вчительська
+CollegeTennis
+Тенісний корт
+CollegeTheater
+Театр
+CollegeTheater2
+Театр 2
+CollegeShowerRoom
+Душова
+CollegeSportsGround
+Спортивний майданчик
+CollegeStaffRoom
+Кімната персоналу
+CommercialStreetNight1
+Торгова вулиця вночі
+Confessions
+Сповіді
+CosyChalet
+Затишне шале
+Cottage1
+Дерев'яний котедж
+CozyLivingRoom
+Затишна вітальня
+CreepyBasement
+Моторошний підвал
+DeepForest
+Глухий ліс
+Desert
+Пустеля
+DesolateVillage
+Безлюдне село
+DiningRoom
+Обідня зала
+DressingRoom1
+Гардеробна
+Dungeon
+Підземелля
+DungeonRuin
+Зруйноване підземелля
+DystopianCity
+Антиутопне місто
+EgyptianExhibit
+Єгипетська експозиція
+EgyptianTomb
+Єгипетська гробниця
+EmptyWarehouse
+Порожній склад
+FancyBathroom1
+Розкішна ванна
+FancyBedroom1
+Розкішна спальня
+ForestCave
+Лісова печера
+ForestPath
+Лісова стежка
+Garden1
+Громадський сад
+Garden2
+Приватний сад
+GardenCafe1
+Садове кафе 1
+GardenCafe2
+Садове кафе 2
+GardenMuseum1
+Музейний сад
+Gymnasium
+Спортзал
+HairSalon1
+Перукарня
+HeavenEntrance
+Вхід до Раю
+HellEntrance
+Вхід до Пекла
+HorseStable
+Конюшня
+HotelBedroom
+Готельна спальня
+HotelBedroom2
+Готельна спальня 2
+HotelBedroom3
+Готельна спальня 3
+HotelBedroom4
+Готельна спальня 4
+HouseBasement1
+Порожній підвал 1
+HouseBasement2
+Порожній підвал 2
+HouseBasement3
+Порожній підвал 3
+HouseInterior1
+Вітальня-студія
+HouseInterior2
+Дерев'яна вітальня
+HouseInterior3
+Квартирна вітальня
+HouseInterior4
+Японська вітальня 1
+HouseInterior5
+Традиційна японська кімната
+HypnoSpiral2
+Гіпнотична спіраль 2
+HypnoticSpiral
+Гіпнотична спіраль
+IndoorPool
+Критий басейн
+Industrial
+Промислова зона
+Infiltration
+Бункер для проникнення
+Interrogation1
+Кімната допиту
+Introduction
+Вступ
+JungleTemple
+Храм у джунглях
+Kennels
+Вольєри
+KidnapLeague
+Ліга викрадачів
+KinkyShop1
+Пікантна крамниця
+Kitchen1
+Сучасна кухня
+Kitchen2
+Велика кухня
+Kitchen3
+Затишна кухня
+Kitchen4
+Кухня гуртожитку
+LatexRoom
+Латексна кімната
+LeatherChamber
+Шкіряна кімната
+LingerieShop
+Магазин білизни
+LockerRoom
+Роздягальня
+LostVages
+Казино Lost Wages
+LoungePiano1
+Вітальня з піаніно
+MaidCafe
+Кафе з покоївками
+MaidQuarters
+Приміщення покоївок
+MainHall
+Головна зала
+MainHall2
+Золота головна зала
+Management
+Керівництво клубу
+MedinaMarket
+Ринок Медини
+MeetingRoom1
+Кімната для нарад
+MiddletownSchool
+Школа Мідлтауна
+MovieStudio
+Кіно-Студія
+MovieStudio2
+Кінокамера студії
+NightClub
+Нічний клуб
+Nursery
+Дитяча
+Office1
+Розкішний кабінет
+Office2
+Відкритий офіс
+Office3
+Невеликий кабінет коледжу
+Office4
+Кабінет директора коледжу
+OldFarm
+Стара ферма
+Onsen
+Онсен
+OutdoorPool
+Відкритий басейн
+OutdoorPool2
+Розкішний басейн
+OutsideCells
+Коридор біля камер
+PaddedCell
+М'яка камера
+PaddedCell2
+М'яка камера 2
+PandoraCell0
+Камера Пандори A
+PandoraCell1
+Камера Пандори B
+PandoraCell2
+Камера Пандори C
+PandoraCell3
+Камера Пандори D
+PandoraCell4
+Камера Пандори E
+PandoraCell5
+Камера Пандори F
+PandoraCell6
+Камера Пандори G
+ParkDay
+Парк удень
+ParkEntrance1
+Вхід до парку
+ParkNight
+Парк уночі
+ParkWinter
+Парк узимку
+PartyBasement
+Вечірка в підвалі
+PirateIsland
+Піратський острів
+PirateIslandNight
+Піратський острів уночі
+PoolBottom
+Дно басейну
+PrisonHall
+Тюремний коридор
+Private
+Приватна кімната
+PublicBath
+Громадська лазня
+PublicBathroom1
+Громадський туалет
+RainyForestPathDay
+Лісова стежка вдень під дощем
+RainyForstPathNight
+Лісова стежка вночі під дощем
+RainyStreetDay
+Вулиця вдень під дощем
+RainyStreetNight
+Вулиця вночі під дощем
+Ranch
+Ранчо
+ResearchPrep
+Дослідницька лабораторія
+ResearchProgress
+Дослідницька лабораторія
+Restaurant1
+Ресторан 1
+Restaurant2
+Ресторан 2
+RooftopParty
+Вечірка на даху
+RustySaloon
+Іржавий салун
+SchoolHallway
+Шкільний коридор
+SchoolHospital
+Шкільна лікарня
+SchoolRuins
+Покинута школа
+SciFiCell
+Науково-фантастична камера
+SciFiOutdoors
+Надворі у стилі наукової фантастики
+SciFiRed
+Червона науково-фантастична кімната
+SecretChamber
+Таємна кімната
+SheikhPrivate
+Приватна кімната шейха
+SheikhTent
+Намет шейха
+Shibari
+Шибарі Доджо
+ShipDeck
+Палуба корабля
+Shipwreck
+Уламки корабля
+SlipperyClassroom
+Слизький клас
+SlumApartment
+Квартира в нетрях
+SlumCellar
+Підвал у нетрях
+SlumRuins
+Руїни нетрів
+SnowyChaletDay
+Засніжене шале вдень
+SnowyChaletNight
+Засніжене шале вночі
+SnowyDeepForest
+Засніжений глухий ліс
+SnowyForestPathDay
+Засніжена лісова стежка вдень
+SnowyForestPathNight
+Засніжена лісова стежка вночі
+SnowyLakeNight
+Засніжене озеро вночі
+SnowyStreet
+Засніжена вулиця
+SnowyStreetDay1
+Засніжена вулиця вдень 1
+SnowyStreetDay2
+Засніжена вулиця вдень 2
+SnowyStreetNight2
+Засніжена вулиця вночі
+SnowyTown1
+Засніжене містечко 1
+SnowyTown2
+Засніжене містечко 2
+SpaceCaptainBedroom
+Спальня капітана космічної станції
+SpookyForest
+Моторошний ліс
+Stage1
+Подіум
+StreetNight
+Різдвяна вулиця вночі
+StudentBedroom1
+Студентська спальня
+SunTemple
+Храм Сонця
+SuburbStreet1
+Тиха вулиця передмістя
+SynthWave
+Віртуальний світ
+Tavern1
+Стара таверна
+ThroneRoom
+Тронна зала
+TiledBathroom
+Кахельна ванна
+UnderwaterOne
+Підводний світ
+VaultCorridor
+Коридор сховища
+Wagons
+Коло з возів
+WeddingArch
+Весільна арка
+WeddingBeach
+Весілля на пляжі
+WeddingRoom
+Весільна зала
+WesternStreet
+Вулиця Дикого Заходу
+WitchWood
+Відьмин ліс
+WoodenCabin
+Дерев'яна хатина
+WrestlingRing
+Кільце
+XmasDay
+Різдвяна вітальня вдень
+XmasEve
+Вітальня на Святвечір
+Yacht1
+Кімната відпочинку на яхті
+Yacht2
+Головна зала яхти
+Yacht3
+Палуба яхти
+ClubCardPlayBoard1
+Дерев'яна дошка

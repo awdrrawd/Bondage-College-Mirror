@@ -12,3 +12,27 @@ WholeItem
 Увесь предмет
 All
 Всі
+Reset
+Скинути до типових
+Copy
+Копіювати колір
+CopyFail
+Не вдалося скопіювати кольори предмета з {nColors} різними кольорами
+CopyFailBrowser
+Браузер не підтримує копіювання кольору
+CopySuccess
+Колір {color} скопійовано
+Paste
+Вставити колір
+PasteFailBrowser
+Браузер не підтримує вставлення кольору
+PasteFailInvalid
+Не вдалося вставити недійсний колір {color}
+PasteSuccess
+Колір {color} вставлено
+Heading
+Оберіть кольори {item}
+SavedColors
+Збережені кольори
+SaveColor
+Зберегти колір

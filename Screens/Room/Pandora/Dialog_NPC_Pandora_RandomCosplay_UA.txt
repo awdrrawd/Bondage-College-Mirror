@@ -1,0 +1,142 @@
+(She looks at your gag and makes a thumbs up.)
+(Вона дивиться на Ваш кляп і піднімає великий палець.)
+Hello cutie maid.  I hope you're not working too hard.
+Вітаю, мила покоївко. Сподіваюся, Ви не надто запрацювалися.
+Hello Miss guard.  I trust everything is going smoothly.
+Вітаю, міс вартова. Сподіваюся, все йде гладко.
+(She bows for you.)  It's a pleasure to meet you Miss Dominatrix.
+(Вона Вам вклоняється.) Приємно з Вами познайомитися, міс домінатрикс.
+(She growls.)  Rawr!  You look good sis.
+(Вона гарчить.) Rawr! Ви добре виглядаєте, сестричко.
+Hello lady, I think I've seen you before, are you in the cosplay club?
+Вітаю, пані, здається, я Вас уже бачила. Ви з косплей-клубу?
+Hello lady, you look familiar, you do cosplay?
+Вітаю, пані, Ви здаєтеся знайомою. Ви косплеїте?
+Hello lady, are you new in the Box?
+Вітаю, пані, Ви нова в Скриньці?
+Who are you?
+Хто Ви?
+I'm DialogCharacterName.  I'm a member of the cosplay club here in the Box.
+Я DialogCharacterName. Я учасниця тутешнього косплей-клубу, у Скриньці.
+Why are you costumed?
+Чому Ви в костюмі?
+I'm a member of the Cosplay Club, or CC.  We are a new club in the Box.
+Я учасниця Косплей-клубу, або КК. Ми новий клуб у Скриньці.
+Can I tie you up?
+Чи можу я Вас зв'язати?
+(She blushes.)  Being restrained in a pet suit by a Dominatrix would be sweet.  But I have a club meeting very soon.
+(Вона червоніє.) Щоб домінатрикс зафіксувала мене в костюмі тваринки — це було б солодко. Але в мене дуже скоро клубні збори.
+(She bows her head.)  I'm can't Miss Guard.  I have a club meeting very soon.
+(Вона схиляє голову.) Не можу, міс Вартова. У мене дуже скоро клубні збори.
+(She laughs at you.)  You're a kinky maid?  Sadly, I have a club meeting very soon.
+(Вона сміється з Вас.) Ви розпусна покоївка? Шкода, у мене дуже скоро клубні збори.
+(She smiles at you.)  I can't sis!  I have a CC meeting soon.
+(Вона усміхається Вам.) Не можу, сестричко! У мене скоро збори КК.
+(She giggles.)  Sorry, I have a cosplay club meeting soon.
+(Вона хихоче.) Вибачте, у мене скоро збори косплей-клубу.
+Can you help me?
+Ви можете мені допомогти?
+Maybe, what are you looking for?
+Можливо. Що Ви шукаєте?
+I'll go get you a free drink.
+Я принесу Вам безкоштовний напій.
+(You go get her a free drink and she smiles.)  Rawr!  You're a wonderful maid.
+(Ви приносите їй безкоштовний напій, і вона усміхається.) Rawr! Ви чудова покоївка.
+Are you enjoying Pandora's Box?
+Вам подобається Скринька Пандори?
+The Box is a nice place.  But what I really like is the cosplay club.
+Скринька — миле місце. Але найдужче мені подобається косплей-клуб.
+Can I cosplay with you?
+Можна покосплеїти з Вами?
+Rawr!  I can't refuse a cosplay offer.  Strip down and I'll dress you to cosplay.
+Rawr! Я не можу відмовити пропозиції покосплеїти. Роздягніться, і я вдягну Вас для косплею.
+I must go.  (Leave her.)
+Мені час іти. (Залишити її.)
+I'm looking for a girl.
+Я шукаю дівчину.
+(You give some details on the girl you need to rescue, and she shrugs.)  I can't help you there.
+(Ви розповідаєте подробиці про дівчину, яку треба врятувати, і вона знизує плечима.) Тут я нічим не допоможу.
+(You give some details on the girl you need to kidnap, and she shrugs.)  I can't help you there.
+(Ви розповідаєте подробиці про дівчину, яку треба викрасти, і вона знизує плечима.) Тут я нічим не допоможу.
+I'm looking for an object.
+Я шукаю предмет.
+(You give some details on the object you need to retrieve, and she shrugs.)  I can't help you there.
+(Ви розповідаєте подробиці про предмет, який треба забрати, і вона знизує плечима.) Тут я нічим не допоможу.
+I'm looking for paint cans.
+Я шукаю банки з фарбою.
+You found the right girl!  We have lots of paint at the cosplay club.
+Ви знайшли потрібну дівчину! У косплей-клубі в нас багато фарби.
+Forget it.
+Забудьте про це.
+Alright then.  Anything else?
+Тоді гаразд. Ще щось?
+Can I have some?
+Можна мені трохи?
+You certainly can!  (She runs to her club and returns with many paint cans.)
+Авжеж можна! (Вона біжить до свого клубу і повертається з багатьма банками фарби.)
+Thanks!  (Take the cans.)
+Дякую! (Візьміть банки.)
+Rawr!  Use it well, have fun!  Anything else?
+Rawr! Використайте її добре, розважайтеся! Ще щось?
+You do have a great cosplay club.
+У Вас справді чудовий косплей-клуб.
+Rawr!  Well said.  Anything else?
+Rawr! Добре сказано. Ще щось?
+I know the best place for cosplay.
+Я знаю найкраще місце для косплею.
+Oh really?  Where do you go for cosplay?
+О, невже? Куди Ви ходите косплеїти?
+The Box isn't nice, it's great!
+Скринька не просто мила, вона чудова!
+(She giggles and nods.)
+(Вона хихоче і киває.)
+We can wait until Halloween.
+Можемо зачекати до Геловіна.
+(She laughs at you.)  No way!  Rawr!  I do cosplay all year long.
+(Вона сміється з Вас.) Нізащо! Rawr! Я косплею цілий рік.
+I think they have costumes at the supermarket.
+Гадаю, костюми є в супермаркеті.
+(She shakes her head no.)  That's not good enough for me.
+(Вона хитає головою.) Мені цього замало.
+Have you heard of the Bondage Club?
+Ви чули про Бондаж Клуб?
+I've heard a little about it.  It's a good place to cosplay?
+Я трохи чула. Там добре косплеїти?
+I don't know.
+Я не знаю.
+(She shakes her head no.)  Anything else?
+(Вона хитає головою.) Ще щось?
+The have the best cosplayers in town.
+Там найкращі косплеєрки міста.
+This is tempting!  Maybe I should go there someday.
+Це спокусливо! Може, колись мені туди завітати.
+Maybe the Box is better.
+Може, Скринька краща.
+(She shrugs.)  Yeah, probably.
+(Вона знизує плечима.) Так, мабуть.
+Yeah, go visit later.
+Так, завітайте пізніше.
+(She nods.)  Anything else?
+(Вона киває.) Ще щось?
+Would you like to go now?
+Хочете піти просто зараз?
+(She thinks for a few seconds.)  Deal!  I'll skip the meeting and go right now.  (Your infiltration skill has increased.)
+(Вона кілька секунд думає.) Домовилися! Я пропущу збори і піду зараз же. (Ваша навичка проникнення зросла.)
+I cannot do it now.  I have a meeting with the cosplay club.  Maybe another day.
+Зараз не можу. У мене збори косплей-клубу. Може, іншим разом.
+(Let her go to the Bondage Club.)
+(Пустіть її до Бондаж Клубу.)
+(Give her a key to your private room.)
+(Дайте їй ключ від Вашої приватної кімнати.)
+(Dress to cosplay.)
+(Вдягніться для косплею.)
+(She dresses you to cosplay and giggles.)  Rawr!  You're looking great sis.
+(Вона вдягає Вас для косплею і хихоче.) Rawr! Ви чудово виглядаєте, сестричко.
+Thanks sis!
+Дякую, сестро!
+(She makes a thumbs up.)  Anything else I can do?
+(Вона піднімає великий палець.) Можу ще чимось допомогти?
+I don't like it.
+Мені це не подобається.
+(She makes a thumbs down.)  I've tried my best.
+(Вона опускає великий палець.) Я старалася як могла.

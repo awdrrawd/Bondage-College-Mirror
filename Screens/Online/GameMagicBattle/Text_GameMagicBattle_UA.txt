@@ -1,0 +1,30 @@
+Title
+Налаштування магічної битви
+StartConditionHouse
+Адміністратор кімнати може почати битву, якщо представлено два доми або більше.
+StartConditionFreeForAll
+Адміністратор кімнати може почати битву, якщо присутні двоє гравців або більше.
+RunningGame
+Магічна битва вже триває.
+TeamType
+Команди:
+House
+За домами
+FreeForAll
+Усі проти всіх
+StartGame
+Почати битву
+StopGame
+Зупинити битву
+PlayTypeNotPlaying
+Не грає
+PlayTypeIndependent
+Граєте як незалежні
+PlayTypeHouseMaiestas
+Представляєте House Maiestas
+PlayTypeHouseVincula
+Представляєте House Vincula
+PlayTypeHouseAmplector
+Представляєте House Amplector
+PlayTypeHouseCorporis
+Представляєте House Corporis

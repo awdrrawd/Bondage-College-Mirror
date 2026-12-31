@@ -1,0 +1,42 @@
+(She thinks your gagged mumbling is part of the game)
+(Вона вважає Ваше бурмотіння крізь кляп частиною гри.)
+(She is has a headset on and is busy playing.)
+(На ній гарнітура, і вона зайнята грою.)
+HEY!!!
+АГОВ!!!
+(She peeks out from under her headset.) What's up?
+(Вона визирає з-під гарнітури.) Що сталося?
+Do you need some help getting to a higher level?
+Вам допомогти перейти на вищий рівень?
+Nah, not right now. (She goes back to her game)
+Ні, не зараз. (Вона повертається до гри.)
+Do you know what there is to do around here?
+Ви знаєте, чим тут можна зайнятися?
+(She smirks) Are you looking for some fun? Have you heard of the Devious Dungeon Challenge?
+(Вона глузливо посміхається.) Шукаєте розваг? Ви чули про Devious Dungeon Challenge?
+Nothing.
+Нічого.
+Don't bother me, then. (She goes back to her game)
+Тоді не турбуйте мене. (Вона повертається до гри.)
+Yes, tell me more!
+Так, розкажіть більше!
+It's a bet where you make ad revenue from streaming your game, but getting bound ingame means getting bound in real life as well!
+Це парі: Ви отримуєте дохід від реклами, транслюючи гру, але бондаж у грі означає бондаж і в реальному житті!
+I don't like the look on your face.
+Мені не подобається вираз Вашого обличчя.
+Hehe. Suit yourself.
+Хе-хе. Як хочете.
+Let's do it!
+Зробімо це!
+Righto! I'll get the recording equipment set up!
+Гаразд! Я налаштую обладнання для запису!
+Not right now.
+Не зараз.
+(She goes back to playing her game)
+(Вона повертається до гри.)
+I'd like to stop participating in the Devious Dungeon Challenge.
+Я хочу припинити участь у Devious Dungeon Challenge.
+Fair enough.
+Справедливо.
+(Leave her.)
+(Залишити її.)

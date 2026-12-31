@@ -1,0 +1,42 @@
+MagicBattle
+Магічна битва
+SelectSpell
+Виберіть своє заклинання.
+Won
+Ви перемогли.
+Lost
+Вас переможено.
+EndBattle
+Завершити битву.
+Spell0Name
+Pallium Exuere
+Spell1Name
+Animatus Funem
+Spell2Name
+Funem Tensis
+Spell3Name
+Oratio Angustos
+Spell4Name
+Animatus Ferrum
+Spell5Name
+Ferrum Tensis
+Spell6Name
+Nuda Caro
+Spell7Name
+Stricta Lorum
+Spell0Hover
+Знімання одягу
+Spell1Hover
+Оживити мотузку
+Spell2Hover
+Затягування мотузки
+Spell3Hover
+Заблокувати мову
+Spell4Hover
+Оживити ланцюг
+Spell5Hover
+Затягування ланцюга
+Spell6Hover
+Повне роздягання
+Spell7Hover
+Чарівний армбіндер

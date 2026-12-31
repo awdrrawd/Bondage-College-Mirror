@@ -1,0 +1,440 @@
+Blessed those who have nothing to say and yet remain silent.
+Благословенні ті, кому нічого сказати і хто все ж мовчить.
+(She shakes her head but you're able to gag and silence her.)
+(Вона хитає головою, але Вам вдається заткнути їй рот кляпом і змусити замовкнути.)
+(You remove her gag and she stretches her mouth.)  I was starting to drool...
+(Ви виймаєте її кляп, і вона розминає рот.) Я вже почала пускати слину...
+(She grumbles while you push some earplugs in.) I can't hear you properly now.
+(Вона бурчить, поки Ви вставляєте їй беруші.) Тепер я погано Вас чую.
+(You pull the earplugs out.) That's better, I can hear you clearly now.
+(Ви витягаєте беруші.) Так краще, тепер я чітко Вас чую.
+(She grumbles but complies as you restrain her arms.)  How am I supposed to roll the dice like this?
+(Вона бурчить, але кориться, коли Ви зв’язуєте їй руки.) Як мені тепер кидати кості?
+(You free her arms and she gives you a thumbs up.)  That's better.
+(Ви звільняєте їй руки, і вона показує Вам великий палець.) Так краще.
+(She submits to you while restrain you hands.)  You're being very kinky now.
+(Вона підкоряється Вам, поки Ви сковуєте їй руки.) Зараз Ви поводитеся дуже розпусно.
+(You release her hands and she nods a little.)  Thank you Miss.
+(Ви відпускаєте їй руки, і вона ледь киває.) Дякую, міс.
+(She looks down as you restrain her legs securely.)  I'm not going anywhere anyway.
+(Вона дивиться вниз, поки Ви надійно зв’язуєте їй ноги.) Я все одно нікуди не піду.
+(You release her legs from the restraint.)  You're quite good with restraints Miss.
+(Ви звільняєте її ноги від пут.) Ви доволі вправні з путами, міс.
+(She looks puzzled as you restrain her feet.)  I don't plan to run anytime soon.
+(Вона виглядає спантеличеною, коли Ви сковуєте їй ступні.) Я не планую тікати найближчим часом.
+(You release her feet.)  Wonderful!
+(Ви звільняєте їй ступні.) Чудово!
+(She struggles as you strap the collar around her neck.)  I'm not looking for an owner.
+(Вона опирається, коли Ви застібаєте ошийник навколо її шиї.) Я не шукаю власника.
+(You remove the collar from her neck.)  Yes!  This is much better.
+(Ви знімаєте ошийник з її шиї.) Так! Так набагато краще.
+(She struggles as you lock the device on her.)  No, please!  I don't have the key for that!
+(Вона бореться, коли Ви замикаєте на ній пристрій.) Ні, будь ласка! У мене немає ключа від цього!
+(She looks really happy as you unlock the device.)  Thank you so much Miss DialogPlayerName.
+(Вона виглядає справді щасливою, коли Ви відмикаєте пристрій.) Щиро дякую, міс DialogPlayerName.
+(You put the device on her as she shakes her head.)  Ow!  You've made my day much more awful.
+(Ви надягаєте на неї пристрій, а вона хитає головою.) Ай! Ви зробили мій день значно жахливішим.
+(You remove the device and she nods rapidly.)  Thanks a million, this is much better.
+(Ви знімаєте пристрій, і вона швидко киває.) Безмежно дякую, так набагато краще.
+(She trembles of pain as you whip her breast.) This is a gambling hall, not a torture chamber.
+(Вона тремтить від болю, коли Ви хльоскаєте її по грудях.) Це ігровий зал, а не катівня.
+(You swing the crop at her torso as she moans.) Oh, this isn't a game anymore.
+(Ви замахуєтеся стеком на її торс, коли вона стогне.) О, це вже не гра.
+(You whip her butt as she jumps from the pain.) I do not find that funny.
+(Ви хльоскаєте її по сідницях, і вона підстрибує від болю.) Мені це не смішно.
+(She moans each time the crop lands on it.) How will I be able to sit like this?
+(Вона стогне щоразу, коли стек лягає на них.) Як я після цього сидітиму?
+I like my clothes better.
+Мені більше до вподоби мій одяг.
+I cannot concentrate this way.
+Так я не можу зосередитися.
+Oof, it's finally over.
+Уф, нарешті все скінчилося.
+Oh, is that really necessary?
+О, це справді необхідно?
+(She looks at you satisfied.)
+(Вона дивиться на Вас задоволено.)
+According to which rules is this allowed?
+За якими правилами це дозволено?
+I want to play with dice, not with eggs.
+Я хочу грати в кості, а не в яйця.
+Thanks, now I can concentrate on what matters.
+Дякую, тепер я можу зосередитися на головному.
+Woe to the vanquished.
+Горе переможеним.
+Finally, I'm back on firm ground.
+Нарешті я знову на твердій землі.
+Welcome to the Gambling Hall. Shall we play a game?
+Ласкаво просимо до Ігрового залу. Зіграємо партію?
+Hello, I'm DialogPlayerName.  Pleased to meet you.
+Вітаю, я DialogPlayerName. Приємно познайомитися.
+Pleased to meet you too.  I'm DialogCharacterName.
+Мені теж приємно. Я DialogCharacterName.
+What's going on here?
+Що тут відбувається?
+In the Gambling Hall we play kinky games of chance.
+В Ігровому залі ми граємо в розпусні азартні ігри.
+Let's play a simple dice game.
+Зіграймо в просту гру в кості.
+Let's play, good luck!
+Зіграймо, щасти Вам!
+(Struggle in your restraints.)
+(Борсатися у своїх путах.)
+Are you having fun?
+Вам весело?
+(She checks your locks.)  I'm sorry, there's not much I can do.
+(Вона перевіряє Ваші замки.) Перепрошую, я мало чим можу допомогти.
+(Play by your own rules.)
+(Грати за власними правилами.)
+(She looks expectant.)
+(Вона дивиться вичікувально.)
+Let's play fifteen and six.
+Зіграймо в п’ятнадцять і шість.
+(She gives you three dice.)
+(Вона дає Вам три кості.)
+Let's play Toothpick.
+Зіграймо в Зубочистку.
+(She lays out 15 toothpicks.) Your turn sweetie.
+(Вона викладає 15 зубочисток.) Ваша черга, люба.
+I'd like to ask you some questions.
+Я хотіла б поставити Вам кілька запитань.
+Don't be shy.  How can I help you?
+Не соромтеся. Чим я можу Вам допомогти?
+Which games can I play here?
+У які ігри я можу зіграти тут?
+That depends on your reputation. Only a simple dice game at first.
+Це залежить від Вашої репутації. Спершу лише проста гра в кості.
+Can you explain the rules to me?
+Чи можете Ви пояснити мені правила?
+Of course, which game are you interested in?
+Звісно, яка гра Вас цікавить?
+Can I get better at the games?
+Чи можу я стати кращою в іграх?
+No, they are games of chance.
+Ні, це ігри випадку.
+How do I get reputation?
+Як мені здобути репутацію?
+By winning games.
+Виграючи ігри.
+Can I tie you up?
+Чи можу я Вас зв'язати?
+Only if you win a game.
+Лише якщо Ви виграєте гру.
+Will you restrain me?
+Ви мене зв’яжете?
+Most certainly, if I win.
+Авжеж, якщо я виграю.
+I don't have any more questions.
+У мене більше немає запитань.
+Alright. Shall we play a game?
+Гаразд. Зіграємо партію?
+(Listen.)
+(Слухати.)
+At a higher reputation you'll get to play fifteen and six, and eventually more games with other players.
+За вищої репутації Ви зможете грати в п’ятнадцять і шість, а згодом і в інші ігри з іншими гравчинями.
+What are the rules of the simple dice game?
+Які правила простої гри в кості?
+We both roll a die. Whoever has the higher number may tie the opponent.
+Ми обидві кидаємо кубик. Хто викине більше, може зв’язати суперницю.
+What are the rules of fifteen and six?
+Які правила п’ятнадцяти й шести?
+You roll three or more dice and count the points. Then I roll, and whoever has the most points wins.
+Ви кидаєте три чи більше кубиків і рахуєте очки. Потім кидаю я, і хто має більше очок, той виграє.
+What are the rules of Toothpick?
+Які правила Зубочистки?
+I put down 15 toothpicks. We will then alternately take one, two or three of them.
+Я кладу 15 зубочисток. Потім ми по черзі беремо одну, дві або три з них.
+(Tickle her.)
+(Лоскотати її.)
+(You tickle her around the underarms and rubs.  She giggles, laughs and cries a little.)
+(Ви лоскочете її під пахвами й по боках. Вона хихоче, сміється й трохи плаче.)
+(Kiss her.)
+(Поцілувати її.)
+(You put your hand behind her head and pull her to your lips for a long and kinky kiss.)
+(Ви кладете руку їй за голову й притягуєте її до своїх губ для довгого й розпусного поцілунку.)
+(Fondle her.)
+(Ласкати її.)
+(You playfully tease her breasts as she gasps softly and blushes.)
+(Ви грайливо дражните її груди, і вона тихо охає й червоніє.)
+(Slap her.)
+(Дати їй ляпаса.)
+(You swiftly slap her on the face.  She bows down her head and whimpers.)
+(Ви швидко ляскаєте її по обличчю. Вона схиляє голову й скиглить.)
+(Spank her.)
+(Відшльопати її.)
+(You spank her hard on the butt and she jumps from the pain.)
+(Ви сильно шльопаєте її по сідницях, і вона підстрибує від болю.)
+(End the game.)
+(Закінчити гру.)
+(You take a step back and she looks surprised.)
+(Ви відступаєте на крок, і вона виглядає здивованою.)
+If you go over 21 points you instantly lose the round.
+Якщо наберете понад 21 очко, одразу програєте раунд.
+Every round the loser strips. If they have no clothes left, they get a little more tied up.
+Щораунду та, хто програла, роздягається. Якщо одягу не лишається, її зв’язують ще трохи дужче.
+Whoever takes the last one has lost the game and gets tied up.
+Та, хто візьме останню, програла гру, і її зв’яжуть.
+Let's talk later.  (Leave her.)
+Поговорімо пізніше. (Залишити її.)
+Please Miss, can you release me?
+Будь ласка, міс, Ви можете мене звільнити?
+Let's see what the dice say...
+Погляньмо, що скажуть кості...
+(She shows you her restraints.)
+(Вона показує Вам свої пута.)
+(She giggles.)  Well someone seems to be having fun.
+(Вона хихоче.) Ну, комусь, здається, весело.
+(Whimper and make pleading eyes.)
+(Скиглити й робити благальні очі.)
+Do you need help?
+Вам потрібна допомога?
+(Whimper and squirm.)
+(Скиглити й звиватися.)
+(Nod yes.)
+(Кивнути, що так.)
+Let's let the dice decide...
+Нехай вирішать кості...
+(Frown at her.)
+(Насупитися на неї.)
+Fine, you can stay like that if you want.
+Гаразд, можете лишитися так, якщо хочете.
+Yes, of course.
+Так, звісно.
+(Look angry.)
+(Дивитися сердито.)
+No, please! No dice!
+Ні, будь ласка! Ніяких костей!
+Fine, stay like that then.
+Гаразд, тоді лишайтеся такою.
+(Shake your head.)
+(Похитати головою.)
+Oh, you want to stay as you are? Fine with me.
+О, Ви хочете лишитися такою, якою є? Я не проти.
+Yeah, I won!
+Так, я виграла!
+You were lucky. I guess you get to tie me up.
+Вам пощастило. Гадаю, Вам доведеться мене зв’язати.
+Dammit! You win.
+Дідько! Ви перемогли.
+I want to test some items...
+Я хочу випробувати кілька предметів...
+It's a draw.
+Це нічия.
+I'll definitely win next time!
+Наступного разу я обов’язково виграю!
+I want to add a die.
+Я хочу додати кубик.
+(She gives you another die.)
+(Вона дає Вам ще один кубик.)
+3 points are enough.
+3 очки — достатньо.
+My roll.
+Мій кидок.
+4 points are enough.
+4 очки — достатньо.
+5 points are enough.
+5 очок — достатньо.
+6 points are enough.
+6 очок — достатньо.
+7 points are enough.
+7 очок — достатньо.
+8 points are enough.
+8 очок — достатньо.
+9 points are enough.
+9 очок — достатньо.
+10 points are enough.
+10 очок — достатньо.
+11 points are enough.
+11 очок — достатньо.
+12 points are enough.
+12 очок — достатньо.
+13 points are enough.
+13 очок — достатньо.
+14 points are enough.
+14 очок — достатньо.
+15 points are enough.
+15 очок — достатньо.
+16 points are enough.
+16 очок — достатньо.
+17 points are enough.
+17 очок — достатньо.
+18 points are enough.
+18 очок — достатньо.
+19 points are enough.
+19 очок — достатньо.
+20 points are enough.
+20 очок — достатньо.
+21 points are enough.
+21 очко — достатньо.
+22 points. Oh shit, I lost!
+22 очки. От дідько, я програла!
+(She grins.)
+(Вона шкіриться.)
+23 points. Oh shit, I lost!
+23 очки. От дідько, я програла!
+24 points. Oh shit, I lost!
+24 очки. От дідько, я програла!
+25 points. Oh shit, I lost!
+25 очок. От дідько, я програла!
+26 points. Oh shit, I lost!
+26 очок. От дідько, я програла!
+I win. Take off those accessories.
+Я виграла. Зніміть ці аксесуари.
+(She takes all her accessories off.)
+(Вона знімає всі свої аксесуари.)
+I win. Time to lose those clothes.
+Я виграла. Час позбутися цього одягу.
+(She takes her clothes off.)
+(Вона знімає з себе одяг.)
+I win. You should slip out of that underwear.
+Я виграла. Вам варто вислизнути з цієї білизни.
+(She removes her underwear.)
+(Вона знімає білизну.)
+I win. Let's secure your legs first.
+Я виграла. Спершу зафіксуймо Ваші ноги.
+(She nods slowly while you tie her legs.)
+(Вона повільно киває, поки Ви зв’язуєте їй ноги.)
+I win. You don't need to use your arms for this game.
+Я виграла. Для цієї гри Вам не потрібні руки.
+(She struggles while you bind her arms behind her back.)
+(Вона опирається, поки Ви зв’язуєте їй руки за спиною.)
+I win. Come on, open up.
+Я виграла. Нумо, відкривайте рота.
+(She reluctantly accepts the gag.)
+(Вона неохоче приймає кляп.)
+Oh, I lost. (Take off your accessories.)
+О, я програла. (Зняти свої аксесуари.)
+Oh, I lost. (Take off your clothes.)
+О, я програла. (Зняти свій одяг.)
+Whoops, time to lose some clothes!
+Ой, час позбутися трохи одягу!
+Oh, I lost. (Take off your underwear.)
+О, я програла. (Зняти свою білизну.)
+Are you starting to feel exposed?
+Ви починаєте почуватися оголеною?
+Oh, I lost. (Let her tie your legs.)
+О, я програла. (Дозволити їй зв’язати Вам ноги.)
+Looks like you're not going anywhere.
+Схоже, Ви нікуди не дінетеся.
+Oh, I lost. (Let her tie your arms.)
+О, я програла. (Дозволити їй зв’язати Вам руки.)
+Not much left until you can't move at all...
+Лишилося зовсім трохи, і Ви взагалі не зможете рухатися...
+Oh, I lost. (Open your mouth and let her gag you)
+О, я програла. (Відкрити рот і дати їй вставити Вам кляп)
+You lose! Open up, it's time for a gag...
+Ви програли! Відкривайте рота, час для кляпа...
+I'll take one.
+Я візьму одну.
+(She nods.)
+(Вона киває.)
+I'll take two.
+Я візьму дві.
+I'll take three.
+Я візьму три.
+I give up. (Let her tie you up.)
+Я здаюся. (Дозволити їй Вас зв’язати.)
+(She smiles.) What do you mean?
+(Вона усміхається.) Що Ви маєте на увазі?
+I surrender.
+Я здаюся.
+(She smiles.)
+(Вона усміхається.)
+(She nods.) I'll take one.
+(Вона киває.) Я візьму одну.
+(She nods.) I'll take two.
+(Вона киває.) Я візьму дві.
+(She nods.) I'll take three.
+(Вона киває.) Я візьму три.
+(She struggles in her restraints.)  Can you release me?
+(Вона борсається у своїх путах.) Ви можете мене звільнити?
+I'll go find some help.  (Leave her.)
+Я піду пошукаю допомогу. (Залишити її.)
+What happened here?
+Що тут сталося?
+I lost a game and the winner left me!
+Я програла гру, і переможниця мене покинула!
+Yes please, can you release us all?
+Так, будь ласка, Ви можете звільнити нас усіх?
+Is everything alright now?
+Тепер усе гаразд?
+Yeah, you've taken care of everything!  Please send my regards to the maids of the sorority.
+Так, Ви про все подбали! Будь ласка, передайте мої вітання покоївкам сестринства.
+Great!  A chore well done.
+Чудово! Робота зроблена добре.
+Absolutely.  Is there something I can do for you?
+Авжеж. Я можу щось для Вас зробити?
+No problem.  We are here to serve you.
+Немає проблем. Ми тут, щоб Вам служити.
+I like the sound of that!  Is there something I can do for you?
+Мені подобається, як це звучить! Я можу щось для Вас зробити?
+Alright, but be more careful next time.
+Гаразд, але наступного разу будьте обережнішими.
+I will, thank you.  Is there something I can do for you?
+Я так і зроблю, дякую. Я можу щось для Вас зробити?
+(She gets close to you for a long and loving kiss on your lips.)  Mmmmmmmmh...
+(Вона наближається до Вас для довгого й ніжного поцілунку в губи.) Ммммммммх...
+That's not fair!
+Це нечесно!
+You have wonderful lips...
+У Вас чудові губи...
+(Close your eyes and kiss back.)
+(Закрити очі й поцілувати у відповідь.)
+(Close your eyes and moan into your gag.)
+(Закрити очі й стогнати в кляп.)
+(Push your tongue inside.)
+(Просунути язик усередину.)
+(Push your tongue into your gag.)
+(Просунути язик у кляп.)
+(Stay silent and cold.)
+(Лишатися мовчазною й холодною.)
+(She harshly slaps your face) How does it feel to be mine?
+(Вона різко ляскає Вас по обличчю.) Яке це — бути моєю?
+Hey!  That really hurts!
+Гей! Це справді боляче!
+You'll know true pain after your next downfall.
+Ви пізнаєте справжній біль після своєї наступної поразки.
+(Whimper from the pain.)
+(Скиглити від болю.)
+(Thrash around in your bondage.)
+(Метлятися у своєму бондажі.)
+(Pretend it doesn't hurt.)
+(Вдавати, що не болить.)
+(She gets closer and starts to tickle you without mercy.)  Are you ticklish?
+(Вона підходить ближче й починає безжально Вас лоскотати.) Ви лоскітлива?
+Eeeeeeaahahahaha!  Stop it!  Hahaahaahi.
+Іііііаахахаха! Припиніть! Хахаахаахі.
+(Laugh out loud.)
+(Голосно розсміятися.)
+(Scream into your gag.)
+(Кричати у свій кляп.)
+(Try to pretend you're not ticklish.)
+(Спробувати вдати, що Ви не лоскітлива.)
+(She caresses and fondles your body and breasts slowly.)  Mmmmmm I could do this all day!
+(Вона повільно пестить і гладить Ваше тіло й груди.) Мммммм, я могла б робити це цілий день!
+If you release me I'll touch you back.
+Якщо Ви мене звільните, я торкнуся Вас у відповідь.
+Miss!  Is that proper?
+Міс! Це пристойно?
+(Moan with pleasure.)
+(Стогнати від задоволення.)
+(Shiver in your restraints.)
+(Тремтіти у своїх путах.)
+(She raises her hand and spanks you many times on the butt.)  Take the pain, girl!
+(Вона піднімає руку й багато разів шльопає Вас по сідницях.) Терпіть біль, дівчино!
+You'll get that back!
+Ви це отримаєте назад!
+(She releases you and sighs.)  Enjoy the freedom while you have it.
+(Вона звільняє Вас і зітхає.) Насолоджуйтеся свободою, поки вона у Вас є.
+(She slaps your butt and giggles)  I'll let you sort out your own problems...
+(Вона шльопає Вас по сідницях і хихоче.) Я дозволю Вам розібратися зі своїми проблемами...
+Take care.
+Бережіть себе.
+Welcome to the Gambling Hall.  Shall we play a game?
+Ласкаво просимо до Ігрового залу. Зіграємо партію?
+I'll get you next time.
+Наступного разу я Вас дістану.
+Thanks!  That was fun.
+Дякую! Це було весело.
+(Leave her.)
+(Залишити її.)

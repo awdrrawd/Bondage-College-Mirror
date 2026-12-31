@@ -1,0 +1,52 @@
+Title
+Вибір команди LARP-битви
+SelectClass
+Оберіть свій клас:
+SelectTeam
+Оберіть свою команду:
+LevelProgress
+Рівень (прогрес %):
+ClassMatron
+Матрона
+ClassSeducer
+Спокусниця
+ClassTrickster
+Хитрунка
+ClassServant
+Слуга
+ClassArtist
+Художниця
+ClassProtector
+Захисниця
+ColorNone
+Не грає
+ColorRed
+Червоний
+ColorGreen
+Зелений
+ColorBlue
+Синій
+ColorYellow
+Жовтий
+ColorCyan
+Ціановий
+ColorPurple
+Пурпуровий
+ColorOrange
+Помаранчевий
+ColorWhite
+Білий
+ColorGray
+Сірий
+ColorBlack
+Чорний
+StartCondition
+Адміністратор кімнати може почати гру, якщо обрано дві команди або більше.
+RunningGame
+Гра LARP уже триває, Ви не можете змінити клас або команду.
+StartGame
+Почати гру
+TimerDelay20
+Ходи по 20 секунд
+TimerDelay60
+Ходи по 60 секунд

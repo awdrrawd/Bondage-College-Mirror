@@ -1,0 +1,50 @@
+Wardrobe
+Гардероб
+Load
+Завантажити
+Save
+Зберегти
+Return
+Повернутися
+Search
+Пошук
+SelectAppareance
+Збережіть або завантажте Ваш улюблений вигляд
+ReorderSlots
+Змінити порядок комірок
+ReorderSelect
+Клацніть, щоб вибрати комірки для переміщення
+ReorderPlace
+Клацніть на комірки, щоб розмістити вибране
+ExcludeBodyParts
+Виключити частини тіла
+OutfitSearch
+Шукати вбрання
+OutfitName
+Назва вбрання
+OutfitSaved
+Вбрання збережено
+OutfitNameError
+У назві вбрання можна використовувати лише літери, цифри та пробіли
+NoOutfitMatches
+Жодне вбрання не відповідає Вашому пошуку
+LoadOutfitConfirm
+Ви впевнені, що хочете завантажити це вбрання?
+SaveOutfitConfirm
+Ви впевнені, що хочете зберегти це вбрання?
+Delete
+Видалити
+Rename
+Перейменувати
+DeleteOutfitConfirm
+Ви впевнені, що хочете видалити це вбрання?
+OutfitDeleted
+Вбрання видалено
+OutfitRenamed
+Вбрання перейменовано
+Close
+Закрити
+ShowCharacterPreviews
+Показувати попередній перегляд персонажа
+EmptyOutfitSlot
+Порожньо

@@ -1,0 +1,112 @@
+Keep that gag on and someday you'll be enslaved as a puppy girl.
+Не знімайте цей кляп, і колись Вас поневолять як дівчину-цуценя.
+(The Mistress greets you back with a smile.)  Thanks for taking good care of my pets.
+(Господиня усміхається Вам у відповідь.) Дякую, що добре дбали про моїх вихованок.
+(The Mistress gives you a furious look.)  My poor pet girl!  You should be ashamed of yourself.
+(Господиня кидає на Вас лютий погляд.) Моя бідолашна вихованко! Вам має бути соромно за себе.
+That should be easy.
+Це має бути легко.
+(She nods.)  Yes, it will.  Take my four puppy girls to the park, make them walk, play with them for a while and get them back here.
+(Вона киває.) Так, буде легко. Відведіть моїх чотирьох дівчат-цуценят до парку, прогуляйте їх, трохи з ними пограйтеся і поверніть сюди.
+What do I need to do?
+Що мені треба зробити?
+Take my four puppy girls to the park, make them walk, play with them for a while and get them back here.
+Відведіть моїх чотирьох дівчат-цуценят до парку, прогуляйте їх, трохи з ними пограйтеся і поверніть сюди.
+That sounds complicated.
+Звучить складно.
+(She frowns.)  It's not.  Take my four puppy girls to the park, make them walk, play with them for a while and get them back here.
+(Вона хмуриться.) Ні, не складно. Відведіть моїх чотирьох дівчат-цуценят до парку, прогуляйте їх, трохи з ними пограйтеся і поверніть сюди.
+How many puppies do you have?
+Скільки у Вас цуценят?
+I have four puppy girls, take them to the park, make them walk, play with them for a while and get them back here.
+У мене чотири дівчини-цуценята. Відведіть їх до парку, прогуляйте, трохи з ними пограйтеся і поверніть сюди.
+What's the catch?
+У чому підступ?
+There's no catch, just take them outside and make sure they don't run away.  If you lose one of them, there will be trouble.
+Підступу немає. Просто виведіть їх надвір і стежте, щоб не втекли. Якщо втратите одну з них, будуть неприємності.
+Anything I should know?
+Мені варто щось знати?
+Just take them outside and make sure they don't run away.  If you lose one of them, there will be trouble.
+Просто виведіть їх надвір і стежте, щоб не втекли. Якщо втратите одну з них, будуть неприємності.
+You'll pay me after?
+Ви заплатите мені потім?
+Yes, after the job is done.  Just take them outside and make sure they don't run away.  If you lose one of them, there will be trouble.
+Так, коли роботу буде зроблено. Просто виведіть їх надвір і стежте, щоб не втекли. Якщо втратите одну з них, будуть неприємності.
+What trouble?
+Які неприємності?
+Lose one of them and you'll see.  (She smirks.)
+Втратите одну з них — і побачите. (Вона усміхається краєм губ.)
+I'll do it!  (Go walk the puppies.)
+Я це зроблю! (Піти вигуляти цуценят.)
+I know I can do it!  (Go walk the puppies.)
+Я знаю, що зможу! (Піти вигуляти цуценят.)
+That was scary, I almost lost them.
+Було лячно, я ледь їх не втратила.
+(She frowns.)  Well you didn't, here's your money.  (She gives you ${money=120}.)
+(Вона хмуриться.) Але ж не втратили. Ось Ваші гроші. (Вона дає Вам ${money=120}.)
+The pleasure was mine.
+Мені було приємно.
+(She smiles.)  I'll call you again, here's your money.  (She gives you ${money=120}.)
+(Вона всміхається.) Я ще Вас покличу. Ось Ваші гроші. (Вона дає Вам ${money=120}.)
+It was funny to take them for a walk.
+Було кумедно водити їх на прогулянку.
+(She nods.)  Very good, here's your money.  (She gives you ${money=120}.)
+(Вона киває.) Дуже добре. Ось Ваші гроші. (Вона дає Вам ${money=120}.)
+Pets are safe under my control.
+Вихованці в безпеці під моїм наглядом.
+(She gives you a thumbs up.)  I'll remember you, here's your money.  (She gives you ${money=120}.)
+(Вона показує піднятий великий палець.) Я Вас запам'ятаю. Ось Ваші гроші. (Вона дає Вам ${money=120}.)
+Thank you!  (Leave her.)
+Дякую! (Залишити її.)
+(Take the money and leave her.)
+(Взяти гроші й залишити її.)
+I'm so sorry Miss.
+Мені дуже шкода, Міс.
+I'll give you a good reason to be sorry, get naked girl!
+Я дам Вам вагому причину шкодувати. Роздягайтеся, дівчино!
+I'll do better next time.
+Наступного разу я впораюся краще.
+I'll make sure you will, get naked girl!
+Я подбаю, щоб так і сталося. Роздягайтеся, дівчино!
+Next time I'll bring my whip.
+Наступного разу я візьму свій батіг.
+They were too feisty.
+Вони були надто норовливі.
+You need a lesson, get naked girl!
+Вам потрібен урок. Роздягайтеся, дівчино!
+Don't you dare touching a Mistress!
+Не смійте торкатися господині!
+(She gulps.)  Fine Mistress DialogPlayerName, let's speak later then.
+(Вона ковтає.) Гаразд, господине DialogPlayerName, тоді поговоримо пізніше.
+Strip here?
+Роздягнутися тут?
+Don't force me to repeat, get naked girl.
+Не змушуйте мене повторювати. Роздягайтеся, дівчино.
+Fine!  (Strip for her.)
+Гаразд! (Роздягнутися для неї.)
+(You strip for her as she smirks.)  Since you cannot take care of puppies, you will become one.
+(Ви роздягаєтеся для неї, а вона усміхається краєм губ.) Раз Ви не вмієте доглядати цуценят, Ви самі станете одним із них.
+Yes Mistress.  (Strip for her.)
+Так, господине. (Роздягнутися для неї.)
+Are you serious?
+Ви серйозно?
+Very serious.  (She straps you down and dress you as a pet.)  You will learn from that experience.
+Цілком серйозно. (Вона пристібає Вас ременями й убирає як вихованку.) Ви навчитеся на цьому досвіді.
+No way!
+Нізащо!
+Watch me!  (She straps you down and dress you as a pet.)  You will learn from that experience.
+Дивіться! (Вона пристібає Вас ременями й убирає як вихованку.) Ви навчитеся на цьому досвіді.
+(Nod and stay silent.)
+(Кивнути й мовчати.)
+Good girl.  (She straps you down and dress you as a pet.)  You will learn from that experience.
+Гарна дівчинко. (Вона пристібає Вас ременями й убирає як вихованку.) Ви навчитеся на цьому досвіді.
+(Whimper and look down.)
+(Скиглити й опустити погляд.)
+As punishment, you will experience what happened to my poor pet and wander the club restrained.  Now go!
+Як покарання Ви відчуєте те, що сталося з моєю бідолашною вихованкою, і блукатимете клубом зв'язаною. А тепер йдіть!
+(Try to struggle out.)
+(Спробувати вибратись.)
+(Stare at her and grumble.)
+(Вирячитися на неї й бурчати.)
+(Leave her.)
+(Залишити її.)

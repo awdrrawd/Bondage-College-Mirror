@@ -87,7 +87,7 @@ SkillSelfBondage
 SkillLockPicking
 Злом:
 SkillEvasion
-Вилаз:
+Вивільнення:
 SkillWillpower
 Сила волі:
 SkillInfiltration
@@ -156,3 +156,47 @@ AllowedInteraction4
 Тільки власник та кохані
 AllowedInteraction5
 Тільки власник
+YourRelations
+Ваші стосунки
+Unowned
+Без власника
+JoinDate
+Дата вступу
+For
+протягом
+TrialBy
+На випробувальному терміні в
+CollaredBy
+В ошийнику від
+DatingWith
+Зустрічається з
+EngagedWith
+Заручений(а) з
+MarriedWith
+Одружений(а) з
+SkillLevelMaximum
+Макс.
+SkillModifierDuration
+Ефект закінчиться за $duration
+SkillRatioBondage
+Використовується RATIO% Вашої навички бондажу, тож з накладених Вами пут легше вибратись.
+SkillRatioEvasion
+Використовується RATIO% Вашої навички вивільнення, тож вибратись із пут важче.
+SkillRatio
+Використовується RATIO% цієї навички.
+AllowedInteractions
+Дозволені взаємодії:
+MenuExit
+Вийти
+MenuTitle
+Титул і псевдонім
+MenuPreference
+Налаштування
+MenuFriendList
+Список друзів
+MenuProfile
+Профіль
+MenuOwnersNotes
+Нотатки власника
+CopyFailed
+Не вдалося скопіювати до буфера обміну

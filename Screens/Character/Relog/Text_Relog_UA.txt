@@ -1,0 +1,30 @@
+Disconnected
+Ви від'єдналися від сервера.
+ConnectingToServer
+Підключення до сервера...
+EnterPassword
+Введіть пароль, щоб увійти знову.
+Account
+Ім'я облікового запису:
+Password
+Пароль:
+LogBackIn
+Увійти знову
+Leave
+Вийти
+ValidatingNamePassword
+Перевірка імені та паролю...
+LoginQueueWait
+Очікування в черзі на позиції: QUEUE_POS
+InvalidNamePassword
+Недійсне ім'я або пароль
+ErrorDisconnectedFromServer
+Відключено від сервера. Повторна спроба...
+ErrorDuplicatedLogin
+Відключено через дубльований вхід
+ErrorUnableToConnect
+Не вдалося підключитися до сервера. Повторна спроба...
+ErrorRateLimited
+Підключення відхилено: швидкість Вашого підключення обмежена.
+EnterNamePassword
+Введіть Ваше ім'я та пароль

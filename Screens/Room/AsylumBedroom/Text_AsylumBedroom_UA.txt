@@ -1,0 +1,10 @@
+RemainingTime
+Час, що лишився:
+IsolationTime
+Час покарання:
+Entrance
+Вхід до дурки
+Profile
+Ваш профіль
+Sleep
+Спати (вийти)

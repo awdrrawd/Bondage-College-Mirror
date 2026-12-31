@@ -1,0 +1,94 @@
+Are you talking to me?
+Ви до мене говорите?
+(She willingly opens her mouth.)
+(Вона охоче відкриває рот.)
+(She grins at you.) Was that it?
+(Вона шкіриться до Вас.) І це все?
+(She sighs and turns around while you restrain her arms.)  It's really tight.
+(Вона зітхає й обертається, поки Ви зв'язуєте їй руки.) Справді туго.
+(You free her arms and she nods happily.)  Thanks a lot.
+(Ви звільняєте їй руки, і вона радісно киває.) Щиро дякую.
+(She submits to you while you restrain her legs securely.)  I don't need to move anyway.
+(Вона підкоряється Вам, поки Ви надійно сковуєте їй ноги.) Мені все одно не треба рухатися.
+(You release her legs from the restraint.)  Thanks a lot.
+(Ви звільняєте її ноги від бондажу.) Щиро дякую.
+(She looks puzzled as you restrain her feet.)  I'll stay on guard here.
+(Вона виглядає спантеличеною, коли Ви зв'язуєте їй ступні.) Я лишуся тут на варті.
+(You release her feet and she wiggles them.)  Thanks, it was troublesome.
+(Ви звільняєте їй ступні, і вона ними ворушить.) Дякую, це було клопітно.
+(You strap the collar on her while she blushes.)  Is this really necessary?
+(Ви застібаєте на ній ошийник, і вона червоніє.) Це справді необхідно?
+(You remove the collar from her neck.)  Thanks.
+(Ви знімаєте ошийник з її шиї.) Дякую.
+(You snap the belt around her waist and crotch while she sighs.)  This is certainly not a trick.
+(Ви застібаєте пасок навколо її талії та промежини, і вона зітхає.) Це вже точно не фокус.
+(You unlock the belt from her waist and she smiles.)  Thanks a lot DialogPlayerName.
+(Ви відмикаєте пасок з її талії, і вона всміхається.) Щиро дякую, DialogPlayerName.
+(You strap the device on her head as she nods slowly.)  It's dark in here.
+(Ви застібаєте пристрій їй на голову, і вона повільно киває.) Тут темно.
+(You remove the device and she nods rapidly.)  Thanks a million, this is much better.
+(Ви знімаєте пристрій, і вона швидко киває.) Безмежно дякую, так набагато краще.
+(She jumps from the searing pain on her breast.)  Ouch!
+(Вона підстрибує від пекучого болю в грудях.) Ай!
+(You whip her breast with the leather crop as she whimpers and bows her head.)
+(Ви хльоскаєте її по грудях шкіряним стеком, поки вона скиглить і схиляє голову.)
+(You whip her butt hard as she sighs.)  For the show.
+(Ви сильно хльостаєте її по сідницях, і вона зітхає.) Для шоу.
+(She grumbles as you strike her butt with the crop.)  For the show.
+(Вона бурчить, коли Ви б'єте її по сідницях стеком.) Для шоу.
+(She tries to fight back.)  This is how it's meant to be.
+(Вона намагається відбитися.) Так і має бути.
+(You remove the device.)  Thanks, now I can work again.
+(Ви знімаєте пристрій.) Дякую, тепер я знову можу працювати.
+(She looks surprised.) Oops?
+(Вона виглядає здивованою.) Ой?
+(She looks confused.) Thanks, are we done?
+(Вона виглядає розгубленою.) Дякую, ми закінчили?
+(She whimpers as you use the device on her breast.)  Sorry to object, but this isn't very convenient or comfortable.
+(Вона скиглить, коли Ви застосовуєте пристрій до її грудей.) Вибачте, що заперечую, але це не дуже зручно й не дуже комфортно.
+(She grumbles as you use remove the item.)  Be thoughtful and don't remove anything until I'm hurt and broken.
+(Вона бурчить, коли Ви знімаєте предмет.) Будьте уважні й нічого не знімайте, доки я не постраждаю й не зламаюся.
+(You massage her pussy with the wand, but she stays cold.)  I'm very sorry.  I'm not in the mood.
+(Ви масажуєте їй піхву паличкою, але вона лишається холодною.) Мені дуже шкода. Я не в настрої.
+(You slide the egg inside, but she barely reacts to it.)  I don't want to top from the bottom, but this egg would work better on someone else.
+(Ви вводите яйце всередину, але вона ледь на нього реагує.) Не хочу керувати знизу, але це яйце краще спрацювало б на комусь іншому.
+(She doesn't react as you remove the egg.)  Maybe it doesn't work, I didn't feel a thing in there.
+(Вона не реагує, коли Ви виймаєте яйце.) Може, воно не працює, я там нічого не відчула.
+(She struggles against it.) Like the great master Houdini?
+(Вона борсається проти цього.) Як великий майстер Гудіні?
+(She catches her breath.) Finally.  What was that supposed to be?
+(Вона переводить подих.) Нарешті. І що це мало бути?
+Welcome to the theater!
+Ласкаво просимо до театру!
+Hello, I'm DialogPlayerName.  Nice to meet you.
+Привіт, я DialogPlayerName. Приємно познайомитися.
+Pleased to meet you too.  I'm DialogCharacterName, Would you like to assist me?
+Мені теж приємно. Я DialogCharacterName. Чи не хотіли б Ви мені допомогти?
+Please change, the show's starting.
+Будь ласка, перевдягніться, шоу починається.
+I'll hurry up.
+Я поспішу.
+Take five, you are free.
+П'ять хвилин перерви, Ви вільні.
+Thank you very much!
+Щиро дякую!
+(Sing "Sweet, Sweet Gwendolyne".)
+(Співати «Sweet, Sweet Gwendolyne».)
+(During the song you tie each other. The spectators are thrilled.)
+(Під час пісні Ви зв'язуєте одне одного. Глядачі в захваті.)
+(Sing "Bad Girl".)
+(Співати «Bad Girl».)
+(Some spectators give you money. You get $REPLACEMONEY.)
+(Дехто з глядачів дає Вам гроші. Ви отримуєте $REPLACEMONEY.)
+I should tie you up.
+Мені варто Вас зв'язати.
+Make it look really nice.
+Зробіть так, щоб це виглядало справді гарно.
+I can't, I'm tied up. Please free me.
+Не можу, мене зв'язано. Будь ласка, звільніть мене.
+Goodbye.  (Leave her.)
+До побачення. (Залишити її.)
+Can we continue the show?
+Можемо продовжити шоу?
+(She nods in agreement.) Yes, please.
+(Вона киває на знак згоди.) Так, будь ласка.

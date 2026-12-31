@@ -4550,6 +4550,38 @@ var AssetFemale3DCGExtended = {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: { AssetName: "StraitJacket" },
 		}, // LeatherStraitJacket
+		Fiddle: {
+			Archetype: ExtendedArchetype.MODULAR,
+			Modules: [
+				{
+					Name: "Finish",
+					Key: "typed",
+					Options: [{}, {}],
+					DrawData: {
+						elementData: [
+							{ imagePath: "Assets/Female3DCG/ItemArms/Preview/Fiddle.png" },
+							{ imagePath: "Screens/Inventory/ItemArms/Fiddle/Polished.png" },
+						],
+					},
+				},
+				{
+					Name: "Mittens",
+					Key: "m",
+					Options: [
+						{},
+						{ Property: { Effect: [E.MergedFingers] } },
+						{ Property: { Effect: [E.MergedFingers] } },
+						{ Property: { Effect: [E.MergedFingers] } },
+						{ Property: { Effect: [E.MergedFingers] } },
+					],
+				},
+				{
+					Name: "Sleeves",
+					Key: "s",
+					Options: [{}, {}],
+				},
+			],
+		},
 		CollarCuffs: {
 			Archetype: ExtendedArchetype.TYPED,
 			Options: [
@@ -15933,6 +15965,9 @@ var AssetFemale3DCGExtended = {
 		NippleVibe: {
 			Archetype: ExtendedArchetype.VIBRATING,
 		}, // NippleVibe
+		NippleClamps1: {
+			Archetype: ExtendedArchetype.VIBRATING,
+		}, // NippleClamps1
 		ShockClamps: {
 			Archetype: ExtendedArchetype.TYPED,
 			CopyConfig: {

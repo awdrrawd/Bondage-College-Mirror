@@ -1,0 +1,186 @@
+LARPItemSelect
+Оберіть предмет для використання
+LARPItemNext
+Наступний
+LARPItemCancel
+Скасувати
+LARPTeamRed
+Червоний
+LARPTeamGreen
+Зелений
+LARPTeamBlue
+Синій
+LARPTeamYellow
+Жовтий
+LARPTeamCyan
+Ціановий
+LARPTeamPurple
+Пурпуровий
+LARPTeamOrange
+Помаранчевий
+LARPTeamWhite
+Білий
+LARPTeamGray
+Сірий
+LARPTeamBlack
+Чорний
+LARPTimerNA
+0
+LARPEndGame
+Гру завершено! Команда TeamName перемагає. Насолоджуйтеся воєнними трофеями.
+LARPTurnStart
+TargetName (TargetNumber) ходить першим і починає гру.
+LARPTurnSkip
+Хід пропущено. Ходить TargetName (TargetNumber).
+LARPTurnNext
+Ходить TargetName (TargetNumber).
+LARPBackToCharacters
+Назад до персонажів
+LARPOptionPass
+Пропустити Ваш хід
+LARPOptionPassSuccess
+SourceName (SourceNumber) нічого не робить і пропускає хід SourcePronounPossessive.
+LARPOptionStrip
+Роздягнути TargetPronounObject (OptionOdds %)
+LARPOptionStripSuccess
+SourceName (SourceNumber) успішно роздягає TargetName (TargetNumber).  [ActionOdds >= ActionRNG]
+LARPOptionStripFail
+SourceName (SourceNumber) не вдається роздягнути TargetName (TargetNumber).  [ActionOdds < ActionRNG]
+LARPOptionRestrainArms
+Зв'язати руки (OptionOdds %)
+LARPOptionRestrainArmsSuccess
+SourceName (SourceNumber) успішно зв'язує руки TargetName (TargetNumber), використавши: ItemDesc.  [ActionOdds >= ActionRNG]
+LARPOptionRestrainArmsFail
+SourceName (SourceNumber) не вдається зв'язати руки TargetName (TargetNumber), використавши: ItemDesc.  [ActionOdds < ActionRNG]
+LARPOptionRestrainLegs
+Зв'язати ноги (OptionOdds %)
+LARPOptionRestrainLegsSuccess
+SourceName (SourceNumber) успішно зв'язує ноги TargetName (TargetNumber), використавши: ItemDesc.  [ActionOdds >= ActionRNG]
+LARPOptionRestrainLegsFail
+SourceName (SourceNumber) не вдається зв'язати ноги TargetName (TargetNumber), використавши: ItemDesc.  [ActionOdds < ActionRNG]
+LARPOptionRestrainMouth
+Надягнути кляп TargetPronounObject (OptionOdds %)
+LARPOptionRestrainMouthSuccess
+SourceName (SourceNumber) успішно затикає кляпом TargetName (TargetNumber), використавши: ItemDesc.  [ActionOdds >= ActionRNG]
+LARPOptionRestrainMouthFail
+SourceName (SourceNumber) не вдається заткнути кляпом TargetName (TargetNumber), використавши: ItemDesc.  [ActionOdds < ActionRNG]
+LARPOptionTighten
+Затягнути (OptionOdds %)
+LARPOptionTightenSuccess
+SourceName (SourceNumber) затягує бондаж TargetName (TargetNumber), скидаючи прогрес визволення TargetPronounPossessive.
+LARPOptionStruggle
+Борсатися (OptionOdds %)
+LARPOptionStruggleSuccess
+TargetName (TargetNumber) успішно виборсується і звільняє руки TargetPronounPossessive.  [ActionOdds >= ActionRNG]
+LARPOptionStruggleFail
+TargetName (TargetNumber) намагається виборсатися, але зазнає невдачі.  [ActionOdds < ActionRNG]
+LARPOptionCharge
+Атакувати (OptionOdds %)
+LARPOptionChargeSuccess
+SourceName (SourceNumber) атакує разом із командою SourcePronounPossessive, даючи бонус 25% до атаки на повний цикл.
+LARPOptionControl
+Контроль (OptionOdds %)
+LARPOptionControlSuccess
+SourceName (SourceNumber) контролює кімнату, не даючи нікому використовувати особливі здібності протягом повного циклу.
+LARPOptionDetain
+Затримати (OptionOdds %)
+LARPOptionDetainSuccess
+SourceName (SourceNumber) затримує TargetName (TargetNumber) і зв'язує руки TargetPronounPossessive за допомогою: ItemDesc.
+LARPOptionExpose
+Оголити (OptionOdds %)
+LARPOptionExposeSuccess
+SourceName (SourceNumber) оголює TargetName (TargetNumber) і знімає одяг TargetPronounPossessive.
+LARPOptionInspire
+Надихнути (OptionOdds %)
+LARPOptionInspireSuccess
+SourceName (SourceNumber) надихає TargetName (TargetNumber), дозволяючи TargetPronounObject знову використовувати особливі здібності TargetPronounPossessive.
+LARPOptionSeduce
+Спокусити (OptionOdds %)
+LARPOptionSeduceSuccess
+SourceName (SourceNumber) спокушає TargetName (TargetNumber), не даючи TargetPronounObject діяти на наступному ході TargetPronounPossessive.
+LARPOptionConfuse
+Збити з пантелику (OptionOdds %)
+LARPOptionConfuseSuccess
+SourceName (SourceNumber) збиває з пантелику TargetName (TargetNumber), не даючи TargetPronounObject використовувати особливі здібності протягом повного циклу.
+LARPOptionHide
+Сховатися (OptionOdds %)
+LARPOptionHideSuccess
+SourceName (SourceNumber) ховається в кутку, жоден суперник не може обрати SourcePronounObject за ціль до наступного ходу SourcePronounPossessive.
+LARPOptionImmobilize
+Знерухомити (OptionOdds %)
+LARPOptionImmobilizeSuccess
+SourceName (SourceNumber) знерухомлює TargetName (TargetNumber) і зв'язує ноги TargetPronounPossessive за допомогою: ItemDesc.
+LARPOptionCheer
+Підбадьорити (OptionOdds %)
+LARPOptionCheerSuccess
+SourceName (SourceNumber) підбадьорює TargetName (TargetNumber), даючи TargetPronounObject бонус 25% до атаки і захисту на повний цикл.
+LARPOptionCostume
+Костюм (OptionOdds %)
+LARPOptionCostumeSuccess
+SourceName (SourceNumber) вдягає на TargetName (TargetNumber) костюм, використовуючи: ItemDesc.
+LARPOptionEvasion
+Ухилення (OptionOdds %)
+LARPOptionEvasionSuccess
+SourceName (SourceNumber) використовує SourcePronounPossessive здібності ухилення, щоб зняти SourcePronounPossessive фіксатор.
+LARPOptionRescue
+Порятунок (OptionOdds %)
+LARPOptionRescueSuccess
+SourceName (SourceNumber) рятує TargetName (TargetNumber). Знімає фіксатор TargetPronounPossessive.
+LARPOptionSilence
+Заглушити (OptionOdds %)
+LARPOptionSilenceSuccess
+SourceName (SourceNumber) змушує замовкнути TargetName (TargetNumber) і вставляє кляп TargetPronounObject, використовуючи: ItemDesc.
+LARPOptionUngag
+Зняти кляп (OptionOdds %)
+LARPOptionUngagSuccess
+SourceName (SourceNumber) знімає кляп із TargetName (TargetNumber).
+LARPOptionCover
+Прикриття (OptionOdds %)
+LARPOptionCoverSuccess
+SourceName (SourceNumber) прикриває TargetName (TargetNumber): жоден суперник не може націлитися на TargetPronounObject протягом повного циклу.
+LARPOptionDress
+Вдягнутися (OptionOdds %)
+LARPOptionDressSuccess
+SourceName (SourceNumber) вдягається знову, використовуючи: ItemDesc.
+LARPOptionSupport
+Підтримка (OptionOdds %)
+LARPOptionSupportSuccess
+SourceName (SourceNumber) підтримує команду SourcePronounPossessive, даючи 25% бонус до захисту на повний цикл.
+MagicBattleGameStartFreeForAll
+Почалася магічна битва всі проти всіх. Щоб перемогти, вставте кляп усім іншим магам своїми закляттями. Оберіть першу ціль.
+MagicBattleGameStartHouse
+Почалася командна магічна битва. Щоб перемогти, вставте кляп усім магам з інших домів своїми закляттями. Оберіть першу ціль.
+MagicBattleGameStop
+Адміністратор SourceName (SourceNumber) вручну завершує магічну битву.
+MagicBattleTurnNext
+Хід завершено, оберіть наступну ціль.
+MagicBattleTimerNA
+0
+MagicBattleSpell0Name
+Pallium Exuere
+MagicBattleSpell1Name
+Animatus Funem
+MagicBattleSpell2Name
+Funem Tensis
+MagicBattleSpell3Name
+Oratio Angustos
+MagicBattleSpell4Name
+Animatus Ferrum
+MagicBattleSpell5Name
+Ferrum Tensis
+MagicBattleSpell6Name
+Nuda Caro
+MagicBattleSpell7Name
+Stricta Lorum
+MagicBattleSpellSuccess
+SourceName (SourceNumber) успішно накладає SpellDesc на TargetName (TargetNumber) за SpellTime секунд.
+MagicBattleSpellFail
+SourceName (SourceNumber) не може накласти SpellDesc на TargetName (TargetNumber) за SpellTime секунд.
+MagicBattleNoWinner
+Нікому не вдалося успішно накласти закляття.
+MagicBattleTieRound
+Два закляття накладено одночасно, переможця немає.
+MagicBattleRoundWinner
+SpellDesc від SourceName (SourceNumber) діє на TargetName (TargetNumber).
+MagicBattleGameOver
+Битву завершено! Насолоджуйтеся трофеями.

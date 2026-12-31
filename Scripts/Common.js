@@ -2180,10 +2180,14 @@ var CommonKey = /** @type {const} */({
  * Partition the string into separate parts using the given replacer keys, replacing them with replacer values
  * @template T
  * @param {string} string
- * @param {Record<string, T>} replacers - An object with replacements. Note that {@link Node} elements are cloned prior to the replacement
+ * @param {Record<string, T>} replacers - An object with replacements. Note that {@link Node} elements are cloned prior to the replacement unless `cloneNodes` is `false`
+ * @param {object} [options]
+ * @param {boolean} [options.cloneNodes] Whether {@link Node} replacers are cloned before insertion. Defaults to `true`. Cloning drops listeners added with {@link EventTarget.addEventListener}. When `false`, a node used more than once is moved rather than copied.
  * @returns {(string | T)[]}
  */
-function CommonStringPartitionReplace(string, replacers) {
+function CommonStringPartitionReplace(string, replacers, options) {
+	options ??= {};
+	options.cloneNodes ??= true;
 	const pattern = new RegExp(`(${Object.keys(replacers).map(key => CommonRegEscape(key)).join("|")})`, "g");
 	const matches = Array.from(string.matchAll(pattern));
 	if (matches.length === 0) {
@@ -2203,7 +2207,7 @@ function CommonStringPartitionReplace(string, replacers) {
 			ret.push(prefix);
 		}
 		const obj = replacers[match[0]];
-		ret.push(obj instanceof Node ? /** @type {T} */(obj.cloneNode(true)) : obj);
+		ret.push(options.cloneNodes && obj instanceof Node ? /** @type {T} */(obj.cloneNode(true)) : obj);
 		i = match.index + match[0].length;
 	}
 

@@ -1,0 +1,230 @@
+Remove that gag or get lost.  I run the market and I don't have time for mumblings.
+Зніміть цей кляп або йдіть геть. Я керую ринком і не маю часу на мимрення.
+Too bad it didn't work for you, but a new girl is coming up right now if you want to check her.
+Шкода, що Вам не підійшло, але нова дівчина якраз виходить, якщо хочете її оглянути.
+Well done!  I think this slave has learned a lot in your hands.  Here's your salary.  (She gives you $MoneyAmount)
+Молодець! Гадаю, цей раб багато чого навчився у Ваших руках. Ось Ваша платня. (Вона дає Вам $MoneyAmount)
+You've failed your training.  Thanks for your time but I cannot pay you.
+Ви провалили тренування. Дякую за час, але я не можу Вам заплатити.
+Greetings Mistress DialogPlayerName.  It's always a pleasure to see you at the market.  Are you here to train our slaves?
+Вітаю, господине DialogPlayerName. Завжди приємно бачити Вас на ринку. Ви тут, щоб тренувати наших рабів?
+Greetings head maid DialogPlayerName.  What do you need from the slave market?
+Вітаю, старша покоївко DialogPlayerName. Що Вам потрібно від ринку рабів?
+Greetings master kidnapper DialogPlayerName.  Do you have some merchandize for us?
+Вітаю, майстре-викрадачко DialogPlayerName. Маєте для нас якийсь товар?
+Welcome little maid.  What are you doing in the slave market?
+Ласкаво просимо, маленька покоївко. Що Ви робите на ринку рабів?
+Welcome kidnapper.  Do you have some merchandize for us?
+Ласкаво просимо, викрадачко. Маєте для нас якийсь товар?
+Welcome to the slave market.  Are you looking for a submissive?
+Ласкаво просимо на ринок рабів. Ви шукаєте сабмісива?
+Hi, I'm DialogPlayerName.
+Привіт, я DialogPlayerName.
+Hello, I'm Mistress DialogCharacterName.  I run the market auctions today and sell the slaves.
+Вітаю, я господиня DialogCharacterName. Сьогодні я веду торги на ринку і продаю рабів.
+Tell me about the slave market.
+Розкажіть мені про ринок рабів.
+What would you like to know?
+Що б Ви хотіли дізнатися?
+Tell me about this slave girl.
+Розкажіть мені про цю рабиню.
+Sure.  Are you interested in buying her?
+Авжеж. Вас цікавить її купити?
+Can I help with slave training?
+Можу я допомогти з тренуванням рабів?
+You could, a well-trained slave has higher market value.
+Могли б: добре навчений раб має вищу ринкову ціну.
+Forget it girl, you're not Dominant enough.
+Забудьте, дівчино, Ви недостатньо домінантні.
+When is the next slave coming up?
+Коли буде наступний раб?
+We need to sell this one first.  You can wait a little while for the next girl.
+Спершу треба продати цю. Можете трохи зачекати на наступну дівчину.
+I need to go.  (Leave her.)
+Мені треба йти. (Залишити її.)
+How does the market work?
+Як працює ринок?
+Owners can sell their own slaves or free submissives can sell themselves for profit.  They get sold through an auction.
+Власники можуть продавати власних рабів, а вільні сабмісиви можуть продавати себе заради прибутку. Їх продають на аукціоні.
+Can I sell my slaves here?
+Можу я продати тут своїх рабів?
+Yes, but only if your slave is fully collared.  You can sell her permanently or rent her for a day.  Go get her first.
+Так, але лише якщо Ваш раб повністю в ошийнику. Можете продати її назавжди або здати в оренду на день. Спершу приведіть її.
+Can I be auctioned as a slave?
+Можу я піти на аукціон як раб?
+You could, but you need to understand the rules first.
+Могли б, але спершу треба зрозуміти правила.
+No, to be auctioned you need to be a submissive, be unowned, be unrestrained, have space in your room and not have been auctioned in the last seven days.
+Ні. Щоб потрапити на аукціон, треба бути сабмісивом, не мати власника, бути без пут, мати місце у своїй кімнаті і не виставлятися на аукціон протягом останніх семи днів.
+It's consensual?
+Це за згодою?
+Always.  Even if we call it the slave market, it remains consensual.  If the slave chickens out, we let her go.
+Завжди. Навіть якщо ми звемо це ринком рабів, усе лишається за згодою. Якщо раб злякається і відступить, ми її відпустимо.
+Who gets the profits?
+Хто отримує прибуток?
+If the slave is owned, the owner gets the profit.  If not, she gets it.  The Bondage Club takes half the amount of every transaction.
+Якщо раб має власника, прибуток отримує власник. Якщо ні, отримує вона. Бондаж Клуб бере половину суми кожної угоди.
+The prices are variable?
+Ціни різні?
+Yes, since it's an auction and all slaves are different, some go at a higher price than others.  The better trained, the higher the auction goes.
+Так, це аукціон, і всі раби різні: одні йдуть дорожче за інших. Що краще навчений раб, то вище піднімається торг.
+How do you measure a slave training?
+Як Ви оцінюєте вишкіл раба?
+It's hard to measure the training quality since every slave is different.  The longer the slave was with someone, the higher the training and market value.
+Якість вишколу важко виміряти, бо кожен раб інший. Що довше раб був із кимось, то вищі вишкіл і ринкова ціна.
+Let's talk about something else.
+Поговорімо про щось інше.
+Fine.  What would you like know?
+Гаразд. Що б Ви хотіли дізнатися?
+Why the horns, wings and tail?
+Чому роги, крила і хвіст?
+She's a succubus slave.  They sometimes get sold by their owners who enjoys auctions.  She won't bite, especially with a tight gag.
+Вона рабиня-сукуб. Іноді їх продають власники, яким подобаються аукціони. Вона не вкусить, особливо з тугим кляпом.
+She's getting sold?
+Її продають?
+Yes, she will be auctioned today.  You will be able to bet on her if you like, as long as you have some room to accommodate her.
+Так, сьогодні вона піде на аукціон. Ви зможете зробити на неї ставку, якщо хочете, поки у Вас є місце її розмістити.
+Why doesn't she talk with me?
+Чому вона зі мною не говорить?
+I run the auction, not her.  Don't speak with the merchandise.
+Аукціон веду я, не вона. Не розмовляйте з товаром.
+What if I buy her?
+А якщо я її куплю?
+She will move in with you and you two will be able to start a regular BDSM trial together.
+Вона переселиться до Вас, і Ви двоє зможете почати звичайний пробний період BDSM разом.
+What's the price?
+Яка ціна?
+It's an auction.  You bet against other Dominants and the highest bet gets the girl.  Bring lots of money, you never know.
+Це аукціон. Ви торгуєтеся з іншими домінантами, і найвища ставка отримує дівчину. Беріть багато грошей, ніколи не вгадаєш.
+I want to participate in the auction.
+Я хочу взяти участь в аукціоні.
+Excellent.  Just wait here for the other Dominants to come in and we'll be ready.
+Чудово. Просто зачекайте тут, доки прийдуть інші домінанти, і ми будемо готові.
+No girl.  You're way too submissive to take care of a slave.  You can watch but you cannot bet.
+Ні, дівчино. Ви надто сабмісивна, щоб дбати про раба. Можете дивитися, але ставки робити не можете.
+No.  You need to have some room for her first.  If you buy the merchandize you need to store it.
+Ні. Спершу Вам треба мати для неї місце. Якщо купуєте товар, його треба десь тримати.
+(Start the auction.)
+(Почати аукціон.)
+I've changed my mind.
+Я змінюю рішення.
+(She frowns.)  Make up your mind girl.  What do you want?
+(Вона хмуриться.) Визначтеся, дівчино. Чого Ви хочете?
+Congratulations on your purchase!  I hope you two share a wonderful time.
+Вітаю з покупкою! Сподіваюся, Ви двоє чудово проведете час.
+Thanks a lot!
+Щиро дякую!
+We have brand new girl for sale.  Unless you want to talk about something else.
+У нас є зовсім нова дівчина на продаж. Хіба що Ви хочете поговорити про щось інше.
+Very well.  (Check the new slave.)
+Дуже добре. (Оглянути нового раба.)
+How does training work?
+Як працює тренування?
+You'll get a slave to train, but they are all different: some need discipline, other need control and some even need corporal punishment.
+Ви отримаєте раба для тренування, але всі вони різні: комусь потрібна дисципліна, комусь контроль, а декому навіть тілесне покарання.
+Who gets trained?
+Кого тренують?
+It depends.  Some owners send their slaves here for education and some girls come willingly to raise their market value.
+По-різному. Деякі власники посилають сюди своїх рабів на навчання, а деякі дівчата приходять охоче, щоб підняти свою ринкову ціну.
+Do I get paid?
+Мені за це платять?
+Yes, you'll get paid for every successful training session.  The higher we can sell them the better.
+Так, Вам платитимуть за кожне успішне тренування. Що дорожче ми можемо їх продати, то краще.
+Can I train her?
+Можу я її тренувати?
+Not her, she's getting sold today.  We have many other slaves to train though.
+Не її, сьогодні її продають. Утім у нас є багато інших рабів для тренування.
+I'm ready to train!
+Я готова тренувати!
+Very well, a maid will lead you to the training room.  The slave to train will be waiting there for you.
+Дуже добре, покоївка проведе Вас до кімнати тренувань. Раб, якого треба тренувати, чекатиме там на Вас.
+Let's talk some more first.
+Спершу ще трохи поговорімо.
+(Go train a slave.)
+(Піти тренувати раба.)
+(Wait for the next slave.)
+(Чекати на наступного раба.)
+(The auction goes on, the slave is sold and replaced by a new one.)  Here's the new product!
+(Аукціон триває, раба продають і замінюють новим.) Ось новий товар!
+I'll check that one again.
+Я огляну цю ще раз.
+Sure, check the curves on that fine product.  (She smirks.)
+Авжеж, подивіться на вигини цього чудового товару. (Вона криво всміхається.)
+Thanks!  (Check on her.)
+Дякую! (Оглянути її.)
+My pleasure.  Let me know if there's something else you need from me.
+Із задоволенням. Скажіть, якщо Вам від мене ще щось потрібно.
+There's no slave that I cannot train.
+Немає такого раба, якого я не змогла б натренувати.
+That's the spirit!  Let me know if there's something else you need from me.
+Оце дух! Скажіть, якщо Вам від мене ще щось потрібно.
+I'll do better next time.
+Наступного разу я впораюся краще.
+I hope you're right.  Do you need anything else?
+Сподіваюся, Ви маєте рацію. Вам ще щось потрібно?
+I'm sorry.
+Мені шкода.
+Being sorry won't help, you need to be stronger and focus on your slave needs.  Do you want anything else?
+Жаль не допоможе: Вам треба бути сильнішою і зосередитися на потребах свого раба. Хочете ще щось?
+That slave was a wimp.
+Той раб був слабаком.
+Maybe, but you still need to focus on your wimp needs.  Do you want anything else?
+Можливо, але Вам усе одно треба зосередитися на потребах свого слабака. Хочете ще щось?
+Please tell me the rules.
+Будь ласка, розкажіть мені правила.
+As a slave on auction, you will be naked and chained for Dominants to examine and question you.
+Як раб на аукціоні Ви будете оголені й закуті, щоб домінанти могли Вас оглянути й розпитати.
+(Listen quietly.)
+(Слухати спокійно.)
+Alright.
+Гаразд.
+After the exam, the bidding will start.  Each buyer will bid until no one wants to bid anymore.  The last bid wins you.
+Після огляду почнуться торги. Кожен покупець робитиме ставки, доки ніхто більше не захоче. Остання ставка Вас виграє.
+This is kinky!
+Це кінкі!
+Very well.
+Дуже добре.
+I don't know the price you will raise, but the more submissive you are, the higher it usualy gets.
+Я не знаю, яку ціну Ви піднімете, але що Ви сабмісивніші, то вищою вона зазвичай буває.
+I know how auction works.  Get to the point.
+Я знаю, як працює аукціон. До справи.
+If you're not going to take this seriously, I cannot allow you to be auctioned.  Get lost girl.
+Якщо Ви не збираєтеся ставитися до цього серйозно, я не можу дозволити виставити Вас на аукціон. Ідіть геть, дівчино.
+(Listen carefully.)
+(Слухати уважно.)
+You will get about half the money and Bondage Club gets the rest of it.
+Ви отримаєте приблизно половину грошей, а решту отримає Бондаж Клуб.
+I hope it pays well.
+Сподіваюся, це добре оплачується.
+This is robbery!
+Це грабіж!
+If you cannot accept our terms, I cannot allow you to be auctioned.  Get lost girl.
+Якщо Ви не можете прийняти наші умови, я не можу дозволити виставити Вас на аукціон. Ідіть геть, дівчино.
+This is fair.
+Це справедливо.
+Once the transaction is done, your owner will go to your room, having started a regular trial period with her.
+Щойно угоду буде укладено, Ваш власник піде до Вашої кімнати, почавши з Вами звичайний пробний період.
+(Nod slowly.)
+(Повільно кивнути.)
+I understand.
+Я розумію.
+Good girl.  So are you ready to be auctioned?  You first need to get naked and chained.
+Хороша дівчинко. То Ви готові на аукціон? Спершу треба роздягтися і закутися.
+It sounds good.
+Звучить добре.
+Yes, I'm ready to be auctioned.
+Так, я готова на аукціон.
+Very good.  (She grins and gets you naked and chained, so buyers can come to check on you.)
+Дуже добре. (Вона шкіриться, роздягає Вас і закує, щоб покупці могли Вас оглянути.)
+Don't waste my time then.  This is a place of business.
+Тоді не гайте мій час. Це місце для справ.
+(Let the buyers examine you.)
+(Дозволити покупцям Вас оглянути.)
+(A few Dominants seem to be interested in buying you.  They ask you about your fetishes, sexual preferences and limits.)
+(Кілька домінантів, здається, зацікавлені Вас купити. Вони питають про Ваші фетиші, сексуальні вподобання і межі.)
+(Lots of Dominants seem to be very interested in buying you.  They ask you about your fetishes, sexual preferences and limits.)
+(Багато домінантів, здається, дуже зацікавлені Вас купити. Вони питають про Ваші фетиші, сексуальні вподобання і межі.)
+(Answer the questions.)
+(Відповідати на запитання.)
+(After many interviews and physcial examinations, the auctioneer comes in so you can be sold.)
+(Після багатьох розмов і тілесних оглядів заходить аукціоністка, щоб Вас продали.)

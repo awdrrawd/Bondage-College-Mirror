@@ -1,0 +1,1596 @@
+Exit
+Вийти з гри
+Level1
+Квартира
+Level2
+Котедж
+Level3
+Будинок
+Level4
+Особняк
+Level5
+Маєток
+Fame
+Слава
+Money
+Гроші
+PlayCard
+Зіграти цю карту
+GameEnded
+Гру завершено.
+SelectOption
+Оберіть варіант.
+InspectPile
+Оглянути вулиці.
+Draw
+Взяти карту й завершити хід
+CannotDraw
+Завершити хід
+SelectCard
+Обрати цю карту
+SelectTier
+Обрати рівень NUMBER
+CancelPending
+Не грати цю карту
+Bankrupt
+Збанкрутувати
+Concede
+Здати гру
+Info
+Довідка
+StopWatch
+Припинити спостереження
+OnlineConcede
+PLAYERNAME здається й залишає гру.
+OnlineStopWatch
+PLAYERNAME припиняє спостереження й залишає гру.
+OnlinePlayerDisconnected
+SOURCEPLAYER від'єднується.
+SelectPrerequisite
+Оберіть цільову карту.
+Yes
+Так
+No
+Ні
+DeckNumber
+Колода #
+Play
+Зіграти
+CanWinNewCard
+У суперника є ця карта, яку Ви можете виграти:
+WonNewCard
+Ви набрали 100 слави й виграли цю карту:
+NoValidDeckFound
+Колода PLAYERNAME недійсна. Натомість використовується стандартна колода.
+SelectDeck
+Оберіть колоду для гри.
+WaitingSelectDeck
+Очікування вибору колоди.
+UsingDeck
+Колоду PLAYERNAME обрано.
+ConfirmBankrupt
+Збанкрутувати й заснувати новий клуб?
+ConfirmConcede
+Ви справді хочете здати цю гру?
+ConfirmExit
+Хочете припинити спостереження за цією грою?
+WentBankrupt
+SOURCEPLAYER збанкрутував і заснував новий клуб.
+VictoryForPlayer
+Вітаємо! Ви досягли 100 слави й виграли гру.
+VictoryForAI
+Ваш суперник досягнув 100 слави й виграв гру.
+VictoryOnline
+PLAYERNAME досягає 100 слави й виграє гру.
+VictoryForConcedePlayer
+OPPONENTPLAYER здає гру. Ви перемагаєте.
+VictoryForConcede
+OPPONENTPLAYER здає гру. PLAYERNAME перемагає.
+Return
+Завершити гру
+OpponentPlaying
+Ваш суперник грає...
+WatchingGame
+Спостереження за грою...
+PlayACard
+PLAYERNAME грає CARDNAME.
+PlayACardOpponentBoard
+PLAYERNAME грає CARDNAME на стіл суперника.
+PlayAnotherCard
+PLAYERNAME може зіграти ще одну карту. Хід триває.
+StartPlayer
+Вас обрано почати гру. Оберіть карту для гри або завершіть хід, узявши карту.
+StartOpponent
+Вашу суперницю обрано почати гру. Будь ласка, зачекайте на її хід.
+StartOnline
+PLAYERNAME обрано починати. Обидва гравці мають обрати колоду.
+StartTurnLogChat
+Хід TURNNUMBER — PLAYERNAME
+EndTurnPlayer
+SOURCEPLAYER FAMELABEL, MONEYLABEL.
+EndDrawPlayer
+SOURCEPLAYER бере карту. FAMELABEL, MONEYLABEL.
+UpgradeToLevel2
+Придбати котедж (MONEYAMOUNT)
+UpgradeToLevel3
+Придбати будинок (MONEYAMOUNT)
+UpgradeToLevel4
+Придбати особняк (MONEYAMOUNT)
+UpgradeToLevel5
+Придбати маєток (MONEYAMOUNT)
+UpgradedToLevel2
+PLAYERNAME покращує житло до котеджу за MONEYLABEL.
+UpgradedToLevel3
+PLAYERNAME покращує житло до будинку за MONEYLABEL.
+UpgradedToLevel4
+PLAYERNAME покращує житло до особняка за MONEYLABEL.
+UpgradedToLevel5
+PLAYERNAME покращує житло до маєтку за MONEYLABEL.
+GainFame
+SOURCEPLAYER отримує FAMELABEL від CARDNAME.
+GainMoney
+SOURCEPLAYER отримує MONEYLABEL від CARDNAME.
+GainFameMoney
+SOURCEPLAYER отримує FAMELABEL і MONEYLABEL від CARDNAME.
+LoseFame
+SOURCEPLAYER втрачає FAMELABEL.
+LoseMoney
+SOURCEPLAYER втрачає MONEYLABEL.
+StealFame
+SOURCEPLAYER краде FAMELABEL у OPPONENTPLAYER.
+StealMoney
+SOURCEPLAYER краде MONEYLABEL у OPPONENTPLAYER.
+StealFameMoney
+SOURCEPLAYER краде FAMELABEL і MONEYLABEL у OPPONENTPLAYER.
+MemberLeaveClub
+CARDNAME покидає клуб SOURCEPLAYER.
+EventRemoved
+Подію CARDNAME прибрано.
+EventExpired
+Подія CARDNAME минула.
+SelectedPlayerToStart
+PLAYERNAME випадково обрано почати гру.
+JoinedClubCardGame
+PLAYERNAME долучається до гри в клубні карти.
+PlayerMessage
+PLAYERNAME: MSG
+ChatHere
+Пишіть у чат...
+GroupLiability
+Тягар
+GroupStaff
+Персонал
+GroupPolice
+Поліція
+GroupCriminal
+Злочинець
+GroupFetishist
+Фетишист
+GroupPornActress
+Порноакторка
+GroupMaid
+Покоївка
+GroupAsylumPatient
+Пацієнт дурки:
+GroupAsylumNurse
+Медсестра дурки:
+GroupDominant
+Домінант:
+GroupMistress
+Господиня
+GroupABDLBaby
+ABDL-дитина
+GroupABDLMommy
+ABDL-матуся
+GroupCollegeStudent
+Студент коледжу
+GroupCollegeTeacher
+Викладач коледжу
+GroupPlayer
+Онлайн-гравець
+GroupShibari
+Шибарі
+GroupExhibitionist
+Ексгібіціоністка
+Title Kinky Neighbor
+Хтива сусідка
+Text Kinky Neighbor
++2 до грошей/хід, якщо є союзна мила сусідка.
+Title Cute Girl Next Door
+Мила сусідка
+Text Cute Girl Next Door
+<F>Район стає кращим з кожним днем.
+Title Voyeur
+Вуайєристка
+Text Voyeur
++1 до грошей/хід за кожних 2 видимих ексгібіціоністок (макс. +3). +2 до слави/хід, якщо видно 10+ ексгібіціоністок.
+Title Nudist
+Нудістка
+Text Nudist
+<F>Ми надаємо перевагу слову «натуристка».
+Title Party Animal
+Завзята гуляка
+Text Party Animal
+<F>Найкращі плани завжди починаються словами: «Подержіть моє пиво».
+Title Auctioneer
+Аукціоністка
+Text Auctioneer
+Подвоює бонуси аукціонів.
+Title Uptown Girl
+Дівчина з центру
+Text Uptown Girl
+<F>Вона жила у своєму прилизаному благополучному світі.
+Title Tourist
+Туристка
+Text Tourist
+<F>Мені знадобиться відпустка від відпустки.
+Title Diplomat
+Дипломатка
+Text Diplomat
+<F>Справи чи відпочинок? Біль і насолода.
+Title Gambler
+Картярка
+Text Gambler
+Кінець ходу (імовірність 50%): +1 до грошей.
+Title Red Twin
+Червона близнючка
+Text Red Twin
+<F>Розум у нас не спільний, а от оргазми можуть бути.
+Title Blue Twin
+Синя близнючка
+Text Blue Twin
++1 до слави/хід, якщо є союзна червона близнючка.
+Title Rope Bunny
+Мотузкова зайка
+Text Rope Bunny
++2 до грошей/хід, якщо є союзний домінант.
+Title Shy Submissive
+Сором'язлива сабмісивка
+Text Shy Submissive
+Початок ходу: іде, якщо союзників 6+.
+Title Rope Sensei
+Мотузковий сенсей
+Text Rope Sensei
+<F>Поважайте мотузку
+Title LARP Queen
+Королева LARP
+Text LARP Queen
+<F>Для наступного квесту мені потрібні зачаровані мотузки, любовні зілля і проклятий пояс вірності.
+Title Local Influencer
+Місцева інфлюенсерка
+Text Local Influencer
+При появі: -4 до грошей і взяти карту.
+Title Wannabe Princess
+Удавана принцеса
+Text Wannabe Princess
++2 до слави/хід на рівні 5.
+Title Waitress
+Офіціантка
+Text Waitress
++1 до грошей/хід, якщо є союзна завзята гуляка. +1 до грошей/хід, якщо є союзна туристка.
+Title Bouncer
+Вишибайло
+Text Bouncer
+<F>Розлютите мене — і Ваша дупа вилетить на вулицю.
+Title Accountant
+Бухгалтерка
+Text Accountant
++1 до грошей/хід на рівні 3+. +1 до грошей/хід на рівні 5.
+Title Secretary
+Секретарка
+Text Secretary
+Ваші тимчасові події тривають на 1 хід довше.
+Title Associate
+Партнерка
+Text Associate
++1 дія щоходу.
+Title Human Resource
+Кадровичка
+Text Human Resource
+Дія добору: взяти додаткову карту.
+Title Policewoman
+Поліцейська
+Text Policewoman
+<F>Я пішла на цю роботу заради безкоштовних наручників.
+Title Pusher
+Наркоторговка
+Text Pusher
++1 до грошей/хід, якщо є союзна Sidney. Кінець ходу: іде, якщо є союзна поліція.
+Title Junkie
+Наркозалежна
+Text Junkie
++2 до грошей/хід, якщо є союзна наркоторговка. Кінець ходу: іде, якщо є союзна поліція.
+Title Zealous Cop
+Затятий поліцейський
+Text Zealous Cop
+<F>Правила є правила, і я простежу, щоб їх дотримувалися.
+Title Gangster
+Гангстер
+Text Gangster
++1 до грошей/хід за кожного іншого союзного злочинця (макс. +5). Кінець ходу: іде, якщо є союзна поліція.
+Title Paroled Thief
+Злодійка на умовному звільненні
+Text Paroled Thief
+Кінець ходу: суперник краде 1 одиницю грошей, якщо немає союзної поліції.
+Title Police Cadet
+Курсантка поліції
+Text Police Cadet
+<F>Гей! Поверніть мої ключі!
+Title Stepmother
+Мачуха
+Text Stepmother
+При появі союзниці з -славою і +грошима: украсти славу в розмірі її грошей. При появі: +1 до слави за кожну союзницю з -славою.
+Title Sheriff
+Шериф
+Text Sheriff
+При появі: взяти 2 карти.
+Title Maid Lover
+Любитель покоївок
+Text Maid Lover
++1 до грошей/хід за кожну союзну покоївку (макс. +3). +2 до слави/хід і -2 до грошей/хід, якщо є союзна покоївка рівня 4+.
+Title Diaper Lover
+Любитель підгузків
+Text Diaper Lover
++1 до грошей/хід за кожне союзне маля (макс. +3). При появі союзного маляти: взяти карту, якщо є 3+ інших союзних малят.
+Title Masochist
+Мазохістка
+Text Masochist
++1 до слави/хід і +1 до грошей/хід, якщо є союзний домінант. Коли Ви скидаєте карту: +1 до грошей.
+Title Feet Worshiper
+Поклонниця стоп
+Text Feet Worshiper
++2 до грошей/хід, якщо є союзна порноакторка або матуся.
+Title Fin-Dom Simp
+Симп фіндому
+Text Fin-Dom Simp
+До грошей/хід стільки, скільки найвищий рівень серед союзних домінантів. При появі: +3 до грошей.
+Title Fin-Dom Whale
+Кит фіндому
+Text Fin-Dom Whale
++2 до грошей/хід за кожну союзну господиню. При появі: взяти карту.
+Title Porn Addict
+Порнозалежна
+Text Porn Addict
++1 до грошей/хід за кожну союзну учасницю типу «Порно» (макс. +2).
+Title Porn Amateur
+Порноаматорка
+Text Porn Amateur
+<F>Я стану наступною Marylin Cumroe.
+Title Porn Movie Director
+Режисерка порнофільмів
+Text Porn Movie Director
++1 до слави/хід і +1 до грошей/хід за кожну союзну порноакторку (макс. +4 кожного).
+Title Porn Lesbian
+Порнолесбійка
+Text Porn Lesbian
++1 до слави/хід, якщо є союзна фетишистка. +2 до грошей/хід, якщо є інша союзна порноакторка.
+Title Porn Veteran
+Ветеранка порноіндустрії
+Text Porn Veteran
+При появі: +3 до слави і до грошей.
+Title Porn Star
+Порнозірка
+Text Porn Star
+При появі: +5 до слави і до грошей.
+Title Cam Girl
+Вебкам-модель
+Text Cam Girl
+При появі: взяти карту.
+Title Rookie Maid
+Покоївка-новачка
+Text Rookie Maid
+<F>Не можу дочекатися посвяти в сестринство.
+Title Coat Check Maid
+Покоївка гардеробу
+Text Coat Check Maid
+<F>Не загубіть квитанцію.
+Title Regular Maid
+Звичайна покоївка
+Text Regular Maid
+<F>Освіжити Ваш напій, міс?
+Title French Maid
+Французька покоївка
+Text French Maid
+<F>За бездоганне й пустотливе обслуговування.
+Title Head Maid
+Головна покоївка
+Text Head Maid
++1 до слави/хід за кожну іншу союзну покоївку (макс. +6).
+Title Confused Maid
+Розгублена покоївка
+Text Confused Maid
+<F>Я спробувала вже три пір'яні мітелки, а унітаз досі забитий.
+Title Curious Patient
+Цікава пацієнтка
+Text Curious Patient
+<F>Чому стіни м'яко оббиті?
+Title Part-Time Patient
+Пацієнтка на неповний день
+Text Part-Time Patient
+Дія добору: +1 до грошей і -1 до слави.
+Title Novice Nurse
+Медсестра-новачка
+Text Novice Nurse
++1 до слави/хід за кожну союзну пацієнтку (макс. +3).
+Title Commited Patient
+Госпіталізована пацієнтка
+Text Commited Patient
+<F>Моя смирительна сорочка ніколи не затягнута досить туго.
+Title Veteran Nurse
+Медсестра-ветеранка
+Text Veteran Nurse
++2 до слави/хід і -1 до грошей/хід за кожну союзну пацієнтку (макс. = рівень клубу + 3).
+Title Permanent Patient
+Постійний пацієнт
+Text Permanent Patient
+<F>Огляд у понеділок дуже схожий на терапію у вівторок.
+Title Doctor
+Лікар
+Text Doctor
++3 до слави/хід за кожну союзну пацієнтку (макс. +12).
+Title Picky Nurse
+Прискіплива медсестра
+Text Picky Nurse
+До слави/хід стільки, скільки найвищий рівень серед союзних пацієнток.
+Title Amateur Rigger
+Рігерка-аматорка
+Text Amateur Rigger
+<F>Фіолетові руки? Певно, це нормально.
+Title Domme
+Домінантка
+Text Domme
+<F>Сьогодні ввечері у Вас болітимуть коліна.
+Title Madam
+Мадам
+Text Madam
+<F>Я подбаю про Ваші потреби і про Ваші гроші.
+Title Mistress
+Господиня
+Text Mistress
+<F>Цей ошийник нагадуватиме Вам про мою владу.
+Title Dominatrix
+Домінатрикс
+Text Dominatrix
+<F>Принесіть свою кредитну картку, рабине.
+Title Mistress Sophie
+Господиня Sophie
+Text Mistress Sophie
+<F>Ваш біль — моя насолода.
+Title Scammer
+Шахрайка
+Text Scammer
+Ваші тимчасові події тривають на 1 хід менше.
+Title Pyramid Schemer
+Організаторка фінансової піраміди
+Text Pyramid Schemer
+При появі союзниці: -1 до грошей за кожних 2 союзниць нижчого рівня, ніж у неї.
+Title Ponzi Schemer
+Організаторка схеми Понці
+Text Ponzi Schemer
+<F>Повірте, цей поліцейський браслет на щиколотці — просто один із моїх фетишів.
+Title Party Pooper
+Зануда
+Text Party Pooper
+<F>Чому нині всі такі нудні?
+Title College Dropout
+Відрахована студентка
+Text College Dropout
+-2 до слави/хід, якщо у Вас більше слави. На рівні 4+: -1 до слави/хід.
+Title Union Leader
+Лідерка профспілки
+Text Union Leader
++1 до слави/хід за кожну союзницю і -1 до слави/хід за кожну суперницю (макс. +/- 5).
+Title No-Fap Advocate
+Прихильниця утримання
+Text No-Fap Advocate
+-1 до слави/хід за кожну дію розіграшу, виконану за цей хід.
+Title Pandora Infiltrator
+Лазутчиця Пандори
+Text Pandora Infiltrator
+При появі: виберіть учасницю, тоді отримайте її типи. При появі союзниці: випадково -1/-0 або -0/-1, якщо в неї спільний тип (макс. -3/-2).
+Prerequisite Pandora Infiltrator
+Виберіть учасницю, щоб отримати її тип(и)
+Title Uncontrollable Sub
+Некерована сабмісивка
+Text Uncontrollable Sub
+Лишається 2 ходи. При появі союзниці без типу «Тягар»: вона отримує -1/0. При появі: -8 до слави.
+Title Baby Girl
+Дівчинка-маля
+Text Baby Girl
++1 до грошей/хід, якщо є союзна матуся.
+Title Caring Mother
+Дбайлива мати
+Text Caring Mother
+<F>Мамо, як Ви думаєте, вони спробують розбити мені яйця.
+Title Diaper Baby
+Маля в підгузку
+Text Diaper Baby
++3 до грошей/хід, якщо є союзна покоївка.
+Title Sugar Baby
+Утриманка
+Text Sugar Baby
+<F>Це маля хоче пустушку з діамантом.
+Title Babysitter
+Нянька
+Text Babysitter
++2 до слави/хід за кожне союзне маля (макс. +4).
+Title Soap Opera Mother
+Мати з мильної опери
+Text Soap Opera Mother
+При появі: +25 до слави, якщо є союзне маля.
+Title Amanda
+Amanda
+Text Amanda
+<F>Я ніколи не думала, що знайду другий дім у цьому розпусному місці.
+Title Sarah
+Sarah
+Text Sarah
++2 до слави/хід, якщо є союзна господиня Sophie. +1 до слави/хід, якщо є союзна Amanda. -1 до слави/хід, якщо є союзна Sidney.
+Title Sidney
+Sidney
+Text Sidney
+<F>Хто назве мене Piggy, опиниться в хогтаї.
+Title Jennifer
+Jennifer
+Text Jennifer
+При появі: виберіть союзницю для видалення.
+Prerequisite Jennifer
+Виберіть учасницю свого клубу, яку треба прибрати до появи Jennifer.
+Title College Freshwoman
+Першокурсниця
+Text College Freshwoman
++1 до слави/хід, якщо є союзна Julia або Yuki.
+Title College Nerd
+Ботанка
+Text College Nerd
++1 до грошей/хід, якщо є союзна Julia або Yuki.
+Title College Hidden Genius
+Прихований геній
+Text College Hidden Genius
++4 до слави/хід, якщо є союзна Mildred.
+Title Substitute Teacher
+Викладачка на заміні
+Text Substitute Teacher
++1 до слави/хід за кожну союзну студентку (макс. +4).
+Title Julia
+Julia
+Text Julia
+<F>Бачити, як вони вчаться й ростуть, — magnifico.
+Title Yuki
+Yuki
+Text Yuki
+<F>Нічому не навчитеся, якщо закриті розум або ноги.
+Title Mildred
+Mildred
+Text Mildred
+<F>У моєму класі мовчання — золото, і я змушу його дотримуватися.
+Title Sam the Busty Cow
+Sam, пишногруда корова
+Text Sam the Busty Cow
+<F>Є молоко?
+Title Suki
+Suki
+Text Suki
++1 до грошей/хід, якщо є інша союзниця типу «кемономімі».
+Title Angela
+Angela
+Text Angela
+<F>Хмм, ня~ Чи можу зацікавити Вас хтивим зіллям, мяв?~
+Title Scratch and Win
+Стерти й виграти
+Text Scratch and Win
+При розіграші: +7-10 до грошей.
+Title Kinky Garage Sale
+Хтивий гаражний розпродаж
+Text Kinky Garage Sale
+При розіграші: +15 до грошей.
+Title Second Mortgage
+Друга іпотека
+Text Second Mortgage
+При розіграші: +20 до грошей.
+Title Foreign Investment
+Іноземні інвестиції
+Text Foreign Investment
+При розіграші: +30 до грошей.
+Title Cat Burglar
+Кішка-зломниця
+Text Cat Burglar
+При розіграші: украсти гроші й славу в розмірі рівня клубу суперника, потім повторити, якщо немає суперниць типу «поліція».
+Title Money Heist
+Грошове пограбування
+Text Money Heist
+При розіграші: украсти 6 одиниць грошей, потім ще 2, якщо є союзний злочинець, потім ще 4, якщо немає суперниць типу «поліція».
+Title BDSM Ball
+Бал BDSM
+Text BDSM Ball
+При розіграші: усі союзні сабмісиви й домінанти отримують +1/+0.
+Title Vampire Ball
+Вампірський бал
+Text Vampire Ball
+При розіграші: +2 до слави за кожну союзницю, яка не є домінантом, тягарем, кемономімі, покоївкою, гравцем чи персоналом.
+Title Straitjacket Saturday
+Субота в смирительній сорочці
+Text Straitjacket Saturday
+При розіграші: +4 до грошей за кожну союзну пацієнтку і взяти випадкову медсестру.
+Title Charity Auction
+Благодійний аукціон
+Text Charity Auction
+При розіграші: виберіть союзницю для видалення, щоб отримати +1 до слави за кожен рівень клубу.
+Prerequisite Charity Auction
+Виберіть учасницю свого клубу, яку треба видалити заради слави.
+Title Slave Auction
+Аукціон рабинь
+Text Slave Auction
+При розіграші: виберіть союзницю для видалення, щоб отримати +1 до грошей за кожен рівень клубу.
+Prerequisite Slave Auction
+Виберіть учасницю свого клубу, яку треба видалити заради грошей.
+Title College Bash
+Студентська вечірка
+Text College Bash
+При розіграші: +2 до слави і -1 до грошей за кожну союзну студентку, потім ще +1 до слави за кожну союзну студентку, якщо є союзна Sidney.
+Title Ransomware
+Програма-вимагач
+Text Ransomware
+При розіграші: суперник втрачає гроші в розмірі 4 * рівня свого клубу, або вдвічі менше, якщо є суперниці Jennifer чи Amanda.
+Title Shibari Evening
+Вечір шибарі
+Text Shibari Evening
+При розіграші: +1 до слави за кожну союзницю, яка не є домінантом, і +1 до слави за кожну союзницю типу «шибарі».
+Title Moving Out of Town
+Переїзд з міста
+Text Moving Out of Town
+При розіграші: виберіть суперницю для видалення.
+Prerequisite Moving Out of Town
+Виберіть учасницю з клубу суперника для видалення.
+Prerequisite Kidnapping
+Виберіть учасницю з клубу суперника для викрадення.
+Title Virtual Meeting
+Віртуальна зустріч
+Text Virtual Meeting
+При розіграші: взяти 2 карти.
+Title Weekend Meeting
+Зустріч на вихідних
+Text Weekend Meeting
+При розіграші: взяти 3 карти.
+Title Fancy Meeting
+Вишукана зустріч
+Text Fancy Meeting
+При розіграші: взяти 4 карти.
+Title Prank
+Витівка
+Text Prank
+При розіграші: суперник скидає 2 випадкові карти.
+Title Sabotage
+Саботаж
+Text Sabotage
+Триває 3 ходи. Кінець ходу суперника: суперник втрачає 10 слав, якщо виконував дію добору, а якщо виконував дію розіграшу — скидає карту.
+Title Nursery Night
+Ніч у яслах
+Text Nursery Night
+При розіграші: суперник втрачає 6 слав за кожну союзну пару матуся–маля, потім, якщо є союзна покоївка, Ви отримуєте славу в розмірі половини цієї суми.
+Title Bad Press
+Погана преса
+Text Bad Press
+Триває 3 ходи. Суперник не отримує слави/хід. При розіграші: завершити «Розумний маркетинг» суперника.
+Effect Bad Press
+Слава не нараховується через подію «Погана преса» в OPPONENTPLAYER.
+Title Clever Marketing
+Розумний маркетинг
+Text Clever Marketing
+Триває 3 ходи. +50% до слави/хід за кожен хід перебування в грі. При розіграші: завершити «Погану пресу» суперника.
+Effect Clever Marketing
+Отримувана слава збільшується через подію «Розумний маркетинг» у SOURCEPLAYER.
+Title Repay Loan
+Погасити позику
+Text Repay Loan
+Триває 3 ходи. Суперник не отримує грошей/хід. При розіграші: завершити «Банківську позику» суперника.
+Effect Repay Loan
+Гроші не нараховуються через подію «Погасити позику» в OPPONENTPLAYER.
+Title Bank Loan
+Банківська позика
+Text Bank Loan
+Триває 3 ходи. Подвоює Ваші гроші/хід. При розіграші: завершити подію суперника «Погасити позику».
+Effect Bank Loan
+Отримувані гроші подвоюються через подію «Банківська позика» в SOURCEPLAYER.
+Title Teamwork
+Командна робота
+Text Teamwork
+Триває 4 ходи. Дія добору: взяти додаткову карту.
+Title Overtime
+Понаднормова робота
+Text Overtime
+Триває 3 ходи. +1 дія щоходу.
+Title Porn Convention
+З'їзд порноіндустрії
+Text Porn Convention
+Триває 3 ходи. Гравці отримують +3 до слави/хід за кожну порноакторку у своєму клубі (макс. +12 кожному).
+Title Kidnapping
+Викрадення
+Text Kidnapping
+При розіграші: виберіть суперницю для видалення, потім втратьте гроші в розмірі рівня клубу суперника ^ 2.
+Title Pandora Box
+Скринька Пандори
+Text Pandora Box
+При розіграші: скиньте свою руку, тоді гравці беруть карти, доки в руці не буде щонайменше 4, тоді гравці беруть ще одну карту.
+Effect Pandora Box
+SOURCEPLAYER відкриває скриньку Пандори і скидає руку. Усі гравці добирають карти до 4, потім беруть ще одну карту.
+Title Toy Box
+Скринька з іграшками
+Text Toy Box
+При розіграші: +3 до слави, +3 до грошей і взяти карту.
+Title Restrain
+Зв'язування
+Text Restrain
+Триває 2 ходи. Якщо рівень Вашого клубу нижчий на 2+, триває натомість 1 хід. Гравці не можуть розігрувати події. Нейтралізує всі активні події.
+Title Detective
+Детективка
+Text Detective
+Дія добору суперника: +2 до грошей, а якщо немає союзних тягарів, +1 до слави.
+Title Launder
+Відмивання грошей
+Text Launder
+Для розіграшу потрібен злочинець. При розіграші: витратьте всі свої гроші, тоді +1 до слави за кожні 3 витрачені гроші. Кінець ходу (на вулиці): повертається до колоди.
+Title Big Baby
+Велике маля
+Text Big Baby
+При появі: суперник бере карту.
+Title Fussy Baby
+Вередливе маля
+Text Fussy Baby
+Коли суперник розігрує подію: +4 до слави, і вона повертається в руку.
+Effect Fussy Baby
+Вередливе маля повернулося в руку SOURCEPLAYER і дало 4 слави.
+Title Daycare Enthusiast
+Завсідниця дитячого садка
+Text Daycare Enthusiast
+При появі союзної матусі: розіграти випадкове маля з Вашої руки.
+Title Daycare Party
+Вечірка в садочку
+Text Daycare Party
+При розіграші: +4 до слави і взяти карту за кожну союзну матусю.
+Title Nanny
+Няня
+Text Nanny
+При появі союзного маляти: +1 до слави за кожен рівень Вашого клубу.
+Title Dommy Mommy
+Владна матуся
+Text Dommy Mommy
++1 до слави/хід за кожне союзне маля. При появі: +1 до слави за кожну союзницю.
+Title Contract Caretaker
+Доглядальниця за контрактом
+Text Contract Caretaker
+При появі союзного маляти: суперник втрачає 4 слави.
+Title Teacher's Aide
+Помічниця викладачки
+Text Teacher's Aide
+<F>Допомагає своїй викладачці вдень і вночі
+Title Homeroom
+Класна година
+Text Homeroom
+Для розіграшу потрібні 3+ учасниці коледжу. Триває 4 ходи. Гравці не можуть підвищувати рівень клубу.
+Title Student Custodian
+Студентка-прибиральниця
+Text Student Custodian
++1 до грошей/хід за кожних 2 союзних студенток. На рівні 4+ натомість +1 до слави/хід (макс. = кількість союзних викладачок і персоналу).
+Title Recess
+Перерва
+Text Recess
+При розіграші: +2 до грошей за кожне союзне маля або студентку, потім взяти 2 карти.
+Title Med Student
+Студентка-медик
+Text Med Student
++1 до грошей/хід, якщо є союзна пацієнтка, і +1 до слави/хід, якщо є союзна викладачка.
+Title First Bell
+Перший дзвоник
+Text First Bell
+При розіграші: взяти випадкову студентку, потім +1 дія на 1-му ході або якщо є союзна викладачка.
+Effect First Bell Draw
+SOURCEPLAYER бере 1 карту завдяки «Першому дзвонику»
+Effect First Bell No Draw
+SOURCEPLAYER не вдалося взяти карти завдяки «Першому дзвонику»
+Title Debuter
+Дебютантка
+Text Debuter
+При появі: взяти випадкову подію.
+Effect Debuter Draw
+SOURCEPLAYER бере 1 випадкову подію завдяки дебютантці
+Effect Debuter No Draw
+SOURCEPLAYER не вдалося взяти події завдяки дебютантці
+Title Re-Run
+Повторний показ
+Text Re-Run
+При розіграші: +1 дія, поверніть випадкове відео зі своєї вулиці в руку, тоді отримайте славу в розмірі його рівня.
+Effect Re-Run
+SOURCEPLAYER повертає CARDNAME з вулиці в руку й отримує FAMELABEL.
+Title Naughty Knotter
+Неслухняна в'язальниця вузлів
+Text Naughty Knotter
+При появі: розіграти 2 випадкові вузли зі своєї вулиці.
+Title Gangbang Banger
+Любителька генгбенгу
+Text Gangbang Banger
+При розіграші: повернути всіх союзних порноакторок у руку, потім розіграти з руки всіх учасниць типу «Порно».
+Effect Gangbang Banger
+Порноакторки клубу SOURCEPLAYER ідуть… і одразу ефектно повертаються!
+Title Alvin
+Alvin
+Text Alvin
+Коли Ви розігруєте «Зв'язування», подію шибарі або викрадення домінанта чи господині: прикликати мотузкову рабиню (макс. 3 у клубі).
+Title Rope Slave
+Мотузкова рабиня
+Text Rope Slave
+Коли Ви розігруєте подію шибарі або вузол: +1 до грошей.
+Effect Rope Slave
+SOURCEPLAYER отримує MONEYLABEL завдяки «Мотузковій рабині».
+Title Quack Doctor
+Лікар-шарлатан
+Text Quack Doctor
+Початок ходу: гравці втрачають 1 славу за кожну союзну пацієнтку (макс. -4).
+Effect Quack Doctor
+SOURCEPLAYER і OPPONENTPLAYER втрачають FAMELABEL.
+Title Sophie
+Sophie
+Text Sophie
++2 до слави/хід, якщо є союзна королева LARP. +1 до грошей/хід, якщо є 3+ союзниць типу «кемономімі». При появі: виберіть учасницю без типу «Тягар», щоб подвоїти її характеристики.
+Effect Sophie
+CARDNAME отримує приріст слави й грошей від чарівної Sophie~
+Prerequisite Sophie
+Виберіть учасницю для посилення перед появою Sophie.
+Title Hypnotherapist
+Гіпнотерапевтка
+Text Hypnotherapist
+При появі: +1 дія і повернути всіх учасниць 1-го рівня в руки.
+Effect Hypnotherapist
+Усі учасниці 1-го рівня повернулися в руки своїх власників.
+Title Help Button
+Кнопка допомоги
+Text Help Button
+При розіграші: виберіть союзницю, щоб повернути її в колоду, потім розіграйте випадкову покоївку або медсестру того самого рівня зі своєї колоди.
+Effect Help Button No Draw
+SOURCEPLAYER не вдалося прикликати карти за допомогою «Кнопки допомоги».
+Prerequisite Help Button
+Виберіть учасницю свого клубу, щоб повернути її в колоду.
+Title Prodigious Patient
+Надзвичайна пацієнтка
+Text Prodigious Patient
+Лишається 6 ходів. Коли іде: суперник втрачає 15 слав і скидає випадкову карту.
+Title Theatre Nurse
+Операційна медсестра
+Text Theatre Nurse
+При появі союзної пацієнтки: +3 до грошей і взяти карту.
+Title Knot Nut
+Фанатка вузлів
+Text Knot Nut
+<F>Ці мотузки не втримають мене вічно... краще додати ще.
+Title Quality Maid
+Вправна покоївка
+Text Quality Maid
+Знижує вартість покращення Вашого клубу на 10 грошей.
+Title Public Spanking
+Публічне шмагання
+Text Public Spanking
+Триває 3 ходи. Кінець ходу: суперник втрачає славу в розмірі 4 + найвищого рівня серед союзних домінантів.
+Effect Public Spanking
+SOURCEPLAYER втрачає FAMELABEL через публічне шмагання.
+Title Nawashi
+Наваші
+Text Nawashi
+При появі: суперник не отримує слави/хід на своєму наступному ході.
+Effect Nawashi
+Слава не нараховується через Nawashi в OPPONENTPLAYER.
+DiscardPile
+Вулиця (скид)
+Close
+Закрити
+Title Burlington Bowtie
+Берлінгтонський бант
+Text Burlington Bowtie
+При розіграші: +4 до слави, +2 до слави за кожного союзного сенсея.
+Effect Burlington Bowtie
+SOURCEPLAYER отримує FAMELABEL завдяки «Берлінгтонському банту».
+Title Square Knot
+Прямий вузол
+Text Square Knot
+При розіграші: суперник втрачає 4 слави, а якщо є союзний сенсей, Ви отримуєте +4 до слави.
+Effect Square Knot
+OPPONENTPLAYER втрачає FAMELABEL через «Прямий вузол».
+Effect Square Knot Sensei
+SOURCEPLAYER отримує FAMELABEL завдяки «Прямому вузлу»
+Title Closed Hitch
+Замкнений штик
+Text Closed Hitch
+При розіграші: взяти карту.
+Effect Closed Hitch
+SOURCEPLAYER бере карту завдяки «Замкненому штику».
+Title Struggler's Knot
+Вузол неслухняної
+Text Struggler's Knot
+При розіграші: +1 дія.
+Title Quick Release Knot
+Швидкорозв'язний вузол
+Text Quick Release Knot
+При розіграші: +4 до грошей, +1 до грошей за кожен вузол на Вашій вулиці, потім повернути цю карту і всі вузли зі своєї вулиці в колоду.
+Effect Quick Release Knot
+SOURCEPLAYER отримує MONEYLABEL завдяки «Швидкорозв'язному вузлу».
+Title Master Class
+Майстер-клас
+Text Master Class
+Триває 4 ходи. Початок ходу: розіграти випадковий вузол зі своєї колоди, якщо є союзний сенсей.
+Title Tie Tight
+Туго зв'язати
+Text Tie Tight
+При розіграші: виберіть суперницю, щоб повернути її в колоду, потім суперник бере карту, якщо немає союзного сенсея.
+Prerequisite Tie Tight
+Виберіть учасницю з клубу суперника для видалення.
+Title Rope Auction
+Аукціон мотузок
+Text Rope Auction
+При розіграші: виберіть союзницю для видалення, щоб розіграти випадковий вузол зі своєї колоди.
+Prerequisite Rope Auction
+Виберіть учасницю зі свого клубу для видалення.
+GroupSensei
+Сенсей
+GroupKnot
+Вузол
+Title Shibari Lover
+Любитель шибарі
+Text Shibari Lover
+При появі цієї карти або союзниці типу «шибарі»: розіграти випадковий вузол зі своєї колоди.
+Title Goddess of Ropes
+Богиня мотузок
+Text Goddess of Ropes
+Коли Ви розігруєте карту шибарі: розіграйте випадковий вузол зі своєї колоди.
+Title Rope Slinger
+Метальниця мотузок
+Text Rope Slinger
+Активація (раз/хід): розіграти всі вузли з руки.
+Effect Rope Slinger
+Метальниця мотузок розігрує всі вузли з руки SOURCEPLAYER.
+Title Fit To Be Tied
+Готова бути зв'язаною
+Text Fit To Be Tied
+При розіграші: розіграти всі вузли з руки, колоди і зі своєї вулиці, потім повернути всі вузли зі своєї вулиці в колоду.
+Title Living Art
+Живе мистецтво
+Text Living Art
+Коли Ви розігруєте подію шибарі або вузол: +1 до слави.
+Effect Living Art
+SOURCEPLAYER отримує FAMELABEL завдяки «Живому мистецтву».
+Title Attention Whore
+Мисливиця за увагою
+Text Attention Whore
+При появі: виберіть активну подію, щоб завершити її.
+Prerequisite Attention Whore
+Виберіть поточну подію для видалення до появи мисливиці за увагою.
+MemberSummoned
+CARDNAME приєднується до клубу SOURCEPLAYER.
+GroupPet
+Домашня тваринка
+GroupOwner
+власника
+Title Bun Bun
+Зайка
+Text Bun Bun
++1 до грошей/хід, якщо є союзний власник. +1 до слави/хід на рівні 5+. При появі: +1 до слави і -1 до грошей.
+Title Naughty Kitty
+Пустотлива кицька
+Text Naughty Kitty
+При появі: -3 до грошей і скинути Вашу руку. Коли Ви берете карту: отримайте гроші в розмірі рівня Вашого клубу.
+Title Jessica
+Jessica
+Text Jessica
+Для улюбленців рівень Вашого клубу вважається на 2 вищим. При появі союзного улюбленця: +1 до слави і взяти карту.
+Title MerMaid
+Русалка-покоївка
+Text MerMaid
+При появі: -25 до грошей, взяти карту, і якщо є союзний власник, +1 дія.
+Title Puppy
+Цуценя
+Text Puppy
++1 до грошей/хід за кожні 2 рівні Вашого клубу. +1 до слави/хід, якщо є союзний власник. При появі: -5 до грошей.
+Title Protective Owner
+Дбайлива власниця
+Text Protective Owner
+Для улюбленців рівень Вашого клубу вважається на 1 вищим. Коли Ви скидаєте улюбленця: повернути його в колоду.
+Title Feline Fatale
+Рокова кішка
+Text Feline Fatale
+При появі: -13 до грошей, потім виберіть суперницю для видалення, якщо є союзний власник такого самого або вищого рівня.
+Prerequisite Feline Fatale
+Виберіть учасницю з клубу суперника для видалення.
+Title Wolf Girl
+Дівчина-вовчиця
+Text Wolf Girl
++1 до слави/хід за кожні 2 рівні Вашого клубу. +1 до грошей/хід, якщо є союзний власник. При появі: -7 до грошей, і суперник скидає випадкову карту.
+Title Pet toys
+Іграшки для улюбленців
+Text Pet toys
+При розіграші: +2 до слави і -1 до грошей за кожного союзного улюбленця, а якщо є союзний власник, ще +1 до слави за кожного союзного улюбленця.
+Title Pet Sitter
+Нянька для улюбленців
+Text Pet Sitter
++1 до грошей/хід за кожного улюбленця (макс. +5). Суперник отримує +1 до грошей/хід, якщо в нього є улюбленець.
+Title Pet Rock
+Домашній улюбленець Камінь
+Text Pet Rock
+<F>Просто камінь...
+Title Tips
+Кінчики
+Text Tips
+Триває 5 ходів. Початок ходу: +1 до грошей.
+Title Pet Trainer
+Дресирувальник
+Text Pet Trainer
++3 до слави/хід, якщо є союзна виставкова собака. При появі союзного улюбленця: +2 до слави.
+Title Show Dog
+Виставкова собака
+Text Show Dog
+При появі: -15 до грошей і розкрити Вашу руку.
+Title Miss Mouse
+Міс Миша
+Text Miss Mouse
++1 до слави/хід, якщо є союзний власник. При появі союзного улюбленця: суперник втрачає 1 славу за кожні 2 рівні Вашого клубу. При появі: -1 до грошей.
+Title Rich Owner
+Багата власниця
+Text Rich Owner
+Для улюбленців рівень Вашого клубу вважається на 1 вищим. +1 до слави/хід, якщо є союзна покоївка. При появі союзного улюбленця: +1 до грошей за кожного союзного улюбленця (макс. +5).
+Title Tour Guide
+Екскурсоводка
+Text Tour Guide
++3 до грошей/хід, якщо є союзна туристка. +3 до слави/хід, якщо є союзний дипломат. При появі: взяти карту.
+Title Moon
+Місяць
+Text Moon
+Не можна обрати за ціль. При появі: -16 до грошей і виберіть учасницю, щоб скопіювати її у Вашу руку.
+Prerequisite Moon
+Виберіть учасницю, щоб створити ілюзорну копію цієї карти у Вашій руці.
+Title Sticky Fingers
+Липкі пальці
+Text Sticky Fingers
+При появі: украсти 2 одиниці слави. Коли Ви крадете іншим ефектом: украсти 1 одиницю слави і 1 одиницю грошей.
+Title Earner
+Добувайка
+Text Earner
++1 до грошей/хід за кожну союзницю на Вашій вулиці (макс. +5). При появі: скинути випадкову союзницю з Вашої колоди, тоді отримати гроші в розмірі її рівня.
+Title Naughty Baby
+Пустотливе маля
+Text Naughty Baby
+При появі: украсти 4 одиниці грошей, якщо немає союзної поліції, потім украсти 4 одиниці слави, якщо немає суперниць типу «поліція».
+Title Consigliere
+Консильєрі
+Text Consigliere
+Кінець ходу: витратите 8 грошей, щоб взяти карту й отримати +3 до слави.
+Title Con Artist
+Аферистка
+Text Con Artist
+Дія добору: украсти 1 одиницю слави, якщо немає суперниць типу «поліція».
+Title Inspector
+Інспекторка
+Text Inspector
+Підвищує вартість покращення обох клубів на 10, якщо рівень Вашого клубу не вищий.
+Title Troublemaker
+Бешкетниця
+Text Troublemaker
+Покращення суперника: суперник втрачає 3 слави, якщо в нього немає вишибайла.
+Title Housekeeper
+Домоправителька
+Text Housekeeper
+При появі союзниці, яка не є покоївкою: +1 до слави за кожну союзницю зі спільним із нею типом (макс. +3).
+Effect Housekeeper
+SOURCEPLAYER отримує FAMELABEL від CARDNAME.
+Title Maid Manager
+Керівниця покоївок
+Text Maid Manager
++1 до грошей/хід за кожних 2 союзних покоївок. На рівні 4+ натомість +1 до слави/хід (макс. +4).
+Title Throne Room Servant
+Служниця тронної зали
+Text Throne Room Servant
++2 до слави/хід за кожну союзницю рівня 5 (макс. +7).
+Title Feather Duster
+Мітла для пилу з пір'я
+Text Feather Duster
+При розіграші: виберіть активну подію, щоб завершити її, тоді отримайте гроші в розмірі її рівня, і взяти карту, якщо є союзна покоївка.
+Prerequisite Feather Duster
+Виберіть поточну подію, щоб завершити її.
+Title Afterhours Service
+Обслуговування після закриття
+Text Afterhours Service
+Триває 3 ходи. +2 до слави/хід і -2 до грошей/хід за кожну союзну покоївку або персонал (макс. +/- 18).
+Title Night Maid
+Нічна покоївка
+Text Night Maid
++4 до слави/хід і +2 до грошей/хід, якщо у Вас є активна подія.
+Title Tax Auditor
+Податкова інспекторка
+Text Tax Auditor
+При появі: виберіть суперницю рівня 3 або нижче і встановіть її гроші на 1.
+Prerequisite Tax Auditor
+Виберіть учасницю з клубу суперника, щоб установити її гроші на 1
+GroupKemonomimi
+Кемономімі
+Title Beat Cop
+Патрульна
+Text Beat Cop
+Не можна обрати за ціль. При появі: повернути до 3 випадкових карт із вулиць гравців у їхні колоди.
+Title Knot Tester
+Випробувачка вузлів
+Text Knot Tester
+При появі: розіграти випадкову подію-вузол зі своєї колоди.
+Title Insurance Agent
+Страхова агентка
+Text Insurance Agent
+Коли Ви берете карту: +1 до грошей. Початок ходу: іде, якщо Ваша рука порожня, потім взяти 3 карти.
+GroupPorn
+Порно
+GroupVideo
+Відео
+Title Talent Agent
+Агентка з пошуку талантів
+Text Talent Agent
++1 до слави/хід, якщо на Вашій вулиці 3+ відео. При появі: додати у Вашу руку 2 порноаматорки.
+Title Eden
+Eden
+Text Eden
+При появі: +1 дія; виберіть рівень — суперник не зможе розігрувати карти цього рівня на наступному ході. Через 3 ходи повертається в руку.
+Effect Eden
+Eden не дає супернику розігрувати карти рівня AMOUNT.
+Title Adoption
+Усиновлення
+Text Adoption
+При розіграші: візьміть у руку випадкового улюбленця зі своєї колоди або вулиці, тоді +1 дія, якщо його рівень не вищий за рівень Вашого клубу.
+Title Loving Owner
+Любляча власниця
+Text Loving Owner
+Для улюбленців рівень Вашого клубу вважається на 1 вищим. +1 до грошей/хід, якщо є союзна покоївка. +2 до слави/хід, якщо союзних улюбленців 6+.
+Title Cheeky Hamster
+Нахабна хом'ячиха
+Text Cheeky Hamster
+До слави/хід у розмірі рівня клубу. При появі: -10 до грошей.
+Title Vanilla Classic
+Ванільна класика
+Text Vanilla Classic
+При розіграші: виберіть союзну порноакторку, щоб повернути її в руку, тоді +1 дія і взяти карту.
+Prerequisite Vanilla Classic
+Виберіть порноакторку зі свого клубу.
+Title Guest Star
+Запрошена зірка
+Text Guest Star
+При розіграші відео: отримайте славу й гроші в розмірі його рівня плюс кількості союзних порноакторок (макс. +6 кожного).
+Title Skye
+Skye
+Text Skye
+При появі іншої союзниці (раз/хід): якщо в неї новий тип, -2 до грошей і взяти карту.
+Title Vintage Maid
+Вінтажна покоївка
+Text Vintage Maid
+Не можна обрати за ціль. При появі: Ви можете вибрати союзницю з вулиці, щоб повернути її у Вашу руку.
+Title Fetish Flick
+Фетиш-фільм
+Text Fetish Flick
+При розіграші: повернути 2 випадкових союзних порноакторок у руку, тоді +3 дії.
+Title Ball Buster
+Катівниця яєць
+Text Ball Buster
+Триває 2 ходи. Суперник не може розігрувати події та тягарі. При розіграші: повернути 2 випадкових союзних порноакторок у руку.
+GroupTimedEvent
+Тимчасова подія
+GroupContinuousEvent
+Постійна подія
+GroupAuction
+Аукціон
+Title Kira
+Kira
+Text Kira
+Не може піти. +1 до слави/хід за кожних 2 союзниць (макс. +8). При появі: виберіть союзницю; вона і сусідні з нею отримують 0/-2.
+Prerequisite Kira
+Виберіть учасницю зі свого клубу.
+InfoPopupTitle
+Довідка
+InfoFameTitle
+Слава
+InfoFameDescription1
+Першими наберіть 100 слави, щоб перемогти!
+InfoFameDescription2
+Деякі карти приносять славу щоходу (число в квадратній піктограмі).
+InfoFameDescription3
+Слава не нараховується, якщо Ваші гроші падають нижче 0.
+InfoMoneyTitle
+Гроші
+InfoMoneyDescription1
+Деякі карти приносять гроші щоходу (число в круглій піктограмі).
+InfoMoneyDescription2
+Гроші можна витрачати на підвищення рівня Вашого клубу.
+InfoBuildingTiersTitle
+Клуб
+InfoBuildingTiersDescription1
+Вищий рівень клубу відкриває більше місця і дає змогу розігрувати сильніші карти: ⤵️
+InfoBuildingTiersDescription2
+T1: квартира (безкоштовно, 5🀆) → T2: котедж (10💲, 7🀆) →
+InfoBuildingTiersDescription3
+T3: будинок (20💲, 13🀆) → T4: особняк (30💲, 20🀆) → T5: маєток (40💲, 40🀆)
+InfoLiabilitiesTitle
+Тягарі
+InfoLiabilitiesDescription1
+Розігруються в клуб суперника, займають місце і спричиняють негативні ефекти.
+InfoStreetsTitle
+Вулиця
+InfoStreetsDescription1
+Використані карти, що вийшли з гри, потрапляють на вулицю.
+Title Drunkard
+П'яниця
+Text Drunkard
+Коли Ви берете карту: -1 до слави, якщо немає союзного вишибайла, і -1 до слави, якщо немає союзної офіціантки.
+GroupSlave
+Раб
+GroupSubmissive
+Сабмісив:
+Title Country Gal
+Сільська дівчина
+Text Country Gal
+<F>З кожним стрибком стискається дужче… моя хватка на бику, авжеж!
+Title Kneeling Sub
+Сабмісивка навколішках
+Text Kneeling Sub
+<F>Я так часто стою навколішках, що довелося придбати наколінники
+Title Humbled Harper
+Смиренна Harper
+Text Humbled Harper
+Коли суперник бере карту: +1 до грошей, а якщо союзниць 6+, +1 до слави.
+Title Miss N Spection
+Міс Інспекція
+Text Miss N Spection
+Дія добору: взяти 2 додаткові карти, якщо Ваша рука порожня. При появі: виберіть карту в руці для скидання, потім взяти карту.
+Prerequisite Miss N Spection
+Виберіть карту у Вашій руці для скидання.
+Title Bottom Bitch
+Головна сучка
+Text Bottom Bitch
++2 до слави/хід за кожну іншу союзну сабмісивку (макс. +10). Кінець ходу: іде, якщо немає союзних господинь.
+Title Nadu Nyla
+Nyla в наду
+Text Nadu Nyla
++2 до слави/хід і +1 до грошей/хід, якщо у Вас є активна подія.
+Title Surrender
+Здатися
+Text Surrender
+При розіграші: усі союзні рабині отримують +1/+0.
+Title Hands Out
+Руки зовні
+Text Hands Out
+При розіграші: виберіть карту в руці, потім скиньте руку; збережіть вибрану карту, якщо є союзна рабиня. Потім візьміть карти в кількості скинутих + 1.
+Prerequisite Hands Out
+Виберіть карту у Вашій руці.
+Title Carol
+Carol
+Text Carol
+При появі: якщо є інша союзна медсестра божевільні, розіграти випадкову пацієнтку божевільні зі своєї вулиці; якщо це неможливо — з колоди.
+Title Rizom
+Rizom
+Text Rizom
+При появі: вибрана союзниця отримує +1/+1, потім +1/+0, якщо є союзна матуся, потім +0/+1, якщо є союзний власник.
+Prerequisite Rizom
+'Виберіть учасницю зі свого клубу для посилення.'
+Effect Rizom
+CARDNAME отримує масаж від Rizom: славу й гроші збільшено.
+Title Chirumi
+Chirumi
+Text Chirumi
+До слави/хід у розмірі рівня клубу. Кінець ходу: іде, якщо на Вашій вулиці 3+ карти.
+Title Pack Member
+Учасниця зграї
+Text Pack Member
+При появі: додати учасницю зграї у Вашу руку, якщо у Вас менше учасниць.
+Title Brutus
+Brutus
+Text Brutus
+<F>Зазвичай я використовую ці наручники поза роботою.
+Title Yunari
+Yunari
+Text Yunari
+Кінець ходу: іде, якщо на Вашій вулиці менше ніж 4 карти.
+Title Pack Leader
+Вожак зграї
+Text Pack Leader
++1 до слави/хід за кожну союзну учасницю зграї (макс. +5). +2 до слави/хід, якщо на Вашій вулиці є учасниця зграї.
+Title Mama Bear
+Мама-ведмедиця
+Text Mama Bear
+При появі: +1 до слави за кожен унікальний тип союзниць і +1 до грошей за кожне союзне маля.
+Title Instincts
+Інстинкти
+Text Instincts
+Ви не отримуєте слави/хід. Завершується, якщо є союзниця типу «кемономімі». При розіграші: -12 до слави і взяти 3 карти.
+Title Pack Tactics
+Тактика зграї
+Text Pack Tactics
+Триває 2 ходи. Кінець ходу: суперник втрачає 1 славу за кожну союзну учасницю зграї. При розіграші: прикликати учасницю зграї.
+Title Conservation Efforts
+Охорона природи
+Text Conservation Efforts
+Триває 4 ходи. Коли Ви берете карту: +2 до слави і +2 до грошей, якщо є союзниця типу «кемономімі».
+Title Artie
+Artie
+Text Artie
++1 до слави/хід за кожні 2 рівні Вашого клубу. При появі: -6 до грошей і взяти випадкового власника.
+Title Cute Bunny
+Мила кролиця
+Text Cute Bunny
+Іде, якщо союзних милих кролиць більше, ніж рівень Вашого клубу. При появі: додати милу кролицю у Вашу руку, а суперник отримує +2 до слави.
+Title Ganguro Girl
+Дівчина-гангуро
+Text Ganguro Girl
+Кінець ходу: гравець із більшою кількістю учасниць без типу «Тягар» втрачає 1 славу.
+Title Collector
+Колекціонерка
+Text Collector
++1 до слави/хід, якщо є союзна рабиня. +1 до грошей/хід за кожну союзницю типу «кемономімі» (макс. 2).
+Title Sewer Rat
+Каналізаційний пацюк
+Text Sewer Rat
+Кінець ходу: іде, якщо на Вашій вулиці 7+ учасниць, потім суперник втрачає 25 слав.
+Title Hustler
+Ловкачка
+Text Hustler
+Коли Ви крадете: випадково +1 до слави або +1 до грошей за кожного злочинця на Вашій вулиці (макс. +2 кожного).
+Title Enforcer
+Громила
+Text Enforcer
++1 до слави/хід за кожну учасницю на Вашій вулиці (макс. +7). При появі: скинути 3 випадкових учасниць із Вашої колоди, тоді отримати гроші в розмірі їхніх рівнів.
+Title Ball Gag
+Кляп-куля
+Text Ball Gag
+Для розіграшу потрібна господиня. При розіграші: виберіть учасницю, щоб нейтралізувати її, потім втратьте гроші в розмірі її рівня ^ 2.
+Prerequisite Ball Gag
+Виберіть учасницю, якій треба надягнути кляп.
+Effect Ball Gag
+Ефект CARDNAME нейтралізовано.
+Title Akira
+Akira
+Text Akira
+При появі: виберіть учасницю, якій треба надягнути кляп-кулю.
+Prerequisite Akira
+Виберіть учасницю, щоб нейтралізувати її ефект.
+Title Ari
+Ari
+Text Ari
++1 до слави/хід за кожних 2 союзних студенток (макс. = рівень клубу).
+Title Mei
+Mei
+Text Mei
+При появі: Ви можете вибрати карту зі своєї колоди, розкрити її і взяти в руку. +3 до грошей, якщо її рівень 5, інакше Mei отримує тип «сабмісив».
+Prerequisite Mei
+Виберіть карту, щоб додати її в руку
+Title Cafe Maid
+Покоївка з кафе
+Text Cafe Maid
+Коли Ви берете карту: +1 до грошей, а на рівні 4+ ще й +1 до слави.
+Title Jailbird
+Ув'язнена
+Text Jailbird
+Ви можете красти, навіть якщо в суперника немає слави.
+Title Riot
+Бунт
+Text Riot
+Триває 3 ходи. +3 до грошей/хід за кожного союзного злочинця. Кінець ходу: украсти 2 одиниці слави за кожного злочинця на Вашій вулиці.
+Title Tabled Tessa
+Tessa на столі
+Text Tabled Tessa
++1 до слави/хід і +1 до грошей/хід, якщо рівень Вашого клубу нижчий.
+Title Stalker
+Переслідувачка
+Text Stalker
+Якщо в руці: з'являється, коли з'являється розкрита учасниця.
+Title Lewd Photographer
+Хтива фотографка
+Text Lewd Photographer
+При появі союзної ексгібіціоністки: -1 до грошей і додати «Фото оголеної» в колоду суперника.
+Title Streaker
+Бігунка голяка
+Text Streaker
+При появі: додати «Новий одяг» у колоду суперника. Через 4 ходи повертається в руку, а гравці беруть по карті.
+Title Exotic Dancer
+Екзотична танцівниця
+Text Exotic Dancer
++1 до слави/хід, якщо союзниць 16+. +1 до грошей/хід, якщо є союзна звідниця.
+Title Flasher
+Любителька оголюватися
+Text Flasher
+При появі союзниці: +1 до слави. При появі: додати 2 «Фото оголеної» в колоду суперника.
+Title Window Shopper
+Розглядальниця вітрин
+Text Window Shopper
++4 до слави/хід, якщо видно 12+ ексгібіціоністок. При появі союзної бігунки голяка, екзотичної танцівниці або нудістки (раз/хід): +1 дія.
+Title Lingerie Model
+Модель білизни
+Text Lingerie Model
+При появі: додати 3 «Новий одяг» у колоду суперника.
+Title Procuress
+Звідниця
+Text Procuress
+Кожна 6-та союзниця: -2 до грошей і додати екзотичну танцівницю у Вашу руку.
+Title Covert Canvas
+Таємне полотно
+Text Covert Canvas
+Коли беруть карту: +1 до слави. При появі: гравці беруть по 3 карти.
+Title Temptress
+Спокусниця
+Text Temptress
+Суперник втрачає 7 слав/хід, якщо його колода порожня. Коли суперник бере карту: украсти 1 одиницю слави.
+Title Sexhibitionist
+Сексгібіціоністка
+Text Sexhibitionist
+При появі: додати 3 «Фото оголеної» в колоду суперника, потім гравці беруть по 3 карти.
+Title New Clothes
+Новий одяг
+Text New Clothes
+При взятті: -3 до грошей, взяти карту, і суперник отримує +3 до слави, потім видалити цю карту з гри.
+Title Nude Photos
+Фото оголеної
+Text Nude Photos
+При взятті: -4 до слави, взяти карту, і суперник отримує +2 до грошей, потім видалити цю карту з гри.
+Title Walkies
+Прогулянка
+Text Walkies
+При розіграші: виберіть улюбленця або ексгібіціоністку з руки, щоб відправити на свою вулицю. +4 дії. Цього ходу Ви можете розігрувати лише улюбленців і ексгібіціоністок.
+Prerequisite Walkies
+Виберіть улюбленця або ексгібіціоністку у Вашій руці.
+Title Peek Performance
+Виступ напоказ
+Text Peek Performance
+При розіграші: гравці беруть по карті. Повторити за кожних 3 видимих ексгібіціоністок.
+Title Unlucky Undresser
+Невдалий роздягальник
+Text Unlucky Undresser
+При появі: додати «Новий одяг» і 2 «Фото оголеної» в колоду суперника.
+Title Lumi
+Lumi
+Text Lumi
+Активація (раз/рівень): +1 дія; гравці розкривають руки, тоді гравець із більшою сумою рівнів отримує славу в розмірі рівня свого клубу.
+Title Public Advertisement
+Публічна реклама
+Text Public Advertisement
+При появі союзниці: +1 до грошей, а суперник отримує +2 до слави.
+Title Tifa
+Tifa
+Text Tifa
+Активація (раз/хід): -3 до грошей; подивіться верхню карту своєї колоди. Можна відправити її на свою вулицю, потім взяти карту.
+Effect Tifa Discard
+SOURCEPLAYER відправляє карту на вулицю і бере карту завдяки Tifa
+Effect Tifa Draw
+SOURCEPLAYER бере карту завдяки Tifa
+ActiveEffect
+Активувати ефект.
+DrawThisCard
+Взяти цю карту.
+SendToStreets
+Відправити на вулицю.
+GroupLatex
+Латекс
+Title Latex Amateur
+Аматорка латексу
+Text Latex Amateur
+Дія добору: +1/+0 (макс. 3 слави). Коли Ви розігруєте карту: установити славу цієї карти на 0.
+Title Suit Polisher
+Полірувальниця костюмів
+Text Suit Polisher
++1 до слави/хід, якщо є союзний вишуканий костюм. Дія добору: +0/+1 (макс. 3 грошей). Коли Ви розігруєте карту: установити гроші цієї карти на 0.
+Title Latex Lover
+Цінитель латексу
+Text Latex Lover
+Дія добору: +1 до грошей за кожну союзницю типу «латекс» (макс. = рівень клубу).
+Title Color Mixer
+Змішувач кольорів
+Text Color Mixer
+При появі: виберіть союзницю без типу «Тягар», тоді отримайте її типи.
+Prerequisite Color Mixer
+Виберіть учасницю зі свого клубу.
+Title Vac-bed Patient
+Пацієнтка вакуумного ліжка
+Text Vac-bed Patient
+Дія добору: +1 до слави і до грошей.
+Title Shine Simp
+Симп блиску
+Text Shine Simp
+Дія добору: гравці втрачають 1 славу за кожну союзницю типу «латекс» (макс. -4).
+Title Latex Drone
+Латексний дрон
+Text Latex Drone
+<F>1684 :: Code 050 :: Statement :: Цей дрон готовий коритися
+Title Encased
+В оболонці
+Text Encased
+Коли Ви розігруєте учасницю, яка не є латексом і не є домінантом: іде.
+Title Condom Suit
+Костюм-презерватив
+Text Exquisite Suit
+Дія добору: +1/-1 (макс. 6/-4). Коли Ви розігруєте учасницю не з латексу: нейтралізувати цю карту.
+Title Latex Nurse
+Латексна медсестра
+Text Latex Nurse
+При появі: виберіть учасницю в руці для скидання, щоб прикликати пацієнтку вакуумного ліжка.
+Prerequisite Latex Nurse
+Виберіть учасницю зі своєї руки.
+Title Exquisite Suit
+Вишуканий костюм
+Text Condom Suit
+Інших учасниць типу «латекс» не можна видалити.
+Title Full Catsuit
+Повний кетсьют
+Text Full Catsuit
+Дія добору: +2/+2 (макс. 13/13), а суперник втрачає 1 славу і 1 одиницю грошей.
+Title Goddess Gleam
+Богиня блиску
+Text Goddess Gleam
+Дія добору: +3/-2 (макс. 18/-10), а суперник втрачає 2 слави.
+Title Polish and Shine
+Полірування і блиск
+Text Polish and Shine
+При розіграші: розіграти 2 випадкових союзниць рівня 3 або нижче, потім +3 до грошей і до слави за кожну розіграну фетишистку або учасницю типу «латекс».
+Title Shiny Parade
+Блискучий парад
+Text Shiny Parade
+При розіграші: взяти карту за кожних 2 союзниць типу «латекс» (макс. 2), потім виконати дію добору.
+Title Intense Training
+Інтенсивне тренування
+Text Intense Training
+При розіграші: +1 дія; виберіть карту шибарі зі своєї вулиці, щоб повернути її в руку.
+Prerequisite Intense Training
+Виберіть карту шибарі зі своєї вулиці.
+Title The Butler
+Дворецький
+Text The Butler
+Суперник може красти, навіть якщо є поліція. Коли суперник розігрує злочинця: він краде 1 одиницю грошей.
+Title Reverse Prayer
+Зворотна молитва
+Text Reverse Prayer
++1 до грошей/хід, якщо Ваша слава 40 або нижче. При появі: виберіть рівень. Ви не можете скидати карти вибраного рівня.
+Effect Reverse Prayer
+Для «Зворотної молитви» вибрано рівень AMOUNT.
+Title Creaking
+Скрип
+Text Creaking
+Триває 6 ходів. Виберіть союзну учасницю типу «латекс», щоб нейтралізувати її. Дія добору: +2 до слави за кожну союзницю типу «латекс» (макс. = рівень клубу * 3).
+Prerequisite Creaking
+Виберіть учасницю типу «латекс» зі свого клубу.
+Your Decks
+Ваші колоди
+Default Decks
+Готові колоди
+Title Plushie
+Плюшева іграшка
+Text Plushie
+При появі: +2 до слави і встановити її гроші рівними кількості союзних плюшевих іграшок (макс. = рівень клубу).
+Title Delta
+Delta
+Text Delta
+Ви перемагаєте, коли союзних плюшевих іграшок 9+. Початок гри: додати 9 плюшевих іграшок у Вашу колоду, якщо в ній 40 карт.
+Title Felix
+Felix
+Text Felix
+При появі: додати випадкову карту гравця до верхніх 6 карт Вашої колоди.
+Title Jae
+Jae
+Text Jae
+Коли союзниця іде (раз/хід): отримайте славу й гроші в розмірі характеристик Jae.
+Title anna
+anna
+Text anna
+Ви бачите верхню карту своєї колоди.
+Play Precon
+Грати готовою колодою
+Title Clare
+Clare, хитра аукціоністка
+Text Clare
+Активація (раз/рівень): +1 дія; виберіть учасницю зі своєї колоди для скидання, потім украсти гроші в розмірі її рівня.
+Title arella
+arella
+Text arella
+При появі: усі союзні сабмісиви, студентки й рабині отримують +0/+1.
+Title Ramona
+Ramona
+Text Ramona
+<F>Я просто звичайна дівчина, яка намагається знайти свій шлях у всесвіті.
+Title Debt Slave
+Боргова рабиня
+Text Debt Slave
+-1 до грошей/хід на рівні 3+. Коли союзниця іде на Вашу вулицю: повернути її в колоду й піти.

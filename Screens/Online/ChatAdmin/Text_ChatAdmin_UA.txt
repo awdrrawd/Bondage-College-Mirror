@@ -114,3 +114,33 @@ GameGGTS
 GGTS‎
 LanguageES
 Іспанська
+RoomNamePlaceholder
+Назва чат-кімнати
+InputDescriptionPlaceholder
+Опис кімнати
+QuickaddAdminHeader
+Швидке додавання
+QuickaddWhitelistHeader
+Швидке додавання
+QuickaddBanHeader
+Швидкий бан
+UploadFailed
+Не вдалося прочитати код кімнати з буфера обміну
+TitleCreate
+Створити кімнату
+TitleEdit
+Налаштування кімнати
+CreatingRoom
+Створення чат-кімнати…
+ResponseChatRoomCreated
+Кімнату створено, приєднання...
+BackgroundPrevious
+Попередній фон
+BackgroundNext
+Наступний фон
+MapModeHeader
+Мапа
+GameModeHeader
+Гра
+GamePrison
+Пандора

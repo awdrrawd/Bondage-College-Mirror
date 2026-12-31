@@ -1,0 +1,88 @@
+(She looks at you and giggles.)  Did you annoy one of the teachers?
+(Вона дивиться на Вас і хихоче.) Ви роздратували когось із викладачок?
+(She gives you a curious look.)  Aren't you cold?  Go get some clothes before a teacher comes.
+(Вона кидає на Вас допитливий погляд.) Вам не холодно? Ідіть візьміть одяг, поки не прийшла викладачка.
+Hello fellow student.  I hope you're doing well.
+Вітаю, колего. Сподіваюся, у Вас усе добре.
+Hello there.  Welcome to our college.
+Вітаю. Ласкаво просимо до нашого коледжу.
+Who are you?
+Хто Ви?
+I'm DialogCharacterName.  I study at the college.
+Я DialogCharacterName. Я навчаюся в коледжі.
+Why are you here?
+Чому Ви тут?
+I'm waiting for my bus.
+Я чекаю на свій автобус.
+I'm a student here.
+Я тут студентка.
+You should wear your uniform then.  They won't let you in without it, some shoes and socks.
+Тоді Вам слід надягти форму. Без неї, туфель і шкарпеток Вас не пустять.
+Can I go inside?
+Чи можна мені зайти всередину?
+Absolutely.  Just beep security, they will open the gate for you.
+Звісно. Просто надішліть гудок охороні, вони відчинять Вам браму.
+I don't think they will let you in dressed like that.  Get your school uniform, some shoes and socks.
+Не думаю, що Вас пустять у такому вигляді. Візьміть шкільну форму, туфлі й шкарпетки.
+Can I use the tennis court?
+Чи можу я скористатися тенісним кортом?
+Sure, you're already dressed up to play.
+Звісно, Ви вже вбрані для гри.
+You can, but only if you're wearing a tennis outfit and some sneakers.
+Можете, але лише якщо на Вас тенісний костюм і кеди.
+Tell me about the college.
+Розкажіть мені про коледж.
+Sure.  What would you like to know?
+Звісно. Що б Ви хотіли дізнатися?
+Can I tie you up?
+Чи можу я Вас зв'язати?
+(She takes a step back.)  What?  Are you some kind of pervert?
+(Вона відступає на крок.) Що? Ви якась збоченка?
+I need to go.  (Leave her.)
+Мені треба йти. (Залишити її.)
+Who studies here?
+Хто тут навчається?
+It's a girl only college.  There's only women, both students and teachers.
+Це коледж лише для дівчат. Там тільки жінки — і студентки, і викладачки.
+Is it expensive?
+Це дорого?
+My family is paying so I'm not sure.  I've heard that it's pretty expensive.
+Платить моя родина, тож я не певна. Я чула, що це досить дорого.
+What is the required uniform?
+Яка потрібна форма?
+Students must wear ties, a skirt like mine and high leg socks.  Also, nothing too exotic will be accepted.
+Студентки мають носити краватки, спідницю, як у мене, і високі гольфи. Крім того, нічого надто екзотичного не приймуть.
+Can I get a college uniform?
+Чи можу я отримати форму коледжу?
+These uniforms are expensive and we can get punished if we lose them.  Try your luck with another student that knows you better.
+Ця форма дорога, і нас можуть покарати, якщо ми її загубимо. Спробуйте щастя з іншою студенткою, яка знає Вас краще.
+How can I go in the teacher's lounge?
+Як мені потрапити до вчительської?
+Students are not allowed in there.  You'll need a key for that and they only give them to teachers.
+Студенткам туди не можна. Для цього потрібен ключ, і їх дають лише викладачкам.
+The place looks pretty old.
+Місце виглядає доволі старим.
+Yeah, both the buildings and teaching methods are outdated.  It's very strict.
+Так, і будівлі, і методи навчання застарілі. Тут дуже суворо.
+Can I take classes?
+Чи можу я відвідувати заняття?
+Why are you asking me that?  Sure, go inside and get to your classes.
+Чому Ви питаєте про це в мене? Звісно, заходьте й ідіть на свої заняття.
+You could register for the next semester if you have the required papers.  It's only in a few months.
+Ви можете зареєструватися на наступний семестр, якщо маєте потрібні папери. Це лише за кілька місяців.
+Thanks for your time.
+Дякую, що приділили мені час.
+No problem.  Is there anything else you want?
+Немає за що. Хочете ще щось?
+I was kidding.
+Я жартувала.
+(She frowns.)  Yeah, alright.  Is there anything else you want?
+(Вона хмуриться.) Так, гаразд. Хочете ще щось?
+I'm serious.  I want to tie you up.
+Я серйозно. Я хочу Вас зв’язати.
+(She pushes you back.)  No!  I don't know you!  Go away now or I'll call security.
+(Вона відштовхує Вас.) Ні! Я Вас не знаю! Ідіть зараз же, інакше я викличу охорону.
+Go away!  I'm not speaking with you anymore.
+Ідіть геть! Я більше з Вами не розмовляю.
+(Leave her.)
+(Залишити її.)

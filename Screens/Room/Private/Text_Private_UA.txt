@@ -1,0 +1,36 @@
+RentalDay
+В оренді на день
+AsylumDay
+У психіатричній лікарні на день
+Brainwash3Day
+На допиті
+InBed
+У Вашому ліжку
+OrgasmComing
+Наближається оргазм!
+OrgasmResist
+Опирайтеся!
+OrgasmTryResist
+Спробуйте опиратися
+OrgasmSurrender
+Здатися
+OrgasmRecovering
+Відновлення після оргазму...
+Exit
+Повернутися до головного залу
+Kneel
+На коліна / Встати
+Shop
+Продавець приватних кімнат
+Dress
+Переодягтися
+Wardrobe
+Ваш гардероб
+Bed
+Лягти на своє ліжко
+Next
+Наступні четверо друзів
+MainHallBackground
+Обрати фон головного залу
+PrivateRoomBackground
+Обрати фон приватної кімнати

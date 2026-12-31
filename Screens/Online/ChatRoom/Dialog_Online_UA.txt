@@ -48,7 +48,7 @@
 (Взаємодії GGTS.)
 ###_NPC
 (As a nurse, you can program GGTS for DialogCharacterPossessive specific needs.)
-(As a nurse, you can program GGTS for DialogCharacterPossessive specific needs.)
+(Як медсестра, Ви можете запрограмувати GGTS під особливі потреби DialogCharacterPossessive.)
 ###_PLAYER
 (Leave this menu.)
 (Покинути це меню.)
@@ -62,125 +62,116 @@
 (Прибрати з білого списку.)
 ###_NPC
 (This member is no longer on your item permission whitelist.)
-(This member is no longer on your item permission whitelist.)
+(Цей учасник більше не у Вашому білому списку дозволів для предметів.)
 ###_PLAYER
 (Add to item blacklist.)
-(Add to item blacklist.)
+(Додати до чорного списку.)
 ###_NPC
 (This member is now on your item permission blacklist.  DialogCharacterSubject will have less access to restrain or free you.)
-(This member is now on your item permission blacklist.  DialogCharacterSubject will have less access to restrain or free you.)
+(Цей учасник тепер у Вашому чорному списку дозволів для предметів. DialogCharacterSubject матиме менше змоги зв’язувати або звільняти Вас.)
 ###_PLAYER
 (Remove from item blacklist.)
-(Remove from item blacklist.)
+(Прибрати з чорного списку.)
 ###_NPC
 (This member is no longer on your item permission blacklist.)
-(This member is no longer on your item permission blacklist.)
-###_PLAYER
-(Add to friendlist.)
-(Add to friendlist.)
+(Цей учасник більше не у Вашому чорному списку дозволів для предметів.)
 ###_NPC
 (This member is considered to be a friend by you.  DialogCharacterSubject must also add you on DialogCharacterPossessive friendlist to be able to find each other.)
-(This member is considered to be a friend by you.  DialogCharacterSubject must also add you on DialogCharacterPossessive friendlist to be able to find each other.)
+(Ви вважаєте цього учасника другом. DialogCharacterSubject також має додати Вас до DialogCharacterPossessive списку друзів, щоб Ви могли знайти одне одного.)
 ###_PLAYER
 (Remove from friendlist.)
-(Remove from friendlist.)
+(Прибрати зі списку друзів.)
 ###_NPC
 (This member is not longer considered to be a friend by you.)
-(This member is not longer considered to be a friend by you.)
+(Ви більше не вважаєте цього учасника другом.)
 ###_PLAYER
 (Ghost and ignore DialogCharacterObject.)
-(Ghost and ignore DialogCharacterObject.)
+(Зробити привидом та ігнорувати DialogCharacterObject.)
 ###_NPC
 (This member is now ghosted and ignored by you.  Nothing DialogCharacterSubject says or does will appear in your chat log.)
-(This member is now ghosted and ignored by you.  Nothing DialogCharacterSubject says or does will appear in your chat log.)
+(Ви тепер ігноруєте цього учасника як привида. Нічого з того, що DialogCharacterSubject каже чи робить, не з’явиться у Вашому журналі чату.)
 ###_PLAYER
 (Stop ghosting DialogCharacterObject.)
-(Stop ghosting DialogCharacterObject.)
+(Перестати ігнорувати DialogCharacterObject як привида.)
 ###_NPC
 (This member is no longer ghosted by you.  You will see what DialogCharacterSubject says or does in your chat log.)
-(This member is no longer ghosted by you.  You will see what DialogCharacterSubject says or does in your chat log.)
+(Цей учасник більше не є для Вас привидом. У журналі чату Ви бачитимете, що DialogCharacterSubject каже чи робить.)
 ###_PLAYER
 (Manage Ownership & Lovership)
-(Manage Ownership & Lovership)
+(Керувати власністю та коханням)
 ###_NPC
 (You can ask DialogCharacterObject to become your lover or submissive or advance the relationship.)
-(You can ask DialogCharacterObject to become your lover or submissive or advance the relationship.)
+(Ви можете попросити DialogCharacterObject стати Вашим коханим/коханою чи сабмісивом або перейти до наступного етапу стосунків.)
 ###_PLAYER
 (Owner rules, restrictions & punishments.)
-(Owner rules, restrictions & punishments.)
+(Правила, обмеження та покарання власника.)
 ###_NPC
 (Select the owner rule, restriction or punishment that you want to enforce.)
-(Select the owner rule, restriction or punishment that you want to enforce.)
+(Оберіть правило, обмеження чи покарання власника, яке хочете застосувати.)
 ###_PLAYER
 (Lover rules, restrictions & punishments.)
-(Lover rules, restrictions & punishments.)
+(Правила, обмеження та покарання коханого/коханої.)
 ###_NPC
 (Select the lover rule, restriction or punishment that you want to enforce on your lover.)
-(Select the lover rule, restriction or punishment that you want to enforce on your lover.)
+(Оберіть правило, обмеження чи покарання, яке хочете застосувати до Вашого коханого/Вашої коханої.)
 ###_PLAYER
 (Give DialogCharacterObject the money envelope.)
-(Give DialogCharacterObject the money envelope.)
+(Віддати DialogCharacterObject конверт із грошима.)
 (Offer DialogCharacterObject a trial period to become your submissive.)
-(Offer DialogCharacterObject a trial period to become your submissive.)
+(Запропонувати DialogCharacterObject випробувальний термін, щоб стати Вашим сабмісивом.)
 ###_NPC
 (The request was sent.  DialogCharacterSubject must accept for the trial period to start.)
-(The request was sent.  DialogCharacterSubject must accept for the trial period to start.)
+(Запит надіслано. DialogCharacterSubject має прийняти його, щоб випробувальний термін почався.)
 ###_PLAYER
 (Accept a trial period to become DialogCharacterPossessive submissive.)
-(Accept a trial period to become DialogCharacterPossessive submissive.)
+(Погодитися на випробувальний термін і стати DialogCharacterPossessive сабмісивом.)
 (Offer DialogCharacterObject to end the trial and be fully collared.)
-(Offer DialogCharacterObject to end the trial and be fully collared.)
-###_NPC
-(There's a $100 fee to prepare the ceremony and get DialogCharacterObject a slave collar.  Will you pay now?)
-(There's a $100 fee to prepare the ceremony and get DialogCharacterObject a slave collar.  Will you pay now?)
+(Запропонувати DialogCharacterObject завершити випробувальний термін і отримати рабський ошийник.)
 ###_PLAYER
 (Accept DialogCharacterObject collar and begin the ceremony.)
-(Accept DialogCharacterObject collar and begin the ceremony.)
+(Прийняти DialogCharacterObject ошийник і почати церемонію.)
 (Ask DialogCharacterObject to be your girlfriend.)
-(Ask DialogCharacterObject to be your girlfriend.)
+(Попросити DialogCharacterObject стати Вашою дівчиною.)
 ###_NPC
 (The request has been sent.  DialogCharacterSubject must accept it to start dating you.)
-(The request has been sent.  DialogCharacterSubject must accept it to start dating you.)
+(Запит надіслано. DialogCharacterSubject має прийняти його, щоб почати зустрічатися з Вами.)
 ###_PLAYER
 (Accept to be DialogCharacterPossessive girlfriend.)
-(Accept to be DialogCharacterPossessive girlfriend.)
+(Погодитися стати DialogCharacterPossessive дівчиною.)
 (Offer DialogCharacterObject to become your fiancée.)
-(Offer DialogCharacterObject to become your fiancée.)
+(Запропонувати DialogCharacterObject стати Вашою нареченою.)
 ###_NPC
 (The request has been sent.  DialogCharacterSubject must accept it to become your fiancée.)
-(The request has been sent.  DialogCharacterSubject must accept it to become your fiancée.)
+(Запит надіслано. DialogCharacterSubject має прийняти його, щоб стати Вашою нареченою.)
 ###_PLAYER
 (Accept DialogCharacterObject proposal of engagement.)
-(Accept DialogCharacterObject proposal of engagement.)
+(Прийняти DialogCharacterObject пропозицію заручин.)
 (Offer DialogCharacterObject to marry each other.)
-(Offer DialogCharacterObject to marry each other.)
-###_NPC
-(There's a $100 fee asked of both sides for the wedding.  Will you pay now?)
-(There's a $100 fee asked of both sides for the wedding.  Will you pay now?)
+(Запропонувати DialogCharacterObject одружитися.)
 ###_PLAYER
 (Accept DialogCharacterObject proposal and become DialogCharacterPossessive wife.)
-(Accept DialogCharacterObject proposal and become DialogCharacterPossessive wife.)
+(Прийняти DialogCharacterObject пропозицію і стати DialogCharacterPossessive дружиною.)
 (Release DialogCharacterObject from the slave bond.)
-(Release DialogCharacterObject from the slave bond.)
+(Звільнити DialogCharacterObject від рабських уз.)
 ###_NPC
 (Are you sure you want to release DialogCharacterObject? THIS ACTION IS NOT REVERSIBLE!)
-(Are you sure you want to release DialogCharacterObject? THIS ACTION IS NOT REVERSIBLE!)
+(Ви впевнені, що хочете звільнити DialogCharacterObject? ЦЮ ДІЮ НЕ МОЖНА СКАСУВАТИ!)
 ###_PLAYER
 (Tell DialogCharacterObject you want to break up.)
-(Tell DialogCharacterObject you want to break up.)
+(Сказати DialogCharacterObject, що хочете розійтися.)
 ###_NPC
 (Are you sure you want to break up with DialogCharacterObject? THIS ACTION IS NOT REVERSIBLE!)
-(Are you sure you want to break up with DialogCharacterObject? THIS ACTION IS NOT REVERSIBLE!)
+(Ви впевнені, що хочете розійтися з DialogCharacterObject? ЦЮ ДІЮ НЕ МОЖНА СКАСУВАТИ!)
 ###_PLAYER
 (Back)
 (Назад)
 (Yes, I want to permanently break the ownership!)
-(Yes, I want to permanently break the ownership!)
+(Так, я хочу назавжди розірвати контракт власності!)
 ###_NPC
 (The ownership has been broken.)
 (Контракт власності було розірвано.)
 (The submissive must not be wearing any collar to complete this action.)
-(The submissive must not be wearing any collar to complete this action.)
+(Щоб виконати цю дію, на сабмісиві не має бути жодного ошийника.)
 ###_PLAYER
 (Cancel)
 (Скасувати)
@@ -189,543 +180,558 @@
 (Головне меню)
 ###_PLAYER
 (Yes, I want to break up with DialogCharacterObject.)
-(Yes, I want to break up with DialogCharacterObject.)
+(Так, я хочу розійтися з DialogCharacterObject.)
 ###_NPC
 (Your love relation is now over.)
-(Your love relation is now over.)
-###_PLAYER
-(Pay $100 for the collaring ceremony.)
-(Pay $100 for the collaring ceremony.)
+(Ваші любовні стосунки завершено.)
 ###_NPC
 (You pay and prepare the ceremony.  A maid brings a slave collar, DialogCharacterSubject must accept it to complete the collaring.)
-(You pay and prepare the ceremony.  A maid brings a slave collar, DialogCharacterSubject must accept it to complete the collaring.)
+(Ви платите й готуєте церемонію. Покоївка приносить рабський ошийник, DialogCharacterSubject має прийняти його, щоб завершити надягання ошийника.)
 ###_PLAYER
 (Refuse to pay.)
-(Refuse to pay.)
-(Pay $100 for the wedding.)
-(Pay $100 for the wedding.)
+(Відмовитися платити.)
 ###_NPC
 (You pay and ask DialogCharacterObject to marry you. You wait for DialogCharacterPossessive answer.)
-(You pay and ask DialogCharacterObject to marry you. You wait for DialogCharacterPossessive answer.)
+(Ви платите й просите DialogCharacterObject одружитися з Вами. Ви чекаєте на DialogCharacterPossessive відповідь.)
 ###_PLAYER
 (Back to main menu.)
-(Back to main menu.)
+(Повернутися до головного меню.)
 ###_NPC
 (Main menu.)
-(Main menu.)
+(Головне меню.)
 ###_PLAYER
 (Look at free drinks.)
-(Look at free drinks.)
+(Переглянути безкоштовні напої.)
 ###_NPC
 (Free drinks menu.)
-(Free drinks menu.)
+(Меню безкоштовних напоїв.)
 ###_PLAYER
 (Look at regular drinks.)
-(Look at regular drinks.)
+(Переглянути звичайні напої.)
 ###_NPC
 (Regular drinks menu.)
-(Regular drinks menu.)
+(Меню звичайних напоїв.)
 ###_PLAYER
 (Look at shared drinks.)
-(Look at shared drinks.)
+(Переглянути спільні напої.)
 ###_NPC
 (Shared drinks menu.)
-(Shared drinks menu.)
+(Меню спільних напоїв.)
 ###_PLAYER
 (Look at hot drinks.)
-(Look at hot drinks.)
+(Переглянути гарячі напої.)
 ###_NPC
 (Hot drinks menu.)
-(Hot drinks menu.)
+(Меню гарячих напоїв.)
 ###_PLAYER
 (Get a free glass of water.)
-(Get a free glass of water.)
+(Взяти безкоштовну склянку води.)
 (Get a free orange juice.)
-(Get a free orange juice.)
+(Взяти безкоштовний апельсиновий сік.)
 (Get a free beer.)
-(Get a free beer.)
+(Взяти безкоштовне пиво.)
 (Get a free glass of wine.)
-(Get a free glass of wine.)
+(Взяти безкоштовний келих вина.)
 (Back to drink options.)
-(Back to drink options.)
+(Повернутися до варіантів напоїв.)
 ###_NPC
 (Drink options.)
-(Drink options.)
+(Варіанти напоїв.)
 ###_PLAYER
-(Get a $5 Virgin Mojito.)
-(Get a $5 Virgin Mojito.)
-(Get a $5 Margarita.)
-(Get a $5 Margarita.)
-(Get a $5 glass of Whiskey.)
-(Get a $5 glass of Whiskey.)
-(Get a $5 glass of Champagne.)
-(Get a $5 glass of Champagne.)
-(Get a $10 jug of Sicilian Lemonade for everyone.)
-(Get a $10 jug of Sicilian Lemonade for everyone.)
-(Get a $10 round of shooters for everyone.)
-(Get a $10 round of shooters for everyone.)
-(Get a $10 jug of Sex on the Beach for everyone.)
-(Get a $10 jug of Sex on the Beach for everyone.)
-(Get a $10 beer pitcher for everyone.)
-(Get a $10 beer pitcher for everyone.)
 (Get a free tea.)
-(Get a free tea.)
+(Взяти безкоштовний чай.)
 (Get a free coffee.)
-(Get a free coffee.)
-(Get a $5 hot chocolate.)
-(Get a $5 hot chocolate.)
-(Get a $5 espresso.)
-(Get a $5 espresso.)
-(Get a $5 cappuccino.)
-(Get a $5 cappuccino.)
+(Взяти безкоштовну каву.)
 (Call the maids to escort DialogCharacterObject out of the room.)
-(Call the maids to escort DialogCharacterObject out of the room.)
+(Покликати покоївок, щоб вивести DialogCharacterObject з кімнати.)
 (Ban DialogCharacterObject from the room.)
-(Ban DialogCharacterObject from the room.)
+(Забанити DialogCharacterObject у кімнаті.)
 (Move Character.)
-(Move Character.)
+(Перемістити персонажа.)
 ###_NPC
 (Move started.)
-(Move started.)
+(Переміщення розпочато.)
 ###_PLAYER
 (Promote DialogCharacterObject as room administrator.)
-(Promote DialogCharacterObject as room administrator.)
+(Підвищити DialogCharacterObject до адміністратора кімнати.)
 (Demote DialogCharacterObject from room administration.)
-(Demote DialogCharacterObject from room administration.)
+(Зняти DialogCharacterObject з посади адміністратора кімнати.)
 (Add DialogCharacterObject to the room whitelist.)
 (Додайте DialogCharacterObject до білого списку кімнати.)
 (Remove DialogCharacterObject from the room whitelist.)
 (Видалити DialogCharacterObject з білого списку кімнати.)
 (Whisper to DialogCharacterObject.)
-(Whisper to DialogCharacterObject.)
+(Шепотіти DialogCharacterObject.)
 (Stop whispering to DialogCharacterObject.)
-(Stop whispering to DialogCharacterObject.)
+(Припинити шепотіти DialogCharacterObject.)
 (Hold on to DialogCharacterPossessive leash.)
-(Hold on to DialogCharacterPossessive leash.)
+(Узяти DialogCharacterPossessive повідець.)
 (Let go of DialogCharacterPossessive leash.)
-(Let go of DialogCharacterPossessive leash.)
+(Відпустити DialogCharacterPossessive повідець.)
 (Help DialogCharacterObject stand.)
-(Help DialogCharacterObject stand.)
+(Допомогти DialogCharacterObject встати.)
 ###_NPC
 (You help DialogCharacterObject up on DialogCharacterPossessive feet.)
-(You help DialogCharacterObject up on DialogCharacterPossessive feet.)
+(Ви допомагаєте DialogCharacterObject стати на DialogCharacterPossessive ноги.)
 ###_PLAYER
 (Help DialogCharacterObject kneel.)
-(Help DialogCharacterObject kneel.)
+(Допомогти DialogCharacterObject стати на коліна.)
 ###_NPC
 (You help DialogCharacterObject down on DialogCharacterPossessive knees.)
-(You help DialogCharacterObject down on DialogCharacterPossessive knees.)
+(Ви допомагаєте DialogCharacterObject опуститися на DialogCharacterPossessive коліна.)
 ###_PLAYER
 (Help DialogCharacterObject to struggle free.)
-(Help DialogCharacterObject to struggle free.)
+(Допомогти DialogCharacterObject виборсатися.)
 (Take a photo of both of you.)
-(Take a photo of both of you.)
+(Сфотографувати Вас обох.)
 (Lend DialogCharacterObject some lockpicks.)
-(Lend DialogCharacterObject some lockpicks.)
+(Позичити DialogCharacterObject відмички.)
 ###_NPC
 (You give DialogCharacterObject some lockpicks to struggle out with until DialogCharacterSubject leaves the room)
-(You give DialogCharacterObject some lockpicks to struggle out with until DialogCharacterSubject leaves the room)
+(Ви даєте DialogCharacterObject відмички, щоб виборсатися, доки DialogCharacterSubject не покине кімнату)
 ###_PLAYER
 (Give DialogCharacterObject a spare key to your locks.)
-(Give DialogCharacterObject a spare key to your locks.)
+(Дати DialogCharacterObject запасний ключ від Ваших замків.)
 ###_NPC
 (You give DialogCharacterObject an extra key to your private padlocks)
-(You give DialogCharacterObject an extra key to your private padlocks)
+(Ви даєте DialogCharacterObject додатковий ключ від Ваших приватних навісних замків)
 ###_PLAYER
 (Hand over the keys to your locks.)
-(Hand over the keys to your locks.)
+(Віддати ключі від Ваших замків.)
 ###_NPC
 (You give DialogCharacterObject the keys to your private padlocks)
-(You give DialogCharacterObject the keys to your private padlocks)
+(Ви даєте DialogCharacterObject ключі від Ваших приватних навісних замків)
 ###_PLAYER
 (Stop her chat room struggles.)
-(Stop her chat room struggles.)
+(Зупинити її спроби виборсатися в кімнаті чату.)
 (Spin the Wheel of Fortune.)
-(Spin the Wheel of Fortune.)
+(Крутити Колесо фортуни.)
 (Force DialogCharacterObject to spin your Wheel of Fortune.)
-(Force DialogCharacterObject to spin your Wheel of Fortune.)
+(Змусити DialogCharacterObject крутити Ваше Колесо фортуни.)
 ###_NPC
 (DialogCharacterSubject will be required to spin your Wheel of Fortune.)
-(DialogCharacterSubject will be required to spin your Wheel of Fortune.)
+(DialogCharacterSubject має крутити Ваше Колесо фортуни.)
 ###_PLAYER
 (Generate a new GGTS task.)
-(Generate a new GGTS task.)
+(Створити нове завдання GGTS.)
 (Give DialogCharacterObject a five minutes pause.)
-(Give DialogCharacterObject a five minutes pause.)
+(Дати DialogCharacterObject паузу на п’ять хвилин.)
 (Slow pace for GGTS demands.)
-(Slow pace for GGTS demands.)
+(Повільний темп вимог GGTS.)
 (Normal pace for GGTS demands.)
-(Normal pace for GGTS demands.)
+(Звичайний темп вимог GGTS.)
 (Fast pace for GGTS demands.)
-(Fast pace for GGTS demands.)
+(Швидкий темп вимог GGTS.)
 (Wardrobe access.)
-(Wardrobe access.)
+(Доступ до гардеробу.)
 ###_NPC
 (Select DialogCharacterPossessive wardrobe access.)
-(Select DialogCharacterPossessive wardrobe access.)
+(Оберіть DialogCharacterPossessive доступ до гардеробу.)
 ###_PLAYER
 (Owner presence rules.)
-(Owner presence rules.)
+(Правила присутності власника.)
 ###_NPC
 (Select the rules that will be enforced when you two are in the same room.)
-(Select the rules that will be enforced when you two are in the same room.)
+(Оберіть правила, які діятимуть, коли Ви двоє в одній кімнаті.)
 ###_PLAYER
 (Key and locks restrictions.)
-(Key and locks restrictions.)
+(Обмеження на ключі та замки.)
 ###_NPC
 (Select DialogCharacterPossessive restrictions for keys and locks.)
-(Select DialogCharacterPossessive restrictions for keys and locks.)
+(Оберіть DialogCharacterPossessive обмеження для ключів і замків.)
 ###_PLAYER
 (Remote restrictions.)
-(Remote restrictions.)
+(Обмеження на пульти.)
 ###_NPC
 (Select DialogCharacterPossessive restrictions for remotes.)
-(Select DialogCharacterPossessive restrictions for remotes.)
+(Оберіть DialogCharacterPossessive обмеження для пультів.)
 ###_PLAYER
 (Timed cell, GGTS and forced labor.)
-(Timed cell, GGTS and forced labor.)
+(Камера з таймером, GGTS і примусова праця.)
 ###_NPC
 (You can send DialogCharacterObject to a timed cell, the Good Girl Training System or force DialogCharacterObject to serve drinks and get DialogCharacterPossessive salary.)
-(You can send DialogCharacterObject to a timed cell, the Good Girl Training System or force DialogCharacterObject to serve drinks and get DialogCharacterPossessive salary.)
+(Ви можете відправити DialogCharacterObject до камери з таймером, до Системи тренування Гарної дівчинки або змусити DialogCharacterObject подавати напої й отримувати DialogCharacterPossessive зарплату.)
 ###_PLAYER
 (Collar and nickname options.)
-(Collar and nickname options.)
+(Параметри ошийника та псевдоніма.)
 ###_NPC
 (Select the option.)
-(Select the option.)
+(Оберіть варіант.)
 ###_PLAYER
 (Advanced rules.)
-(Advanced rules.)
+(Просунуті правила.)
 ###_NPC
 (Select the advanced rule to configure.)
-(Select the advanced rule to configure.)
+(Оберіть просунуте правило для налаштування.)
 ###_PLAYER
 (Allow DialogCharacterObject wardrobe access.)
-(Allow DialogCharacterObject wardrobe access.)
+(Дозволити DialogCharacterObject доступ до гардеробу.)
 ###_NPC
 (DialogCharacterSubject can now access DialogCharacterPossessive wardrobe and change clothes.)
-(DialogCharacterSubject can now access DialogCharacterPossessive wardrobe and change clothes.)
+(Тепер DialogCharacterSubject має доступ до DialogCharacterPossessive гардеробу і може змінювати одяг.)
 ###_PLAYER
 (Block DialogCharacterObject wardrobe for 1 hour.)
-(Block DialogCharacterObject wardrobe for 1 hour.)
+(Заблокувати DialogCharacterObject доступ до гардеробу на 1 годину.)
 ###_NPC
 (DialogCharacterSubject wardrobe access will be blocked for the next hour.)
-(DialogCharacterSubject wardrobe access will be blocked for the next hour.)
+(DialogCharacterSubject не матиме доступу до гардеробу протягом наступної години.)
 ###_PLAYER
 (Block DialogCharacterObject wardrobe for 1 day.)
-(Block DialogCharacterObject wardrobe for 1 day.)
+(Заблокувати DialogCharacterObject доступ до гардеробу на 1 день.)
 ###_NPC
 (DialogCharacterSubject wardrobe access will be blocked for the next day.)
-(DialogCharacterSubject wardrobe access will be blocked for the next day.)
+(DialogCharacterSubject не матиме доступу до гардеробу протягом наступного дня.)
 ###_PLAYER
 (Block DialogCharacterObject wardrobe for 1 week.)
-(Block DialogCharacterObject wardrobe for 1 week.)
+(Заблокувати DialogCharacterObject доступ до гардеробу на 1 тиждень.)
 ###_NPC
 (DialogCharacterSubject wardrobe access will be blocked for the next week.)
-(DialogCharacterSubject wardrobe access will be blocked for the next week.)
+(DialogCharacterSubject не матиме доступу до гардеробу протягом наступного тижня.)
 ###_PLAYER
 (Block DialogCharacterObject wardrobe until you allow it.)
-(Block DialogCharacterObject wardrobe until you allow it.)
+(Заблокувати DialogCharacterObject доступ до гардеробу, доки Ви не дозволите.)
 ###_NPC
 (DialogCharacterSubject wardrobe access will be blocked until you allow it again.)
-(DialogCharacterSubject wardrobe access will be blocked until you allow it again.)
+(DialogCharacterSubject не матиме доступу до гардеробу, доки Ви знову не дозволите.)
 ###_PLAYER
 (Back to rules.)
-(Back to rules.)
+(Повернутися до правил.)
 (☑ Forbid DialogCharacterObject from talking.)
-(☑ Forbid DialogCharacterObject from talking.)
+(☑ Заборонити DialogCharacterObject говорити.)
 ###_NPC
 (DialogCharacterSubject will now be able to talk when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject will now be able to talk when DialogCharacterSubject's in the same room as you.)
+(Тепер DialogCharacterSubject зможе говорити, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☐ Forbid DialogCharacterObject from talking.)
-(☐ Forbid DialogCharacterObject from talking.)
+(☐ Заборонити DialogCharacterObject говорити.)
 ###_NPC
 (DialogCharacterSubject won't be able to talk when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject won't be able to talk when DialogCharacterSubject's in the same room as you.)
+(DialogCharacterSubject не зможе говорити, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☑ Forbid DialogCharacterObject from emoting.)
-(☑ Forbid DialogCharacterObject from emoting.)
+(☑ Заборонити DialogCharacterObject виражати емоції.)
 ###_NPC
 (DialogCharacterSubject will now be able to emote when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject will now be able to emote when DialogCharacterSubject's in the same room as you.)
+(Тепер DialogCharacterSubject зможе виражати емоції, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☐ Forbid DialogCharacterObject from emoting.)
-(☐ Forbid DialogCharacterObject from emoting.)
+(☐ Заборонити DialogCharacterObject виражати емоції.)
 ###_NPC
 (DialogCharacterSubject won't be able to emote when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject won't be able to emote when DialogCharacterSubject's in the same room as you.)
+(DialogCharacterSubject не зможе виражати емоції, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☑ Forbid DialogCharacterObject from whispering.)
-(☑ Forbid DialogCharacterObject from whispering.)
+(☑ Заборонити DialogCharacterObject шепотіти.)
 ###_NPC
 (DialogCharacterSubject can now whisper to anyone when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject can now whisper to anyone when DialogCharacterSubject's in the same room as you.)
+(Тепер DialogCharacterSubject може шепотіти будь-кому, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☐ Forbid DialogCharacterObject from whispering.)
-(☐ Forbid DialogCharacterObject from whispering.)
+(☐ Заборонити DialogCharacterObject шепотіти.)
 ###_NPC
 (DialogCharacterSubject won't be able to whisper to someone else when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject won't be able to whisper to someone else when DialogCharacterSubject's in the same room as you.)
+(DialogCharacterSubject не зможе шепотіти комусь іншому, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☑ Forbid DialogCharacterObject from changing pose.)
-(☑ Forbid DialogCharacterObject from changing pose.)
+(☑ Заборонити DialogCharacterObject змінювати позу.)
 ###_NPC
 (DialogCharacterSubject will now be able to change DialogCharacterPossessive pose when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject will now be able to change DialogCharacterPossessive pose when DialogCharacterSubject's in the same room as you.)
+(Тепер DialogCharacterSubject зможе змінювати DialogCharacterPossessive позу, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☐ Forbid DialogCharacterObject from changing pose.)
-(☐ Forbid DialogCharacterObject from changing pose.)
+(☐ Заборонити DialogCharacterObject змінювати позу.)
 ###_NPC
 (DialogCharacterSubject won't be able to change DialogCharacterPossessive pose when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject won't be able to change DialogCharacterPossessive pose when DialogCharacterSubject's in the same room as you.)
+(DialogCharacterSubject не зможе змінювати DialogCharacterPossessive позу, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☑ Forbid DialogCharacterObject from accessing DialogCharacterSelf.)
-(☑ Forbid DialogCharacterObject from accessing DialogCharacterSelf.)
+(☑ Заборонити DialogCharacterObject взаємодіяти з DialogCharacterSelf.)
 ###_NPC
 (DialogCharacterSubject will now be able to access DialogCharacterSelf when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject will now be able to access DialogCharacterSelf when DialogCharacterSubject's in the same room as you.)
+(Тепер DialogCharacterSubject зможе взаємодіяти з DialogCharacterSelf, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☐ Forbid DialogCharacterObject from accessing DialogCharacterSelf.)
-(☐ Forbid DialogCharacterObject from accessing DialogCharacterSelf.)
+(☐ Заборонити DialogCharacterObject взаємодіяти з DialogCharacterSelf.)
 ###_NPC
 (DialogCharacterSubject won't be able to access DialogCharacterSelf when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject won't be able to access DialogCharacterSelf when DialogCharacterSubject's in the same room as you.)
+(DialogCharacterSubject не зможе взаємодіяти з DialogCharacterSelf, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☑ Forbid DialogCharacterObject from accessing others.)
-(☑ Forbid DialogCharacterObject from accessing others.)
+(☑ Заборонити DialogCharacterObject взаємодіяти з іншими.)
 ###_NPC
 (DialogCharacterSubject will now be able to access other members when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject will now be able to access other members when DialogCharacterSubject's in the same room as you.)
+(Тепер DialogCharacterSubject зможе взаємодіяти з іншими учасниками, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (☐ Forbid DialogCharacterObject from accessing others.)
-(☐ Forbid DialogCharacterObject from accessing others.)
+(☐ Заборонити DialogCharacterObject взаємодіяти з іншими.)
 ###_NPC
 (DialogCharacterSubject won't be able to access other members when DialogCharacterSubject's in the same room as you.)
-(DialogCharacterSubject won't be able to access other members when DialogCharacterSubject's in the same room as you.)
+(DialogCharacterSubject не зможе взаємодіяти з іншими учасниками, коли DialogCharacterSubject в одній кімнаті з Вами.)
 ###_PLAYER
 (Allow DialogCharacterObject to buy keys.)
-(Allow DialogCharacterObject to buy keys.)
+(Дозволити DialogCharacterObject купувати ключі.)
 ###_NPC
 (The store will sell keys to DialogCharacterObject.)
-(The store will sell keys to DialogCharacterObject.)
+(Магазин продаватиме ключі DialogCharacterObject.)
 ###_PLAYER
 (Confiscate DialogCharacterPossessive keys.)
-(Confiscate DialogCharacterPossessive keys.)
+(Конфіскувати DialogCharacterPossessive ключі.)
 ###_NPC
 (DialogCharacterSubject lost all of DialogCharacterPossessive keys.)
-(DialogCharacterSubject lost all of DialogCharacterPossessive keys.)
+(DialogCharacterSubject лишається без усіх ключів DialogCharacterPossessive.)
 ###_PLAYER
 (Block DialogCharacterObject from buying keys.)
-(Block DialogCharacterObject from buying keys.)
+(Заборонити DialogCharacterObject купувати ключі.)
 ###_NPC
 (The store will not sell keys to DialogCharacterObject anymore.)
-(The store will not sell keys to DialogCharacterObject anymore.)
+(Магазин більше не продаватиме ключі DialogCharacterObject.)
 ###_PLAYER
 (Allow DialogCharacterObject to use family keys.)
-(Allow DialogCharacterObject to use family keys.)
+(Дозволити DialogCharacterObject користуватися сімейними ключами.)
 ###_NPC
 (DialogCharacterObject will now be able to use family keys.)
-(DialogCharacterObject will now be able to use family keys.)
+(Тепер DialogCharacterObject зможе користуватися сімейними ключами.)
 ###_PLAYER
 (Block DialogCharacterObject from using family keys.)
-(Block DialogCharacterObject from using family keys.)
+(Заборонити DialogCharacterObject користуватися сімейними ключами.)
 ###_NPC
 (DialogCharacterObject won't be able to use family keys.)
-(DialogCharacterObject won't be able to use family keys.)
+(DialogCharacterObject не зможе користуватися сімейними ключами.)
 ###_PLAYER
 (Allow DialogCharacterObject to use owner/family locks on DialogCharacterSelf.)
-(Allow DialogCharacterObject to use owner/family locks on DialogCharacterSelf.)
+(Дозволити DialogCharacterObject використовувати замки власника та сімейні замки на DialogCharacterSelf.)
 ###_NPC
 (DialogCharacterSubject will be able to use owner & family locks on DialogCharacterSelf.)
-(DialogCharacterSubject will be able to use owner & family locks on DialogCharacterSelf.)
+(DialogCharacterSubject зможе використовувати замки власника та сімейні замки на DialogCharacterSelf.)
 ###_PLAYER
 (Block DialogCharacterObject from using owner/family locks on DialogCharacterSelf.)
-(Block DialogCharacterObject from using owner/family locks on DialogCharacterSelf.)
+(Заборонити DialogCharacterObject використовувати замки власника та сімейні замки на DialogCharacterSelf.)
 ###_NPC
 (DialogCharacterSubject will not be able to use owner & family locks on DialogCharacterSelf anymore.)
-(DialogCharacterSubject will not be able to use owner & family locks on DialogCharacterSelf anymore.)
+(DialogCharacterSubject більше не зможе використовувати замки власника та сімейні замки на DialogCharacterSelf.)
 ###_PLAYER
 (Allow DialogCharacterObject to buy remotes.)
-(Allow DialogCharacterObject to buy remotes.)
+(Дозволити DialogCharacterObject купувати пульти.)
 ###_NPC
 (The store will sell remotes to DialogCharacterObject.)
-(The store will sell remotes to DialogCharacterObject.)
+(Магазин продаватиме пульти DialogCharacterObject.)
 ###_PLAYER
 (Allow DialogCharacterObject to use remotes on DialogCharacterSelf.)
-(Allow DialogCharacterObject to use remotes on DialogCharacterSelf.)
+(Дозволити DialogCharacterObject використовувати пульти на DialogCharacterSelf.)
 ###_NPC
 (DialogCharacterPossessive remotes will work on DialogCharacterObject now.)
-(DialogCharacterPossessive remotes will work on DialogCharacterObject now.)
+(Тепер DialogCharacterPossessive пульти діятимуть на DialogCharacterObject.)
 ###_PLAYER
 (Confiscate DialogCharacterPossessive remotes.)
-(Confiscate DialogCharacterPossessive remotes.)
+(Конфіскувати DialogCharacterPossessive пульти.)
 ###_NPC
 (DialogCharacterSubject lost all of DialogCharacterPossessive remotes.)
-(DialogCharacterSubject lost all of DialogCharacterPossessive remotes.)
+(DialogCharacterSubject лишається без усіх пультів DialogCharacterPossessive.)
 ###_PLAYER
 (Block DialogCharacterObject from buying remotes.)
-(Block DialogCharacterObject from buying remotes.)
+(Заборонити DialogCharacterObject купувати пульти.)
 ###_NPC
 (The store will not sell remotes to DialogCharacterObject anymore.)
-(The store will not sell remotes to DialogCharacterObject anymore.)
+(Магазин більше не продаватиме пульти DialogCharacterObject.)
 ###_PLAYER
 (Block DialogCharacterObject from using remotes on DialogCharacterSelf)
-(Block DialogCharacterObject from using remotes on DialogCharacterSelf)
+(Заборонити DialogCharacterObject використовувати пульти на DialogCharacterSelf)
 ###_NPC
 (DialogCharacterPossessive remotes won't work on DialogCharacterObject anymore.)
-(DialogCharacterPossessive remotes won't work on DialogCharacterObject anymore.)
+(DialogCharacterPossessive пульти більше не діятимуть на DialogCharacterObject.)
 ###_PLAYER
 (Timed cell.)
-(Timed cell.)
+(Камера з таймером.)
 ###_NPC
 (For how long do you want to lock DialogCharacterObject up?  DialogCharacterSubject will be isolated, and you won't be able to unlock DialogCharacterObject.)
-(For how long do you want to lock DialogCharacterObject up?  DialogCharacterSubject will be isolated, and you won't be able to unlock DialogCharacterObject.)
+(На який час хочете замкнути DialogCharacterObject? DialogCharacterSubject буде в ізоляції, і Ви не зможете відімкнути DialogCharacterObject.)
 ###_PLAYER
 (Good Girl Training System.)
-(Good Girl Training System.)
+(Система тренування Гарної дівчинки.)
 ###_NPC
 (How many minutes of Good Girl Training System will DialogCharacterSubject be forced to do?)
-(How many minutes of Good Girl Training System will DialogCharacterSubject be forced to do?)
+(Скільки хвилин Системи тренування Гарної дівчинки DialogCharacterSubject має пройти примусово?)
 ###_PLAYER
 (Force DialogCharacterObject to serve drinks as a maid.)
-(Force DialogCharacterObject to serve drinks as a maid.)
+(Змусити DialogCharacterObject подавати напої як покоївка.)
 ###_NPC
 (DialogCharacterSubject will be sent to the maid quarters to prepare drinks.  You will earn DialogCharacterPossessive salary.)
-(DialogCharacterSubject will be sent to the maid quarters to prepare drinks.  You will earn DialogCharacterPossessive salary.)
+(DialogCharacterSubject вирушить до приміщення покоївок готувати напої. Ви отримуватимете DialogCharacterPossessive зарплату.)
 (DialogCharacterSubject needs to be a maid in the sorority, be able to talk and be able to walk to do that job for you.)
-(DialogCharacterSubject needs to be a maid in the sorority, be able to talk and be able to walk to do that job for you.)
+(DialogCharacterSubject має бути покоївкою в Товаристві покоївок і мати змогу говорити та ходити, щоб виконувати цю роботу для Вас.)
 ###_PLAYER
 (Lock DialogCharacterObject for 5 minutes.)
-(Lock DialogCharacterObject for 5 minutes.)
+(Замкнути DialogCharacterObject на 5 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be isolated and locked up for 5 minutes.)
-(DialogCharacterSubject will be isolated and locked up for 5 minutes.)
+(DialogCharacterSubject буде в ізоляції під замком 5 хвилин.)
 ###_PLAYER
 (Lock DialogCharacterObject for 15 minutes.)
-(Lock DialogCharacterObject for 15 minutes.)
+(Замкнути DialogCharacterObject на 15 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be isolated and locked up for 15 minutes.)
-(DialogCharacterSubject will be isolated and locked up for 15 minutes.)
+(DialogCharacterSubject буде в ізоляції під замком 15 хвилин.)
 ###_PLAYER
 (Lock DialogCharacterObject for 30 minutes.)
-(Lock DialogCharacterObject for 30 minutes.)
+(Замкнути DialogCharacterObject на 30 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be isolated and locked up for 30 minutes.)
-(DialogCharacterSubject will be isolated and locked up for 30 minutes.)
+(DialogCharacterSubject буде в ізоляції під замком 30 хвилин.)
 ###_PLAYER
 (Lock DialogCharacterObject for 60 minutes.)
-(Lock DialogCharacterObject for 60 minutes.)
+(Замкнути DialogCharacterObject на 60 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be isolated and locked up for 60 minutes.)
-(DialogCharacterSubject will be isolated and locked up for 60 minutes.)
+(DialogCharacterSubject буде в ізоляції під замком 60 хвилин.)
 ###_PLAYER
 (Send DialogCharacterObject for 5 minutes.)
-(Send DialogCharacterObject for 5 minutes.)
+(Відправити DialogCharacterObject на 5 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 5 minutes of Good Girl Training System.)
-(DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 5 minutes of Good Girl Training System.)
+(DialogCharacterSubject буде під замком у Психіатричній лікарні, доки DialogCharacterSubject не завершить 5 хвилин Системи тренування Гарної дівчинки.)
 ###_PLAYER
 (Send DialogCharacterObject for 15 minutes.)
-(Send DialogCharacterObject for 15 minutes.)
+(Відправити DialogCharacterObject на 15 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 15 minutes of Good Girl Training System.)
-(DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 15 minutes of Good Girl Training System.)
+(DialogCharacterSubject буде під замком у Психіатричній лікарні, доки DialogCharacterSubject не завершить 15 хвилин Системи тренування Гарної дівчинки.)
 ###_PLAYER
 (Send DialogCharacterObject for 30 minutes.)
-(Send DialogCharacterObject for 30 minutes.)
+(Відправити DialogCharacterObject на 30 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 30 minutes of Good Girl Training System.)
-(DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 30 minutes of Good Girl Training System.)
+(DialogCharacterSubject буде під замком у Психіатричній лікарні, доки DialogCharacterSubject не завершить 30 хвилин Системи тренування Гарної дівчинки.)
 ###_PLAYER
 (Send DialogCharacterObject for 60 minutes.)
-(Send DialogCharacterObject for 60 minutes.)
+(Відправити DialogCharacterObject на 60 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 60 minutes of Good Girl Training System.)
-(DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 60 minutes of Good Girl Training System.)
+(DialogCharacterSubject буде під замком у Психіатричній лікарні, доки DialogCharacterSubject не завершить 60 хвилин Системи тренування Гарної дівчинки.)
 ###_PLAYER
 (Send DialogCharacterObject for 90 minutes.)
-(Send DialogCharacterObject for 90 minutes.)
+(Відправити DialogCharacterObject на 90 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 90 minutes of Good Girl Training System.)
-(DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 90 minutes of Good Girl Training System.)
+(DialogCharacterSubject буде під замком у Психіатричній лікарні, доки DialogCharacterSubject не завершить 90 хвилин Системи тренування Гарної дівчинки.)
 ###_PLAYER
 (Send DialogCharacterObject for 120 minutes.)
-(Send DialogCharacterObject for 120 minutes.)
+(Відправити DialogCharacterObject на 120 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 120 minutes of Good Girl Training System.)
-(DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 120 minutes of Good Girl Training System.)
+(DialogCharacterSubject буде під замком у Психіатричній лікарні, доки DialogCharacterSubject не завершить 120 хвилин Системи тренування Гарної дівчинки.)
 ###_PLAYER
 (Send DialogCharacterObject for 180 minutes.)
-(Send DialogCharacterObject for 180 minutes.)
+(Відправити DialogCharacterObject на 180 хвилин.)
 ###_NPC
 (DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 180 minutes of Good Girl Training System.)
-(DialogCharacterSubject will be locked up in the asylum until DialogCharacterSubject completes 180 minutes of Good Girl Training System.)
+(DialogCharacterSubject буде під замком у Психіатричній лікарні, доки DialogCharacterSubject не завершить 180 хвилин Системи тренування Гарної дівчинки.)
 ###_PLAYER
 (Don't send DialogCharacterObject.)
-(Don't send DialogCharacterObject.)
+(Не відправляти DialogCharacterObject.)
 ###_NPC
 (Select the rule, restriction or punishment that you want to enforce.)
-(Select the rule, restriction or punishment that you want to enforce.)
+(Оберіть правило, обмеження чи покарання, яке хочете застосувати.)
 ###_PLAYER
 (Release DialogCharacterObject from the slave collar.)
-(Release DialogCharacterObject from the slave collar.)
+(Звільнити DialogCharacterObject від рабського ошийника.)
 ###_NPC
 (You remove DialogCharacterPossessive slave collar.)
-(You remove DialogCharacterPossessive slave collar.)
+(Ви знімаєте DialogCharacterPossessive рабський ошийник.)
 ###_PLAYER
 (Give DialogCharacterObject the slave collar.)
-(Give DialogCharacterObject the slave collar.)
+(Дати DialogCharacterObject рабський ошийник.)
 ###_NPC
 (You lock the slave collar back on DialogCharacterObject.)
-(You lock the slave collar back on DialogCharacterObject.)
+(Ви знову замикаєте рабський ошийник на DialogCharacterObject.)
 ###_PLAYER
 (Change or lock DialogCharacterPossessive nickname.)
-(Change or lock DialogCharacterPossessive nickname.)
+(Змінити або заблокувати DialogCharacterPossessive псевдонім.)
 (Restrict Bondage Club areas.)
-(Restrict Bondage Club areas.)
+(Обмежити зони Бондаж Клубу.)
 ###_NPC
 (The areas you've selected will be blocked for your submissive.)
-(The areas you've selected will be blocked for your submissive.)
+(Обрані Вами зони буде заблоковано для Вашого сабмісива.)
 ###_PLAYER
 (Lock specific appearance zones.)
-(Lock specific appearance zones.)
+(Заблокувати певні зони зовнішнього вигляду.)
 ###_NPC
 (The appearance zones you've selected will be locked for your submissive.)
-(The appearance zones you've selected will be locked for your submissive.)
+(Обрані Вами зони зовнішнього вигляду буде заблоковано для Вашого сабмісива.)
 ###_PLAYER
 (Lock specific item zones.)
-(Lock specific item zones.)
+(Заблокувати певні зони предметів.)
 ###_NPC
 (The item zones you've selected will be locked for your submissive.)
-(The item zones you've selected will be locked for your submissive.)
+(Обрані Вами зони предметів буде заблоковано для Вашого сабмісива.)
 ###_PLAYER
 (Forbidden words list.)
-(Forbidden words list.)
+(Список заборонених слів.)
 ###_NPC
 (The forbidden words list for your submissive has been updated.)
-(The forbidden words list for your submissive has been updated.)
+(Список заборонених слів для Вашого сабмісива оновлено.)
 ###_PLAYER
 (Allow DialogCharacterObject to use lovers locks on DialogCharacterSelf.)
-(Allow DialogCharacterObject to use lovers locks on DialogCharacterSelf.)
+(Дозволити DialogCharacterObject використовувати замки коханців на DialogCharacterSelf.)
 ###_NPC
 (DialogCharacterSubject will be able to use lovers locks on DialogCharacterSelf.)
-(DialogCharacterSubject will be able to use lovers locks on DialogCharacterSelf.)
+(DialogCharacterSubject зможе використовувати замки коханців на DialogCharacterSelf.)
 ###_PLAYER
 (Block DialogCharacterObject from using lovers locks on DialogCharacterSelf.)
-(Block DialogCharacterObject from using lovers locks on DialogCharacterSelf.)
+(Заборонити DialogCharacterObject використовувати замки коханців на DialogCharacterSelf.)
 ###_NPC
 (DialogCharacterSubject will not be able to use lovers locks on DialogCharacterSelf anymore.)
-(DialogCharacterSubject will not be able to use lovers locks on DialogCharacterSelf anymore.)
+(DialogCharacterSubject більше не зможе використовувати замки коханців на DialogCharacterSelf.)
 ###_PLAYER
 (Allow DialogCharacterObject owner to use lovers locks on DialogCharacterObject.)
-(Allow DialogCharacterObject owner to use lovers locks on DialogCharacterObject.)
+(Дозволити власнику DialogCharacterObject використовувати замки коханців на DialogCharacterObject.)
 ###_NPC
 (DialogCharacterPossessive owner will be able to use lovers locks on DialogCharacterObject.)
-(DialogCharacterPossessive owner will be able to use lovers locks on DialogCharacterObject.)
+(Власник DialogCharacterPossessive зможе використовувати замки коханців на DialogCharacterObject.)
 ###_PLAYER
 (Block DialogCharacterObject owner from using lovers locks on DialogCharacterObject.)
-(Block DialogCharacterObject owner from using lovers locks on DialogCharacterObject.)
+(Заборонити власнику DialogCharacterObject використовувати замки коханців на DialogCharacterObject.)
 ###_NPC
 (DialogCharacterPossessive owner will not be able to use lovers locks on DialogCharacterObject anymore.)
-(DialogCharacterPossessive owner will not be able to use lovers locks on DialogCharacterObject anymore.)
+(Власник DialogCharacterPossessive більше не зможе використовувати замки коханців на DialogCharacterObject.)
+(Add friend without notifying them.)
+(Додати в друзі без сповіщення.)
+(Add friend with notification.)
+(Додати в друзі зі сповіщенням.)
+(There's a ${money=-100} fee to prepare the ceremony and get DialogCharacterObject a slave collar.  Will you pay now?)
+(Підготовка церемонії та рабський ошийник для DialogCharacterObject коштують ${money=-100}. Заплатите зараз?)
+(There's a ${money=-100} fee asked of both sides for the wedding.  Will you pay now?)
+(Кожна сторона сплачує за весілля ${money=-100}. Заплатите зараз?)
+(Pay ${money=-100} for the collaring ceremony.)
+(Заплатити ${money=-100} за церемонію рабського ошийника.)
+(Pay ${money=-100} for the wedding.)
+(Заплатити ${money=-100} за весілля.)
+(Get a ${money=-5} Virgin Mojito.)
+(Взяти безалкогольний мохіто за ${money=-5}.)
+(Get a ${money=-5} Margarita.)
+(Взяти «Маргариту» за ${money=-5}.)
+(Get a ${money=-5} glass of Whiskey.)
+(Взяти склянку віскі за ${money=-5}.)
+(Get a ${money=-5} glass of Champagne.)
+(Взяти келих шампанського за ${money=-5}.)
+(Get a ${money=-10} jug of Sicilian Lemonade for everyone.)
+(Взяти глечик сицилійського лимонаду для всіх за ${money=-10}.)
+(Get a ${money=-10} round of shooters for everyone.)
+(Взяти раунд шотів для всіх за ${money=-10}.)
+(Get a ${money=-10} jug of Sex on the Beach for everyone.)
+(Взяти глечик «Секс на пляжі» для всіх за ${money=-10}.)
+(Get a ${money=-10} beer pitcher for everyone.)
+(Взяти глечик пива для всіх за ${money=-10}.)
+(Get a ${money=-5} hot chocolate.)
+(Взяти гарячий шоколад за ${money=-5}.)
+(Get a ${money=-5} espresso.)
+(Взяти еспресо за ${money=-5}.)
+(Get a ${money=-5} cappuccino.)
+(Взяти капучино за ${money=-5}.)
+(Add to focuslist.)
+(Додати до списку фокусу.)
+(This member was added to your focus list. You will only be able to visually see DialogCharacterObject and others on your focus list in the room. See /focus for more details.)
+(Цього учасника додано до Вашого списку фокусу. У кімнаті Ви візуально бачитимете лише DialogCharacterObject та інших зі списку фокусу. Докладніше: /focus.)
+(Remove from focuslist.)
+(Прибрати зі списку фокусу.)
+(This member was removed from your focus list. See /focus for more details.)
+(Цього учасника прибрано з Вашого списку фокусу. Докладніше: /focus.)

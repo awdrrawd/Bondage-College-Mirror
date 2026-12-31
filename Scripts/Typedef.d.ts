@@ -1616,7 +1616,7 @@ type ActivityPrerequisite =
 	`TargetNeeds-${ActivityNameItem}` |
 	"TargetCanUseTongue" | "TargetKneeling" | "TargetMouthBlocked" | "TargetMouthOpen" | "TargetZoneAccessible" | "TargetZoneNaked" |
 	"UseArms" | "UseFeet" | "UseHands" | "UseMouth" | "UseTongue" | "VulvaEmpty" | "ZoneAccessible" | "ZoneNaked" |
-	"Sisters" | "Brothers" | "SiblingsWithDifferentGender" | "SiblingsNeutral" | "Collared" | "MouthBlocked"
+	"Sisters" | "Brothers" | "SiblingsWithDifferentGender" | "SiblingsNeutral" | "Collared" | "MouthBlocked" | "IsNotChaste"
 ;
 
 interface Activity {

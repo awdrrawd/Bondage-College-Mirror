@@ -1,0 +1,98 @@
+(She looks at your gag and laughs.)
+(Вона дивиться на Ваш кляп і сміється.)
+I think I saw her with a guard.  Try the LevelName level.
+Здається, я бачила її з вартовою. Спробуйте рівень LevelName.
+I think I saw her roaming.  Try the LevelName level.
+Здається, я бачила, як вона блукала. Спробуйте рівень LevelName.
+I think I saw that object before.  Try the LevelName level.
+Здається, я вже бачила той предмет. Спробуйте рівень LevelName.
+I think I saw her with a guard.  Try the LevelName level and go FirstDirection.
+Здається, я бачила її з вартовою. Спробуйте рівень LevelName і рушайте FirstDirection.
+I think I saw her roaming.  Try the LevelName level and go FirstDirection.
+Здається, я бачила, як вона блукала. Спробуйте рівень LevelName і рушайте FirstDirection.
+I think I saw that object before.  Try the LevelName level and go FirstDirection.
+Здається, я вже бачила той предмет. Спробуйте рівень LevelName і рушайте FirstDirection.
+Hey there little maid, will you brink me a drink?
+Гей, маленька покоївко, принесете мені випити?
+Hi Miss guard.  I hope I'm not in trouble.
+Вітаю, міс вартова. Сподіваюся, я не в халепі.
+(She salutes you.)  It's an honor to meet you Miss Dominatrix, I don't think I've met before.
+(Вона віддає Вам честь.) Для мене честь із Вами познайомитися, міс домінатрикс, здається, ми ще не зустрічалися.
+Hey there, cute cosplay.
+Гей, милий косплей.
+Hello there, I'm pretty sure we've met before.
+Вітаю, я майже певна, що ми вже зустрічалися.
+Hello there, have we met before?
+Вітаю, ми вже зустрічалися?
+Hello there, I don't think we've met before.
+Вітаю, здається, ми ще не зустрічалися.
+Who are you?
+Хто Ви?
+I'm DialogCharacterName.  I've been a member of Pandora's Box for a while now.  I know my way around.
+Я DialogCharacterName. Я вже якийсь час учасниця Скриньки Пандори. Я тут добре орієнтуюся.
+Can I tie you up?
+Чи можу я Вас зв'язати?
+It would be an honor to be tied by a Dominatrix like you.  But sadly, I need to go back home soon.
+Було б за честь, якби така домінатрикс, як Ви, мене зв'язала. Але, на жаль, мені скоро треба додому.
+I'm sorry Miss Guard.  I need to go back home soon.  Please don't arrest me.
+Перепрошую, міс Вартова. Мені скоро треба додому. Будь ласка, не арештовуйте мене.
+(She laughs at you.)  Forget it, I'm not getting tied up by a maid.
+(Вона сміється з Вас.) Забудьте, я не дам себе зв'язати покоївці.
+I'm not getting tied by a cosplayer, find a slave for that.
+Я не дам себе зв'язати косплеєрці, знайдіть для цього рабиню.
+I'm not in the mood right now, find a slave for that.
+Я зараз не в настрої, знайдіть для цього рабиню.
+Can you help me?
+Ви можете мені допомогти?
+(She shakes her hands greedily.)  Maybe I can.  What do you want?
+(Вона жадібно трясе руками.) Може, й зможу. Чого Ви хочете?
+Sorry girl.  Find some money first if you need help.
+Вибачте, дівчино. Спершу знайдіть гроші, якщо потрібна допомога.
+I'll go get you a free drink.
+Я принесу Вам безкоштовний напій.
+(You go get her a free drink and she seems happy about it.)  Thanks!  You're a good maid.
+(Ви приносите їй безкоштовний напій, і вона цьому радіє.) Дякую! Ви хороша покоївка.
+Are you enjoying Pandora's Box?
+Вам подобається Скринька Пандори?
+Pandora is the best club in town.  I've been a member for a while now so trust me.
+Пандора — найкращий клуб у місті. Я вже якийсь час учасниця, тож повірте мені.
+Can I buy your clothes?
+Можна купити Ваш одяг?
+I already know that trap.  You get me naked, lock a slave collar on me and make me work for free?  Forget it!
+Я вже знаю цю пастку. Ви роздягаєте мене, чіпляєте рабський ошийник і змушуєте працювати задарма? Забудьте!
+I must go.  (Leave her.)
+Мені час іти. (Залишити її.)
+I'm looking for a girl.
+Я шукаю дівчину.
+(You give some details on the girl you need to rescue.)  I think I could help, but information isn't free.
+(Ви розповідаєте подробиці про дівчину, яку треба врятувати.) Гадаю, я могла б допомогти, але інформація не безкоштовна.
+(You give some details on the girl you need to kidnap.)  I think I could help, but information isn't free.
+(Ви розповідаєте подробиці про дівчину, яку треба викрасти.) Гадаю, я могла б допомогти, але інформація не безкоштовна.
+I'm looking for an object.
+Я шукаю предмет.
+(You give some details on the object you need to retrieve.)  I think I could help, but information isn't free.
+(Ви розповідаєте подробиці про предмет, який треба забрати.) Гадаю, я могла б допомогти, але інформація не безкоштовна.
+I'm looking for paint cans.
+Я шукаю банки з фарбою.
+Sorry, I don't know where to find that.  Maybe check with the cosplay girls.
+Вибачте, я не знаю, де це знайти. Може, спитайте в дівчат-косплеєрок.
+Forget it.
+Забудьте про це.
+Alright then.  Anything else?
+Тоді гаразд. Ще щось?
+Take this.  (Give her ${money=-5})
+Візьміть. (Дайте їй ${money=-5})
+Take this.  (Give her ${money=-3})
+Візьміть. (Дайте їй ${money=-3})
+Tell me everything.  (Give her ${money=-10})
+Розкажіть усе. (Дайте їй ${money=-10})
+Tell me everything.  (Give her ${money=-6})
+Розкажіть усе. (Дайте їй ${money=-6})
+You really think a guard will pay you?
+Ви справді думаєте, що вартова Вам заплатить?
+You really think a Dominatrix will pay you?
+Ви справді думаєте, що домінатрикс Вам заплатить?
+Thanks!
+Дякую!
+My pleasure.  (She counts the money and smiles.)  Anything else?
+Із задоволенням. (Вона перелічує гроші й усміхається.) Ще щось?

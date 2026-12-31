@@ -1,0 +1,10 @@
+(She's waiting in line in front of you.  She's too far away to notice you.)
+(Вона стоїть у черзі перед Вами. Вона надто далеко, щоб Вас помітити.)
+Hey there!
+Привіт!
+(She's doesn't notice you.)
+(Вона Вас не помічає.)
+(Try to catch her attention.)
+(Спробуйте привернути її увагу.)
+(Leave her.)
+(Залишити її.)

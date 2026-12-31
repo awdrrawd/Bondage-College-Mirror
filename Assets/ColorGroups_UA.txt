@@ -154,3 +154,409 @@ ShoesCustomHeelsStraps
 Ремені
 HatJesterHatStripes
 Смужки
+ClothAccessoryBowAccessoryAccessory
+Аксесуар
+ClothAccessoryBowAccessoryAccessoryBead
+Намистина аксесуара
+ClothAccessoryBowAccessoryAccessoryRing
+Кільце аксесуара
+ClothAccessoryBowAccessoryBaseColor
+Колір основи
+ClothAccessoryWitchShawlBase
+Основа
+ClothAccessoryWitchShawlShadow
+Тінь
+ClothAccessoryXmasShortShawlCloth
+Тканина
+ClothAccessoryXmasShortShawlVelvet
+Оксамит
+ClothAccessoryXmasLongShawlCloth
+Тканина
+ClothAccessoryXmasLongShawlVelvet
+Оксамит
+ClothCrimsonCloudsInkRhymeQipaoDressAccessories
+Аксесуари
+ClothCrimsonCloudsInkRhymeQipaoDressChestLace
+Нагрудне мереживо
+ClothCrimsonCloudsInkRhymeQipaoDressPetticoat
+Нижня спідниця
+ClothCrimsonCloudsInkRhymeQipaoDressQipaoEdge
+Край ципао
+ClothCrimsonCloudsInkRhymeQipaoDressQipaoFabric
+Тканина ципао
+ClothCrimsonCloudsInkRhymeQipaoDressQipaoOutline
+Контур ципао
+ClothCrimsonCloudsInkRhymeQipaoDressQipaoShadow
+Тінь ципао
+ClothLittleFormalShirtShirt
+Сорочка
+ClothLolitaShortDressBow
+Бант
+ClothLolitaShortDressBowShadow
+Тінь банта
+ClothLolitaShortDressFlower
+Квітка
+ClothLolitaShortDressFlowerShadow
+Тінь квітки
+ClothLongQipaoDressAccessory
+Аксесуар
+ClothLongQipaoDressBase
+Основа
+ClothLongQipaoDressHighlight
+Блик
+ClothLongQipaoDressOutline
+Контур
+ClothLongQipaoDressShade
+Затінення
+ClothLongQipaoDressTrim
+Оздоблення
+ClothLowerBlackButterflySkirtBottomSkirtLining
+Підкладка нижньої спідниці
+ClothLowerBlackButterflySkirtButterflySkirtHem
+Поділ спідниці-метелика
+ClothLowerBlackButterflySkirtFrontSkirtHem
+Поділ передньої спідниці
+ClothLowerBlackButterflySkirtWaistband
+Пояс
+ClothLowerSideCutoutYogaPantsString
+Шнурок
+ClothLowerSuspenderPantsBeltLower
+Нижній ремінь
+ClothLowerSuspenderPantsBeltUpper
+Верхній ремінь
+ClothLowerSuspenderPantsBuckleLower
+Нижня пряжка
+ClothLowerSuspenderPantsBuckleUpper
+Верхня пряжка
+ClothLowerSuspenderPantsInner
+Внутрішнє
+ClothLowerSuspenderPantsOuter
+Зовнішнє
+ClothRuffledDressSleeves
+Рукави
+ClothRuffledDressHem
+Поділ
+ClothRuffledDressCorset
+Корсет
+ClothRuffledDressLace
+Мереживо
+ClothStarryOceanEveningGownLining
+Підкладка
+ClothWhiteDressChain
+Ланцюг
+ClothWhiteDressStrap
+Ремінь
+ClothXmas2025Bow
+Бант
+ClothXmas2025Fur
+Хутро
+ClothXmas2025Skirt
+Спідниця
+ClothXmas2025SkirtEdge
+Край спідниці
+ClothXmas2025Strap
+Ремінь
+GartersLaceLegRingRing
+Кільце
+GartersLaceLegRingLace
+Мереживо
+GartersLaceLegRingBow
+Бант
+GartersLaceLegRingShadow
+Тінь
+HairAccessory1TongqianHairpinBead
+Намистина
+HairAccessory1TongqianHairpinCoin
+Монета
+HairAccessory1TongqianHairpinChain
+Ланцюг
+ItemArmsArmbinderSuitSuit
+Частини латексного костюма
+ItemArmsArmbinderSuitSuitShine
+Латексний блиск
+ItemArmsArmbinderSuitBelts
+Шкіряні частини
+ItemArmsArmbinderSuitMetal
+Металеві частини
+ItemArmsArmbinderSuitCuff
+Наручники та ланка ланцюга
+ItemBootsSingleBalletBootBoot
+Основний чобіт
+ItemBootsSingleBalletBootStraps
+Ремені чобота
+ItemDevicesBoxingBagChain
+Ланцюг
+ItemDevicesBoxingBagSack
+Мішок
+ItemDevicesBrickWallBrick
+Цегляний сектор
+ItemDevicesBrickWallMetal
+Металевий сектор
+ItemDevicesExclusiveWaitressObject
+Предмети
+ItemDevicesExclusiveWaitressSunshade
+Парасоль
+ItemDevicesGiftBoxBox
+Коробка
+ItemDevicesGiftBoxBoxReflection
+Блиск коробки
+ItemDevicesGiftBoxRibbon
+Стрічка
+ItemDevicesGiftBoxRibbonReflection
+Блиск стрічки
+ItemDevicesGiftBoxInner
+Внутрішнє
+ItemDevicesGiftBoxInnerReflection
+Внутрішній блиск
+ItemDevicesGlassJarBase
+Основа
+ItemDevicesGlassJarJarLiquid
+Рідина трубки
+ItemDevicesGlassJarPipe
+Труба
+ItemDevicesGlassJarTopLid
+Верхня кришка
+ItemDevicesInflatableRestraintBagBase
+Основа
+ItemDevicesInflatableRestraintBagCanister
+Балон
+ItemDevicesInflatableRestraintBagHighlight
+Блик
+ItemDevicesInflatableRestraintBagShadow
+Тінь
+ItemDevicesInflatableRestraintBagTube
+Трубка
+ItemDevicesLatexbeltBedBagBase
+Основа мішка
+ItemDevicesLatexbeltBedBagClosure
+Шнурівка мішка
+ItemDevicesLatexbeltBedBagHighlight
+Блик мішка
+ItemDevicesLatexbeltBedBagShadow
+Тінь мішка
+ItemDevicesLatexbeltBedBedRings
+Кільця корпусу
+ItemDevicesLatexbeltBedBedStraps
+Ремені корпусу
+ItemDevicesLatexbeltBedCover
+Кришка
+ItemDevicesLatexbeltBedRestraintStraps
+Обмежувальні ремені
+ItemDevicesShackledOneBarPrisonMetalCalf
+Кайдани на щиколотки
+ItemDevicesShackledOneBarPrisonMetalMain
+Металева рама
+ItemDevicesShackledOneBarPrisonMetalThigh
+Кайдани на стегна
+ItemDevicesUnicornStuffedToyBack2
+Спина
+ItemDevicesUnicornStuffedToyFront2
+Перед
+ItemDevicesUnicornStuffedToyHair
+Волосся
+ItemDevicesXFrameFrame
+Деревина
+ItemDevicesXFrameMetal
+Метал
+ItemDevicesBarStoolModern
+Сучасний
+ItemDevicesBarStoolDirty
+Брудний
+ItemDevicesBarStoolWooden
+Дерев'яний
+ItemDevicesGiantJarGlass
+Скло
+ItemDevicesGiantJarReflection
+Блиск
+ItemDevicesGiantJarLiquid
+Рідина
+ItemDevicesGiantJarBubbles
+Бульбашки
+ItemDevicesGiantJarLabel
+Етикетка
+ItemHandheldElectricGuitarStrap
+Ремінь
+ItemHandheldKyosensuFan
+Папір віяла
+ItemHandhelddKyosensuFan1
+Папір віяла, 2-й колір
+ItemHandhelddKyosensuFan2
+Папір віяла, 3-й колір
+ItemHandheldUchiwaFan
+Папір віяла
+ItemHandheldUchiwaFan1
+Папір віяла, 2-й колір
+ItemHandheldUchiwaFan2
+Папір віяла, 3-й колір
+ItemHandsLatexBondageMittsMittBase
+Основа рукавиці
+ItemHandsLatexBondageMittsMittShine
+Блиск рукавиці
+ItemHandsLatexBondageMittsWristBase
+Основа зап'ястя
+ItemHandsLatexBondageMittsWristShine
+Блиск зап'ястя
+ItemHandsLatexBondageMittsNozzle
+Насадка
+ItemHandsLatexBondageMittsPattern
+Візерунок
+ItemHandsLatexBondageMittsPatternShine
+Блиск візерунка
+ItemHoodHalloIIIMask
+Маска
+ItemHoodHalloIIIDetail1
+Перша деталь маски
+ItemHoodHalloIIIDetail2
+Друга деталь маски
+ItemHoodHalloIIIInside
+Внутрішня маска
+ItemHoodHalloIIICollar
+Ошийник
+ItemHoodRubberMaskFace
+Сектор шкіри
+ItemHoodRubberMaskEyes
+Сектор очей
+ItemHoodRubberMaskGag
+Сектор пристроїв
+ItemHoodRubberMaskWig
+Сектор перуки
+ItemMouthBishopGagLeather
+Шкіра
+ItemPelvisWaistLegHarnessMainBelts
+Основні ремені
+ItemPelvisWaistLegHarnessLegStraps
+Ремені ніг
+ItemPelvisWaistLegHarnessLinkStrap
+З'єднувальний ремінь ніг
+ItemPelvisWaistLegHarnessHarnessStraps
+Основні ремені упряжі
+ItemPelvisWaistLegHarnessAccessoryBelts
+Аксесуарні ремені упряжі
+ItemPelvisWaistLegHarnessStrapOn
+Страпон
+ItemPelvisWaistLegHarnessChastity
+Пояс цнотливості
+ItemPelvisWaistLegHarnessVibrator
+Вібропаличка
+ItemTorsoBarrelCorsetBelly
+Ремінь живота
+ItemTorsoBarrelCorsetLegs
+Ремені ніг
+ItemTorsoBarrelCorsetNeck
+Ошийник корсета
+ItemTorsoFullBodyStrapsEdge
+Край
+ItemTorsoFullBodyStrapsRing
+Кільце
+ItemTorsoFullBodyStrapsShadow
+Тінь
+ItemTorsoFullBodyStrapsStrap
+Ремінь
+ItemTorsoMovableglasscabinetHinge
+Завіса
+ItemTorsoMovableglasscabinetOpaqueGlass
+Непрозоре скло
+ItemTorsoMovableglasscabinetReflection
+Блиск
+ItemTorsoMovableglasscabinetTransparentGlass
+Прозоре скло
+ItemTorsoRestraintSetBelt
+Ремінь
+ItemTorsoRestraintSetRing
+Кільце
+ItemTorsoRestraintSetStrap
+Ремінь
+ItemVulvaMoreWiredVibratorsVibrators
+Вібратори
+ItemVulvaPiercingsModularVulvaPiercingsFastenings
+Кріплення
+HairAccessory1AntennaLeft
+Ліворуч
+HairAccessory1AntennaRight
+Праворуч
+HairAccessory1CustomizableFluffyEars1Extras
+Доповнення ліворуч
+HairAccessory1CustomizableFluffyEars1ExtrasRight
+Доповнення праворуч
+HairAccessory1CustomizableFluffyEars2Extras
+Доповнення ліворуч
+HairAccessory1CustomizableFluffyEars2ExtrasRight
+Доповнення праворуч
+HairAccessory1CustomizableFluffyEars3Extras
+Доповнення ліворуч
+HairAccessory1CustomizableFluffyEars3ExtrasRight
+Доповнення праворуч
+HairAccessory1CustomizableCatEarsExtras
+Доповнення ліворуч
+HairAccessory1CustomizableCatEarsExtrasRight
+Доповнення праворуч
+HairAccessory1CustomizableElfEarsExtras
+Доповнення ліворуч
+HairAccessory1CustomizableElfEarsExtrasRight
+Доповнення праворуч
+HairAccessory1CustomizableCowEarsExtras
+Доповнення ліворуч
+HairAccessory1CustomizableCowEarsExtrasRight
+Доповнення праворуч
+NecklaceBeadNecklaceDragon
+Дракон
+NecklaceBeadNecklaceCursedEye
+Прокляте око
+ShoesToeRingLeft1
+Ліворуч
+ShoesToeRingRight1
+Праворуч
+ShoesZipperLeatherBootsLeft
+Ліворуч
+ShoesZipperLeatherBootsRight
+Праворуч
+SuitGlossyBodystockingBodyCurveShade
+Затінення вигину тіла
+SuitGlossyBodystockingBodyHighlightDetails
+Деталі блику тіла
+SuitGlossyBodystockingBodyShadeDetails
+Деталі затінення тіла
+TailStrapsKitsuneTailStrapsTails
+Хвости
+TailStrapsKitsuneTailStrapsTips
+Кінчики
+WingsSeraphWingsBases
+Основи
+WingsSeraphWingsTips
+Кінчики
+WingsSeraphWingsWings
+Крила
+HatJesterHatFabric
+Тканина
+HatJesterHatBell
+Дзвоник
+HatJesterHatDots
+Крапки
+HairFrontHairFront64bMain
+Основне
+HairFrontHairFront64bStreaks
+Пасма
+WingsSpiderClawArachnid
+Кіготь (павукоподібний)
+WingsSpiderClawBiped
+Кіготь (двоногий)
+WingsMothWingsReflection
+Блиск
+WingsMothWingsEffects
+Ефекти
+ItemHandheldRattleDetail1
+Деталі
+ItemHandheldRattleRibbon1
+Стрічка
+ItemHandheldToyHammerReflection
+Блиск
+PantiesBulkyDiaperGradients
+Градієнти
+PantiesBulkyDiaperBase
+Підгузник
+PantiesPoofyDiaperBase
+Підгузник
+PantiesLatexDiaperBase
+Підгузник
+PantiesPoofyDiaperGradients
+Градієнти

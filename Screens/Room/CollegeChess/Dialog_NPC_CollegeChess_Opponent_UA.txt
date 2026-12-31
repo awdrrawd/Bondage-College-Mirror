@@ -1,0 +1,396 @@
+(She laughs.)  I guess you don't need to talk to play chess.
+(Вона сміється.) Гадаю, щоб грати в шахи, говорити не обов'язково.
+(She frowns.)  Well done, I did not expect that tactic.  Do you want to play another game?
+(Вона хмуриться.) Молодець, я не очікувала такої тактики. Хочете зіграти ще одну партію?
+(She cheers.)  Alright!  I can teach you some tricks if you want to play another game.
+(Вона радіє.) Гаразд! Можу навчити Вас кількох прийомів, якщо хочете зіграти ще.
+(She nods.)  That was a good game.  We are at the same level.  Do you want to play another game?
+(Вона киває.) Це була добра партія. Ми на одному рівні. Хочете зіграти ще?
+(She frowns.)  Well done.  (She gives you the bet money.)  Do you want to play another game?
+(Вона хмуриться.) Молодець. (Вона віддає Вам гроші ставки.) Хочете зіграти ще одну партію?
+(She cheers.)  Time to pay!  (You give her the money.)  Do you want to play another game?
+(Вона радіє.) Час платити! (Ви віддаєте їй гроші.) Хочете зіграти ще одну партію?
+(She nods.)  I guess nobody wins any money.  We are at the same level.  Do you want to play another game?
+(Вона киває.) Гадаю, ніхто не виграє грошей. Ми на одному рівні. Хочете зіграти ще?
+(She blushes and tries to cover herself.)  It's a good thing we are alone, this would be embarrassing.
+(Вона червоніє і намагається прикритися.) Добре, що ми самі, інакше було б ніяково.
+(She looks at you and smiles.)  Don't worry, i won't take pictures, but I could do something else.
+(Вона дивиться на Вас і усміхається.) Не хвилюйтеся, я не фотографуватиму, але можу зробити дещо інше.
+(You both dress back up.)  That was kind of kinky, too bad nobody won.  Do you want to play another game?
+(Ви обоє знову вдягаєтеся.) Це було трохи розпусно, шкода, що ніхто не виграв. Хочете зіграти ще?
+(She struggles lightly.)  Losing a game against you has consequences.  Will you help me so I can have my revenge?
+(Вона легенько пручається.) Поразка в грі проти Вас має наслідки. Допоможете мені, щоб я могла помститися?
+(She looks at you and smiles.)  You look adorable like that, but you really need to learn some chess tricks.
+(Вона дивиться на Вас і усміхається.) Ви так мило виглядаєте, але Вам справді треба вивчити кілька шахових прийомів.
+(You both dress back up.)  Too bad nobody won, it could have been spicy.  Do you want to play another game?
+(Ви обоє знову вдягаєтеся.) Шкода, що ніхто не виграв, могло б бути пікантно. Хочете зіграти ще?
+Hello, welcome to the chess club.  Would you like to play a game with me?
+Вітаю, ласкаво просимо до шахового клубу. Хочете зіграти зі мною партію?
+Who are you?
+Хто Ви?
+My name is DialogCharacterName.  I'm a new member of the college chess club.
+Мене звати DialogCharacterName. Я нова учасниця шахового клубу коледжу.
+I'm DialogPlayerName.
+Я DialogPlayerName.
+Nice to meet you, I don't think I've seen you here before.
+Рада знайомству, здається, я Вас тут раніше не бачила.
+You're playing alone?
+Ви граєте самі?
+Yeah, the chess club isn't busy today.  You'd like to play against me?
+Так, сьогодні в шаховому клубі тихо. Хочете зіграти проти мене?
+How do you play chess?
+Як грають у шахи?
+I don't have enough time to teach you.  Search on the web, you will find many tutorials.
+У мене немає часу Вас навчати. Пошукайте в інтернеті, там багато уроків.
+We could play a game.
+Ми могли б зіграти партію.
+Absolutely!   Would you like to bet something on the game, or we play for fun?
+Авжеж! Хочете на щось побитися, чи граємо для задоволення?
+I need to go.  (Leave her.)
+Мені треба йти. (Залишити її.)
+Let's play for honor.
+Зіграймо на честь.
+That sounds good.  Have you played before?  Should I go easy on you?
+Звучить добре. Ви вже грали? Мені піддатися Вам?
+Let's play for money.
+Зіграймо на гроші.
+(She ponders.)  Alright.  How much do you want to bet?
+(Вона розмірковує.) Гаразд. Скільки хочете поставити?
+Let's play strip chess.
+Зіграймо в шахи на роздягання.
+(She giggles and looks around.)  Since we are alone, I don't see anything wrong with that.  What are the rules?
+(Вона хихоче й озирається.) Раз ми самі, я не бачу в цьому нічого поганого. Які правила?
+Let's play a more daring game.
+Зіграймо в сміливішу гру.
+(She gives you a curious look.)  What do you have in mind?
+(Вона дивиться на Вас з цікавістю.) Що Ви маєте на увазі?
+Maybe we can play later.
+Може, зіграємо пізніше.
+Of course, let's play later.
+Звісно, зіграємо пізніше.
+Yes, please go easy.
+Так, будь ласка, піддайтеся.
+Very well, I'll give you some chances.  (She prepares the chess board.)  Ready to go?
+Дуже добре, я дам Вам кілька шансів. (Вона готує шахівницю.) Готові?
+I've played before.
+Я вже грала.
+Let's play a fair game then.  (She prepares the chess board.)  Ready to go?
+Тоді зіграймо чесно. (Вона готує шахівницю.) Готові?
+I don't fear anyone.
+Я нікого не боюся.
+I'll give everything I have then.  (She prepares the chess board.)  Ready to go?
+Тоді я викладуся повністю. (Вона готує шахівницю.) Готові?
+I've changed my mind.
+Я змінюю рішення.
+It's fine.  We can play later.
+Гаразд. Можемо зіграти пізніше.
+(Play chess with her.)
+(Зіграти з нею в шахи.)
+Let's bet ${money=-10}.
+Поставмо ${money=-10}.
+It's a small bet, but it should be fun.  (She prepares the chess board.)  Ready to go?
+Ставка невелика, але має бути весело. (Вона готує шахівницю.) Готові?
+Let's bet ${money=-20}.
+Поставмо ${money=-20}.
+That's a fair bet, let's do this!  (She prepares the chess board.)  Ready to go?
+Чесна ставка, зробімо це! (Вона готує шахівницю.) Готові?
+Let's bet ${money=-30}.
+Поставмо ${money=-30}.
+A serious bet?  I won't pull any punches.  (She prepares the chess board.)  Ready to go?
+Серйозна ставка? Я не стримуватимуся. (Вона готує шахівницю.) Готові?
+(Play chess for ${money=-10} with her.)
+(Зіграти з нею в шахи на ${money=-10}.)
+(Play chess for ${money=-20} with her.)
+(Зіграти з нею в шахи на ${money=-20}.)
+(Play chess for ${money=-30} with her.)
+(Зіграти з нею в шахи на ${money=-30}.)
+I don't know.
+Я не знаю.
+Let's make some rules.  Each major piece like a knight or a rook gets one piece of clothing off.  Have you played before?  Should I go easy on you?
+Домовмося про правила. Кожна фігура, як-от кінь чи тура, знімає один предмет одягу. Ви вже грали? Мені піддатися Вам?
+Each major piece gets one piece of clothing off.
+За кожну фігуру знімають один предмет одягу.
+That sounds perfect.  Each major piece like a knight or a rook gets one piece of clothing off.  Have you played before?  Should I go easy on you?
+Звучить ідеально. Кожна фігура, як-от кінь чи тура, знімає один предмет одягу. Ви вже грали? Мені піддатися Вам?
+(Play strip chess with her.)
+(Зіграти з нею в шахи на роздягання.)
+The loser could get restrained.
+Переможеного можуть зафіксувати.
+You're a kinky student, aren't you?  Let's make some rules, each captured pawn gets a cloth off, other pieces get you restrained.  What do you think?
+Ви розпусна студентка, чи не так? Домовмося: кожен побитий пішак знімає предмет одягу, а за інші фігури Вас фіксують. Що думаєте?
+How about some bondage?
+Як щодо бондажу?
+It sounds good.
+Звучить добре.
+(She gives you a thumbs up.)  Have you played chess before?  Should I go easy on you?
+(Вона показує Вам великий палець.) Ви вже грали в шахи? Мені піддатися Вам?
+I can go by these rules.
+Я можу грати за цими правилами.
+(Play bondage chess with her.)
+(Зіграти з нею в шахи з бондажем.)
+We can play another game.
+Можемо зіграти ще одну партію.
+Absolutely!   We play for fun again or you would like to bet something on the game?
+Авжеж! Знову граємо для задоволення, чи хочете на щось побитися?
+I'll crush you again.
+Я знову Вас розчавлю.
+We'll see about that!   We play for fun again or you would like to bet something on the game?
+Ще побачимо! Знову граємо для задоволення, чи хочете на щось побитися?
+Maybe later.  (Leave her.)
+Може, пізніше. (Залишити її.)
+I will win the next one.
+Наступну я виграю.
+That's the spirit!   We play for fun again or you would like to bet something on the game?
+Оце дух! Знову граємо для задоволення, чи хочете на щось побитися?
+We cannot end on a draw.
+Ми не можемо закінчити внічию.
+Very true!   We play for fun again or you would like to bet something on the game?
+Абсолютна правда! Знову граємо для задоволення, чи хочете на щось побитися?
+Absolutely!   Would you like to bet some money on the game again?
+Авжеж! Хочете знову поставити трохи грошей на гру?
+I do need more money.
+Мені справді потрібно більше грошей.
+And I want my money back.  What would you like to bet on this game?
+А я хочу повернути свої гроші. Що хочете поставити на цю партію?
+I need to make my money back.
+Мені треба відіграти свої гроші.
+I can always use more money.  What would you like to bet on this game?
+Мені завжди знадобляться ще гроші. Що хочете поставити на цю партію?
+That's for sure.   Would you like to bet some money on the next game?
+Це точно. Хочете поставити трохи грошей на наступну гру?
+You're really cute you know?
+Ви справді милі, знаєте?
+(She blushes.)  You really think so?  You're very kind, I love the way you look also.
+(Вона червоніє.) Ви правда так думаєте? Ви дуже добра, мені теж подобається, як Ви виглядаєте.
+You don't need to be embarrassed.
+Вам не треба ніяковіти.
+(She smiles.)  That's very kind of you, I love the way you look also.
+(Вона усміхається.) Це дуже люб'язно з Вашого боку, мені теж подобається, як Ви виглядаєте.
+Get dressed girl.
+Вдягніться, дівчинко.
+Good idea, we don't want to get caught.  (You pick up the removed clothes and dress back up.)  Another bet?
+Добра думка, не хочемо, щоб нас застукали. (Ви підбираєте знятий одяг і знову вдягаєтеся.) Ще парі?
+Maybe you should dress back up.
+Може, Вам варто знову вдягнутися.
+What will you do?
+Що Ви зробите?
+(She ponders.)  Since you're naked and you lost, you could do a sexy dance for me.
+(Вона розмірковує.) Раз Ви голі й програли, можете станцювати для мене сексуальний танець.
+This is kinky!
+Це кінкі!
+It could be even more kinky.  Since you're naked and you lost, you could do a sexy dance for me.
+Може бути ще розпуснішим. Раз Ви голі й програли, можете станцювати для мене сексуальний танець.
+This is too embarrassing.
+Це занадто ніяково.
+Get clothed, we don't want to get caught.  (You pick up the removed clothes and dress back up.)  Another bet?
+Вдягніться, не хочемо, щоб нас застукали. (Ви підбираєте знятий одяг і знову вдягаєтеся.) Ще парі?
+Can I dress back up?
+Можу я знову вдягнутися?
+Of course, we don't want to get caught.  (You pick up the removed clothes and dress back up.)  Another bet?
+Звісно, не хочемо, щоб нас застукали. (Ви підбираєте знятий одяг і знову вдягаєтеся.) Ще парі?
+Absolutely!   Should we bet some clothes again?  Or something else?
+Авжеж! Знову поб'ємося на одяг? Чи на щось інше?
+That's for sure.  Should we bet some clothes again?  Or something else?
+Це точно. Знову поб'ємося на одяг? Чи на щось інше?
+You're right, there will be consequences.
+Ви маєте рацію, будуть наслідки.
+(She seems to worry.)  What kind of consequences?
+(Здається, вона хвилюється.) Які наслідки?
+Losers should be punished.
+Переможені мають бути покарані.
+(She seems to worry.)  Punished?  What will you do?
+(Здається, вона хвилюється.) Покарані? Що Ви зробите?
+Let me help you.  (Release her.)
+Дозвольте Вам допомогти. (Звільнити її.)
+Thanks!  We don't want to get caught.  (You release her and dress back up.)  Another bet?
+Дякую! Не хочемо, щоб нас застукали. (Ви звільняєте її й знову вдягаєтеся.) Ще парі?
+It was a fun game.  (Release her.)
+Це була весела партія. (Звільнити її.)
+Tricks?  What do you have in mind?
+Прийоми? Що Ви маєте на увазі?
+You will see pretty soon.  (She opens a gym bag, but doesn't show you what's inside,)
+Незабаром побачите. (Вона відчиняє спортивну сумку, але не показує, що всередині.)
+Will you release me?
+Ви мене відпустите?
+Not now, you need to learn first.  (She opens a gym bag, but doesn't show you what's inside,)
+Не зараз, спершу Вам треба навчитися. (Вона відчиняє спортивну сумку, але не показує, що всередині.)
+(Struggle and stay silent.)
+(Пручатися й мовчати.)
+(She giggles and opens a gym bag, but doesn't show you what's inside,)
+(Вона хихоче й відчиняє спортивну сумку, але не показує, що всередині.)
+Absolutely!   Should we bet clothes and restraints again?  Or something else?
+Авжеж! Знову поб'ємося на одяг і фіксатори? Чи на щось інше?
+That's for sure.  Should we bet clothes and restraints again?  Or something else?
+Це точно. Знову поб'ємося на одяг і фіксатори? Чи на щось інше?
+Kiss me, cute loser.
+Поцілуйте мене, мила невдахо.
+(She gets closer and you exchange a long kiss.  She smiles and you start to flirt with each other.)
+(Вона підходить ближче, і Ви обмінюєтеся довгим поцілунком. Вона усміхається, і Ви починаєте фліртувати одне з одним.)
+Do a little dance for me.
+Зробіть для мене маленький танець.
+(She does a sexy dance for you and giggles.  She smiles and you start to flirt with each other.)
+(Вона танцює для Вас сексуальний танець і хихоче. Вона усміхається, і Ви починаєте фліртувати одне з одним.)
+Would you like to be touched?
+Хочете, щоб Вас торкалися?
+(She nods as you caress her breast slowly.  She smiles and you start to flirt with each other.)
+(Вона киває, коли Ви повільно гладите її груди. Вона усміхається, і Ви починаєте фліртувати одне з одним.)
+Very well.  (Dance for her.)
+Дуже добре. (Танцювати для неї.)
+(You dance for her as she claps her hands.  She smiles and you start to flirt with each other.)
+(Ви танцюєте для неї, а вона плеще в долоні. Вона усміхається, і Ви починаєте фліртувати одне з одним.)
+My pleasure!  (Do a sensual dance.)
+Із задоволенням! (Виконати чуттєвий танець.)
+(You dance sensually for her as she blushes.  She smiles and you start to flirt with each other.)
+(Ви чуттєво танцюєте для неї, і вона червоніє. Вона усміхається, і Ви починаєте фліртувати одне з одним.)
+I would rather kiss you.
+Я краще Вас поцілую.
+(Strip naked.)
+(Роздягнутися догола.)
+(You strip naked as she smiles.)  You're the prettiest chess player I've ever seen.
+(Ви роздягаєтеся догола, а вона усміхається.) Ви найвродливіша шахістка, яку мені доводилося бачити.
+(Strip her down.)
+(Роздягнути її.)
+(You strip her naked as she blushes.)  Playing chess with you is so hot.
+(Ви роздягаєте її догола, і вона червоніє.) Грати з Вами в шахи так гаряче.
+(Kiss her.)
+(Поцілувати її.)
+(You exchange a long kiss as she moans from your lips.)
+(Ви обмінюєтеся довгим поцілунком, і вона стогне від Ваших губ.)
+(Caress her.)
+(Пестити її.)
+(You caress each other slowly and exchange lovely smiles.)
+(Ви повільно пестите одне одного й обмінюєтеся милими усмішками.)
+(Masturbate her.)
+(Мастурбувати їй.)
+(She closes her eyes and breathes heavily as you masturbate her skillfully.)
+(Вона заплющує очі й важко дихає, поки Ви вміло її мастурбуєте.)
+(Make love with her.)
+(Займатися з нею коханням.)
+(You knock over the chess board and start to make sweet love together.)
+(Ви перекидаєте шахівницю і починаєте разом ніжно кохатися.)
+Enough.  Let's dress back up.
+Досить. Вдягнімося знову.
+(She nods as you both dress back up.)  Would you like to play another game?  With another bet?
+(Вона киває, коли Ви обоє знову вдягаєтеся.) Хочете зіграти ще одну партію? З іншим парі?
+(Masturbate each other.)
+(Мастурбувати одне одного.)
+(You masturbate each other slowly and lovingly in the classroom, sharing a wonderful orgasm.)
+(Ви повільно й ніжно мастурбуєте одне одного в класі, ділячись чудовим оргазмом.)
+(Eat each other.)
+(Відлизати одна одній.)
+(You eat each other passionately in the classroom, sharing a strong orgasm.)
+(Ви пристрасно відлизуєте одна одній у класі, ділячись сильним оргазмом.)
+(Scissor each other.)
+(Ножиці одна з одною.)
+(You scissor together in the classroom, sharing a shattering orgasm.)
+(Ви робите ножиці в класі, ділячись нищівним оргазмом.)
+Wow!  That was great.
+Ого! Це було чудово.
+Oh yes!  That was wonderful, but let's dress before we get caught.  (You both dress back up.)  Another game?
+О так! Це було чудово, але вдягнімося, поки нас не застукали. (Ви обоє знову вдягаєтеся.) Ще партія?
+I needed that.
+Мені це було потрібно.
+Same here.  That was amazing, but let's dress before we get caught.  (You both dress back up.)  Another game?
+Мені теж. Це було неймовірно, але вдягнімося, поки нас не застукали. (Ви обоє знову вдягаєтеся.) Ще партія?
+Best chess game ever.
+Найкраща шахова партія в житті.
+Absolutely.  That was great, but let's dress before we get caught.  (You both dress back up.)  Another game?
+Авжеж. Це було чудово, але вдягнімося, поки нас не застукали. (Ви обоє знову вдягаєтеся.) Ще партія?
+I have some toys for you.
+У мене є для Вас іграшки.
+What kind of toys?   What do you have in your bag?  (You can now use your items on her.)
+Які іграшки? Що у Вас у сумці? (Тепер Ви можете використати свої предмети на ній.)
+I've brought some BDSM items for you.
+Я принесла Вам кілька предметів BDSM.
+BDSM items?   What do you have in your bag?  (You can now use your items on her.)
+Предмети BDSM? Що у Вас у сумці? (Тепер Ви можете використати свої предмети на ній.)
+You will be my bondage model.
+Ви будете моєю моделлю для бондажу.
+What's a bondage model?   What do you have in your bag?  (You can now use your items on her.)
+Що таке модель для бондажу? Що у Вас у сумці? (Тепер Ви можете використати свої предмети на ній.)
+(She seems to worry a little.)  What will you do to me?
+(Здається, вона трохи хвилюється.) Що Ви зі мною зробите?
+(You strip her naked as she blushes.)  I won't let you beat me again.
+(Ви роздягаєте її догола, і вона червоніє.) Я не дам Вам знову мене обіграти.
+(Pinch her.)
+(Ущипнути її.)
+(She screams softly as you pinch her skin.)  Ow!  Unfair!
+(Вона тихо скрикує, коли Ви щипаєте її за шкіру.) Ой! Нечесно!
+(She blushes and moans silently as you caress her sensually.)
+(Вона червоніє й тихо стогне, поки Ви чуттєво її пестите.)
+(Tickle her.)
+(Лоскотати її.)
+(She laughs as you tickle her without mercy.)  Eeeeeeaaahahaha!
+(Вона сміється, коли Ви нещадно її лоскочете.) Іііііаахахаха!
+(Spank her.)
+(Відшльопати її.)
+(You spank her pretty hard as she tries not to whimper.)  It hurts after a while.
+(Ви досить сильно її шльопаєте, поки вона намагається не скиглити.) За якийсь час болить.
+(Slap her.)
+(Дати їй ляпаса.)
+(She thrashes and whimpers as you slap her all over her body.)  This is going to far!
+(Вона б'ється й скиглить, коли Ви ляскаєте її по всьому тілу.) Це заходить задалеко!
+That's enough.  (Release her.)
+Досить. (Звільнити її.)
+(You release her as she stretches her limbs.)  That was intense, I want my revenge.  Another game?
+(Ви звільняєте її, і вона розминає кінцівки.) Це було напружено, я хочу помсти. Ще партія?
+(Check the class.)
+(Перевірити клас.)
+What's in the bag?
+Що в сумці?
+I have a few items that will help you to learn chess.  (She uses many items from her bag on you.)
+У мене є кілька предметів, які допоможуть Вам вивчити шахи. (Вона використовує на Вас багато предметів зі своєї сумки.)
+(Try to look inside.)
+(Спробувати зазирнути всередину.)
+Take a peek, there's a few items that will help you to learn chess.  (She uses many items from her bag on you.)
+Зазирніть, там кілька предметів, які допоможуть Вам вивчити шахи. (Вона використовує на Вас багато предметів зі своєї сумки.)
+(Mumble in your gag.)
+(Мичати у кляп.)
+Stay silent, it's time to learn some chess.  You're in the perfect position to focus.
+Мовчіть, час повчитися шахів. Ви в ідеальному становищі, щоб зосередитися.
+(Struggle in your restraints.)
+(Борсатися у своїх путах.)
+Stop struggling, it's time to learn some chess.  You're in the perfect position to focus.
+Годі пручатися, час повчитися шахів. Ви в ідеальному становищі, щоб зосередитися.
+(Bow your head.)
+(Схилити голову.)
+Good girl, it's time to learn some chess.  You're in the perfect position to focus.
+Гарна дівчинко, час повчитися шахів. Ви в ідеальному становищі, щоб зосередитися.
+(Grumble and try to shake the gag off.)
+(Бубоніти й намагатися струсити кляп.)
+Your first lesson will be on the openings.  (She shows you some opening strategies as you struggle with the gag.)
+Ваш перший урок буде про дебюти. (Вона показує Вам кілька дебютних стратегій, поки Ви боретеся з кляпом.)
+(Listen to her lesson.)
+(Слухати її урок.)
+Your first lesson will be on the openings.  (She shows you some opening strategies as you try to keep your balance.)
+Ваш перший урок буде про дебюти. (Вона показує Вам кілька дебютних стратегій, поки Ви намагаєтеся втримати рівновагу.)
+(Look away from her.)
+(Відвести від неї погляд.)
+Focus!  Your second lesson will be on the middlegame.  (She grabs your head and forces you to watch more strategies.)
+Зосередьтеся! Ваш другий урок буде про мітельшпіль. (Вона хапає Вас за голову й змушує дивитися ще стратегії.)
+(Try to struggle free.)
+(Спробувати вирватися.)
+Stop that!  Your second lesson will be on the middlegame.  (She grabs your head and forces you to watch more strategies.)
+Припиніть! Ваш другий урок буде про мітельшпіль. (Вона хапає Вас за голову й змушує дивитися ще стратегії.)
+(Listen and keep quiet.)
+(Слухати й мовчати.)
+Your second lesson will be on the middlegame.  (She shows you some strategies on how to play the middlegame.)
+Ваш другий урок буде про мітельшпіль. (Вона показує Вам кілька стратегій гри в мітельшпілі.)
+(Try to insult her.)
+(Спробувати її образити.)
+Have some respect.  This last lesson will be on the endgame.  (She forces you to learn more chess moves.)
+Майте трохи поваги. Цей останній урок буде про ендшпіль. (Вона змушує Вас вивчити ще шахові ходи.)
+(Pretend to fall asleep.)
+(Удати, що засинаєте.)
+You're not funny.  This last lesson will be on the endgame.  (She forces you to learn more chess moves.)
+Ви не смішні. Цей останній урок буде про ендшпіль. (Вона змушує Вас вивчити ще шахові ходи.)
+(Stay silent.)
+(Мовчати.)
+You're a good student.  This last lesson will be on the endgame.  (She teaches you more chess moves.)
+Ви добра учениця. Цей останній урок буде про ендшпіль. (Вона вчить Вас ще шахових ходів.)
+(Sigh and struggle lightly.)
+(Зітхнути й легенько пручатися.)
+That's enough!  I hope you learned some tricks.  (She releases you.)  Would you like to play another game?
+Досить! Сподіваюся, Ви навчилися кількох прийомів. (Вона Вас звільняє.) Хочете зіграти ще одну партію?
+(Beg for help.)
+(Благати про допомогу.)

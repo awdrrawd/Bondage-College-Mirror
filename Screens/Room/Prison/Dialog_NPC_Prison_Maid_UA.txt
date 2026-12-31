@@ -1,0 +1,190 @@
+Silence is the highest form of truth!
+Мовчання — найвища форма істини!
+(She gives a curious look at the gag but doesn't resist as you silence her.)
+(Вона цікаво дивиться на кляп, але не опирається, коли Ви змушуєте її замовкнути.)
+(You remove her gag slowly.)  I am the supervisor here.
+(Ви повільно знімаєте з неї кляп.) Я тут наглядачка.
+(She nods and turns around as you restrain her arms securely.)  It will be a kinky work day.
+(Вона киває й обертається, поки Ви надійно зв'язуєте їй руки.) Це буде розпусний робочий день.
+(You free her arms and she stretches.)  Thanks head maid DialogPlayerName, this will make my work easier.
+(Ви звільняєте їй руки, і вона потягується.) Дякую, головна покоївко DialogPlayerName, так мені буде легше працювати.
+(She submits as you restrain her legs.)  How am I supposed to work now?
+(Вона скоряється, поки Ви зв'язуєте їй ноги.) Як мені тепер працювати?
+(You release her legs while she shakes her butt.)  Thanks Miss.
+(Ви звільняєте їй ноги, поки вона виляє сідницями.) Дякую, міс.
+(You restrain her feet securely.)  I can not get on like this.
+(Ви надійно зв'язуєте їй ступні.) Так я далі не зможу.
+(You release her feet.)  Much better.
+(Ви звільняєте їй ступні.) Значно краще.
+(You strap the collar on her while she blushes.)  Someday I'll find a wonderful Mistress like you Miss.
+(Ви застібаєте на ній ошийник, поки вона червоніє.) Колись я знайду таку чудову господиню, як Ви, міс.
+(You remove the collar around her neck.)  Freedom is overrated.
+(Ви знімаєте ошийник з її шиї.) Свободу переоцінюють.
+(She frowns as you lock the device on her.)  I hope you will unlock it after my shift Miss.
+(Вона хмуриться, коли Ви замикаєте на ній пристрій.) Сподіваюся, Ви відімкнете його після моєї зміни, міс.
+(She nods happily as you unlock the device.)  Yes!  That's very nice of you Miss.
+(Вона радісно киває, коли Ви відмикаєте пристрій.) Так! Це дуже люб'язно з Вашого боку, міс.
+(You strap the device on her head as she mumbles.)  It will be a kinky work day it seems.
+(Ви кріпите пристрій їй на голову, поки вона бурмоче.) Здається, буде розпусний робочий день.
+(You remove the device and she nods slowly.)  You're the best head maid DialogPlayerName.
+(Ви знімаєте пристрій, і вона повільно киває.) Ви найкраща головна покоївка DialogPlayerName.
+(She jumps from the searing pain on her breast.)  Ouch!  Miss Head Maid!
+(Вона підстрибує від пекучого болю в грудях.) Ой! Міс головна покоївко!
+(You whip her breast with the leather crop as she whimpers and bows her head.)
+(Ви хльоскаєте її по грудях шкіряним стеком, поки вона скиглить і схиляє голову.)
+(You whip her butt hard as she sighs.)  I promise I'll work harder Miss Head Maid.
+(Ви сильно б’єте її по сідницях, коли вона зітхає.) Обіцяю, я працюватиму старанніше, міс головна покоївко.
+(She grumbles as you strike her butt with the crop.)  A maids work isn't easy.
+(Вона бурчить, коли Ви б'єте її по заду стеком.) Праця покоївки нелегка.
+(A maid stands around and greets you.) This room is under construction. Please leave.
+(Покоївка стоїть тут і вітає Вас.) Ця кімната ще будується. Будь ласка, ідіть.
+What's going on here?
+Що тут відбувається?
+I'm looking for someone in handcuffs to help me test something.
+Я шукаю когось у наручниках, щоб допомогти мені дещо перевірити.
+What kind of test is it?
+Що це за перевірка?
+(She shoves you into a cell and closes the door.)
+(Вона заштовхує Вас у камеру й зачиняє двері.)
+I heard something about a gang of bad girls?
+Я щось чула про банду поганих дівчат?
+The gang includes the troublemakers, all of whom should be put in a prison cell.
+До банди входять порушниці спокою, і всіх їх треба посадити до в'язничної камери.
+I don't want to be a part of the Bad Girls Gang anymore.
+Я більше не хочу бути в Банді поганих дівчат.
+Well, if you promise to be good, we'll leave you alone.
+Що ж, якщо пообіцяєте бути слухняною, ми Вас не чіпатимемо.
+(Return the dice)
+(Повернути кості.)
+Thanks.
+Дякую.
+Okay. Bye! (Leave her.)
+Гаразд. Бувай! (Покинути її.)
+Pleased to meet you. I'm DialogCharacterName, I work here as a maid.
+Приємно познайомитися. Я DialogCharacterName, працюю тут покоївкою.
+(Look surprised.)
+(Виглядати здивованою.)
+It's good that you're under lock and key!
+Добре, що Ви під замком!
+Please, can you let me out?
+Будь ласка, можете мене випустити?
+(Stay silent and wait.)
+(Мовчати й чекати.)
+(Shake the bars.)
+(Трясти ґрати.)
+(Try to free yourself.)
+(Спробувати звільнитися.)
+(Whimper and make pleading eyes.)
+(Скиглити й робити благальні очі.)
+(Leave her.)
+(Залишити її.)
+(Watch her leave.)
+(Дивитися, як вона йде.)
+Thanks, that was a nice experience.
+Дякую, це був приємний досвід.
+You're welcome.
+Прошу.
+Finally I am out of that hole.
+Нарешті я вибралась із цієї діри.
+All ends well
+Усе закінчується добре
+(Continues)
+(Продовжити)
+The bad girls always steal the special Dices in the Gambling hall for fun.
+Погані дівчата завжди крадуть спеціальні кості в залі азартних ігор задля забави.
+Therefore the guards must check them regularly.
+Тому охоронці мають регулярно їх перевіряти.
+If they are caught, they are sent to prison for punishment.
+Якщо їх зловлять, їх відправлять до в'язниці на покарання.
+You're not one of those bad girls, are you?
+Ви ж не з тих поганих дівчат, правда?
+I would never do that.
+Я б ніколи такого не зробила.
+You'd better not.
+Краще й не робіть.
+On the contrary, I want to help catch them.
+Навпаки, я хочу допомогти їх зловити.
+(This feature will be available in a future version.)
+(Ця можливість з'явиться в майбутній версії.)
+Sure, that sounds like fun.
+Звісно, звучить весело.
+I'll be keeping an eye on you from now on. Just don't get caught.
+Відтепер я за Вами наглядатиму. Тільки не попадіться.
+I swear it.
+Клянуся.
+Then keep it.
+Тоді лишіть його собі.
+Ha ha, I'm just kidding.
+Ха-ха, я просто жартую.
+You'll see what you get out of it.
+Побачите, що з цього вийде.
+Hey! That really hurts!
+Гей! Це справді болить!
+You don't deserve any better!
+Кращого Ви не заслуговуєте!
+Miss!  Is that proper?
+Міс! Це пристойно?
+You have to learn modesty.
+Вам треба навчитися скромності.
+Thanks! You're really good to me.
+Дякую! Ви дуже добрі до мене.
+I'll gladly do it again.
+Я радо зроблю це знову.
+(Whimper from the pain.)
+(Скиглити від болю.)
+That's right my prisoner.
+Саме так, моя ув'язнена.
+(Thrash in your bondage.)
+(Битися у своєму бондажі.)
+You'll never escape!
+Вам ніколи не вибратися!
+(Stay silent and cold.)
+(Лишатися мовчазною й холодною.)
+(She turns away.)
+(Вона відвертається.)
+I don't want to hear it. (She gags you.)
+Я не хочу цього чути. (Вона затикає Вам рота кляпом.)
+Just be quiet! (She gags you.)
+Просто мовчіть! (Вона затикає Вам рота кляпом.)
+Prisoners like you shouldn't speak. (She gags you.)
+Такі ув'язнені, як Ви, не повинні говорити. (Вона затикає Вам рота кляпом.)
+I won't let you out. You're a bad girl!
+Я Вас не випущу. Ви погана дівчинка!
+Alright, you can come out. Here are your clothes.
+Гаразд, можете виходити. Ось Ваш одяг.
+I won't let you out, but you can have your clothes back.
+Я Вас не випущу, але одяг можете забрати.
+Shut up! You're staying that way.
+Мовчіть! Ви так і лишитеся.
+Prisoners must wear handcuffs and should not have keys. I'll strip search you, and then I'll leave.
+Ув'язнені мають носити наручники й не мати ключів. Я обшукаю Вас догола, а тоді піду.
+I'll give you some time to think about how bad you've been. I'll come back later.
+Я дам Вам час подумати, якою поганою Ви були. Повернуся пізніше.
+Poor girl, there are too many restraints. I'll take some off of you.
+Бідна дівчинко, тут надто багато пут. Я зніму з Вас дещо.
+Prisoners must wear handcuffs.
+Ув'язнені мають носити наручники.
+You're all good, but I'm going to take your keys and leave.
+У Вас усе гаразд, але я заберу Ваші ключі й піду.
+Chill out. I'm going to get a coffee in the maid quarters.
+Заспокойтеся. Я вип'ю кави в покоях покоївок.
+(She whips you.) You need to be punished!
+(Вона Вас хльоскає.) Вас треба покарати!
+(She spanks your butt.) This should teach you some discipline, prisoner!
+(Вона шльопає Вас по заду.) Це має навчити Вас дисципліни, ув'язнена!
+(She spanks your breasts.) Stand upright.
+(Вона шльопає Вас по грудях.) Стійте рівно.
+(She fondles your butt.) What a soft body.
+(Вона пестить Ваш зад.) Яке м'яке тіло.
+(She fondles your breast.) What a soft body.
+(Вона пестить Ваші груди.) Яке м'яке тіло.
+(She tickles your feet.) Tickle, tickle, tickle.
+(Вона лоскоче Вам ступні.) Лоскотно, лоскотно, лоскотно.
+(She slaps your face.) Give it a rest!
+(Вона дає Вам ляпаса.) Досить уже!
+(She massages your neck.) A collar would look nice on you.
+(Вона масажує Вам шию.) Ошийник гарно на Вас виглядав би.
+(She uses her crop.) This hurts me more than it hurts you!
+(Вона береться за стек.) Мені це болить більше, ніж Вам!
+You changed your clothes despite your mistress's ban. Therefore, you've been sent into a cell by other members.
+Ви перевдяглися попри заборону господині. Тому інші учасники запроторили Вас до камери.

@@ -15,59 +15,59 @@ SourceCharacter кидає монетку. Результат: CoinResult.
 ActionDice
 SourceCharacter кидає кубик (DiceType). Результат: DiceResult.
 ActionDismount
-SourceCharacter hops off the PrevAsset.
+SourceCharacter зістрибує з PrevAsset.
 ActionEscape
 SourceCharacter вибирається з PrevAsset.
 ActionGiveEnvelopeToOwner
-TargetCharacterName gives a sealed envelope to TargetPronounPossessive owner.
+TargetCharacterName передає запечатаний конверт TargetPronounPossessive власнику.
 ActionGrabbedForCell
-TargetCharacterName gets grabbed by two maids and locked in a timer cell, following TargetPronounPossessive owner's commands.
+Дві покоївки хапають TargetCharacterName і замикають у камері з таймером за наказом TargetPronounPossessive власника.
 ActionGrabbedForGGTS
-TargetCharacterName gets grabbed by two nurses wearing futuristic gear and locked in the Asylum for GGTS, following TargetPronounPossessive owner's commands.
+Дві медсестри у футуристичному спорядженні хапають TargetCharacterName і замикають у дурці для GGTS за наказом TargetPronounPossessive власника.
 ActionGrabbedToServeDrinks
-TargetCharacterName gets grabbed by two maids and escorted to the maid quarters to serve drinks for TargetPronounPossessive owner.
+Дві покоївки хапають TargetCharacterName і ведуть до покоїв покоївок, щоб подавати напої TargetPronounPossessive власнику.
 ActionInterruptedAdd
-SourceCharacter was interrupted while trying to use a NextAsset on TargetCharacter.
+SourceCharacter перервали під час спроби використати NextAsset на TargetCharacter.
 ActionInterruptedRemove
-SourceCharacter was interrupted while going for the PrevAsset on TargetCharacter.
+SourceCharacter перервали під час спроби зняти PrevAsset з TargetCharacter.
 ActionInterruptedSwap
-SourceCharacter was interrupted while swapping a PrevAsset for a NextAsset on TargetCharacter.
+SourceCharacter перервали під час заміни PrevAsset на NextAsset на TargetCharacter.
 ActionLock
 SourceCharacter замикає предмет <NextAsset | FocusAssetGroup> гравця DestinationCharacter.
 ActionLoosenLittle
-SourceCharacter loosens the PrevAsset on DestinationCharacter FocusAssetGroup a little.
+SourceCharacter трохи послаблює PrevAsset на FocusAssetGroup гравця DestinationCharacter.
 ActionLoosenLot
-SourceCharacter loosens the PrevAsset on DestinationCharacter FocusAssetGroup a lot.
+SourceCharacter сильно послаблює PrevAsset на FocusAssetGroup гравця DestinationCharacter.
 ActionLoosenStruggle
-SourceCharacter struggles and loosens the PrevAsset on DestinationCharacter FocusAssetGroup.
+SourceCharacter борсається й послаблює PrevAsset на FocusAssetGroup гравця DestinationCharacter.
 ActionPick
-SourceCharacter picks the lock on DestinationCharacter PrevAsset.
+SourceCharacter зламує замок на PrevAsset гравця DestinationCharacter.
 ActionRemove
-SourceCharacter removes the PrevAsset from DestinationCharacter FocusAssetGroup.
+SourceCharacter знімає PrevAsset з FocusAssetGroup гравця DestinationCharacter.
 ActionStruggle
-SourceCharacter slips out of TargetPronounPossessive PrevAsset.
+SourceCharacter вислизає з TargetPronounPossessive PrevAsset.
 ActionSwap
-SourceCharacter swaps a PrevAsset for a NextAsset on DestinationCharacter FocusAssetGroup.
+SourceCharacter замінює PrevAsset на NextAsset на FocusAssetGroup гравця DestinationCharacter.
 ActionTightenLittle
-SourceCharacter tightens the PrevAsset on DestinationCharacter FocusAssetGroup a little.
+SourceCharacter трохи затягує PrevAsset на FocusAssetGroup гравця DestinationCharacter.
 ActionTightenLot
-SourceCharacter tightens the PrevAsset on DestinationCharacter FocusAssetGroup a lot.
+SourceCharacter сильно затягує PrevAsset на FocusAssetGroup гравця DestinationCharacter.
 ActionUnlock
-SourceCharacter unlocks the PrevAsset on DestinationCharacter FocusAssetGroup.
+SourceCharacter відмикає PrevAsset на FocusAssetGroup гравця DestinationCharacter.
 ActionUnlockAndRemove
-SourceCharacter unlocks and removes the PrevAsset from DestinationCharacter FocusAssetGroup.
+SourceCharacter відмикає й знімає PrevAsset з FocusAssetGroup гравця DestinationCharacter.
 ActionUse
-SourceCharacter uses a NextAsset on DestinationCharacter FocusAssetGroup.
+SourceCharacter використовує NextAsset на FocusAssetGroup гравця DestinationCharacter.
 Adding
-Adding...
+Додавання...
 AddTimerTime
-Add
+Додати
 AddTimerTimeMinutes
-Add TimerTime minutes to the Timer
+Додати TimerTime хвилин до таймера
 AdjustTightness
-Tighten / Loosen
+Затягнути / послабити
 AlreadySet
-Option already set
+Параметр вже встановлено
 Beep
 Гудок
 BeepFrom
@@ -77,57 +77,57 @@ BeepFromOwner
 BeepWithMail
 (Пошта)
 BeepWithMessage
-With Message
+З повідомленням
 BlindToggleFacialExpressions
-Toggle closed eyes blindness
+Перемкнути сліпоту від заплющених очей
 BlockedByRoom
 Blocked in this room.
 Brightness
-Brightness
+Яскравість
 Cancel
-Cancel
+Скасувати
 CannotUseOnSelf
-Cannot use on yourself.
+Не можна використати на собі.
 CantChangeWhileLocked
-Cannot change while locked
+Неможливо змінити, доки замкнено
 Challenge
-Challenge:
+Випробування:
 ChatRoomHelp
-Type /help for a list of commands
+Введіть /help, щоб отримати список команд
 ChatRoomLeashNotFriend
-You are not on that member's friendlist; ask TargetPronounObject to friend you before leashing TargetPronounObject.
+Вас немає в списку друзів цього учасника; попросіть TargetPronounObject додати Вас у друзі, перш ніж надягти повідець на TargetPronounObject.
 ChooseStruggleMethod
-Choose struggling method...
+Оберіть спосіб вибратись...
 ChatRoomStruggleButton
-Struggle in chat room
+Вибиратись у кімнаті чату
 ChatRoomStruggleStart
-SourceCharacter struggles to remove PronounPossessive PrevAsset
+SourceCharacter намагається зняти PronounPossessive PrevAsset
 ChatRoomStruggleGiveUp
-SourceCharacter gives up struggling out of PronounPossessive PrevAsset
+SourceCharacter припиняє спроби вибратись з PronounPossessive PrevAsset
 ChatRoomStruggleSuccess
-SourceCharacter struggles out of PronounPossessive PrevAsset
+SourceCharacter вибирається з PronounPossessive PrevAsset
 ChatRoomStruggleLoosenComplete0
-SourceCharacter is slowly struggling out of PronounPossessive PrevAsset
+SourceCharacter повільно намагається вибратись з PronounPossessive PrevAsset
 ChatRoomStruggleLoosenComplete1
-SourceCharacter is making progress while struggling on PronounPossessive PrevAsset
+SourceCharacter просувається, борсаючись з PronounPossessive PrevAsset
 ChatRoomStruggleLoosenComplete2
-SourceCharacter struggles skillfully to remove PronounPossessive PrevAsset
+SourceCharacter вправно намагається зняти PronounPossessive PrevAsset
 ChatRoomStruggleLoosenComplete3
-SourceCharacter gradually struggles out of PronounPossessive PrevAsset
+SourceCharacter поступово вибирається з PronounPossessive PrevAsset
 ChatRoomStruggleLoosenComplete4
-SourceCharacter methodically works to struggle out of PronounPossessive PrevAsset
+SourceCharacter методично намагається вибратись з PronounPossessive PrevAsset
 ClearActivePoses
-Clear active poses
+Скинути активні пози
 ClearFacialExpressions
-Clear facial expressions
+Скинути вираз обличчя
 ColorSave
-Save color to currently selected slot
+Зберегти колір у поточно вибраний слот
 ColorSelect
-Use this color
+Використати цей колір
 ConfirmDelete
 Підтвердити
 CraftingCancel
-Return to the item menu
+Повернутися до меню предметів
 CraftedItemProperties
 Властивості створеного предмета.
 CraftingDescription
@@ -145,7 +145,7 @@ Decoding
 Delete
 Видалити
 Add
-Add
+Додати
 DialogGroupNameItemGlans
 Головка
 DialogGroupNameItemPenis
@@ -153,391 +153,391 @@ DialogGroupNameItemPenis
 DialogMenuActivity
 Сексуальні дії
 DialogMenuCancel
-Cancel
+Скасувати
 DialogMenuColorSelect
-Use this color
+Використати цей колір
 DialogMenuColorCancel
 Колір за замовчуванням
 DialogMenuColorChange
-Change item color
+Змінити колір предмета
 DialogMenuColorExpressionChange
-Change expression color
+Змінити колір виразу
 DialogMenuColorDefault
-Select default color
+Обрати колір за замовчуванням
 DialogMenuColorPickDisabled
-Unable to change color due to player permissions
+Неможливо змінити колір через дозволи гравця
 DialogMenuCrafting
 Створені властивості
 DialogMenuDismount
-Dismount
+Злізти
 DialogMenuEscape
-Escape from the item
+Вибратись із предмета
 DialogMenuExit
-Back to character
+Повернутися до персонажа
 DialogMenuGGTSControl
-GGTS controls this item
+GGTS керує цим предметом
 DialogMenuInspectLock
 Оглянути замок
 DialogMenuInspectLockDisabled
-Unable to inspect due to player permissions
+Неможливо оглянути через дозволи гравця
 DialogMenuLayering
-Change item layering
+Змінити нашарування предмета
 DialogMenuLock
 Використати замок
 DialogMenuLockDisabled
-Unable to lock item due to player permissions
+Неможливо замкнути предмет через дозволи гравця
 DialogMenuLockMenu
-Lock related actions
+Дії із замком
 DialogMenuDown
-View next items
+Переглянути наступні предмети
 DialogMenuNormalMode
-Exit permission mode
+Вийти з режиму дозволів
 DialogMenuPermissionMode
-Edit item permissions
+Змінити дозволи предмета
 DialogMenuPickLock
-Try to pick the lock
+Спробувати зламати замок
 DialogMenuPickLockDisabled
-Unable to pick the lock
+Неможливо зламати замок
 DialogMenuPickLockInaccessibleDisabled
-Cannot reach lock
+Не можна дотягнутися до замка
 DialogMenuPickLockJammed
-Try to pick the lock (jammed)
+Спробувати зламати замок (заклинило)
 DialogMenuPickLockNoPicksDisabled
-Unable to pick without lockpicks
+Неможливо зламати без відмичок
 DialogMenuPickLockPermissionsDisabled
-Unable to pick the lock due to player permissions
+Неможливо зламати замок через дозволи гравця
 DialogMenuUp
-View previous items
+Переглянути попередні предмети
 DialogMenuRemote
 Використати пульт
 DialogMenuRemoteDisabled
-Unable to use due to player permissions
+Неможливо використати через дозволи гравця
 DialogMenuRemoteDisabledForCannotInteract
-Your hands must be free to use remotes
+Щоб користуватися пультами, Ваші руки мають бути вільні
 DialogMenuRemoteDisabledForNoAccess
-You do not have access to this item
+У Вас немає доступу до цього предмета
 DialogMenuRemoteDisabledForNoLoversRemote
-You have not bought a lover's remote yet.
+Ви ще не купили пульт коханого чи коханої.
 DialogMenuRemoteDisabledForNoRemote
-You have not bought a remote yet.
+Ви ще не купили пульт.
 DialogMenuRemoteDisabledForNoRemoteOwnerRuleActive
-Your owner is preventing you from using remotes.
+Ваш власник забороняє Вам користуватися пультами.
 DialogMenuRemoteDisabledForRemotesBlocked
-Using remotes on this item has been blocked
+Використання пультів на цьому предметі заблоковано
 DialogMenuRemove
 Прибрати предмет
 DialogMenuStruggle
-Try to struggle out
+Спробувати вибратись
 DialogMenuTightenLoosen
-Tighten / Loosen
+Затягнути / послабити
 DialogMenuUnlock
-Unlock the item
+Відімкнути предмет
 DialogMenuUse
-Use this item
+Використати цей предмет
 DialogMenuUseDisabled
-Unable to use due to player permissions
+Неможливо використати через дозволи гравця
 Dismounting
-Dismounting...
+Злізання...
 EnableRandomInput
-Enable random input of time from everyone else
+Увімкнути випадкове введення часу від усіх інших
 Escaping
-Escaping...
+Спроба вибратись...
 ExtendedItemNoCraftingScreen
-Unavailable while crafting
+Недоступно під час створення
 ExtendedItemNoItemPermission
-Blocked due to item permissions
+Заблоковано через дозволи предмета
 ExtendedItemUnlockBeforeChange
-Remove locks before changing
+Зніміть замки перед зміною
 FacialExpression
-Facial expression
+Вираз обличчя
 Hacking
-Hacking the item...
+Злам предмета...
 Hours
 годин
 InAsylum
-in the Asylum
+у дурці
 InRoom
-in room
+у кімнаті
 Intensity
-Intensity:
+Інтенсивність:
 Intensity-1
-Item intensity: Disabled
+Інтенсивність предмета: вимкнено
 Intensity0
-Item intensity: Low
+Інтенсивність предмета: низька
 Intensity1
-Item intensity: Medium
+Інтенсивність предмета: середня
 Intensity2
-Item intensity: High
+Інтенсивність предмета: висока
 Intensity3
-Item intensity: Maximum
+Інтенсивність предмета: максимальна
 LayeringExit
 Вихід
 LayeringLock
-Item configuration locked
+Налаштування предмета заблоковано
 LayeringReset
-Reset layering
+Скинути нашарування
 Locking
-Locking...
+Замикання...
 LockMemberNumber
-Member number on lock:
+Номер члена на замку:
 LockZoneBlocked
-Another item is blocking access to this lock
+Інший предмет блокує доступ до цього замка
 LockPickArousal
-Your hands are shaky and you lose some tension by accident!
+У Вас тремтять руки, і Ви випадково втрачаєте частину натягу!
 LockPickBreak
 DestinationCharacterName jammed a lock and broke TargetPronounPossessive lockpick!
 LockpickFailed
-You jammed the lock.
+Ви заклинили замок.
 LockpickFailedTimeout
-You are too tired to continue. Time remaining:
+Ви надто втомилися, щоб продовжувати. Залишилось часу:
 LockpickIntro
-Click the pins in the correct order to open the lock!
+Натисніть штифти в правильному порядку, щоб відкрити замок!
 LockpickIntro2
-Clicking the wrong pin may falsely set it.
+Натискання не того штифта може хибно його зафіксувати.
 LockpickIntro3
-It will fall back after clicking other pins.
+Він опуститься після натискання інших штифтів.
 LockpickJammed
-Failing or quitting will break your lockpick for 1 minute
+У разі невдачі або якщо Ви припините, відмичка зламається на 1 хвилину
 LockpickTriesRemaining
-Remaining tries:
+Залишилось спроб:
 Loosen
-Loosen...
+Послабити...
 LoosenClick
-Click or press space when the circles are aligned
+Клацніть або натисніть пробіл, коли кола збіжаться
 LoosenLittle
-...A little
+...Трохи
 LoosenLot
-...A lot
+...Сильно
 LoosenPossible
-You can struggle to loosen this restraint
+Ви можете борсатися, щоб послабити цей бондаж
 MaximumTightness
-Maximum:
+Максимум:
 MinimumTightness
-Minimum:
+Мінімум:
 Minutes
-minutes
+хвилин
 NextExpressions
-View next expressions
+Переглянути наступні вирази
 NextPage
-View next page
+Переглянути наступну сторінку
 NoItems
-You have no items in this category
+У Вас немає предметів у цій категорії
 NotificationTitleBeep
 Гудок
 NotificationTitleChatJoin
-Joined Room
+Вхід до кімнати
 NotificationTitleChatMessage
-Chat Message
+Повідомлення в чаті
 NotificationTitleDisconnect
-Disconnected
+Відключення
 NotificationTitleFromRoom
-from ChatRoomName
+з ChatRoomName
 NotificationTitleLarp
-LARP - Your turn
+LARP - Ваш хід
 NotificationTitleTest
-Test Notification
+Тестове сповіщення
 OpacityLabel
-Change Opacity
+Змінити непрозорість
 OptionNeedsToBeBought
-Option needs to be bought
+Цей параметр потрібно купити
 Page
 Сторінка
 Picking
-Picking the lock...
+Злам замка...
 PoseMenu
 Поза
 PrerequisiteAddItemsToUse
-Must have an arm/torso/pelvis item to use ceiling tethers.
+Щоб використати стельові кріплення, потрібен предмет на руках, тулубі або тазі.
 PrerequisiteCannotAllFours
-Cannot change to the AllFours pose.
+Не можна змінити позу на AllFours.
 PrerequisiteCannotBackBoxTie
-Cannot change to the BackBoxTie pose.
+Не можна змінити позу на BackBoxTie.
 PrerequisiteCannotBackCuffs
-Cannot change to the BackCuffs pose.
+Не можна змінити позу на BackCuffs.
 PrerequisiteCannotBackElbowTouch
-Cannot change to the BackElbowTouch pose.
+Не можна змінити позу на BackElbowTouch.
 PrerequisiteCannotBaseLower
-Cannot change to the BaseLower pose.
+Не можна змінити позу на BaseLower.
 PrerequisiteCannotBaseUpper
-Cannot change to the BaseUpper pose.
+Не можна змінити позу на BaseUpper.
 PrerequisiteCannotBeSuited
-Remove the suit first.
+Спочатку зніміть костюм.
 PrerequisiteCannotBeUsedOverGag
-Cannot be used over the applied gags.
+Не можна використати поверх надягнутих кляпів.
 PrerequisiteCannotBeUsedOverHood
-Cannot be used over the applied hood.
+Не можна використати поверх надягнутого капюшона.
 PrerequisiteCannotBeUsedOverMask
-Cannot be used over the applied mask.
+Не можна використати поверх надягнутої маски.
 PrerequisiteCannotBeUsedWhenMounted
-Cannot be used when mounted.
+Не можна використати, коли персонажа закріплено.
 PrerequisiteCannotBeUsedWhenYoked
-Cannot be used while yoked.
+Не можна використати в ярмі.
 PrerequisiteCannotBeUsedWhileServingDrinks
-Cannot be used while serving drinks.
+Не можна використати під час подавання напоїв.
 PrerequisiteCannotBeUsedWithFeetSpreader
-Cannot be used while the legs are spread.
+Не можна використати, коли ноги розведені.
 PrerequisiteCannotHaveWand
-Remove the wand first.
+Спочатку приберіть паличку.
 PrerequisiteCannotHogtied
-Cannot change to the Hogtied pose.
+Не можна змінити позу на Hogtied.
 PrerequisiteCannotKneel
-Cannot change to the Kneel pose.
+Не можна змінити позу на Kneel.
 PrerequisiteCannotKneelingSpread
-Cannot change to the KneelingSpread pose.
+Не можна змінити позу на KneelingSpread.
 PrerequisiteCannotLegsClosed
-Cannot change to the LegsClosed pose.
+Не можна змінити позу на LegsClosed.
 PrerequisiteCannotOverTheHead
-Cannot change to the OverTheHead pose.
+Не можна змінити позу на OverTheHead.
 PrerequisiteCannotSelfSelect
-Cannot use this option when wearing the item
+Не можна використати цей параметр, коли предмет надягнуто
 PrerequisiteCannotSpread
-Cannot change to the Spread pose.
+Не можна змінити позу на Spread.
 PrerequisiteCannotStruggle
-You'll need help to get out
+Вам знадобиться допомога, щоб вибратись
 PrerequisiteCannotSuspension
-Cannot change to the Suspension pose.
+Не можна змінити позу на Suspension.
 PrerequisiteCannotTapedHands
-Cannot change to the TapedHands pose.
+Не можна змінити позу на TapedHands.
 PrerequisiteCannotYoked
-Cannot change to the Yoked pose.
+Не можна змінити позу на Yoked.
 PrerequisiteCantCloseOnShaft
-Cannot close on shaft.
+Не можна зімкнути на стрижні.
 PrerequisiteMustBeAbleToKneel
-Must be able to kneel.
+Потрібно мати змогу стати на коліна.
 PrerequisiteMustBeArmCuffedFirst
-Must be wearing a set of arm cuffs first.
+Спочатку треба надягти манжети на руки.
 PrerequisiteMustBeFeetCuffedFirst
-Must be wearing a set of ankle cuffs first.
+Спочатку треба надягти манжети на щиколотки.
 PrerequisiteMustBeOnBed
-Must be on a bed to attach addons to.
+Щоб прикріпити додатки, потрібно бути на ліжку.
 PrerequisiteMustBeUsedOverGag
-Requires a closed gag.
+Потрібен кляп, що закриває рот.
 PrerequisiteMustCollaredFirst
-A collar must be fitted first to attach accessories to.
+Спочатку треба надягти ошийник, до якого кріпляться аксесуари.
 PrerequisiteMustFreeArmsFirst
-Must free arms first.
+Спочатку треба звільнити руки.
 PrerequisiteMustFreeButtFirst
-Must empty butt first.
+Спочатку вийміть предмети з ануса.
 PrerequisiteMustFreeClitFirst
-Must remove clitoris piercings first
+Спочатку зніміть пірсинг клітора
 PrerequisiteMustFreeFeetFirst
-Must free feet first.
+Спочатку треба звільнити ступні.
 PrerequisiteMustFreeHandsFirst
-Must free hands first.
+Спочатку треба звільнити кисті.
 PrerequisiteMustFreeLegsFirst
-Must free legs first.
+Спочатку треба звільнити ноги.
 PrerequisiteMustFreeVulvaFirst
-Must empty vulva first.
+Спочатку вийміть предмети з вульви.
 PrerequisiteMustHaveBreasts
-Must have female upper body.
+Потрібна жіноча верхня частина тіла.
 PrerequisiteMustHaveFlatChest
-Must have male upper body.
+Потрібна чоловіча верхня частина тіла.
 PrerequisiteMustHaveFullPenisAccess
-Must have full penis access first.
+Спочатку потрібен повний доступ до пеніса.
 PrerequisiteMustHavePenis
-Must have male genitalia.
+Потрібні чоловічі геніталії.
 PrerequisiteMustHaveVagina
-Must have female genitalia.
+Потрібні жіночі геніталії.
 PrerequisiteMustNotHaveForcedErection
-Must not have a forced erection.
+Не повинно бути примусової ерекції.
 PrerequisiteMustRemoveChastityCage
-Must remove chastity cage first.
+Спочатку треба зняти клітку цнотливості.
 PrerequisiteMustStandUpFirst
-Must stand up first.
+Спочатку треба встати.
 PrerequisiteNeedHarness
-TargetPronounSubject must be wearing a baby harness to chain the mittens.
+TargetPronounSubject має бути в збруї для дорослих дітей, щоб пристебнути рукавиці.
 PrerequisiteNeedPadlock
-You need some padlocks to do this.
+Для цього Вам потрібні навісні замки.
 PrerequisiteNeedPadlockKey
-You need a padlock key to do this.
+Для цього Вам потрібен ключ від навісного замка.
 PrerequisiteNeedsHipHarness
 Requires a harness.
 PrerequisiteNeedsNippleRings
-Requires round piercings on nipples.
+Потрібен круглий пірсинг на сосках.
 PrerequisiteRemoveChain
 Unchain mittens.
 PrerequisiteRemoveChainForItem
-Remove the chain first.
+Спочатку зніміть ланцюг.
 PrerequisiteRemoveChastityFirst
-Must remove chastity first.
+Спочатку треба зняти пристрій цнотливості.
 PrerequisiteRemoveClothesForItem
-Remove some clothes first.
+Спочатку зніміть частину одягу.
 PrerequisiteRemoveFaceMaskFirst
-Must remove face mask first.
+Спочатку треба зняти маску з обличчя.
 PrerequisiteRemoveRestraintsFirst
-Remove some restraints first.
+Спочатку зніміть частину бондажу.
 PrerequisiteRemoveShacklesFirst
-Must remove shackles first.
+Спочатку треба зняти кайдани.
 PrerequisiteRemoveSuspensionForItem
-Remove the suspension first.
+Спочатку зніміть підвіс.
 PrerequisiteUnZipSuitForItem
-Unzip the suit first.
+Спочатку розстібніть блискавку костюма.
 PrettyArrayJoin
 ,‎
 PrettyArrayJoinFinal
 , і
 PrevExpressions
-View previous expressions
+Переглянути попередні вирази
 PreviewIconAllowedLimited
 Allowed Limited Item
 PreviewIconBlindHeavy
-Heavily blinds
+Сильно засліплює
 PreviewIconBlindLight
-Lightly blinds
+Злегка засліплює
 PreviewIconBlindNormal
-Blinds
+Засліплює
 PreviewIconBuyGroup
-Buygroup member
+Предмет із набору
 PreviewIconDeafHeavy
-Heavily deafens
+Сильно приглушує слух
 PreviewIconDeafLight
-Lightly deafens
+Злегка приглушує слух
 PreviewIconDeafNormal
-Deafens
+Приглушує слух
 PreviewIconExtended
-Extended item
+Предмет із додатковими налаштуваннями
 PreviewIconFamilyOnly
-D/s Family only
+Лише родина D/s
 PreviewIconFavorite
-Favorite
+Обране
 PreviewIconFavoriteBoth
-Favorite (theirs & yours)
+Обране (їхнє та Ваше)
 PreviewIconFavoritePlayer
-Favorite (yours)
+Обране (Ваше)
 PreviewIconGagHeavy
-Heavily gags
+Сильно заглушає мову
 PreviewIconGagLight
-Lightly gags
+Злегка заглушає мову
 PreviewIconGagNormal
-Gags
+Заглушає мову
 PreviewIconGagTotal
-Totally gags
+Повністю заглушає мову
 PreviewIconHandheld
-Held
+У руках
 PreviewIconLocked
-Locked
+Замкнено
 PreviewIconLoverOnly
-Lovers only
+Лише кохані
 PreviewIconOwnerOnly
-Owner only
+Лише власник
 PreviewIconPadlock
-Locked with a AssetName
+Замкнено на AssetName
 PreviewIconUnlocked
-Automatically locks
+Замикається автоматично
 PrevPage
-View previous page
+Переглянути попередню сторінку
 Private
-Private
+Приватна
 PrivateRoom
 <i>Приватна кімната</i>
 ProgressClick
-Click here to speed up the progress
+Натисніть тут, щоб пришвидшити процес
 ProgressDex
-Click when the player reaches the buckle to progress
+Натисніть, коли гравець досягне пряжки, щоб просунутися
 ProgressFlex
-Click the ropes before they hit the ground to progress
+Клацайте по мотузках, перш ніж вони впадуть на землю, щоб просунутися
 ProgressKeys
-Alternate keys A (Q on AZERTY) and D to speed up
+По черзі натискайте A (Q на AZERTY) і D, щоб пришвидшити
 PronounObjectHeHim
 його
 PronounObjectSheHer
@@ -563,197 +563,197 @@ PronounSubjectSheHer
 PronounSubjectTheyThem
 вони
 ReceivedBeep
-Received at
+Отримано о
 RemoveItemWithTimer
-Remove item when the lock timer runs out
+Зняти предмет, коли таймер замка спливе
 Removing
 Зняття...
 RequireBondageLevel
-Need Bondage ReqLevel
+Потребує бондаж ReqLevel
 RequireSelfBondage
 Потребує селф-бондаж ReqLevel.
 RulesMenuBlockChange
-Cannot change:
+Неможливо змінити:
 RulesMenuBlockFamilyKey
-Blocked: Family keys
+Заблоковано: сімейні ключі
 RulesMenuBlockKey
-Blocked: Normal keys
+Заблоковано: звичайні ключі
 RulesMenuBlockLoverLockOwner
-Your owner cannot use lover locks on you
+Ваш власник не може використовувати на Вас замки коханих
 RulesMenuBlockLoverLockSelf
-No lover locks on yourself
+Ніяких замків коханих на собі
 RulesMenuBlockNickname
-Cannot change your nickname
+Не можна змінити Ваш псевдонім
 RulesMenuBlockOwnerLockSelf
-No owner locks on yourself
+Ніяких замків власника на собі
 RulesMenuBlockRemote
-Blocked: Remotes on anyone
+Заблоковано: пульти на будь-кому
 RulesMenuBlockRemoteSelf
-Blocked: Remotes on yourself
+Заблоковано: пульти на собі
 RulesMenuBlockWhisper
-No whispers around your owner
+Ніякого шепоту поруч із Вашим власником
 RulesMenuEmpty
-No active rules
+Немає діючих правил
 RulesMenuReleasedCollar
-Slave collar unlocked
+Рабський ошийник відімкнено
 SavedExpressions
-Save/Load Expressions
+Зберегти/завантажити вирази
 SavedExpressionsEmpty
-(Empty)
+(Порожньо)
 SavedExpressionsLoad
 Завантажити
 SavedExpressionsSave
 Зберегти
 SelectActivityGroup
-Select an activity to use on the GroupName.
+Оберіть дію для використання на GroupName.
 SelectActivityNone
-No activity available on the GroupName.
+Немає доступних дій на GroupName.
 SelectItemGroup
-Select an item to use on the GroupName.
+Оберіть предмет для використання на GroupName.
 SelectLock
-Select a lock to use on the GroupName.
+Оберіть замок для використання на GroupName.
 SelectLocked
-This looks like its locked by a AssetName.
+Схоже, тут стоїть замок AssetName.
 SelectLockedUnknown
-This looks like its locked by something.
+Схоже, тут стоїть якийсь замок.
 SentBeep
-Sent at
+Надіслано о
 ServerBan
-TargetCharacterName was banned by SourceCharacter.
+SourceCharacter забороняє TargetCharacterName вхід до кімнати.
 ServerDemoteAdmin
-TargetCharacterName was demoted from administration by SourceCharacter.
+SourceCharacter знімає TargetCharacterName з посади адміністратора.
 ServerDisconnect
 Гравця SourceCharacter відключено.
 ServerEnter
 Гравець SourceCharacter увійшов.
 ServerKick
-SourceCharacter called the maids to escort TargetCharacterName out of the room.
+SourceCharacter кличе покоївок, щоб вивести TargetCharacterName з кімнати.
 ServerLeave
 Гравець SourceCharacter вийшов.
 ServerMessageBeginDating
-The Bondage Club is pleased to announce that SourceCharacter and TargetCharacter are starting a 7 days minimum period as lovers.
+Бондаж Клуб радий повідомити, що SourceCharacter і TargetCharacter починають щонайменше 7 днів як кохані.
 ServerMessageBeginEngagement
-The Bondage Club is pleased to announce that SourceCharacter and TargetCharacter are now engaged and are starting a 7 days minimum period as fiancées.
+Бондаж Клуб радий повідомити, що SourceCharacter і TargetCharacter тепер заручені та починають щонайменше 7 днів як наречені.
 ServerMessageBeginWedding
-The Bondage Club is proud to announce that SourceCharacter and TargetCharacter are now married. Long may it last.
+Бондаж Клуб з гордістю повідомляє, що SourceCharacter і TargetCharacter тепер одружені. Хай це триває довго.
 ServerMessageEndOwnership
-The Bondage Club announces that SourceCharacter released TargetCharacter from PronounPossessive ownership.
+Бондаж Клуб повідомляє, що SourceCharacter звільняє TargetCharacter від PronounPossessive володіння.
 ServerMessageEndOwnershipTrial
-The Bondage Club announces that SourceCharacter canceled the trial ownership of TargetCharacter.
+Бондаж Клуб повідомляє, що SourceCharacter скасовує пробне володіння TargetCharacter.
 ServerMessageEndTrial
-The Bondage Club is proud to announce that SourceCharacter is now fully collared. PronounPossessive fate is in PronounPossessive owners hands.
+Бондаж Клуб з гордістю повідомляє, що SourceCharacter тепер повністю в ошийнику. PronounPossessive доля в руках PronounPossessive власника.
 ServerMessageForbiddenWordsBlocked
-Saying a forbidden word is blocked by your owner.  You can use /forbiddenwords to review the words.
+Вимовляння забороненого слова заблоковано Вашим власником. Командою /forbiddenwords можна переглянути слова.
 ServerMessageForbiddenWordsMute15
-You said a forbidden word and will be silenced for 15 minutes.  You can use /forbiddenwords to review the words.
+Ви сказали заборонене слово, і Вас змусять мовчати 15 хвилин. Командою /forbiddenwords можна переглянути слова.
 ServerMessageForbiddenWordsMute30
-You said a forbidden word and will be silenced for 30 minutes.  You can use /forbiddenwords to review the words.
+Ви сказали заборонене слово, і Вас змусять мовчати 30 хвилин. Командою /forbiddenwords можна переглянути слова.
 ServerMessageForbiddenWordsMute5
-You said a forbidden word and will be silenced for 5 minutes.  You can use /forbiddenwords to review the words.
+Ви сказали заборонене слово, і Вас змусять мовчати 5 хвилин. Командою /forbiddenwords можна переглянути слова.
 ServerMessageLoverRuleOwnerLoverLockAllow
-Your lover is now allowing your owner to use lovers locks on you.
+Ваш коханий чи кохана тепер дозволяє Вашому власнику використовувати на Вас замки коханих.
 ServerMessageLoverRuleOwnerLoverLockBlock
-Your lover is now preventing your owner from using lovers locks on you.
+Ваш коханий чи кохана тепер не дозволяє Вашому власнику використовувати на Вас замки коханих.
 ServerMessageLoverRuleSelfLoverLockAllow
-Your lover is now allowing you to use lovers locks on yourself.
+Ваш коханий чи кохана тепер дозволяє Вам використовувати на собі замки коханих.
 ServerMessageLoverRuleSelfLoverLockBlock
-Your lover is now preventing you from using lovers locks on yourself.
+Ваш коханий чи кохана тепер не дозволяє Вам використовувати на собі замки коханих.
 ServerMessageOfferBeginDating
-SourceCharacter is asking you to be PronounPossessive lover.  Click on PronounObject and manage your relationship to accept, don't do anything to refuse.
+SourceCharacter просить Вас стати PronounPossessive коханим чи коханою. Натисніть на PronounObject і керуйте стосунками, щоб прийняти, або нічого не робіть, щоб відмовити.
 ServerMessageOfferBeginEngagement
-SourceCharacter is asking you to become PronounPossessive fiancée.  Click on PronounObject and manage your relationship to accept, don't do anything to refuse.
+SourceCharacter просить Вас стати PronounPossessive нареченим чи нареченою. Натисніть на PronounObject і керуйте стосунками, щоб прийняти, або нічого не робіть, щоб відмовити.
 ServerMessageOfferBeginWedding
-SourceCharacter is proposing you to become PronounPossessive wife.  Click on PronounObject and manage your relationship to accept, don't do anything to refuse.
+SourceCharacter пропонує Вам стати PronounPossessive дружиною чи чоловіком. Натисніть на PronounObject і керуйте стосунками, щоб прийняти, або нічого не робіть, щоб відмовити.
 ServerMessageOfferEndTrial
-SourceCharacter has prepared a great collaring ceremony.  A maid brings a slave collar, which PronounPossessive submissive must consent to wear.
+SourceCharacter проводить урочисту церемонію надягання ошийника. Покоївка приносить рабський ошийник, який PronounPossessive сабмісив має погодитися надягти.
 ServerMessageOfferStartTrial
-SourceCharacter is offering you to start a trial period as PronounPossessive submissive.  Click on PronounObject and manage your relationship to accept, don't do anything to refuse.
+SourceCharacter пропонує Вам почати випробувальний період як PronounPossessive сабмісив. Натисніть на PronounObject і керуйте стосунками, щоб прийняти, або нічого не робіть, щоб відмовити.
 ServerMessageOwnerRuleAccessOtherAllow
-Your owner is now allowing you to access others when they're there.
+Ваш власник тепер дозволяє Вам отримувати доступ до інших, коли власник поруч.
 ServerMessageOwnerRuleAccessOtherBlock
-Your owner is now preventing you from accessing others when they're there.
+Ваш власник тепер не дозволяє Вам отримувати доступ до інших, коли власник поруч.
 ServerMessageOwnerRuleAccessSelfAllow
-Your owner is now allowing you to access yourself when they're there.
+Ваш власник тепер дозволяє Вам отримувати доступ до себе, коли власник поруч.
 ServerMessageOwnerRuleAccessSelfBlock
-Your owner is now preventing you from accessing yourself when they're there.
+Ваш власник тепер не дозволяє Вам отримувати доступ до себе, коли власник поруч.
 ServerMessageOwnerRuleBlockAppearance
-Your owner has changed the appearance zones you can modify.
+Ваш власник змінив зони зовнішності, які Ви можете змінювати.
 ServerMessageOwnerRuleBlockItemGroup
-Your owner has changed the item zones you can access.
+Ваш власник змінив зони предметів, до яких Ви маєте доступ.
 ServerMessageOwnerRuleBlockScreen
-Your owner has changed the Bondage Club areas you can access.
+Ваш власник змінив зони Бондаж Клубу, до яких Ви маєте доступ.
 ServerMessageOwnerRuleChangeAllow
-Your owner is now allowing you to access your wardrobe and change clothes.
+Ваш власник тепер дозволяє Вам доступ до Вашого гардероба та можливість переодягатися.
 ServerMessageOwnerRuleChangeBlock
-Your owner has blocked your wardrobe access.  You won't be able to change clothes until that rule is revoked.
+Ваш власник заблокував доступ до Вашого гардероба. Ви не зможете переодягатися, доки це правило не скасують.
 ServerMessageOwnerRuleChangeBlock1Day
-Your owner has blocked your wardrobe access for a day.  You won't be able to change clothes.
+Ваш власник заблокував доступ до Вашого гардероба на день. Ви не зможете переодягатися.
 ServerMessageOwnerRuleChangeBlock1Hour
-Your owner has blocked your wardrobe access for an hour.  You won't be able to change clothes.
+Ваш власник заблокував доступ до Вашого гардероба на годину. Ви не зможете переодягатися.
 ServerMessageOwnerRuleChangeBlock1Week
-Your owner has blocked your wardrobe access for a week.  You won't be able to change clothes.
+Ваш власник заблокував доступ до Вашого гардероба на тиждень. Ви не зможете переодягатися.
 ServerMessageOwnerRuleChangePoseAllow
-Your owner is now allowing you to change your pose when they're there.
+Ваш власник тепер дозволяє Вам змінювати Вашу позу, коли власник поруч.
 ServerMessageOwnerRuleChangePoseBlock
-Your owner is now preventing you from changing your pose when they're there.
+Ваш власник тепер не дозволяє Вам змінювати Вашу позу, коли власник поруч.
 ServerMessageOwnerRuleCollarRelease
-Your owner released you from the slave collar.
+Ваш власник звільнив Вас від рабського ошийника.
 ServerMessageOwnerRuleCollarWear
-Your owner has locked the slave collar on your neck.
+Ваш власник замкнув рабський ошийник на Вашій шиї.
 ServerMessageOwnerRuleEmoteAllow
-Your owner is now allowing you to emote when they're there.
+Ваш власник тепер дозволяє Вам писати емоції, коли власник поруч.
 ServerMessageOwnerRuleEmoteBlock
-Your owner is now preventing you from emoting when they're there.
+Ваш власник тепер не дозволяє Вам писати емоції, коли власник поруч.
 ServerMessageOwnerRuleForbiddenWords
-Your owner has changed your list of forbidden words.  You can use /forbiddenwords to review the words.
+Ваш власник змінив Ваш список заборонених слів. Командою /forbiddenwords можна переглянути слова.
 ServerMessageOwnerRuleForceWheelFortune
-Your owner requires you to spin the Wheel of Fortune.
+Ваш власник вимагає, щоб Ви покрутили Колесо Фортуни.
 ServerMessageOwnerRuleKeyAllow
-Your owner is now allowing you to have keys.  You can buy keys from the club shop.
+Ваш власник тепер дозволяє Вам мати ключі. Ключі можна купити в магазині клубу.
 ServerMessageOwnerRuleKeyAllowFamily
-Your owner is now allowing you to use family keys.
+Ваш власник тепер дозволяє Вам використовувати сімейні ключі.
 ServerMessageOwnerRuleKeyBlock
-Your owner is now preventing you from getting new keys.  The club shop will not sell keys to you anymore.
+Ваш власник тепер не дозволяє Вам отримувати нові ключі. Магазин клубу більше не продаватиме Вам ключі.
 ServerMessageOwnerRuleKeyBlockFamily
-Your owner is now preventing you from using family keys.
+Ваш власник тепер не дозволяє Вам використовувати сімейні ключі.
 ServerMessageOwnerRuleKeyConfiscate
-Your owner has confiscated your keys.  All your regular keys are lost.
+Ваш власник конфіскував Ваші ключі. Усі Ваші звичайні ключі втрачено.
 ServerMessageOwnerRuleNicknameNew
 Ваший власник змінив Ваший псевдонім.
 ServerMessageOwnerRuleNicknameAllow
-Your owner is now allowing you to change your nickname.
+Ваш власник тепер дозволяє Вам змінювати Ваш псевдонім.
 ServerMessageOwnerRuleNicknameBlock
-Your owner is now preventing you from changing your nickname.
+Ваш власник тепер не дозволяє Вам змінювати Ваш псевдонім.
 ServerMessageOwnerRuleRemoteAllow
-Your owner is now allowing you to have remotes.  You can buy remotes from the club shop.
+Ваш власник тепер дозволяє Вам мати пульти. Пульти можна купити в магазині клубу.
 ServerMessageOwnerRuleRemoteAllowSelf
-Your owner is now allowing you to use remotes on yourself.
+Ваш власник тепер дозволяє Вам використовувати пульти на собі.
 ServerMessageOwnerRuleRemoteBlock
-Your owner is now preventing you from getting new remotes.  The club shop will not sell remotes to you anymore.
+Ваш власник тепер не дозволяє Вам отримувати нові пульти. Магазин клубу більше не продаватиме Вам пульти.
 ServerMessageOwnerRuleRemoteBlockSelf
-Your owner is now preventing you from using remotes on yourself.
+Ваш власник тепер не дозволяє Вам використовувати пульти на собі.
 ServerMessageOwnerRuleRemoteConfiscate
-Your owner has confiscated your remotes.  All your remotes are lost.
+Ваш власник конфіскував Ваші пульти. Усі Ваші пульти втрачено.
 ServerMessageOwnerRuleSelfOwnerLockAllow
-Your owner is now allowing to using owner locks on yourself.
+Ваш власник тепер дозволяє Вам використовувати на собі замки власника.
 ServerMessageOwnerRuleSelfOwnerLockBlock
-Your owner is now preventing you from using owner locks on yourself.
+Ваш власник тепер не дозволяє Вам використовувати на собі замки власника.
 ServerMessageOwnerRuleTalkAllow
-Your owner is now allowing you to talk publicly when they're there.
+Ваш власник тепер дозволяє Вам говорити публічно, коли власник поруч.
 ServerMessageOwnerRuleTalkBlock
-Your owner is now preventing you from talking publicly when they're there.
+Ваш власник тепер не дозволяє Вам говорити публічно, коли власник поруч.
 ServerMessageOwnerRuleWhisperAllow
-Your owner is now allowing you to whisper to other members when they're there.
+Ваш власник тепер дозволяє Вам шепотіти іншим учасникам, коли власник поруч.
 ServerMessageOwnerRuleWhisperBlock
-Your owner is now preventing you from whispering to other members when they're there.
+Ваш власник тепер не дозволяє Вам шепотіти іншим учасникам, коли власник поруч.
 ServerMessageReleaseByOwner
-Your owner has released you.  You're free from all ownership.
+Ваш власник звільнив Вас. Ви вільні від будь-якого володіння.
 ServerMessageReleaseFail
-The member number is invalid or you do not own this submissive.
+Номер члена недійсний, або цей сабмісив Вам не належить.
 ServerMessageReleaseSuccess
-Your submissive is now fully released from your ownership.
+Ваш сабмісив тепер повністю звільнений від Вашого володіння.
 ServerMessageStartTrial
-The Bondage Club is pleased to announce that SourceCharacter is starting a 7 days minimum trial period as a submissive.
+Бондаж Клуб радий повідомити, що SourceCharacter починає щонайменше 7-денний випробувальний період як сабмісив.
 ServerMoveLeft
 Гравця TargetCharacterName було переміщено вліво гравцем SourceCharacter.
 ServerMoveRight
@@ -765,15 +765,15 @@ TargetCharacterName було вилучено з білого списку кі�
 ServerRoomWhitelist
 TargetCharacterName було додано до білого списку кімнат за допомогою SourceCharacter.
 ServerShuffle
-SourceCharacter shuffles the position of everyone in the room randomly.
+SourceCharacter випадково змінює розташування всіх у кімнаті.
 ServerSwap
-SourceCharacter swapped TargetCharacterName and DestinationCharacterName1 places.
+SourceCharacter міняє місцями TargetCharacterName і DestinationCharacterName1.
 ServerUpdateRoom
 Гравець SourceCharacter оновив кімнату. Назва: ChatRoomName. Ліміт: ChatRoomLimit.  ChatRoomPrivacy.  ChatRoomLocked.
 ShowAllZones
 Показати всі зони
 ShowItemWithTimerRemaining
-Show the time remaining/being added
+Показати час, що залишився або додається
 Someone
 Хтось
 StruggleDexterity
@@ -791,42 +791,360 @@ Swapping
 Tighten
 Затягуємо...
 TightenLittle
-...A little
+...Трохи
 TightenLoosenTitle
-You can tighten or loosen this item
+Ви можете затягнути або послабити цей предмет
 TightenLot
-...A lot
+...Сильно
 tightens
-tightens
+затягує
 Tightness
-Tightness:
+Затягненість:
 TryLoosen
-Try to loosen the item
+Спробувати послабити предмет
 TimerLeft
-Time left:
+Залишилось часу:
 Unlocked
-Unlocked
+Відімкнено
 Unlocking
-Unlocking...
+Відмикання...
 Using0
-Using none of your skill...
+Без використання Вашої навички...
 Using25
-Using 25% of your skill...
+Використовується 25% Вашої навички...
 Using50
-Using 50% of your skill...
+Використовується 50% Вашої навички...
 Using75
-Using 75% of your skill...
+Використовується 75% Вашої навички...
 WinkFacialExpressions
-Wink/Blink
+Підморгнути / кліпнути
 WillRemoveItemWithTimer
-The item will be removed when the lock timer runs out
+Предмет буде знято, коли таймер замка спливе
 WontRemoveItemWithTimer
-The item will stay when the lock timer runs out
+Предмет залишиться, коли таймер замка спливе
 ZoneBlocked
-This zone is out of reach from another item
+Інший предмет перекриває доступ до цієї зони
 ZoneBlockedOwner
-Your owner doesn't allow you to access that zone
+Ваш власник не дозволяє Вам доступ до цієї зони
 ZoneBlockedRange
 You're too far to reach DialogCharacterObject body and items.
 CommaDelimiter
 ,‎
+AppCopyDone
+Дані Вашої зовнішності скопійовано до буфера обміну. Вставте їх в інше місце, щоб зберегти.
+AppCopyError
+Дані Вашої зовнішності не вдалося скопіювати.
+AppPasteDone
+Вставлену зовнішність завантажено.
+AppPasteError
+Вставлену зовнішність не вдалося завантажити.
+AppPasteBlocked
+Ви не можете змінити Вашу зовнішність.
+YourRoom
+Ваша приватна кімната
+BlockedByEquipped
+Предмет вже надягнуто.
+BlockedByGGTS
+Предмет заблоковано GGTS.
+BlockedByLock
+Спочатку потрібно відімкнути AssetName.
+BlockedByPermissions
+Предмет заблоковано користувачем.
+CannotSelfSelect
+Ви не можете змінити цей параметр самостійно.
+ChatRoomSpaceX
+Змішана
+ChatRoomSpaceM
+Лише чоловіки
+ChatRoomSpaceF
+Лише жінки
+ChatRoomSpaceAsylum
+Дурка
+CraftingPrivate
+Приватний: CraftPrivate
+DialogMenuFilterItems
+Фільтр предметів
+DialogMenuFilterItemsExit
+Закрити
+Days
+днів
+Random
+Випадково
+LayeringAsset
+Налаштувати {asset}
+LayeringHide
+Сховати приховані шари
+LayeringShow
+Показати приховані шари
+LayeringPriority
+Пріоритет предмета
+LayeringScale
+Масштаб предмета
+LayeringRotation
+Поворот предмета
+LayeringTranslation
+Зсув предмета
+LayeringLayerPriority
+Пошаровий пріоритет
+LayeringLayerScale
+Пошаровий масштаб
+LayeringLayerRotation
+Пошаровий поворот
+LayeringLayerTranslation
+Пошаровий зсув
+LayeringTransformationDisabled
+Перетворення для цього предмета вимкнено.
+NoItemEquipped
+Не надягнуто предмета, який можна замкнути
+OwnerBlockChangePose
+Заблоковано правилом власника
+OwnerProposeSub
+<b>Ви попросили TargetCharacterName стати Вашим сабмісивом. Не забудьте додати персонажа в друзі, якщо пропозицію приймуть!</b>
+PandoraActivityBondage
+Охоронниця Пандори надягає новий бондаж на TargetCharacterName.
+PandoraActivitySpank
+Охоронниця Пандори багато разів шльопає TargetCharacterName по сідницях.
+PandoraActivityHose
+Охоронниця Пандори поливає TargetCharacterName холодною водою зі шланга.
+PandoraActivityGag
+Охоронниця Пандори вставляє кляп у рот TargetCharacterName.
+PandoraActivityUngag
+Охоронниця Пандори виймає кляп із рота TargetCharacterName.
+PandoraActivityHogtie
+Охоронниця Пандори сковує TargetCharacterName ланцюгами, з'єднуючи руки й ноги за спиною.
+PandoraActivityShibari
+Охоронниця Пандори зв'язує TargetCharacterName у техніці шібарі.
+PandoraActivityDetain
+Охоронниця Пандори надягає тюремний бондаж на TargetCharacterName.
+PandoraActivityNaked
+Охоронниця Пандори роздягає TargetCharacterName і на деякий час конфіскує одяг.
+PandoraActivityLock
+Охоронниця Пандори вішає замки на бондаж TargetCharacterName.
+PandoraActivityChastity
+Охоронниця Пандори замикає пристрій цнотливості на TargetCharacterName.
+PandoraActivityUnchaste
+Охоронниця Пандори знімає пристрій цнотливості з TargetCharacterName.
+PandoraActivityUnlock
+Охоронниця Пандори відмикає частину бондажу TargetCharacterName.
+PandoraActivityRelease
+Охоронниця Пандори знімає частину бондажу з TargetCharacterName.
+PandoraActivityCage
+Охоронниця Пандори садить TargetCharacterName у клітку.
+PandoraActivityUncage
+Охоронниця Пандори випускає TargetCharacterName з клітки.
+PandoraGuardActivityBondage
+Охоронниця Пандори SourceCharacter надягає новий бондаж на TargetCharacterName.
+PandoraGuardActivitySpank
+Охоронниця Пандори SourceCharacter багато разів шльопає TargetCharacterName по сідницях.
+PandoraGuardActivityHose
+Охоронниця Пандори SourceCharacter поливає TargetCharacterName холодною водою зі шланга.
+PandoraGuardActivityGag
+Охоронниця Пандори SourceCharacter вставляє кляп у рот TargetCharacterName.
+PandoraGuardActivityUngag
+Охоронниця Пандори SourceCharacter виймає кляп із рота TargetCharacterName.
+PandoraGuardActivityHogtie
+Охоронниця Пандори SourceCharacter сковує TargetCharacterName ланцюгами, з'єднуючи руки й ноги за спиною.
+PandoraGuardActivityShibari
+Охоронниця Пандори SourceCharacter зв'язує TargetCharacterName у техніці шібарі.
+PandoraGuardActivityDetain
+Охоронниця Пандори SourceCharacter надягає тюремний бондаж на TargetCharacterName.
+PandoraGuardActivityNaked
+Охоронниця Пандори SourceCharacter роздягає TargetCharacterName і на деякий час конфіскує одяг.
+PandoraGuardActivityLock
+Охоронниця Пандори SourceCharacter вішає замки на бондаж TargetCharacterName.
+PandoraGuardActivityChastity
+Охоронниця Пандори SourceCharacter замикає пристрій цнотливості на TargetCharacterName.
+PandoraGuardActivityUnchaste
+Охоронниця Пандори SourceCharacter знімає пристрій цнотливості з TargetCharacterName.
+PandoraGuardActivityUnlock
+Охоронниця Пандори SourceCharacter відмикає частину бондажу TargetCharacterName.
+PandoraGuardActivityRelease
+Охоронниця Пандори SourceCharacter знімає частину бондажу з TargetCharacterName.
+PandoraGuardActivityCage
+Охоронниця Пандори SourceCharacter садить TargetCharacterName у клітку.
+PandoraGuardActivityUncage
+Охоронниця Пандори SourceCharacter випускає TargetCharacterName з клітки.
+PandoraGuardActivityBondageAll
+Охоронниця Пандори SourceCharacter надягає новий бондаж на всіх ув'язнених.
+PandoraGuardActivitySpankAll
+Охоронниця Пандори SourceCharacter по черзі шльопає всіх ув'язнених.
+PandoraGuardActivityHoseAll
+Охоронниця Пандори SourceCharacter поливає всіх ув'язнених холодною водою зі шланга.
+PandoraGuardActivityGagAll
+Охоронниця Пандори SourceCharacter вставляє кляпи всім ув'язненим.
+PandoraGuardActivityUngagAll
+Охоронниця Пандори SourceCharacter виймає кляпи в усіх ув'язнених.
+PandoraGuardActivityHogtieAll
+Охоронниця Пандори SourceCharacter сковує всіх ув'язнених ланцюгами, з'єднуючи руки й ноги за спиною.
+PandoraGuardActivityShibariAll
+Охоронниця Пандори SourceCharacter зв'язує всіх ув'язнених у техніці шібарі.
+PandoraGuardActivityDetainAll
+Охоронниця Пандори SourceCharacter надягає тюремний бондаж на всіх ув'язнених.
+PandoraGuardActivityNakedAll
+Охоронниця Пандори SourceCharacter роздягає всіх ув'язнених і на деякий час конфіскує одяг.
+PandoraGuardActivityLockAll
+Охоронниця Пандори SourceCharacter вішає замки на бондаж усіх ув'язнених.
+PandoraGuardActivityChastityAll
+Охоронниця Пандори SourceCharacter замикає пристрої цнотливості на всіх ув'язнених.
+PandoraGuardActivityUnchasteAll
+Охоронниця Пандори SourceCharacter знімає пристрої цнотливості з усіх ув'язнених.
+PandoraGuardActivityUnlockAll
+Охоронниця Пандори SourceCharacter відмикає частину бондажу всіх ув'язнених.
+PandoraGuardActivityReleaseAll
+Охоронниця Пандори SourceCharacter знімає частину бондажу з усіх ув'язнених.
+PandoraGuardActivityCageAll
+Охоронниця Пандори SourceCharacter садить всіх ув'язнених у клітки.
+PandoraGuardActivityUncageAll
+Охоронниця Пандори SourceCharacter випускає всіх ув'язнених із кліток.
+ScreenLoading
+Завантаження, зачекайте
+StableActivityStand
+SourceCharacter намагається правильно стати в стійку. Оцінка вправи: StablePerformance балів. StableResult
+StableActivityTrot
+SourceCharacter намагається йти риссю. Оцінка вправи: StablePerformance балів. StableResult
+StableActivityGallop
+SourceCharacter намагається бігти галопом. Оцінка вправи: StablePerformance балів. StableResult
+StableActivityPassage
+SourceCharacter намагається виконати пасаж. Оцінка вправи: StablePerformance балів. StableResult
+StableActivityPirouette
+SourceCharacter намагається виконати пірует. Оцінка вправи: StablePerformance балів. StableResult
+StableResult10
+Відмінно
+StableResult9
+Дуже добре
+StableResult8
+Добре
+StableResult7
+Досить добре
+StableResult6
+Задовільно
+StableResult5
+Посередньо
+StableResult4
+Недостатньо
+StableResult3
+Досить погано
+StableResult2
+Погано
+StableResult1
+Дуже погано
+StableResult0
+Не виконано
+PrerequisiteCantHaveErection
+Ерекція неможлива.
+PrerequisiteNeedsChestHarness
+Потрібна нагрудна збруя.
+PrerequisiteCantBeLimp
+Пеніс не може бути млявим.
+PrerequisiteOwnerBlockedRemotes
+Ваш власник заборонив користуватися пультами.
+PrerequisiteCantAttachMittens
+До цього предмета не можна прикріпити рукавиці.
+PrerequisiteInternalError
+Внутрішня помилка: немає персонажа або предмета.
+PrerequisiteIllegalExpression
+Недопустимий вираз {Expression}.
+PreviewIconBlock
+Сковує руки
+PreviewIconBlocked
+Заблокований предмет
+PreviewIconFreeze
+Сковує ноги
+PronounObjectItIt
+його
+PronounPossessiveItIt
+його
+PronounSelfItIt
+себе
+PronounSubjectItIt
+воно
+ReputationABDL
+ABDL
+ReputationAsylumNegative
+Дурка — пацієнт
+ReputationAsylumPositive
+Дурка — медсестра
+ReputationDominantNegative
+D/s — сабмісив
+ReputationDominantPositive
+D/s — домінант
+ReputationGambling
+Гральний зал
+ReputationGaming
+Дослідник підземелля
+ReputationKidnap
+Ліга викрадачів
+ReputationLARP
+Битви LARP
+ReputationMaid
+Товариство покоївок
+ReputationHouseAmplector
+Дім Амплектор
+ReputationHouseCorporis
+Дім Корпорис
+ReputationHouseMaiestas
+Дім Маєстас
+ReputationHouseVincula
+Дім Вінкула
+RequirePlayer
+Потрібен персонаж гравця
+RulesMenu
+Діючі правила власника та коханих
+SendBeep
+Надіслати гудок
+Close
+Закрити
+Reply
+Відповісти
+Send
+Надіслати
+ToggleRoomOn
+Увімкнути кімнату
+ToggleRoomOff
+Вимкнути кімнату
+ServerBeepUnknownName
+Невідомо ($target)
+ServerMessageForbiddenWordsMuted
+Ви сказали заборонене слово, і Вас ще заглушено на TIMEREMAINING. Командою /forbiddenwords можна переглянути слова.
+StatusAndEffects
+Стан і ефекти:
+TimerUnknown
+Залишок часу невідомий
+TimerHidden
+Таймер приховано
+Using100
+Використовується вся Ваша навичка...
+DurationFormatYear
+$value$ р.
+DurationFormatMonth
+$value$ міс.
+DurationFormatWeek
+$value$ тиж.
+DurationFormatDay
+$value$ дн.
+DurationFormatHour
+$value$ год.
+DurationFormatMinute
+$value$ хв.
+DurationFormatSecond
+$value$ с.
+DurationFormatYearFull
+$value$ р.
+DurationFormatMonthFull
+$value$ міс.
+DurationFormatWeekFull
+$value$ тиж.
+DurationFormatDayFull
+$value$ дн.
+DurationFormatHourFull
+$value$ год.
+DurationFormatMinuteFull
+$value$ хв.
+DurationFormatSecondFull
+$value$ с.
+DurationFormatError
+Помилка тривалості
+FullscreenEnter
+Увійти в повноекранний режим
+FullscreenExit
+Вийти з повноекранного режиму

@@ -1,0 +1,754 @@
+That gag looks great on you.  It sounds good also.  (She laughs.)
+Цей кляп чудово на Вас виглядає. І звучить теж добре. (Вона сміється.)
+(A maid is cleaning the room.  She turns to look at you.)  You look adorable on that cross.
+(Покоївка прибирає кімнату. Вона обертається, щоб подивитися на Вас.) Ви чарівно виглядаєте на цьому хресті.
+(A maid is cleaning the room.  She turns to look at you.)  I hope I'm not bothering you.
+(Покоївка прибирає кімнату. Вона обертається, щоб подивитися на Вас.) Сподіваюся, я Вам не заважаю.
+Who are you?
+Хто Ви?
+I'm DialogCharacterName the maid, I'm here to clean this room.
+Я DialogCharacterName, покоївка, я тут, щоб прибрати цю кімнату.
+Can you help me?
+Ви можете мені допомогти?
+(She smiles.)  So, you're stuck on the Saint Andrew's Cross?  Who strapped you on it?
+(Вона всміхається.) Отже, Ви застрягли на Андріївському хресті? Хто Вас до нього прив'язав?
+What is that cross?
+Що це за хрест?
+(She giggles.)  This is called a Saint Andrew's Cross or X Cross.  Who strapped you on it?
+(Вона хихоче.) Це називається Андріївський хрест, або Х-подібний хрест. Хто Вас до нього прив'язав?
+(Struggle on the cross.)
+(Попручайтеся на хресті.)
+(She laughs at you.)  That Saint Andrew's Cross don't want to let you go?  Who strapped you on it?
+(Вона сміється з Вас.) Цей Андріївський хрест не хоче Вас відпускати? Хто Вас до нього прив'язав?
+What are you doing here?
+Що Ви тут робите?
+I need to clean this room and bring fresh drinks before the Mistress comes.
+Мені треба прибрати цю кімнату і принести свіжі напої до приходу господині.
+Is the Mistress coming?
+Господиня прийде?
+Yes, I'm here to clean this room before she comes.
+Так, я тут, щоб прибрати цю кімнату до її приходу.
+Please tell me about your work.
+Будь ласка, розкажіть про свою роботу.
+My job is to keep six playrooms clean, including this one.  It can get messy in the dungeons.  (She winks at you.)
+Моя робота — тримати в чистоті шість ігрових кімнат, зокрема цю. У підземеллях буває брудно. (Вона Вам підморгує.)
+You're doing a great job.
+Ви чудово справляєтеся.
+(She smiles.)  That's very nice of you.  I've worked very hard today, so I appreciate it.
+(Вона всміхається.) Це дуже мило з Вашого боку. Я сьогодні дуже багато працювала, тож я це ціную.
+The pleasure is mine, my friend.
+Мені приємно, моя подруго.
+(She nods happily.)  You look so cute on that cross my friend.  Maybe I could take a break to play with you.
+(Вона радісно киває.) Ви так мило виглядаєте на цьому хресті, моя подруго. Може, я зроблю перерву, щоб погратися з Вами.
+(She nods happily.)  Too bad I'm working now.  We could explore the club together my friend.
+(Вона радісно киває.) Шкода, що я зараз працюю. Ми могли б разом оглянути клуб, моя подруго.
+(Leave her.)
+(Залишити її.)
+What is this room?
+Що це за кімната?
+Isn't it obvious?  You're in one the dungeon playroom.  Mistress reserved it for an event.
+Хіба це не очевидно? Ви в одній з ігрових кімнат підземелля. Господиня забронювала її для заходу.
+Where are we?
+Де ми?
+A dungeon playroom?
+Ігрова кімната в підземеллі?
+Dominants can bring submissives here to get punished or simply to have some bondage fun.  Are you a Dominant or a submissive?
+Домінанти можуть приводити сюди сабмісивів, щоб тих покарали або просто щоб розважитися в бондажі. Ви домінант чи сабмісив?
+What goes on in here?
+Що тут відбувається?
+Tell me about this place.
+Розкажіть про це місце.
+I'm a Dominant for sure.
+Я точно домінант.
+(She nods politely.)  Dommes have lots of control in a dungeon like this.
+(Вона ввічливо киває.) У домінанток багато контролю в такому підземеллі.
+I'm independent.
+Я незалежна.
+You're probably a Dominant.  Dommes have lots of control in a dungeon like this.
+Ви, мабуть, домінант. У домінанток багато контролю в такому підземеллі.
+I don't know.
+Я не знаю.
+I'll help you figure it out.  (She locks your cuffs behind your back.)
+Я допоможу Вам розібратися. (Вона замикає Ваші манжети за спиною.)
+I'm probably a submissive.
+Я, мабуть, сабмісив.
+There's something missing in your setup then.  (She locks your cuffs behind your back.)
+Тоді у Вашому спорядженні чогось бракує. (Вона замикає Ваші манжети за спиною.)
+I'll help you figure it out.  (She gets some cuffs from the drawer and locks them on you.)
+Я допоможу Вам розібратися. (Вона дістає з шухляди кілька манжет і замикає їх на Вас.)
+Then you're missing a few accessories.  (She gets some cuffs from the drawer and locks them on you.)
+Тоді Вам бракує кількох аксесуарів. (Вона дістає з шухляди кілька манжет і замикає їх на Вас.)
+This is really tight.
+Це справді туго.
+Isn't it a wonderful feeling to be restrained?  To be under control?
+Хіба це не чудове відчуття — бути у фіксаторах? Бути під контролем?
+Wait!  What are you doing?
+Зачекайте! Що Ви робите?
+Are you punishing me Miss?
+Ви мене караєте, міс?
+I'm not sure.  (Tug on the cuffs.)
+Я не певна. (Смикніть манжети.)
+Oh!  Would you like to get out subbie girl?
+О! Хочете вибратися, дівчинко-сабмісив?
+That's not why I came here.
+Я прийшла сюди не за цим.
+Yes, can you release me?
+Так, Ви можете мене звільнити?
+I could release you, but there's a price.
+Я могла б Вас звільнити, але за це є ціна.
+Yes, please Miss.
+Так, будь ласка, міс.
+You're a polite submissive.  I could release you, but there's a price.
+Ви ввічлива сабмісив. Я могла б Вас звільнити, але за це є ціна.
+Yes, get me out now.
+Так, витягніть мене негайно.
+You're a pushy submissive.  I could release you, but there's a price.
+Ви настирлива сабмісив. Я могла б Вас звільнити, але за це є ціна.
+Why does it matter?
+Яке це має значення?
+(She takes a step back.)  I'm guessing you restrained yourself and you can't get out?  You're a bondage sub?
+(Вона робить крок назад.) Гадаю, Ви зафіксували себе самі і не можете вибратися? Ви сабмісив бондажу?
+Nobody.  I've restrained myself.
+Ніхто. Я зафіксувала себе сама.
+So you were enjoying self-bondage and you can't get out?  You're a bondage sub?
+Отже, Ви насолоджувалися самобондажем і не можете вибратися? Ви сабмісив бондажу?
+(Blush and bow your head.)
+(Почервоніти і схилити голову.)
+Don't be shy, you restrained yourself and you can't get out?  You're a bondage sub?
+Не соромтеся, Ви зафіксували себе самі і не можете вибратися? Ви сабмісив бондажу?
+No!  I'm a journalist.
+Ні! Я журналістка.
+(She laughs.)  Yeah, yeah, and I'm Head Mistress Sophie.  I could release you, but there's a price.
+(Вона сміється.) Ага, ага, а я головна господиня Sophie. Я могла б Вас звільнити, але за це є ціна.
+What's a bondage sub?
+Що таке сабмісив бондажу?
+(She caresses your cheek.)  It's you little submissive.  I could release you, but there's a price.
+(Вона пестить Вам щоку.) Це Ви, маленька сабмісив. Я могла б Вас звільнити, але за це є ціна.
+I'm not a club member.
+Я не членкиня клубу.
+Of course, you look like a stranger.  (She laughs.)  I could release you, but there's a price.
+Авжеж, Ви схожі на незнайомку. (Вона сміється.) Я могла б Вас звільнити, але за це є ціна.
+I'm here for an interview.
+Я тут заради інтерв'ю.
+(She giggles.)  And you're interviewing the X cross?  I could release you, but there's a price.
+(Вона хихоче.) І Ви берете інтерв'ю в Х-подібного хреста? Я могла б Вас звільнити, але за це є ціна.
+A price?  You want money?
+Ціна? Вам потрібні гроші?
+I don't want any money.  What do you have to offer?
+Мені не потрібні гроші. Що Ви можете запропонувати?
+What do you want?
+Чого Ви хочете?
+(The cleaning maid looks at you.)  What do you have to offer for your freedom?
+(Покоївка, що прибирає, дивиться на Вас.) Що Ви можете запропонувати за свою свободу?
+I don't know!
+Я не знаю!
+Think harder girl.
+Подумайте краще, дівчино.
+This is a big mistake.
+Це велика помилка.
+I don't think so.  Deep in your heart, you wanted to get into that situation.
+Я так не думаю. У глибині душі Ви хотіли опинитися в такій ситуації.
+Would you like to cum?
+Хочете кінчити?
+(She smiles.)  You think you could do that?  An orgasm for your freedom sounds like a fair deal.
+(Вона всміхається.) Думаєте, Вам це до снаги? Оргазм в обмін на свободу звучить як чесна угода.
+I could offer an orgasm.
+Я могла б запропонувати оргазм.
+Do you need help with chores?
+Вам потрібна допомога з хатніми справами?
+(She ponders.)  Fine.  If you clean this place with me, I'll let you go.  Do we have a deal?
+(Вона розмірковує.) Гаразд. Якщо Ви приберете тут зі мною, я Вас відпущу. Домовилися?
+I could clean with you.
+Я могла б прибирати разом із Вами.
+Let me think.  (Leave her.)
+Дайте подумати. (Залиште її.)
+It would be my pleasure Miss.
+Із задоволенням, міс.
+You're a good sub, aren't you?  You better please me fast, I have work to do before the Mistress comes.
+Ви хороша сабмісив, чи не так? Краще хутко мене вдовольніть, мені треба попрацювати до приходу господині.
+It's a kinky deal for sure.
+Угода, безперечно, розпусна.
+A great deal!  But you better do it quick.  I have work to do before the Mistress comes.
+Чудова угода! Але краще зробіть це швидко. Мені треба попрацювати до приходу господині.
+Get naked, it will be easy.
+Роздягніться, так буде легко.
+Aren't you a pushy sub?  You better do it quick.  I have work to do before the Mistress comes.
+Ну й настирлива Ви сабмісив. Краще зробіть це швидко. Мені треба попрацювати до приходу господині.
+I'll do my best.
+Я зроблю все, що зможу.
+(She checks the clock and quickly gets naked.)  Now I need to prepare you to work.
+(Вона дивиться на годинник і швидко роздягається.) Тепер мені треба підготувати Вас до роботи.
+(Nod rapidly.)
+(Швидко кивніть.)
+Very well Miss.
+Дуже добре, міс.
+(She restrains you on your knees, facing her vulva.)  Time to pay your dept.
+(Вона фіксує Вас на колінах, обличчям до своєї вульви.) Час сплатити борг.
+(Lick your lips.)
+(Оближіть губи.)
+Don't get lazy subbie girl.  I want my orgasm.  (The camera zooms on you.)
+Не лінуйтеся, дівчинко-сабмісив. Я хочу свій оргазм. (Камера наїжджає на Вас.)
+(Kiss her vulva.)
+(Поцілуйте її вульву.)
+(The camera zooms on you as you kiss her vulva slowly.)
+(Камера наїжджає на Вас, коли Ви повільно цілуєте її вульву.)
+(Lick her clitoris.)
+(Лижіть її клітор.)
+(You lick her clitoris slowly as she moans from the pleasure.)
+(Ви повільно лижете її клітор, поки вона стогне від насолоди.)
+(Lick her pussy lips.)
+(Лижіть її статеві губи.)
+(You lick her pussy lips as she trembles and grabs on your hair.)
+(Ви лижете її статеві губи, коли вона тремтить і хапає Вас за волосся.)
+(Push your tongue inside.)
+(Просунути язик усередину.)
+(You push your tongue inside as the camera zooms on her vagina.)
+(Ви просовуєте язик усередину, коли камера наїжджає на її вагіну.)
+(Explore inside.)
+(Дослідіть усередині.)
+(You explore deep inside with your tongue, as she jerks from the ecstasy.)
+(Ви досліджуєте глибоко всередині язиком, поки вона сіпається від екстазу.)
+This is unfair!
+Це нечесно!
+BDSM isn't fair girl.  Get to work.  (She tightens your cuffs.)
+BDSM несправедливий, дівчино. Беріться до роботи. (Вона затягує Ваші манжети.)
+(Look around.)
+(Озирнутися.)
+(The cleaning maid looks at you.)  If you clean this place with me, I'll let you go.  Do we have a deal?
+(Покоївка, що прибирає, дивиться на Вас.) Якщо Ви приберете тут зі мною, я Вас відпущу. Домовилися?
+Very well, let me go and I'll clean with you.
+Гаразд, відпустіть мене, і я прибиратиму разом із Вами.
+No, no, no, I will let you go when you're done cleaning.
+Ні, ні, ні, я відпущу Вас, коли закінчите прибирання.
+We have a deal.  Now release me.
+Угода є. А тепер звільніть мене.
+That won't work.
+Це не спрацює.
+Sure, it will.  Let me show you.  (She restrains you securely and straps a duster gag.)
+Авжеж, так і буде. Дозвольте показати. (Вона надійно Вас фіксує і застібає кляп із мітелки для пилу.)
+Are you nuts?
+Ви з глузду з'їхали?
+I'll teach you some manners.  (She restrains you securely and straps a duster gag.)
+Я навчу Вас манер. (Вона надійно Вас фіксує і застібає кляп із мітелки для пилу.)
+How is that possible?
+Як це можливо?
+Let me demonstrate.  (She restrains you securely and straps a duster gag.)
+Дозвольте продемонструвати. (Вона надійно Вас фіксує і застібає кляп із мітелки для пилу.)
+(Struggle in your restraints.)
+(Борсатися у своїх путах.)
+You're not getting out.  (She spanks your butt.)  Now start dusting.
+Ви звідси не вийдете. (Вона шльопає Вас по заду.) А тепер починайте витирати пил.
+(Grumble in the gag.)
+(Бубоніти в кляп.)
+Grumbling will not help you to get out.  Now start dusting.
+Бурчання не допоможе Вам вибратися. А тепер починайте витирати пил.
+(Bow your head.)
+(Схилити голову.)
+Good girl.  (She pets your head.)  Now start dusting.
+Хороша дівчинко. (Вона гладить Вас по голові.) А тепер починайте витирати пил.
+(The cleaning maid looks at you.)  Dust harder girl.
+(Покоївка, що прибирає, дивиться на Вас.) Витирайте пил старанніше, дівчино.
+(Dust her outfit.)
+(Витріть пил з її вбрання.)
+(You slowly dust her outfit as she moans and exposes her breast for the camera.)
+(Ви повільно витираєте пил з її вбрання, поки вона стогне і оголює груди перед камерою.)
+(Dust her feet.)
+(Витріть пил з її ніг.)
+(You kneel down and dust her feet clumsily and she smiles.)  Good girl.
+(Ви стаєте на коліна і незграбно витираєте пил з її ніг, а вона всміхається.) Хороша дівчинко.
+(Dust the room.)
+(Витріть пил у кімнаті.)
+(You dust randomly in the room as the camera follows you.)
+(Ви як попало витираєте пил у кімнаті, поки камера стежить за Вами.)
+(Whimper for freedom.)
+(Скигліть, благаючи свободи.)
+(You whimper for freedom as she laughs at you.)  Get dusting girl!
+(Ви скиглите, благаючи свободи, а вона сміється з Вас.) Витирайте пил, дівчино!
+Control?  What kind of control?
+Контроль? Який контроль?
+(She giggles.)  Dominants like you can order submissives around, get them bound and gagged.  They can also control them sexually.
+(Вона хихоче.) Такі домінанти, як Ви, можуть наказувати сабмісивам, зв'язувати їх і затикати кляпом. Вони також можуть контролювати їх сексуально.
+Control is my middle name.
+Контроль — моє друге ім'я.
+(She bows her head.)  Dominants like you can order submissives around, get them bound and gagged.  They can also control them sexually.
+(Вона схиляє голову.) Такі домінанти, як Ви, можуть наказувати сабмісивам, зв'язувати їх і затикати кляпом. Вони також можуть контролювати їх сексуально.
+Being in control sounds good.
+Тримати все під контролем звучить добре.
+(She blushes.)  Dominants like you can order submissives around, get them bound and gagged.  They can also control them sexually.
+(Вона червоніє.) Такі домінанти, як Ви, можуть наказувати сабмісивам, зв'язувати їх і затикати кляпом. Вони також можуть контролювати їх сексуально.
+Submissives like you?
+Сабмісиви на кшталт Вас?
+(She freezes for a few seconds and blushes.)  Well...  Miss...  I did...  I did not mean...
+(Вона завмирає на кілька секунд і червоніє.) Ну... міс... я... я не мала на увазі...
+You like to be controlled, don't you?
+Вам подобається, коли Вас контролюють, чи не так?
+Submit to me now.
+Підкоріться мені зараз.
+(She bows her head and slowly gets on her knees.)  Yes Miss.  I'm under your control.
+(Вона схиляє голову і повільно стає на коліна.) Так, міс. Я під Вашим контролем.
+What does your submissive heart tell you?
+Що підказує Ваше сабмісивне серце?
+(She bows her head and slowly gets on her knees.)  I feel like getting on my knees for you Miss.
+(Вона схиляє голову і повільно стає на коліна.) Мені хочеться стати перед Вами на коліна, міс.
+Get on your knees, girl.
+На коліна, дівчино.
+(She bows her head and slowly gets on her knees.)  Yes Miss.  Of course.
+(Вона схиляє голову і повільно стає на коліна.) Так, міс. Авжеж.
+(Point to the ground.)
+(Вкажіть на підлогу.)
+(She stays silent, bows her head and slowly gets on her knees.)
+(Вона мовчить, схиляє голову і повільно стає на коліна.)
+You belong to me now.
+Тепер Ви належите мені.
+(She bows her head.)  How can I serve you Miss?
+(Вона схиляє голову.) Як я можу Вам служити, міс?
+I've always wanted a maid.
+Я завжди хотіла покоївку.
+(She looks up at you and nods.)  How can I serve you Miss?
+(Вона підводить на Вас погляд і киває.) Як я можу Вам служити, міс?
+(Make an evil grin.)
+(Зробіть лиху посмішку.)
+(She gulps.)  How can I serve you Miss?
+(Вона ковтає.) Як я можу Вам служити, міс?
+How can I serve you Miss?
+Як я можу Вам служити, міс?
+Bark for me bitch.
+Гавкайте для мене, сучко.
+(She lowers her head and barks for you.)  Woof!  Woof!  Woof!
+(Вона опускає голову і гавкає для Вас.) Гав! Гав! Гав!
+(Use a duster gag on her.)
+(Застосуйте на ній кляп із мітелки для пилу.)
+(She whimpers as you strap a duster gag on her mouth.)
+(Вона скиглить, коли Ви застібаєте їй на рот кляп із мітелки для пилу.)
+(Make her clean the room.)
+(Змусьте її прибрати кімнату.)
+(She crawls on her knees and cleans the room as the camera follows her.)
+(Вона повзає на колінах і прибирає кімнату, поки камера стежить за нею.)
+(Expose her breast.)
+(Оголіть їй груди.)
+(You slowly grab her breast and reveal them to the camera.  You expose them out of her outfit.)
+(Ви повільно берете її груди і показуєте їх камері. Ви оголюєте їх з-під вбрання.)
+(Massage her breast.)
+(Масажувати їй груди.)
+(You cup her breast and massage it slowly as she moans from the pleasure.)
+(Ви обхоплюєте її груди і повільно масажуєте, поки вона стогне від насолоди.)
+(Lock her in cuffs.)
+(Замкніть її в манжети.)
+(You lock cuffs on her arms and legs, then attach them behind her back.)
+(Ви замикаєте манжети на її руках і ногах, а потім з'єднуєте їх за спиною.)
+(Strap her on the X cross.)
+(Пристебніть її до Х-подібного хреста.)
+(You pick her up and strap her on the huge X cross as she struggles sensually.)
+(Ви піднімаєте її і пристібаєте до величезного Х-подібного хреста, поки вона чуттєво пручається.)
+(She struggles playfully on the cross and moans.)
+(Вона грайливо пручається на хресті і стогне.)
+(Slap her butt.)
+(Шльопніть її по заду.)
+(You raise the hem of her outfit, revealing her butt to the camera.  You then slap it a few times as she jumps with each impact.)
+(Ви піднімаєте поділ її вбрання, відкриваючи зад камері. Потім кілька разів шльопаєте, і вона підстрибує від кожного удару.)
+(French kiss her.)
+(Поцілуйте її з язиком.)
+(You French kiss her lovingly as she struggles on the X cross very slowly.)
+(Ви ніжно цілуєте її з язиком, поки вона дуже повільно пручається на Х-подібному хресті.)
+(Pinch her nipples.)
+(Ущипніть її за соски.)
+(You pinch her nipples with both hands and twist slowly as she jerks from the pain.)
+(Ви затискаєте її соски обома руками і повільно крутите, поки вона сіпається від болю.)
+(Masturbate her.)
+(Мастурбувати їй.)
+(You slide your hand under her outfit and masturbate her.  The camera goes down and films your hand as she gets really wet.)
+(Ви просовуєте руку під її вбрання і мастурбуєте її. Камера опускається і знімає Вашу руку, коли вона стає справді мокрою.)
+(The maid seems very nervous.  She stares at the Mistress and doesn't notice you anymore.)
+(Покоївка виглядає дуже нервовою. Вона дивиться на господиню і більше Вас не помічає.)
+(The maid is fully restrained.  It's a good opportunity to take pictures for the interview.)
+(Покоївка повністю у фіксаторах. Гарна нагода зробити знімки для інтерв'ю.)
+(Step back and take pictures.)
+(Відійдіть і сфотографуйте.)
+(You take a few steps back and snap a few pictures of the maid getting teased by the Mistress.)
+(Ви відступаєте на кілька кроків і робите кілька знімків покоївки, яку дражнить господиня.)
+(Get closer and take pictures.)
+(Підійдіть ближче і сфотографуйте.)
+(You get closer and take pictures or her tight restraints and her heavy struggling.)
+(Ви підходите ближче і фотографуєте її тугі фіксатори і важке пручання.)
+(The maid is fully restrained.  The Mistress has more items you could use on her.)
+(Покоївка повністю у фіксаторах. У господині є ще предмети, які Ви могли б застосувати на ній.)
+(Try new restraints on her.)
+(Спробуйте на ній нові фіксатори.)
+(The Mistress gives you new restraints to try on her as the camera follows the scene.)
+(Господиня дає Вам нові фіксатори, щоб приміряти на ній, поки камера стежить за сценою.)
+(Spank her.)
+(Відшльопати її.)
+(The Mistress claps her hands as you spank her pretty hard.)
+(Господиня плеще в долоні, коли Ви доволі сильно її шльопаєте.)
+(Make out with her.)
+(Палко поцілуйтеся з нею.)
+(You get really close to her and starts to kiss and caress her wherever you can.)
+(Ви підходите до неї дуже близько і починаєте цілувати й пестити її скрізь, де можете.)
+(The maid looks at you and giggles.)
+(Покоївка дивиться на Вас і хихоче.)
+(Cuddle with her.)
+(Пригорнутися до неї.)
+(You clumsily rub on each other, sharing a kinky bondage cuddle.)
+(Ви незграбно третеся одне об одного, ділячись розпусними обіймами в бондажі.)
+(The maid seems to be in pain from the spanking.)  What did we do to deserve that?
+(Покоївці, здається, боляче від шльопання.) Чим ми це заслужили?
+(Spank her some more.)
+(Відшльопайте її ще трохи.)
+(The Mistress laughs and let you spank her a few times before splitting you two.)  That's enough.
+(Господиня сміється і дозволяє Вам кілька разів її відшльопати, перш ніж розняти Вас двох.) Досить.
+(Give her a hug.)
+(Обійняти її.)
+(You give her a long naked hug.  The Mistress splits you two after a while.)  That's enough.
+(Ви міцно обіймаєте її голою. Господиня за деякий час рознімає Вас двох.) Досить.
+(Whisper something in her ear.)
+(Шепніть їй щось на вухо.)
+(You get close to her so you can whisper privately.)
+(Ви підходите до неї близько, щоб шепотіти наодинці.)
+(The maid seems to be in pain from the spanking.)  I don't think we should talk.
+(Покоївці, здається, боляче від шльопання.) Не думаю, що нам варто говорити.
+What's going on here?
+Що тут відбувається?
+We're going to be punished by Mistress.  Do you think we deserve it?
+Господиня нас покарає. Як Ви думаєте, ми це заслужили?
+Is she really going to punish us?
+Вона справді збирається нас покарати?
+I think she will.  Do you think we deserve it?
+Я думаю, так. Як Ви думаєте, ми це заслужили?
+We do deserve it.
+Ми це заслужили.
+Maybe you're right, I hope it won't hurt too much.  Let's stop whispering, she's looking at us.
+Може, Ви й маєте рацію, сподіваюся, буде не надто боляче. Припинімо шепотіти, вона на нас дивиться.
+We don't deserve it.
+Ми цього не заслуговуємо.
+Maybe you're right, BDSM isn't fair.  Let's stop whispering, she's looking at us.
+Може, Ви й маєте рацію, BDSM несправедливий. Припинімо шепотіти, вона на нас дивиться.
+We should turn the tables.
+Нам треба помінятися ролями.
+(She giggles.)  You think we could do it my friend?  We might get in trouble.  What's your plan?
+(Вона хихоче.) Думаєте, ми це зможемо, моя подруго? Ми можемо вскочити в халепу. Який Ваш план?
+(She giggles.)  Don't be ridiculous, we'll get in trouble.  Let's stop whispering, she's looking at us.
+(Вона хихоче.) Не кажіть дурниць, у нас будуть проблеми. Припинімо шепотіти, вона на нас дивиться.
+I run while you keep her busy.
+Я тікаю, поки Ви її відволікаєте.
+That's your plan?  Forget it!  Let's stop whispering, she's looking at us.
+Це Ваш план? Забудьте! Припинімо шепотіти, вона на нас дивиться.
+I push her on the cross while you put her in cuffs.
+Я штовхаю її на хрест, поки Ви надягаєте на неї манжети.
+That could work.  We will get in trouble for sure, but it might be worth it.  We really do it my friend?
+Це може спрацювати. У нас точно будуть неприємності, але, може, воно того варте. Ми справді це зробимо, моя подруго?
+I don't have a plan.
+У мене немає плану.
+That won't work then.  Let's stop whispering, she's looking at us.
+Тоді це не спрацює. Припинімо шепотіти, вона на нас дивиться.
+Let's do it!  (Try to push the Mistress on the cross.)
+Зробімо це! (Спробуйте штовхнути господиню на хрест.)
+I'm too nervous.
+Я надто нервую.
+We should forget it then.  Let's stop whispering, she's looking at us.
+Тоді нам варто про це забути. Припинімо шепотіти, вона на нас дивиться.
+(The maid sighs in her gag and looks at you.)
+(Покоївка зітхає крізь кляп і дивиться на Вас.)
+(The maid stares at the Mistress and doesn't focus on you.)
+(Покоївка дивиться на господиню і не зосереджується на Вас.)
+This is great!  We did it DialogPlayerName!  What should we do with the Mistress?
+Це чудово! Ми це зробили, DialogPlayerName! Що нам робити з господинею?
+We are so devious.
+Ми такі підступні.
+We make the best duo my friend.  But what should we do with her?
+З нас найкращий дует, моя подруго. Але що нам із нею робити?
+We could torture her.
+Ми могли б її катувати.
+This is devious, I love it.  What's your favorite torture weapon?
+Це підступно, мені до смаку. Яке Ваше улюблене знаряддя тортур?
+(Kiss her.)
+(Поцілувати її.)
+(You slowly French kiss each other in front of the raging Mistress.)
+(Ви повільно цілуєте одна одну з язиком на очах у розлюченої господині.)
+What's your favorite torture weapon?
+Яке Ваше улюблене знаряддя тортур?
+No need for any weapon.
+Жодного знаряддя не треба.
+(She nods as you both let go of your torture weapons.)
+(Вона киває, коли Ви обидві відкладаєте свої знаряддя тортур.)
+The crop.
+Стек.
+(She nods and gets two leather crops.  She then turns around to the Mistress with a smile.)
+(Вона киває і бере два шкіряні стеки. Потім з усмішкою обертається до господині.)
+The whip.
+Батіг.
+(She nods and gets two whips.  She then turns around to the Mistress with a grin.)
+(Вона киває і бере два батоги. Потім з усмішкою обертається до господині.)
+The cattle prod.
+Шокер для тварин.
+(She nods and gets two cattle prods.  She then turns around to the Mistress with a wicked smile.)
+(Вона киває і бере два шокери для тварин. Потім обертається до господині з хижою усмішкою.)
+(A maid is restrained in your room.  She makes pleading eyes to you.)  I'm sorry Mistress.  I was kidnapped.
+(Покоївка у фіксаторах у Вашій кімнаті. Вона дивиться на Вас благальними очима.) Пробачте, господине. Мене викрали.
+(A maid is playing with a restrained club member in your room.  She doesn't dare to look at you.)  Greetings Mistress.  How can I serve you?
+(Покоївка грається із зафіксованою членкинею клубу у Вашій кімнаті. Вона не сміє на Вас дивитися.) Вітаю, господине. Як я можу Вам служити?
+(She blushes.)  I came to clean the room for your meeting and was seduced into cuffs by this Dominant woman.
+(Вона червоніє.) Я прийшла прибрати кімнату для Вашої зустрічі, і ця жінка-домінант звабила мене надягнути манжети.
+I came to clean the room for your meeting and found this girl playing with restraints.  I helped her a little I guess.
+Я прийшла прибрати кімнату для Вашої зустрічі і застала цю дівчину за грою з фіксаторами. Мабуть, трохи їй допомогла.
+Why are you restrained?
+Чому Ви у путах?
+Why did you restrain her?
+Чому Ви її зв'язали?
+(Check the room.)
+(Огляньте кімнату.)
+The place isn't clean girl.
+Тут не чисто, дівчино.
+(She nods.)  I'm sorry Miss.  If you forgive me, I will finish cleaning up for your meeting.
+(Вона киває.) Мені дуже шкода, міс. Якщо Ви мене пробачите, я закінчу прибирання до Вашої зустрічі.
+You're a lazy maid?
+Ви ледача покоївка?
+(She shakes her head no.)  I'm sorry Miss.  If you forgive me, I will finish cleaning up for your meeting.
+(Вона заперечно хитає головою.) Мені дуже шкода, міс. Якщо Ви мене пробачите, я закінчу прибирання до Вашої зустрічі.
+Why is the sorority paying you?
+Чому сестринство Вам платить?
+(She seems nervous.)  I'm sorry Miss.  If you forgive me, I will finish cleaning up for your meeting.
+(Вона, здається, нервує.) Мені дуже шкода, міс. Якщо Ви мене пробачите, я закінчу прибирання до Вашої зустрічі.
+(Spank her.)  You play while you clean?
+(Відшльопайте її.) Ви граєтеся, поки прибираєте?
+(She jumps as you spank her.)  I'm sorry Miss.  If you forgive me, I will finish cleaning up for your meeting.
+(Вона підстрибує, коли Ви її шльопаєте.) Мені дуже шкода, міс. Якщо Ви мене пробачите, я закінчу прибирання до Вашої зустрічі.
+If you forgive me, I will finish cleaning up for your meeting.
+Якщо Ви мене пробачите, я закінчу прибирання до Вашої зустрічі.
+I don't forgive that easily.
+Я так легко не пробачаю.
+Please Mistress!  There's no need to enforce the club rules.
+Будь ласка, господине! Немає потреби застосовувати правила клубу.
+Maybe I should punish you.
+Може, мені варто Вас покарати.
+Rules are important.
+Правила важливі.
+I know Miss.  I will accept a BDSM trial if I must.  Are you sure this is necessary?
+Я знаю, міс. Я погоджуся на суд BDSM, якщо доведеться. Ви певні, що це необхідно?
+We need to follow procedures.
+Ми мусимо дотримуватися процедур.
+I will put you on trial.
+Я віддам Вас під суд.
+Very well Miss.  I will accept a BDSM trial if I must.  Are you sure this is necessary?
+Дуже добре, міс. Я погоджуся на суд BDSM, якщо доведеться. Ви певні, що це необхідно?
+I will accept a BDSM trial if I must.  Are you sure this is necessary?
+Я погоджуся на суд BDSM, якщо доведеться. Ви певні, що це необхідно?
+Let's do a trial.  (Go get a gavel.)
+Влаштуймо суд. (Ідіть по молоток.)
+There won't be any trial.
+Жодного суду не буде.
+(She seems disappointed.)  I can't plead for myself?  BDSM can be so unfair.
+(Вона, здається, розчарована.) Я не можу захищати себе? BDSM буває таким несправедливим.
+I hope you will hear us and have a fair judgment Miss.
+Сподіваюся, Ви нас вислухаєте і винесете справедливе рішення, міс.
+The BDSM court is in session!
+Суд BDSM оголошено відкритим!
+(She nods and stays silent.)
+(Вона киває і мовчить.)
+I will be fair and equitable.
+Я буду справедливою і неупередженою.
+You will be restrained for your hearing.
+На час слухання Вас зафіксують.
+I understand the law Miss.  (She gives you some restraints that you use on her.)
+Я розумію закон, міс. (Вона дає Вам фіксатори, які Ви застосовуєте на ній.)
+I'm ready to hear your testimony.
+Я готова вислухати Ваші свідчення.
+(She describes the previous scene to you and the camera.)
+(Вона описує попередню сцену Вам і камері.)
+Tell me your side of the story.
+Розкажіть свою версію.
+Do you have anything else to add?
+Маєте ще щось додати?
+No Miss.  Are you ready to make your judgment?
+Ні, міс. Готова винести рішення?
+(Spank her as she speaks.)
+(Шльопайте її, поки вона говорить.)
+(You spank her butt as she completes her speech.)  That's the full story Miss.  Are you ready to make your judgment?
+(Ви шльопаєте її по заду, коли вона закінчує промову.) Ось і вся історія, міс. Готова винести рішення?
+I've heard enough.
+Я вже досить наслухалася.
+Yes Miss.  Are you ready to make your judgment?
+Так, міс. Готова винести рішення?
+Are you ready to make your judgment?
+Готова винести рішення?
+Yes.  You are guilty.  (Knock the gavel.)
+Так. Ви винна. (Стукніть молотком.)
+(She bows her head.)  Very well Miss.  I will accept my punishment.
+(Вона схиляє голову.) Дуже добре, міс. Я прийму своє покарання.
+Yes.  You are innocent.  (Knock the gavel.)
+Так. Ви невинна. (Стукніть молотком.)
+(She nods happily.)  Thank you so much Miss.  Should I finish cleaning up?
+(Вона радісно киває.) Щиро дякую, міс. Мені закінчити прибирання?
+Not yet.  (Check the room.)
+Ще ні. (Огляньте кімнату.)
+Should I finish cleaning up?
+Мені закінчити прибирання?
+I will strap you to help you clean.
+Я Вас прив'яжу, щоб допомогти прибирати.
+(She sighs and nods as you restrain her in a position where she can still clean with a duster gag.)
+(Вона зітхає і киває, коли Ви фіксуєте її в позі, де вона ще може прибирати кляпом із мітелки для пилу.)
+(Nod and restrain her in a cleaning position.)
+(Кивніть і зафіксуйте її в позі для прибирання.)
+(She's slowly cleaning the room with her duster gag.)
+(Вона повільно прибирає кімнату кляпом із мітелки для пилу.)
+Clean here girl.
+Прибирайте тут, дівчино.
+(She nods and cleans where you're pointing.  The camera zooms on her duster gag.)
+(Вона киває і прибирає там, куди Ви вказуєте. Камера наїжджає на її кляп із мітелки для пилу.)
+(Change her restraints.)
+(Змініть їй фіксатори.)
+(She complies as you use new restraints on her.)
+(Вона кориться, коли Ви застосовуєте до неї нові фіксатори.)
+(She whimpers as you spank her while she cleans.)
+(Вона скиглить, коли Ви шльопаєте її, поки вона прибирає.)
+(Grope her.)
+(Мацайте її.)
+(She moans softly as you grope her while she cleans.)
+(Вона тихо стогне, коли Ви мацаєте її, поки вона прибирає.)
+Life isn't fair.  You will be punished.
+Життя несправедливе. Вас покарають.
+(She grumbles and nods.)  How will you punish me Miss?
+(Вона бурчить і киває.) Як Ви мене покараєте, міс?
+Submit to me girl.
+Підкоріться мені, дівчино.
+How will you punish me Miss?
+Як Ви мене покараєте, міс?
+(Restrain her.)
+(Зв'язати її.)
+(You strap her up as the camera zooms on the action.)  You're good at this Miss.
+(Ви пристібаєте її, поки камера наїжджає на дію.) Ви в цьому вправні, міс.
+(Gag her.)
+(Заткнути їй рота кляпом.)
+(She doesn't protest as you pick up a gag for her.)
+(Вона не протестує, коли Ви берете для неї кляп.)
+(Strap her on the cross.)
+(Прив'яжіть її до хреста.)
+(She spreads her arms and legs as you restrain her on the cross.)  This might better than cleaning.
+(Вона розводить руки й ноги, поки Ви фіксуєте її на хресті.) Це, може, й краще за прибирання.
+(Release her.)
+(Звільнити її.)
+(She stretches happily as you release her.)  Thanks a lot Miss.
+(Вона радісно потягується, коли Ви її відпускаєте.) Щиро дякую, міс.
+(You spank her pretty hard as she whimpers from the pain.)  You're very strong.
+(Ви доволі сильно шльопаєте її, поки вона скиглить від болю.) Ви дуже сильна.
+(Slap her.)
+(Дати їй ляпаса.)
+(You slap her on the face a few times as she bows her head and stays silent.)
+(Ви кілька разів ляскаєте її по обличчю, поки вона схиляє голову і мовчить.)
+(Hit her with the gavel.)
+(Вдарте її молотком.)
+(You hit her body a few times with the gavel as she whimpers.)  I won't break the rules again Miss.
+(Ви кілька разів б'єте її молотком по тілу, поки вона скиглить.) Я більше не порушуватиму правил, міс.
+(She looks at you and giggles.)  I know we will get in trouble Miss, but this is worth it.
+(Вона дивиться на Вас і хихоче.) Знаю, у нас будуть неприємності, міс, але воно того варте.
+You are in huge trouble girl.
+У Вас величезні неприємності, дівчино.
+Let's push this to the limit then.  You did not do a trial Miss.  We will do one for you.  (She smiles at the journalist.)
+Тоді доведімо це до межі. Ви не влаштували суду, міс. Ми влаштуємо його для Вас. (Вона всміхається журналістці.)
+Get me out and we'll forget everything.
+Витягніть мене, і ми все забудемо.
+I don't think this is possible.  You did not do a trial Miss.  We will do one for you.  (She smiles at the journalist.)
+Не думаю, що це можливо. Ви не влаштували суду, міс. Ми влаштуємо його для Вас. (Вона всміхається журналістці.)
+(Give her a stern look.)
+(Киньте на неї суворий погляд.)
+(She seems a little nervous.)  You did not do a trial Miss.  We will do one for you.  (She smiles at the journalist.)
+(Вона, здається, трохи нервує.) Ви не влаштували суду, міс. Ми влаштуємо його для Вас. (Вона всміхається журналістці.)
+This is the trial.  You're accused of unfair punishment Miss, how do you plead?
+Це і є суд. Вас звинувачують у несправедливому покаранні, міс. Як Ви заявляєте?
+Forget it girl.
+Забудьте, дівчинко.
+(She takes a deep breath.)  You're accused of unfair punishment Miss, how do you plead?
+(Вона глибоко вдихає.) Вас звинувачують у несправедливому покаранні, міс. Як Ви заявляєте?
+(She checks to see if your bondage is comfortable.)  You're accused of unfair punishment Miss, how do you plead?
+(Вона перевіряє, чи зручно Вам у бондажі.) Вас звинувачують у несправедливому покаранні, міс. Як Ви заявляєте?
+You're accused of unfair punishment Miss, how do you plead?
+Вас звинувачують у несправедливому покаранні, міс. Як Ви заявляєте?
+I plead innocent.
+Я заявляю, що невинна.
+Very good.  Please present your case and we will make a fair judgment.
+Дуже добре. Будь ласка, викладіть свою справу, і ми винесемо справедливе рішення.
+I plead guilty.
+Я визнаю провину.
+I'm really surprised.  We are not bad judges.  We will allow you to pick who will select the sentence.
+Я справді здивована. З нас непогані судді. Ми дозволимо Вам обрати, хто вибере вирок.
+This is a joke.
+Це жарт.
+Please Miss.  Present your case and we will make a fair judgment.
+Будь ласка, міс. Викладіть свою справу, і ми винесемо справедливе рішення.
+(Stay silent and defiant.)
+(Мовчати зухвало.)
+Please present your case and we will make a fair judgment.
+Будь ласка, викладіть свою справу, і ми винесемо справедливе рішення.
+(Try to make a convincing case.)
+(Спробуйте переконливо викласти справу.)
+You should be a lawyer Miss.  Me and the maid will deliberate and get back to you.  (They start to chat.)
+Вам варто було б стати адвокатом, міс. Ми з покоївкою все обміркуємо і повернемося до Вас. (Вони починають балакати.)
+(Plead a little.)
+(Трохи поблагайте.)
+That wasn't a great case.  Me and the maid will deliberate and get back to you.  (They start to chat.)
+Справа була не з найкращих. Ми з покоївкою все обміркуємо і повернемося до Вас. (Вони починають балакати.)
+Get lost maid!
+Геть звідси, покоївко!
+This will not help at all.  Me and the maid will deliberate and get back to you.  (They start to chat.)
+Це зовсім не допоможе. Ми з покоївкою все обміркуємо і повернемося до Вас. (Вони починають балакати.)
+Common!  End this farce already.
+Та годі! Кінчайте вже цей фарс.
+(They talk some more and get back to you.)  I'm sorry, you're guilty.  We are not bad judges.  We will allow you to pick who will select the sentence.
+(Вони ще трохи говорять і повертаються до Вас.) Пробачте, Ви винна. З нас непогані судді. Ми дозволимо Вам обрати, хто вибере вирок.
+Get me out girls.
+Випустіть мене, дівчата.
+I don't have time for this.
+У мене немає на це часу.
+(Stay silent and wait.)
+(Мовчати й чекати.)
+We will allow you to pick who will select the sentence.
+Ми дозволимо Вам обрати, хто вибере вирок.
+There won't be any sentence.
+Жодного вироку не буде.
+Rules are rules Miss.  Should I pick the sentence myself?  I won't be too harsh.
+Правила є правила, міс. Може, мені самій обрати вирок? Я не буду надто суворою.
+Fine.  You pick the sentence.
+Гаразд. Вирок обираєте Ви.
+Very well...  Your sentence will be to do my work for an hour.  You will clean this room and the main hall.
+Дуже добре... Ваш вирок — годину виконувати мою роботу. Ви приберете цю кімнату і головну залу.
+Let me think about it.  (Leave her.)
+Дайте мені це обміркувати. (Залиште її.)
+You cannot be serious.
+Ви це не всерйоз.
+Skipping my chores is very serious.  (She giggles.)  We need to get you dressed up for work.
+Ухилятися від моїх обов'язків — це дуже серйозно. (Вона хихоче.) Треба вбрати Вас для роботи.
+I'm not a maid.
+Я не покоївка.
+You will be for a little while.  (She giggles.)  We need to get you dressed up for work.
+Ненадовго будете. (Вона хихоче.) Треба вбрати Вас для роботи.
+(Give her an angry look.)
+(Киньте на неї сердитий погляд.)
+Please don't be too mad.  (She giggles.)  We need to get you dressed up for work.
+Будь ласка, не гнівайтеся надто. (Вона хихоче.) Треба вбрати Вас для роботи.
+I cannot change like that.
+Я не можу так перевдягнутися.
+No worries Miss.  (They strap a duster gag on your mouth and put a maid hairband on your head.)  Time to clean!
+Не хвилюйтеся, міс. (Вони застібають Вам на рот кляп із мітелки для пилу і надягають на голову обруч покоївки.) Час прибирати!
+Don't you dare.
+Не смійте.
+Daring is half the fun.  (They strap a duster gag on your mouth and put a maid hairband on your head.)  Time to clean!
+Сміливість — половина втіхи. (Вони застібають Вам на рот кляп із мітелки для пилу і надягають на голову обруч покоївки.) Час прибирати!
+(You grumble in the gag as both girls laugh at you.)
+(Ви бурчите у кляп, поки обидві дівчини сміються з Вас.)
+(You struggle in your restraints as the camera zooms on your body.)
+(Ви пручаєтеся у своїх фіксаторах, поки камера наїжджає на Ваше тіло.)
+(Try to shake off the gag.)
+(Спробуйте струсити кляп.)
+(You shake your head frenetically, trying in vain to get the gag off.)
+(Ви шалено хитаєте головою, марно намагаючись скинути кляп.)
+(Beg for freedom.)
+(Благайте свободи.)
+(You beg both girls for freedom, but they give you two thumbs down.)
+(Ви благаєте обох дівчат про свободу, але вони показують Вам два великі пальці вниз.)
+(Clean the dungeon.)
+(Приберіть підземелля.)
+(You slowly clean the dungeon in your predicament as the camera follows you.)
+(Ви повільно прибираєте підземелля у своєму скрутному становищі, поки камера стежить за Вами.)
+(Clean the main hall.)
+(Приберіть головну залу.)
+(You slowly clean the main hall as club members claps their hands.)
+(Ви повільно прибираєте головну залу, поки членкині клубу плещуть у долоні.)

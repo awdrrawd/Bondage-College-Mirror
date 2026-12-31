@@ -1,0 +1,118 @@
+(She looks at you and giggles.)  I'm guessing you lost your last game?
+(Вона дивиться на Вас і хихоче.) Гадаю, Ви програли останню партію?
+That was a great victory, congratulations!  You're ready to face real opponents in the Club or we can do another practice.
+Це була славна перемога, вітаю! Ви готові зустрітися зі справжніми суперниками в Клубі, або можемо провести ще одну тренувальну партію.
+Don't be bitter about that defeat, we can play another practice game if you want.  It's the best way to learn.
+Не журіться через цю поразку, можемо зіграти ще одну тренувальну партію, якщо хочете. Це найкращий спосіб навчитися.
+Welcome to the Club Card Lounge.  Can I help you?
+Ласкаво просимо до вітальні клубних карт. Чи можу я допомогти?
+Who are you?
+Хто Ви?
+I'm DialogCharacterName.  I'm the BDSM Club Card tutor.
+Я DialogCharacterName. Я наставниця клубних карт BDSM.
+What's going on here?
+Що тут відбувається?
+I teach members on how to play the Club Card game.  Would you like to learn?
+Я навчаю учасниць, як грати в клубні карти. Хочете навчитися?
+What is the Club Card game?
+Що таке гра в клубні карти?
+It's a kinky trading card game you can play with other members.  Would you like more details?
+Це розпусна колекційна карткова гра, у яку можна грати з іншими учасниками. Хочете більше подробиць?
+I have questions on the rules.
+У мене є питання щодо правил.
+Of course.  How can I help you?
+Звісно. Чим можу Вам допомогти?
+Tell me more about the cards.
+Розкажіть більше про карти.
+It would be my pleasure.  What would you like to know about the cards?
+Із задоволенням. Що б Ви хотіли дізнатися про карти?
+Can we practice a game?
+Можемо потренуватися в грі?
+Yes!  The best way to learn is to practice.  Don't worry, there are no consequences for winning or losing.
+Так! Найкращий спосіб навчитися — практика. Не хвилюйтеся, перемога чи поразка нічого не змінюють.
+Can I tie you up?
+Чи можу я Вас зв'язати?
+(She laughs.)  The usual wager is that winner will restrain the loser.  But here we only play to learn the game.
+(Вона сміється.) Зазвичай парі таке: переможець фіксує переможеного. Але тут ми граємо лише для того, щоб вивчити гру.
+I need to go.  (Leave her.)
+Мені треба йти. (Залишити її.)
+Who can play this game?
+Хто може грати в цю гру?
+Anyone can play the game, there are no restrictions.  You can find players everywhere in the club or invite them to play in your private room.
+Грати може будь-хто, обмежень немає. Гравців можна знайти всюди в клубі або запросити їх зіграти у Вашій приватній кімнаті.
+How much does it cost?
+Скільки це коштує?
+The game is free, each player gets the basic cards for no cost.  But if you want unique cards, you'll need to defeat some girls in the club first.
+Гра безкоштовна, кожен гравець отримує базові карти задарма. Але якщо хочете унікальні карти, спершу доведеться перемогти кількох дівчат у клубі.
+How do you win?
+Як перемогти?
+The goal of the game is to build the best BDSM club in town.  You win by having 100 Fame or more at the end of your turn.
+Мета гри — збудувати найкращий BDSM-клуб у місті. Ви перемагаєте, маючи 100 Слави або більше наприкінці свого ходу.
+How do I gain fame?
+Як мені здобути Славу?
+You need to play cards that will increase your fame.  You'll also need money to make your club bigger and invite more members.
+Потрібно розігрувати карти, які збільшують Вашу Славу. Також знадобляться гроші, щоб збільшити клуб і запросити більше учасниць.
+Which deck can I use?
+Яку колоду я можу використати?
+You can use the default deck or build your own deck.  All decks must have between 30 to 40 cards.
+Можете використати стандартну колоду або зібрати власну. У кожній колоді має бути від 30 до 40 карт.
+Thanks for your time.
+Дякую, що приділили мені час.
+No problem.  Is there anything else you want?
+Немає за що. Хочете ще щось?
+Who begins the game?
+Хто починає гру?
+It's random.  The player that begins draws 5 cards, the other draws 6.  The turns alternate from player to player.
+Це випадково. Гравець, який починає, бере 5 карт, другий бере 6. Ходи чергуються.
+What do I do when it's my turn?
+Що мені робити, коли настає мій хід?
+You can play a card from your hand or draw an additional card.  Both playing and drawing will end your turn.
+Можете розіграти карту з руки або взяти додаткову карту. І розіграш, і взяття завершують Ваш хід.
+What happens when my turn ends?
+Що відбувається, коли мій хід закінчується?
+Depending on the cards played on your board, you will gain or lose Fame & Money.  If you reach 100 Fame you win.  Then the other player turn begins.
+Залежно від карт на Вашому полі Ви отримаєте або втратите Славу й Гроші. Якщо наберете 100 Слави, Ви перемагаєте. Потім починається хід іншого гравця.
+What happens if I go negative?
+Що буде, якщо значення стануть від'ємними?
+Fame can go negative, taking you further away from winning.  If your Money is negative, you will not gain Fame at the end of your turn and cannot win the game.
+Слава може стати від'ємною, і це віддаляє Вас від перемоги. Якщо Гроші від'ємні, наприкінці ходу Ви не отримаєте Славу і не зможете виграти гру.
+How many cards can be present on my board?
+Скільки карт може бути на моєму полі?
+It depends on your club size.  Your club begins as an apartment that can accommodate 5 members.  You can upgrade it with Money to allow more members.
+Це залежить від розміру Вашого клубу. Клуб починається як квартира, де вміщується 5 учасниць. За гроші його можна покращити, щоб вмістити більше.
+What are the streets?
+Що таке вулиці?
+Cards that are no longer in the club, hand or deck, will go to the streets.
+Карти, яких уже немає в клубі, в руці чи в колоді, потрапляють на вулиці.
+What kinds of cards are available?
+Які види карт є?
+Member cards have a girl image, they will stay on your board after being played.  Event cards have an object image and will only have a one-time effect.
+Карти учасниць мають зображення дівчини і лишаються на полі після розіграшу. Карти подій мають зображення предмета і дають лише разовий ефект.
+Why cards have different colors?
+Чому карти різного кольору?
+White cards have no requirement to be played.  Gray cards require a cottage.  Green require a house.  Blue require a mansion.  Red require a manor.
+Білі карти не мають вимог для розіграшу. Сірі потребують котеджу. Зеленим потрібен будинок. Сині потребують особняка. Червоним потрібен маєток.
+What about gold cards?
+А золоті карти?
+Gold cards are unique cards that you can only get by defeating other club members.  They work like the regular cards though.
+Золоті карти — унікальні, їх можна отримати, лише перемігши інших учасниць клубу. Працюють вони як звичайні карти.
+What are the numbers on the top left?
+Що означають числа вгорі ліворуч?
+The number in the house is the required club level, matching the color.  The one in the square is Fame per turn.  The one in the circle is Money per turn.
+Число в будиночку — потрібний рівень клубу, відповідно до кольору. Число в квадраті — Слава за хід. Число в колі — Гроші за хід.
+Cards have categories?
+У карт є категорії?
+Yes, these categories go below the image.  For example, a card with the Maid category will have an impact on all other cards that gives bonuses for maids.
+Так, ці категорії стоять під зображенням. Наприклад, карта з категорією Покоївка вплине на всі інші карти, що дають бонуси покоївкам.
+Why would I go bankrupt?
+Навіщо мені оголошувати банкрутство?
+Going bankrupt resets your board and hand, without losing the game.  It can be used if you're in a dead-end, losing too much each turn or got a bad starting hand.
+Банкрутство скидає поле й руку, не програючи гру. Ним можна скористатися, якщо Ви в глухому куті, забагато втрачаєте щоходу або маєте погану стартову руку.
+(Play a Club Card game with her.)
+(Зіграти з нею в клубні карти.)
+I've changed my mind.
+Я змінюю рішення.
+(Play another game.)
+(Зіграти ще одну гру.)
+Thanks.  I've had enough.
+Дякую. З мене досить.

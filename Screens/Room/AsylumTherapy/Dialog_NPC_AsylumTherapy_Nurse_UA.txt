@@ -1,0 +1,396 @@
+Patient DialogPlayerName, you'll need to get that gag off if you want to be understood.
+Пацієнте DialogPlayerName, Вам доведеться зняти цей кляп, якщо хочете, щоб Вас розуміли.
+Welcome patient DialogPlayerName.   The therapy room is ready for you, as usual.
+Ласкаво просимо, пацієнте DialogPlayerName. Кімната терапії готова для Вас, як завжди.
+Hello patient DialogPlayerName.   Are you here to receive another treatment?
+Вітаю, пацієнте DialogPlayerName. Ви тут, щоб пройти ще один сеанс?
+Hello there.   Are you here for a therapy?
+Вітаю. Ви тут заради терапії?
+Who are you?
+Хто Ви?
+I'm nurse DialogCharacterName, I provide the patient therapies today.
+Я медсестра DialogCharacterName, сьогодні я проводжу терапії для пацієнтів.
+Tell me of the therapies.
+Розкажіть мені про терапії.
+Absolutely.  What would you like to know?
+Авжеж. Що Ви хотіли б дізнатися?
+I'd like to get a therapy.
+Я хочу пройти терапію.
+(She grins.)  This is great.  And what kind of treatment are you looking for?
+(Вона шкіриться.) Це чудово. І якого лікування Ви шукаєте?
+(Struggle in your restraints.)
+(Борсатися у своїх путах.)
+I'm not allowed to release you.  But you can receive treatments while being restrained.
+Мені не дозволено Вас звільняти. Але лікування можна проходити і в путах.
+(Mumble in the gag.)
+(Мимрити в кляп.)
+Poor patient.  You need help with that gag?
+Бідний пацієнте. Вам допомогти з цим кляпом?
+I must go.  (Leave her.)
+Мені час іти. (Залишити її.)
+What kind of therapies are available?
+Які терапії доступні?
+We offer four kinds of therapies: bondage, pain, tickle & orgasm.
+Ми пропонуємо чотири види терапії: бондаж, біль, лоскіт і оргазм.
+Tell me about bondage therapies.
+Розкажіть про терапії бондажем.
+Some patients get claustrophobic and panic when restrained.  This therapy helps them to relax and appreciate the restraints.
+Деякі пацієнти панікують і відчувають клаустрофобію, коли їх фіксують. Ця терапія допомагає їм розслабитися і оцінити пута.
+Tell me about pain therapies.
+Розкажіть про терапії болем.
+If pain haunts you or makes you cringe, we have a specific therapy to help you cope with it and grow stronger.
+Якщо біль Вас переслідує або змушує кривитися, у нас є окрема терапія, щоб допомогти Вам із ним упоратися і стати сильнішими.
+Tell me about tickle therapies.
+Розкажіть про терапії лоскотом.
+The tickling therapy is about accepting your submissive fate and losing control of your body.  It's done blindfolded.
+Терапія лоскотом — про те, щоб прийняти свою долю сабмісива і втратити контроль над тілом. Її проводять із пов'язкою на очах.
+Tell me about orgasm therapies.
+Розкажіть про терапії оргазмом.
+Many submissive cannot control their body and orgasms.  This therapy helps them with sexual self-control.
+Багато сабмісивів не можуть контролювати своє тіло й оргазми. Ця терапія допомагає їм із сексуальним самоконтролем.
+Thanks for the info.
+Дякую за інформацію.
+My pleasure.  Are you ready for your treatment?
+Із задоволенням. Ви готові до свого лікування?
+(Nod and whimper.)
+(Кивнути і заскиглити.)
+Here you go little patient.  (She removes your gag.)
+Ось так, маленька пацієнтко. (Вона знімає Ваш кляп.)
+(Shake your head no.)
+(Заперечно похитати головою.)
+Stay gagged then, you're cute like that.  (She laughs.)
+Тоді лишайтеся з кляпом, Ви такі милі. (Вона сміється.)
+I'll take the bondage therapy.
+Я візьму терапію бондажем.
+(She smiles.)  Very good.  Since you're already naked, we can begin right now.
+(Вона посміхається.) Дуже добре. Оскільки Ви вже роздягнені, можемо почати просто зараз.
+I'll take the pain therapy.
+Я візьму терапію болем.
+(She smirks.)  Good girl.  Since you're already naked, we can begin right now.
+(Вона криво посміхається.) Хороша дівчинка. Оскільки Ви вже роздягнені, можемо почати просто зараз.
+I'll take the tickle therapy.
+Я візьму терапію лоскотом.
+(She cracks her knuckles.)  Perfect!  Since you're already naked, we can begin right now.
+(Вона хрустить кісточками.) Чудово! Оскільки Ви вже роздягнені, можемо почати просто зараз.
+I'll take the orgasm therapy.
+Я візьму терапію оргазмом.
+(She winks.)  I know you would.  Since you're already naked, we can begin right now.
+(Вона підморгує.) Я знала, що Ви її оберете. Оскільки Ви вже роздягнені, можемо почати просто зараз.
+(She smiles.)  You'll need to be fully naked to start your therapy.  Do you need help to strip?
+(Вона посміхається.) Щоб почати терапію, треба бути повністю роздягненими. Вам допомогти роздягтися?
+(She smirks.)  You'll need to be fully naked to start your therapy.  Do you need help to strip?
+(Вона криво посміхається.) Щоб почати терапію, треба бути повністю роздягненими. Вам допомогти роздягтися?
+(She cracks her knuckles.)  You'll need to be fully naked to start your therapy.  Do you need help to strip?
+(Вона хрустить кісточками.) Щоб почати терапію, треба бути повністю роздягненими. Вам допомогти роздягтися?
+(She winks.)  You'll need to be fully naked to start your therapy.  Do you need help to strip?
+(Вона підморгує.) Щоб почати терапію, треба бути повністю роздягненими. Вам допомогти роздягтися?
+I've changed my mind.
+Я змінюю рішення.
+Very well.  Is there anything else you need?
+Дуже добре. Вам потрібно ще щось?
+Do I really need to be naked?
+Мені справді треба бути роздягненими?
+(She gives you a stern look.)  Do I need to force you?
+(Вона суворо дивиться на Вас.) Мені доведеться Вас змусити?
+Very well.  (Strip with her help.)
+Дуже добре. (Роздягтися з її допомогою.)
+(She helps you to strip down naked.)  Your bondage therapy can begin.
+(Вона допомагає Вам роздягтися догола.) Ваша терапія бондажем може початися.
+Please don't be too rough.
+Будь ласка, не будьте надто грубі.
+Don't worry little patient.  Now give me your arms so I can restrain you.
+Не хвилюйтеся, маленька пацієнтко. А тепер дайте руки, щоб я могла Вас зафіксувати.
+I'm ready for anything.
+Я витримаю все.
+We'll see if you are.  Give me your arms so I can restrain you.
+Побачимо, чи так це. Дайте руки, щоб я могла Вас зафіксувати.
+(Stay silent.)
+(Мовчати.)
+Give me your arms so I can restrain you.
+Дайте руки, щоб я могла Вас зафіксувати.
+Are you sure it's safe?
+Ви впевнені, що це безпечно?
+Of course, it's safe.  Now give me your arms.
+Звісно, це безпечно. А тепер дайте руки.
+(Let her restrain you.)
+(Дозволити їй Вас зафіксувати.)
+(She carefully restrains you.)  All set!  Are you comfy?
+(Вона обережно Вас фіксує.) Усе готово! Вам зручно?
+(Nod yes.)
+(Кивнути, що так.)
+Very good.  I will keep you restrained for ten minutes.  You need to stay calm and docile.
+Дуже добре. Я триматиму Вас у путах десять хвилин. Треба лишатися спокійними і покірними.
+(She loosens your restraints.)  Try to be strong girl.  I will keep you restrained for ten minutes.  You need to stay calm and docile.
+(Вона послаблює Ваші пута.) Спробуйте триматися, дівчино. Я триматиму Вас у путах десять хвилин. Треба лишатися спокійними і покірними.
+(Nod slowly.)
+(Повільно кивнути.)
+Very good.  (She pets your head as two minutes goes by.)  Are you panicking?  Are you too nervous?
+Дуже добре. (Вона гладить Вас по голові, минає дві хвилини.) Ви панікуєте? Ви надто нервуєте?
+(Freak out and panic.)
+(Зірватися і запанікувати.)
+(She quickly releases you.)  I'm sorry, this therapy might be too rough for you.
+(Вона швидко Вас звільняє.) Пробачте, ця терапія може бути для Вас надто грубою.
+Dominants will love your calm and docile attitude toward restraints.  (Two minutes goes by.)  Are you still fine?
+Домінантам сподобається Ваш спокійний і покірний настрій у путах. (Минає дві хвилини.) Вам іще добре?
+A good pet must learn to love being restrained.  (Two minutes goes by.)  Are you at ease in your submissive space?
+Хороший улюбленець має навчитися любити пута. (Минає дві хвилини.) Вам зручно у Вашому просторі сабмісива?
+(She slowly pets you and checks your bondage as two minutes goes by.)  Are you nervous?  Do you want out?
+(Вона повільно Вас гладить і перевіряє Ваш бондаж, минає дві хвилини.) Ви нервуєте? Хочете на волю?
+Good.  We are almost done.  (Two minutes goes by.)  Do you want to be released now?
+Добре. Ми майже закінчили. (Минає дві хвилини.) Хочете, щоб Вас звільнили зараз?
+(Two minutes goes by and she slowly releases you.)  This bondage therapy was a success.  How do you feel?
+(Минає дві хвилини, і вона повільно Вас звільняє.) Ця терапія бондажем була успішною. Як Ви себе почуваєте?
+(She gives you a stern look.)  Pain doesn't work great on clothes.
+(Вона суворо дивиться на Вас.) Біль погано діє крізь одяг.
+I'm ready for pain!
+Я витримаю біль!
+We'll see about that.  Get on your knees and put your hands behind your back.
+Це ми ще побачимо. Станьте навколішки і закладіть руки за спину.
+Please don't be too harsh.
+Будь ласка, не будьте надто жорстокі.
+Don't worry little patient.  Get on your knees and put your hands behind your back.
+Не хвилюйтеся, маленька пацієнтко. Станьте навколішки і закладіть руки за спину.
+Get on your knees and put your hands behind your back.
+Станьте навколішки і закладіть руки за спину.
+(Kneel and put your hands behind your back.)
+(Стати навколішки і закласти руки за спину.)
+(You kneel as she searches in her desk and gets a pain device.)
+(Ви стаєте навколішки, а вона порпається в столі і дістає пристрій для болю.)
+Wait!  This is going too far.
+Стривайте! Це заходить надто далеко.
+(She puts away her weapon and helps you up.)  I'm sorry, this therapy might be too rough for you.
+(Вона ховає знаряддя і допомагає Вам підвестися.) Пробачте, ця терапія може бути для Вас надто грубою.
+(Take a deep breath.)
+(Глибоко вдихнути.)
+(She swings a few painful hits on your legs.)  Are you alright?  Is it too painful?
+(Вона завдає кілька болючих ударів по Ваших ногах.) Ви в порядку? Це надто боляче?
+I'm fine, thanks.
+Я в порядку, дякую.
+(She hits your feet several times.)  Green if it's fine.  Red if I should stop.
+(Вона кілька разів б'є Вас по ступнях.) «Зелений», якщо все добре. «Червоний», якщо мені треба зупинитися.
+(Stay silent and nod.)
+(Мовчати і кивнути.)
+Stop!
+Стійте!
+Red.
+Червоний.
+Green.
+Зелений.
+You can whimper and moan, but you cannot move.  (She swings and hits your butt swiftly many times.)
+Ви можете скиглити і стогнати, але не можете рухатися. (Вона замахується і багато разів швидко б'є Вас по сідницях.)
+Blue.
+Синій.
+(She puts away her weapon and helps you up.)  If you cannot be serious, this therapy isn't for you.
+(Вона ховає знаряддя і допомагає Вам підвестися.) Якщо Ви не можете ставитися до цього серйозно, ця терапія не для Вас.
+(Whimper a little.)
+(Трохи заскиглити.)
+Be strong little patient.  (She gives you some time to recover.)
+Тримайтеся, маленька пацієнтко. (Вона дає Вам час отямитися.)
+(Try to avoid her.)
+(Спробувати ухилитися від неї.)
+(Block her.)
+(Заблокувати її.)
+(Stand still.)
+(Стояти непорушно.)
+(She hits your breast again and again.)  Your breast can get very sensitive.  Do you feel the blood rush?
+(Вона б'є Вас по грудях знову і знову.) Ваші груди можуть стати дуже чутливими. Ви відчуваєте приплив крові?
+Yes.  I can take it.
+Так. Я витримаю.
+(She doubles down on your breast in a sadistic manner.)  You need to endure pain like a good submissive.
+(Вона садистськи посилює удари по Ваших грудях.) Ви маєте терпіти біль, як хороший сабмісив.
+(She doubles down on your breast.)  You need to endure pain like a good submissive.
+(Вона посилює удари по Ваших грудях.) Ви маєте терпіти біль, як хороший сабмісив.
+Fuck!  It hurts!
+Блядь! Це болить!
+(Start crying.)
+(Почати плакати.)
+(Take deep breathes.)
+(Робити глибокі вдихи.)
+(She hits you one last time and helps you to stand you.)  Well done, this therapy was a success.  How do you feel?
+(Вона б'є Вас востаннє і допомагає Вам підвестися.) Молодці, ця терапія була успішною. Як Ви себе почуваєте?
+(She hits you one last time and helps you to stand you.)  Well done, this therapy was a success.  How are you?
+(Вона б'є Вас востаннє і допомагає Вам підвестися.) Молодці, ця терапія була успішною. Як Ви?
+(She gives you a stern look.)  This is a tickle therapy.  You'll need to show some skin.
+(Вона суворо дивиться на Вас.) Це терапія лоскотом. Доведеться показати трохи шкіри.
+(She helps you to strip down naked.)  Your tickle therapy can begin.
+(Вона допомагає Вам роздягтися догола.) Ваша терапія лоскотом може початися.
+Put your hands behind your back.  They must stay there for the whole therapy.
+Закладіть руки за спину. Вони мають лишатися там протягом усієї терапії.
+Be careful, I'm ticklish.
+Обережно, я боюся лоскоту.
+That's great!  Put your hands behind your back.  They must stay there for the whole therapy.
+Це чудово! Закладіть руки за спину. Вони мають лишатися там протягом усієї терапії.
+No stress, I'm not ticklish.
+Без напруги, я не боюся лоскоту.
+We'll see about that.  Put your hands behind your back.  They must stay there for the whole therapy.
+Це ми ще побачимо. Закладіть руки за спину. Вони мають лишатися там протягом усієї терапії.
+This tickle therapy is pretty serious.
+Ця терапія лоскотом досить серйозна.
+(She giggles.)  Yep, nothing more serious.  Put your hands behind your back and don't move them.
+(Вона хихоче.) Авжеж, нічого серйознішого. Закладіть руки за спину і не рухайте ними.
+(Put your hands behind your back.)
+(Закласти руки за спину.)
+(You put your hands behind your back as she gets a blindfold.)  For this therapy, you will be blind.
+(Ви закладаєте руки за спину, поки вона дістає пов'язку.) Під час цієї терапії Ви нічого не бачитимете.
+Very well.  (Let her blindfold you.)
+Дуже добре. (Дозволити їй зав'язати Вам очі.)
+(She blindfolds you and caresses your ribs.)  You must remain still and keep your hands there.
+(Вона зав'язує Вам очі і пестить Ваші ребра.) Ви маєте лишатися непорушними і тримати руки там.
+(She sighs and puts away the blindfold.)  I'm sorry, this therapy will not work for you.
+(Вона зітхає і ховає пов'язку.) Пробачте, ця терапія Вам не підійде.
+I think I will love this therapy.
+Гадаю, мені сподобається ця терапія.
+I sure hope you will.  We'll see if you're ticklish.  (She caresses your tummy.)
+Дуже на це сподіваюся. Побачимо, чи боїтеся Ви лоскоту. (Вона пестить Ваш живіт.)
+This might not be for me.
+Можливо, це не для мене.
+(She sighs and removes your blindfold.)  I'm sorry, this therapy will not work for you.
+(Вона зітхає і знімає з Вас пов'язку.) Пробачте, ця терапія Вам не підійде.
+(Let her tickle you.)
+(Дозволити їй Вас лоскотати.)
+(She playfully tickles your ribs.)  Being blindfolded heightens your senses doesn't it?
+(Вона грайливо лоскоче Ваші ребра.) Пов'язка на очах загострює чуття, чи не так?
+Hehehe, yes, I love it.
+Хе-хе-хе, так, мені це подобається.
+(She catches you by surprise and alternates between your legs and torso.)
+(Вона застає Вас зненацька і по черзі лоскоче ноги й тулуб.)
+I don't feel any difference.
+Я не відчуваю жодної різниці.
+Can we stop now?
+Чи можемо ми зараз зупинитися?
+This is stupid.
+Це дурниця.
+Eeeeeeaaaahhahaha!
+Ееееееаааахахаха!
+(She laughs with you and tickles your tummy and breast.)
+(Вона сміється разом із Вами і лоскоче Ваш живіт і груди.)
+Unfair!
+Нечесно!
+Life isn't fair.  (She tickles your tummy and breast.)
+Життя нечесне. (Вона лоскоче Ваш живіт і груди.)
+(Laugh out loud.)
+(Голосно розсміятися.)
+(She doubles down and starts to tickle your armpits.)
+(Вона посилює лоскіт і переходить до Ваших пахв.)
+That's enough!
+Досить!
+(Remain still.)
+(Лишатися непорушними.)
+I have a surprise from the sorority.  (She uses what seems to be a feather duster to tickle you mercilessly.)
+У мене сюрприз від сестринства. (Вона безжально лоскоче Вас тим, що схоже на пір'яну мітелку.)
+(Cry of laughter.)
+(Плакати від сміху.)
+(Try to block her.)
+(Спробувати її заблокувати.)
+Yyyyyeeeaahhahaha!
+Уууууєеееехахаха!
+(She tickles you one last time and removes your blindfold.)  You did it!  The therapy was a success.
+(Вона лоскоче Вас востаннє і знімає пов'язку.) Ви впоралися! Терапія була успішною.
+(Bite your lips not to laugh.)
+(Прикусити губи, щоб не розсміятися.)
+(Push the duster away.)
+(Відштовхнути мітелку.)
+(She gives you a stern look.)  Do I need to explain why an orgasm therapy must be done naked?
+(Вона суворо дивиться на Вас.) Мені пояснювати, чому терапію оргазмом треба проводити роздягненими?
+(She helps you to strip down.)  Your orgasm therapy can begin.
+(Вона допомагає Вам роздягтися.) Ваша терапія оргазмом може початися.
+(Blush.)  What about the belt?
+(Почервоніти.) А як же пояс?
+(She laughs.)  Yes, you have a problem girl, and I cannot help you.  We can do another therapy if you want.
+(Вона сміється.) Так, у Вас проблема, дівчино, і я не можу Вам допомогти. Можемо провести іншу терапію, якщо хочете.
+I'm ready!
+Я напоготові!
+Wonderful!  I will tease you with this vibrating wand.  You cannot orgasm until I say so, and you must orgasm when I command it.
+Чудово! Я дражнитиму Вас цією вібропаличкою. Вам не можна кінчати, доки я не скажу, і Ви маєте кінчити, коли я накажу.
+That's quite a challenge.
+Це неабияке випробування.
+It can be a challenge.  It will teach you about controlling your body and sexual urges.
+Це може бути випробуванням. Воно навчить Вас контролювати тіло і сексуальні пориви.
+I'll follow your lead.
+Я піду за Вашим проводом.
+Since your breast is chaste, we cannot work on the nipples, but we can have fun down there.  (She turns on the vibrating wand.)
+Оскільки Ваші груди під захистом цнотливості, ми не можемо працювати з сосками, але можемо розважитися нижче. (Вона вмикає вібропаличку.)
+(She puts an object on your nipples.)  Breast first, then we can work down there.  (She turns on the vibrating wand.)
+(Вона кладе якийсь предмет Вам на соски.) Спершу груди, а тоді можемо працювати нижче. (Вона вмикає вібропаличку.)
+(She sighs and stops everything.)  I'm sorry, this therapy will not work for you.
+(Вона зітхає і все зупиняє.) Пробачте, ця терапія Вам не підійде.
+Wait!  I've changed my mind.
+Стривайте! Я змінюю рішення.
+(She starts to massage your pussy with the vibrating wand.)
+(Вона починає масажувати Вашу кицьку вібропаличкою.)
+I'm your slut Miss.
+Я Ваша шльондра, міс.
+Remember, you cannot cum until I say so.  (She applies a little more pressure on the device.)
+Пам'ятайте: Вам не можна кінчати, доки я не дозволю. (Вона трохи сильніше притискає пристрій.)
+(Take a step back.)
+(Відступити на крок.)
+(Have a surprise orgasm.)
+(Несподівано отримати оргазм.)
+(She giggles and stops everything.)  Your orgasm was too quick, you've failed the therapy.
+(Вона хихоче і все зупиняє.) Ваш оргазм був надто швидким, Ви провалили терапію.
+Oooooh!
+Ооооох!
+(She speeds up the vibrator and grabs your butt, maintaining the pressure.)  Not yet.
+(Вона прискорює вібратор і хапає Вас за сідниці, тримаючи тиск.) Ще ні.
+I'm strong.  Don't worry.
+Мені вистачить сил. Не хвилюйтеся.
+(Take long and deep breathes.)
+(Робити довгі глибокі вдихи.)
+(She massages your pussy skillfully with the vibrating wand, giving lots of stimulation.)  Not yet.
+(Вона вміло масажує Вашу кицьку вібропаличкою, даючи багато стимуляції.) Ще ні.
+(Lose control and orgasm.)
+(Втратити контроль і отримати оргазм.)
+Aaaaaah!  Aah!
+Аааааах! Аах!
+(Stay strong and resist.)
+(Триматися і опиратися.)
+(She speeds up the vibrating wand again, making you tremble and shiver from sexual pleasure.)  Not yet.
+(Вона знову прискорює вібропаличку, змушуючи Вас тремтіти й здригатися від сексуального задоволення.) Ще ні.
+(She forces the full speed vibrating wand against your pussy lips and stares at you.)  Now girl!  Cum now!
+(Вона притискає вібропаличку на повній швидкості до Ваших статевих губ і пильно дивиться на Вас.) Зараз, дівчино! Кінчайте зараз!
+(You get a great orgasm as she smiles at you.)  You did it patient DialogPlayerName.  The therapy was a success.
+(Ви отримуєте сильний оргазм, а вона Вам посміхається.) Ви впоралися, пацієнте DialogPlayerName. Терапія була успішною.
+(She frowns and stops everything.)  Sorry girl, you failed to orgasm on command.
+(Вона хмуриться і все зупиняє.) Пробачте, дівчино, Ви не змогли кінчити за командою.
+It will be better next time.
+Наступного разу буде краще.
+Maybe it will.  We can try again if you want, or you can take a break.
+Можливо. Можемо спробувати ще раз, якщо хочете, або можете зробити перерву.
+The therapy failed?
+Терапія не вдалася?
+Yes, it failed.  We can try again if you want, or you can take a break.
+Так, не вдалася. Можемо спробувати ще раз, якщо хочете, або можете зробити перерву.
+You're a bad therapist.
+Ви поганий терапевт.
+You failed it, not me.  We can try again if you want, or you can take a break.
+Це Ви не впоралися, а не я. Можемо спробувати ще раз, якщо хочете, або можете зробити перерву.
+(Cry a little.)
+(Трохи поплакати.)
+Don't cry little patient.  We can try again if you want, or you can take a break.
+Не плачте, маленька пацієнтко. Можемо спробувати ще раз, якщо хочете, або можете зробити перерву.
+I'll try another therapy.
+Я спробую іншу терапію.
+That's the spirit!  What kind of treatment will you try now?
+Оце дух! Яке лікування спробуєте тепер?
+I'll take a break.  (Leave her.)
+Я зроблю перерву. (Залишити її.)
+I think I've learned from it.
+Гадаю, це мене чогось навчило.
+(She smiles.)  That's great!  Let me know if want to take another therapy.
+(Вона посміхається.) Це чудово! Дайте знати, якщо захочете пройти ще одну терапію.
+I will be a better submissive.
+Я буду кращим сабмісивом.
+(She nods slowly.)  Absolutely.  Let me know if want to take another therapy.
+(Вона повільно киває.) Авжеж. Дайте знати, якщо захочете пройти ще один сеанс.
+I'm ready to conquer the world!
+Я зможу підкорити весь світ!
+(She gives you an amused look.)  Very good.  Let me know if want to take another therapy.
+(Вона дивиться на Вас із веселістю.) Дуже добре. Дайте знати, якщо захочете пройти ще один сеанс.
+(Nod happily.)
+(Радісно кивнути.)
+You're a good patient.  Let me know if want to take another therapy.
+Ви хороший пацієнт. Дайте знати, якщо захочете пройти ще одну терапію.
+Yes, I'll try another therapy.
+Так, я спробую іншу терапію.
+Thanks, I will.  (Leave her.)
+Дякую, так і зроблю. (Залишити її.)

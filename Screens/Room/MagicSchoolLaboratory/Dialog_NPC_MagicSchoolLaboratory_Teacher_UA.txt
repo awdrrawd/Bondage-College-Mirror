@@ -1,0 +1,204 @@
+(She looks at your gag and smiles.)  You'll need to find a spell to remove that gag.
+(Вона дивиться на Ваш кляп і усміхається.) Вам треба знайти заклинання, щоб зняти цей кляп.
+Well done.  Would you like to practice another spell?
+Молодець. Хочете попрактикувати ще одне заклинання?
+Don't be ashamed.  Would you like to practice another spell?
+Не соромтеся. Хочете попрактикувати ще одне заклинання?
+(You release her.)  Congratulations on that victory.  Continue to do battles to become the best witch.  Would you like to practice another battle?
+(Ви звільняєте її.) Вітаю з цією перемогою. Продовжуйте бої, щоб стати найкращою відьмою. Хочете попрактикувати ще один бій?
+(She releases you.)  Don't worry about losing.  It takes time and effort to become a Mistress of magic.  Would you like to practice another battle?
+(Вона Вас звільняє.) Не переймайтеся поразкою. Щоб стати господинею магії, потрібні час і зусилля. Хочете попрактикувати ще один бій?
+(She salutes you politely.)  Welcome to the Bondage Club Magic School.  It's an honor to meet a member of the prestigious House Maiestas.
+(Вона ввічливо віддає Вам честь.) Ласкаво просимо до Школи магії Бондаж Клубу. Для мене честь зустріти членкиню престижного дому Maiestas.
+(She nods slowly.)  Welcome to the Bondage Club Magic School.  It's a pleasure to meet a member of the great House Vincula.
+(Вона повільно киває.) Ласкаво просимо до Школи магії Бондаж Клубу. Приємно зустріти членкиню великого дому Vincula.
+(She smiles at you.)  Welcome to the Bondage Club Magic School.  It's heart-warming to meet a member of the wonderful House Amplector.
+(Вона Вам усміхається.) Ласкаво просимо до Школи магії Бондаж Клубу. Серце тепліє від зустрічі з членкинею чудового дому Amplector.
+(She bows her head.)  Welcome to the Bondage Club Magic School.  I'm proud to meet a member of the powerful House Corporis.
+(Вона схиляє голову.) Ласкаво просимо до Школи магії Бондаж Клубу. Я пишаюся зустріччю з членкинею могутнього дому Corporis.
+Welcome to the Bondage Club Magic School.  Would you like to become a spell caster and join one of the magical houses?
+Ласкаво просимо до Школи магії Бондаж Клубу. Хочете стати заклиначкою і приєднатися до одного з магічних домів?
+Who are you?
+Хто Ви?
+I'm grey witch DialogCharacterName, teacher of spells.
+Я сіра відьма DialogCharacterName, вчителька заклинань.
+What is this place?
+Що це за місце?
+You are in the Bondage Club Magical School.  This laboratory is where we teach magic.
+Ви в Школі магії Бондаж Клубу. У цій лабораторії ми навчаємо магії.
+Tell me about magic.
+Розкажіть про магію.
+My pleasure, what would you like to know?
+Із задоволенням, що бажаєте знати?
+About magic battles...
+Про магічні бої...
+What would you like to know?
+Що б Ви хотіли дізнатися?
+Can I practice a spell?
+Чи можу я попрактикувати заклинання?
+(She takes a step back and nods.)  Which spell would you like to practice?
+(Вона відступає на крок і киває.) Яке заклинання бажаєте практикувати?
+On magic school houses...
+Про доми школи магії...
+The current houses are Maiestas, Vincula, Amplector and Corporis.  Do you need details, or would you like to join any of them?
+Теперішні доми — Maiestas, Vincula, Amplector і Corporis. Вам потрібні подробиці чи хочете приєднатися до якогось із них?
+What is outside the magic school?
+Що є поза школою магії?
+(A look of worry crosses her face.) Beyond the school lies the ancient magic forest, its a place filled with great danger but where is danger there is also opportunity
+(По її обличчю пробігає тривога.) За школою лежить давній магічний ліс. Це місце, повне великої небезпеки, але де є небезпека, там є й можливість.
+There's a rumor on a secret technique.
+Ходить чутка про таємну техніку.
+(She lowers her voice.)  Yes, House Maiestas has a secret self-control technique, but they only teach it to their most acclaimed members.
+(Вона стишує голос.) Так, у дому Maiestas є таємна техніка самоконтролю, але її навчають лише найславетніших членкинь.
+There's a rumor on a secret bondage spell.
+Ходить чутка про таємне заклинання бондажу.
+(She lowers her voice.)  Yes, House Vincula knows the armbinder spell, but they only teach it to their most acclaimed members.
+(Вона стишує голос.) Так, дім Vincula знає заклинання армбіндера, але його навчають лише найславетніших членкинь.
+There's a rumor on a secret ritual.
+Ходить чутка про таємний ритуал.
+(She lowers her voice.)  Yes, House Amplector has a secret ritual to cast naked, but they only teach it to their most acclaimed members.
+(Вона стишує голос.) Так, у дому Amplector є таємний ритуал, щоб накладати заклинання голою, але його навчають лише найславетніших членкинь.
+There's a rumor on a secret strip spell.
+Ходить чутка про таємне заклинання роздягання.
+(She lowers her voice.)  Yes, House Corporis knows a spell to fully strip, but they only teach it to their most acclaimed members.
+(Вона стишує голос.) Так, дім Corporis знає заклинання повного роздягання, але його навчають лише найславетніших членкинь.
+I need to go.  (Leave her.)
+Мені треба йти. (Залишити її.)
+Do you do real magic?
+Ви й справді творите магію?
+(She giggles.)  Of course not, don't be silly.  It's all roleplay.  Magic is created when everyone pretend it works.  Background work needs to be done for the spell to work.
+(Вона хихоче.) Авжеж ні, не кажіть дурниць. Це все рольова гра. Магія виникає, коли всі вдають, що вона діє. Щоб заклинання спрацювало, треба зробити підготовчу роботу.
+Can I join the school?
+Чи можу я вступити до школи?
+We don't take new students right now, but you can join a house to battle other magicians.
+Зараз ми не беремо нових учениць, але можете приєднатися до дому і битися з іншими магинями.
+Can I do magic?
+Чи можу я творити магію?
+Only if you believe in it and you can speak clearly.  You cannot cast a spell while gagged.  It requires lots of focus.
+Лише якщо в неї вірите і можете говорити виразно. Заклинання не накласти, поки Вам заткнуто кляп. Потрібна велика зосередженість.
+How do I do magic?
+Як мені творити магію?
+Using your hands and words, you'll need to do the exact moves of the spell to cast.  (Use your mouse or finger to follow the spell pattern.)
+Руками й словами Вам треба точно відтворити рухи заклинання, щоб його накласти. (Ведіть мишею або пальцем уздовж візерунка заклинання.)
+What do spells do?
+Що роблять заклинання?
+It depends on the spell.  Physical spells can dress up or strip down, animate restraints and gags.  Mental spells can arouse, charm or hypnotize someone.
+Це залежить від заклинання. Тілесні заклинання можуть одягати або роздягати, оживляти фіксатори й кляпи. Розумові заклинання можуть збуджувати, чарувати або гіпнотизувати когось.
+That's all the questions I had.
+Це всі запитання, які в мене були.
+(She nods.)  Is there anything else I can help you with?
+(Вона киває.) Чи можу я ще чимось допомогти?
+Who can I battle?
+З ким я можу битися?
+If you're in a house, magicians from other houses will challenge you to battles.  Each house has a different philosophy.  You can also do online battles in chat rooms.
+Якщо Ви в домі, магині з інших домів викликатимуть Вас на бої. У кожного дому своя філософія. Також можна битися в мережі, у чат-кімнатах.
+How do I battle against another magician?
+Як мені битися з іншою магинею?
+You and the other magician will try to cast a spell, the first one to succeed wins the round.  Each round you win is a step toward the four steps victory.
+Ви й інша магиня намагатиметеся накласти заклинання, і хто впорається першою, та виграє раунд. Кожен виграний раунд — крок до перемоги в чотири кроки.
+What are the four steps?
+Що то за чотири кроки?
+There are four steps to win a battle: use a stripping spell, animate a restraint, tighten it and use a gag spell.
+Щоб виграти бій, є чотири кроки: застосувати заклинання роздягання, оживити фіксатор, затягнути його і застосувати заклинання кляпа.
+Why not use a gag spell right away?
+Чому не застосувати заклинання кляпа одразу?
+Your adversary will counter the gag spell easily if she's not properly restrained.
+Ваша суперниця легко відіб'є заклинання кляпа, якщо її як слід не зв'язано.
+Does it get harder?
+Далі стає важче?
+(She nods.)  Each step that's affecting you will make it harder for you to cast a spell.  (The blue square will be bigger, making it easier to fail.)
+(Вона киває.) Кожен крок, який на Вас діє, ускладнює накладання заклинання. (Синій квадрат стане більшим, і провалитися буде легше.)
+What do I do after I win?
+Що мені робити після перемоги?
+(She laughs.)  That's up to you, we are an adult club after all.  Use your imagination.
+(Вона сміється.) Це вже Вам вирішувати, ми все-таки клуб для дорослих. Увімкніть уяву.
+Can we practice a battle?
+Чи можемо ми попрактикувати бій?
+(She grins.)  We certainly can.  Should I go easy on you or use all my tricks?
+(Вона шкіриться.) Авжеж можемо. Мені бути з Вами м'якою чи пустити в хід усі прийоми?
+Go easy on me.  (Easy battle.)
+Будьте зі мною м'які. (Легкий бій.)
+Let's do a casual battle.  (Regular battle.)
+Влаштуймо звичайний бій. (Звичайний бій.)
+I can take a challenge.  (Hard battle.)
+Я витримаю виклик. (Важкий бій.)
+Give me all you got.  (Extreme battle.)
+Дайте все, що маєте. (Екстремальний бій.)
+Let's talk about battles.
+Поговорімо про бої.
+Let's not do any battle.
+Не влаштовуймо жодного бою.
+Pallium Exuere (Cloth Stripping)
+Pallium Exuere (Знімання одягу)
+Animatus Funem (Animate Rope)
+Animatus Funem (Оживлення мотузки)
+Animatus Ferrum (Animate Chain)
+Animatus Ferrum (Оживлення ланцюга)
+Funem Tensis (Rope Tightening)
+Funem Tensis (Затягування мотузки)
+Ferrum Tensis (Chain Tightening)
+Ferrum Tensis (Затягування ланцюга)
+Oratio Angustos (Block Speech)
+Oratio Angustos (Блокування мовлення)
+Chain spells are harder than rope?
+Заклинання ланцюга важчі за заклинання мотузки?
+Correct, chain spells are harder to cast than rope spells, but being chained will make it more difficult for a magician to cast new spells.
+Так, заклинання ланцюга важче накласти, ніж заклинання мотузки, але закута магиня важче накладатиме нові заклинання.
+Enough practice.
+Досить практики.
+House Maiestas.
+Дім Maiestas.
+In House Maiestas, they focus on domination, submission and magic to control the mind.  They have a huge hierarchy with strict rules and etiquette that they follow by the book.
+У домі Maiestas зосереджені на домінуванні, сабмісивності й магії контролю над розумом. У них величезна ієрархія зі суворими правилами й етикетом, яких вони дотримуються неухильно.
+House Vincula.
+Дім Vincula.
+House Vincula is all about bondage magic.  The tighter the better.  They use spells to make evasion impossible or create devious traps.  Be careful if you're outnumbered.
+Дім Vincula — це суцільна магія бондажу. Що тугіше, то краще. Вони застосовують заклинання, щоб унеможливити втечу або створити підступні пастки. Будьте обережні, якщо Вас менше.
+House Amplector.
+Дім Amplector.
+The caring House Amplector focuses on charms, enchantments and love magic.  You will see them hug and cuddle all the time.  They greatly help and care about each other.
+Дбайливий дім Amplector зосереджений на чарах, зачаруваннях і магії кохання. Ви побачите, як вони постійно обіймаються й пестяться. Вони дуже допомагають одна одній і піклуються одна про одну.
+House Corporis.
+Дім Corporis.
+House Corporis believes that true magic comes from the physical realm.  They use magic to inflict or endure pain, trigger arousal or orgasms.  They don't play soft.
+Дім Corporis вірить, що справжня магія походить із тілесного світу. Вони застосовують магію, щоб завдавати болю чи його терпіти, викликати збудження або оргазми. Вони не грають м'яко.
+Are there rivalries between houses?
+Чи є між домами суперництво?
+House Maiestas and House Vincula are in a constant magic war.  And there's no truce in sight between House Amplector and House Corporis.
+Дім Maiestas і дім Vincula у постійній магічній війні. І перемир'я між домом Amplector і домом Corporis не видно.
+I'd like to dress as a member from my house.
+Я хотіла б вбратися як членкиня свого дому.
+(She nods and dresses you with the official clothes.)  Be proud to represent your house.
+(Вона киває і вбирає Вас в офіційне вбрання.) Пишайтеся тим, що представляєте свій дім.
+I want to join a house.
+Я хочу приєднатися до дому.
+(She smiles.)  By joining a house, you will be able to climb its ladder.  Which house would you like to join?
+(Вона усміхається.) Приєднавшись до дому, Ви зможете підніматися його щаблями. До якого дому бажаєте приєднатися?
+I want to change my house.
+Я хочу змінити свій дім.
+(She frowns.)  Joining a new house will reset your reputation.  Which house would you like to join?
+(Вона хмуриться.) Приєднання до нового дому обнулить Вашу репутацію. До якого дому бажаєте приєднатися?
+That's enough about houses.
+Про доми досить.
+I will join House Maiestas.
+Я приєднаюся до дому Maiestas.
+(She takes a few notes and dresses you with the official clothes.)  Very good, you will now be known as a member of House Maiestas.
+(Вона робить кілька нотаток і вбирає Вас в офіційне вбрання.) Дуже добре, відтепер Вас знатимуть як членкиню дому Maiestas.
+I will join House Vincula.
+Я приєднаюся до дому Vincula.
+(She takes a few notes and dresses you with the official clothes.)  Very good, you will now be known as a member of House Vincula.
+(Вона робить кілька нотаток і вбирає Вас в офіційне вбрання.) Дуже добре, відтепер Вас знатимуть як членкиню дому Vincula.
+I will join House Amplector.
+Я приєднаюся до дому Amplector.
+(She takes a few notes and dresses you with the official clothes.)  Very good, you will now be known as a member of House Amplector.
+(Вона робить кілька нотаток і вбирає Вас в офіційне вбрання.) Дуже добре, відтепер Вас знатимуть як членкиню дому Amplector.
+I will join House Corporis.
+Я приєднаюся до дому Corporis.
+(She takes a few notes and dresses you with the official clothes.)  Very good, you will now be known as a member of House Corporis.
+(Вона робить кілька нотаток і вбирає Вас в офіційне вбрання.) Дуже добре, відтепер Вас знатимуть як членкиню дому Corporis.
+I want to leave my house and the magic school.
+Я хочу покинути свій дім і школу магії.
+(She sighs and takes a few notes.)  Alright, you are not part of the magic school anymore.
+(Вона зітхає і робить кілька нотаток.) Гаразд, Ви більше не належите до школи магії.
+I've changed my mind.
+Я змінюю рішення.

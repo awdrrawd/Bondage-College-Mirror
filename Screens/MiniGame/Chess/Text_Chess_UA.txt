@@ -1,0 +1,16 @@
+Check
+Шах!
+Checkmate
+Мат!
+Draw
+Нічия
+Stalemate
+Пат
+ThreefoldRepetition
+Триразове повторення
+Victory
+Перемога
+ClickEnd
+Натисніть на себе, щоб завершити.
+Concede
+Здатися

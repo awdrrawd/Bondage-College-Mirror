@@ -1,0 +1,996 @@
+Don't waste your time talking, I cannot understand.
+Не витрачайте час на розмови, я не розумію.
+(DialogCharacterName comes in front of you.)  What are you doing?  Don't touch my pet.
+(DialogCharacterName стає перед Вами.) Що Ви робите? Не чіпайте мою улюбленицю.
+(DialogCharacterName grabs your arm.)  You're getting on my nerves.  Never touch my kitty.
+(DialogCharacterName хапає Вас за руку.) Ви дієте мені на нерви. Ніколи не чіпайте мою кішечку.
+(DialogCharacterName grabs your hair.)  Touch my pet again and you'll get in a world of trouble!
+(DialogCharacterName хапає Вас за волосся.) Торкнетеся моєї улюблениці ще раз — і на Вас чекає море проблем!
+(She pulls you to her by the hair.)  Never touch my pet!  Now you're in trouble.
+(Вона притягує Вас до себе за волосся.) Ніколи не чіпайте мою улюбленицю! Тепер Ви в халепі.
+Submissive girl, what are you doing standing up in my presence?  Get on your knees if you want to speak to me.
+Сабмісивна дівчино, що Ви робите, стоячи в моїй присутності? Станьте на коліна, якщо хочете зі мною говорити.
+We Mistresses have been speaking.  It seems you're not fit to wear the heels anymore.
+Ми, господині, розмовляли. Схоже, Вам більше не личить носити підбори.
+(She looks at you and grins.)  Be direct and don't waste my time naked girl.
+(Вона дивиться на Вас і шкіриться.) Говоріть прямо і не гайте мій час, гола дівчино.
+My respects to you Mistress DialogPlayerName.
+Моя пошана Вам, господине DialogPlayerName.
+Greetings head maid DialogPlayerName.  Is there a problem that the sorority cannot handle?
+Вітаю, головна покоївко DialogPlayerName. Чи є проблема, з якою Товариство покоївок не впорається?
+Greetings master kidnapper DialogPlayerName.  I trust you're having a good time hunting.
+Вітаю, майстрине викрадань DialogPlayerName. Сподіваюся, полювання Вас тішить.
+Welcome little maid.  How can I help you?
+Вітаю, маленька покоївко. Чим можу Вам допомогти?
+Welcome kidnapper.  How can I help you?
+Вітаю, викрадачко. Чим можу Вам допомогти?
+Be direct and don't waste my time girl.
+Говоріть прямо і не гайте мій час, дівчино.
+How come Sarah is locked down?
+Чому Сара замкнена?
+Sarah you say?  Oh yes, the blond college student.  Mistress Sophie reserved a room for her punishment.
+Сара, кажете? Ах так, білява студентка коледжу. Господиня Софія зарезервувала кімнату для її покарання.
+I have a few questions.
+У мене є кілька питань.
+Don't be shy, but don't waste my time.
+Не соромтеся, але не гайте мій час.
+Who's that bound girl?
+Хто ця зв'язана дівчина?
+She's my kitty.  She stays with me while I work.
+Вона моя кішечка. Вона лишається зі мною, поки я працюю.
+Can we talk about chastity devices?
+Можемо поговорити про пристрої цнотливості?
+Absolutely, what would you like to know?
+Авжеж, що б Ви хотіли знати?
+About Dominant/submissive relationships...
+Про стосунки домінант/сабмісив...
+I'm listening.  How can I educate you?
+Я слухаю. Як мені Вас просвітити?
+About love relationships...
+Про любовні стосунки...
+(She smiles.) What is it ?
+(Вона всміхається.) Що саме?
+About club Mistresses...
+Про господинь клубу...
+Speak up.  What would you like to know?
+Говоріть голосніше. Що б Ви хотіли знати?
+About club slaves...
+Про клубних рабинь...
+Yes, what would you like to know?
+Так, що б Ви хотіли знати?
+Sorry, I need to go.  (Leave her.)
+Пробачте, мені треба йти. (Залишити її.)
+Oops, I'm sorry Miss.  (Kneel for her.)
+Ой, пробачте, міс. (Стати перед нею на коліна.)
+(She smirks as you kneel down for her.)  Good girl.  What can I do for you?
+(Вона шкіриться, коли Ви стаєте перед нею на коліна.) Хороша дівчинко. Що я можу для Вас зробити?
+(Bow your head and kneel.)
+(Схилити голову і стати на коліна.)
+We cannot talk then.  (Leave her.)
+Тоді ми не можемо говорити. (Залишити її.)
+What do you do in the club?
+Чим Ви займаєтеся в клубі?
+I'm both a Mistress and a manager.  I prepare collaring ceremonies and hold keys for chastity devices.
+Я і господиня, і керівниця. Я готую церемонії надягання ошийника і зберігаю ключі від пристроїв цнотливості.
+Who owns the club?
+Хто власник клубу?
+The club is owned by every member, but the Head Mistress is truly in charge.
+Клуб належить кожному учаснику, але головна господиня справді за все відповідає.
+Can I tie you up?
+Чи можу я Вас зв'язати?
+Don't make me laugh.
+Не смішіть мене.
+Forget it girl.  Don't bug me with such stupid questions.
+Забудьте, дівчино. Не набридайте мені такими дурними питаннями.
+I said forget it!  Ask me again and you'll be in a world of trouble.
+Я сказала, забудьте! Запитаєте ще раз — і на Вас чекає море проблем.
+Now you're in trouble!
+Тепер Ви в халепі!
+Will you tie me up?
+Ви мене зв'яжете?
+I don't have time for that.
+У мене немає на це часу.
+Forget it girl.  Don't bug me with these kinds of questions.
+Забудьте, дівчино. Не набридайте мені такими питаннями.
+Are there other slave collar models?
+Чи є інші моделі рабського ошийника?
+There is, some fancy slaves want fancy collars.  There's a ${money=-30} fee to change your collar.  Are you willing to pay?
+Є. Деякі вибагливі рабині хочуть вибагливі ошийники. Заміна ошийника коштує ${money=-30}. Ви готові заплатити?
+Let's talk about something else.
+Поговорімо про щось інше.
+What's on your mind girl?  Don't waste my time.
+Що у Вас на думці, дівчино? Не гайте мій час.
+I'm sorry Mistress.
+Пробачте, господине.
+Sorry isn't enough.  Strip girl.
+Вибачень замало. Роздягайтеся, дівчино.
+What does that mean?
+Що це означає?
+It means you're going to strip right now.
+Це означає, що Ви роздягнетеся просто зараз.
+(Stay silent.)
+(Мовчати.)
+You need to know your place.  Strip girl.
+Вам треба знати своє місце. Роздягайтеся, дівчино.
+Strip here?  No way!
+Роздягнутися тут? Нізащо!
+(She slaps your face pretty hard.)  Oh yes you will!
+(Вона досить сильно б'є Вас по обличчю.) О, ще й як роздягнетеся!
+Yes Mistress.
+Так, господине.
+(You slowly strip for her as she smiles.)
+(Ви повільно роздягаєтеся для неї, поки вона всміхається.)
+I'm not stripping!
+Я не роздягаюся!
+We'll see about that!  (She painfully locks your arm behind your back until you give up and strip.)
+Ми ще подивимося! (Вона боляче заламує Вам руку за спину, аж поки Ви не здаєтеся і не роздягаєтеся.)
+(Strip slowly.)
+(Роздягатися повільно.)
+That's embarrassing.
+Це так ніяково.
+And it's about to get worse.  (She forces an armbinder on you and straps it tight.)
+А далі буде лише гірше. (Вона натягує на Вас армбіндер і міцно його стягує.)
+Are you happy now?
+Тепер Ви задоволені?
+Not yet.  (She forces an armbinder on you and straps it tight.)
+Ще ні. (Вона натягує на Вас армбіндер і міцно його стягує.)
+(Blush and bow your head.)
+(Почервоніти і схилити голову.)
+Good girl.  (She forces an armbinder on you and straps it tight.)
+Хороша дівчинко. (Вона натягує на Вас армбіндер і міцно його стягує.)
+This is really tight.
+Це справді туго.
+Have you learned your lesson?  Will you be good, or I need to restrict you even more?
+Ви засвоїли урок? Ви будете чемні, чи мені треба обмежити Вас іще сильніше?
+(Tug on the binder.)
+(Смикнути армбіндер.)
+Yes, I've learned my lesson.
+Так, я засвоїла урок.
+Alright.  (She straps your legs with a belt.)  I will release you later, you can struggle for my amusement.
+Гаразд. (Вона стягує Вам ноги паском.) Я звільню Вас пізніше, можете борсатися мені на втіху.
+What lesson?
+Який урок?
+I'll show you.  (She uses many more items on you.)  I will release you later, you can struggle for my amusement.
+Я Вам покажу. (Вона застосовує до Вас ще багато предметів.) Я звільню Вас пізніше, можете борсатися мені на втіху.
+Fuck you!
+Та йдіть к чорту!
+Oh yeah?  (She uses many more items on you.)  I will release you later, you can struggle for my amusement.
+Овва? (Вона застосовує до Вас ще багато предметів.) Я звільню Вас пізніше, можете борсатися мені на втіху.
+(Nod and blush.)
+(Кивнути й почервоніти.)
+How's the bratty girl doing?
+Як там та зухвала дівчина?
+Can you please help me?
+Чи не могли б Ви мені допомогти?
+Struggle some more, I'm having fun.
+Ще трохи поборсайтеся, мені весело.
+(Whimper and beg for mercy.)
+(Скавучати й благати про милість.)
+Very well, I will help you.  (She releases you.)  Don't annoy me anymore.
+Дуже добре, я Вам допоможу. (Вона звільняє Вас.) Більше мене не дратуйте.
+(Leave her.)
+(Залишити її.)
+Who's the Head Mistress?
+Хто головна господиня?
+Mistress Sophie is the club current Head Mistress.  She's a strict but fair manager.
+Господиня Софія зараз головна господиня клубу. Вона сувора, але справедлива керівниця.
+How do you choose the Head Mistress?
+Як Ви обираєте головну господиню?
+There's an electoral process between Mistresses.  You'll learn more if you become a club Mistress yourself.
+Між господинями відбувається виборчий процес. Ви дізнаєтеся більше, якщо самі станете господинею клубу.
+Can I meet the Head Mistress?
+Чи можу я зустрітися з головною господинею?
+She's not available now.  Please come back later.
+Зараз її немає. Будь ласка, зайдіть пізніше.
+What's on your mind girl?  Time is money.
+Що у Вас на думці, дівчино? Час — гроші.
+I'm sorry.  Please forgive me Mistress.
+Пробачте. Будь ласка, простіть мене, господине.
+(She gives you a stern look.)  Don't do it again.
+(Вона суворо дивиться на Вас.) Не робіть цього знову.
+I won't do it again.
+Я більше цього не робитиму.
+(She gives you a stern look.)  Fine.
+(Вона суворо дивиться на Вас.) Гаразд.
+I'll do what I want.
+Я робитиму, що захочу.
+You dare to defy me?  Now you're in trouble!
+Ви смієте мені перечити? Тепер Ви в халепі!
+(Nod politely and look down.)
+(Ввічливо кивнути й опустити очі.)
+I will pay the ${money=-30}.
+Я заплачу ${money=-30}.
+Good.  What kind of model would you prefer?
+Добре. Яку модель Ви б воліли?
+I don't have enough money.
+У мене бракує грошей.
+That's not my problem.  Get to work or get lost.
+Це не моя проблема. Ідіть працювати або геть звідси.
+I'll think about it.
+Я подумаю про це.
+Fine.  And stop wasting my time.  Is there anything else you need?
+Гаразд. І перестаньте гаяти мій час. Вам ще щось потрібно?
+The regular slave collar please.
+Звичайний рабський ошийник, будь ласка.
+(She calls a maid and swaps your collars.)  Here you go girl.  Is there anything else you need?
+(Вона кличе покоївку і міняє Вам ошийники.) Ось так, дівчино. Вам ще щось потрібно?
+The leather posture collar please.
+Шкіряний ошийник для постави, будь ласка.
+The steel posture collar please.
+Сталевий ошийник для постави, будь ласка.
+The leather pet collar please.
+Шкіряний ошийник улюблениці, будь ласка.
+The High collar please.
+Високий ошийник, будь ласка.
+The Bell collar please.
+Ошийник із дзвіночком, будь ласка.
+Can I see more collar selections please?
+Чи можу я побачити більше варіантів ошийників, будь ласка?
+(She nods and shows the other types.)  Sure girl but make sure not to waste my time ok?
+(Вона киває і показує інші види.) Звісно, дівчино, але не гайте мій час, добре?
+I've changed my mind.
+Я змінюю рішення.
+Stop wasting my time girl.  Is there anything else you need?
+Перестаньте гаяти мій час, дівчино. Вам ще щось потрібно?
+The Bow collar please.
+Ошийник із бантом, будь ласка.
+The Maid collar please.
+Ошийник покоївки, будь ласка.
+The Bat collar please.
+Ошийник кажана, будь ласка.
+The High Security collar please.
+Ошийник підвищеної безпеки, будь ласка.
+The Spike collar please.
+Ошийник із шипами, будь ласка.
+Can I see the ones before please?
+Чи можу я побачити попередні, будь ласка?
+(With a slightly annoyed look she agrees.)  Don't take too long or else.
+(Із трохи роздратованим виглядом вона погоджується.) Не зволікайте надто довго, інакше.
+(She nods and shows more types.)  Sure girl.
+(Вона киває і показує більше видів.) Звісно, дівчино.
+The leather corset collar please.
+Шкіряний корсетний ошийник, будь ласка.
+The Bordelle collar please.
+Ошийник Bordelle, будь ласка.
+The strict posture collar please.
+Суворий ошийник для постави, будь ласка.
+The latex posture collar please.
+Латексний ошийник для постави, будь ласка.
+The heart collar please.
+Ошийник із сердечком, будь ласка.
+The noble corset collar please.
+Шляхетний корсетний ошийник, будь ласка.
+The ornate collar please.
+Оздоблений ошийник, будь ласка.
+The slender Steel collar please.
+Тонкий сталевий ошийник, будь ласка.
+The heart link choker please.
+Чокер із сердечком, будь ласка.
+Why the ears and tail?
+Навіщо вуха і хвіст?
+She's a neko, a girl with cat features.  Don't judge her, she's a good kitty.
+Вона неко, дівчина з котячими рисами. Не судіть її, вона хороша кішечка.
+You keep her restrained all day?
+Ви тримаєте її зв'язаною цілий день?
+Yes, she's not allowed to stray or talk while I work.
+Так, їй не дозволено блукати чи розмовляти, поки я працюю.
+She's enjoying herself?
+Їй подобається?
+Absolutely, she's my submissive and she's a bondage slut.
+Авжеж, вона моя сабмісив і бондажна повія.
+Can I play with her?
+Можу я з нею пограти?
+(She ponders for a little while.)  You could, but there's a requirement.
+(Вона трохи розмірковує.) Могли б, але є умова.
+(She checks your locks.)  Get a maid to release you first.  I don't have time for that.
+(Вона перевіряє Ваші замки.) Спершу попросіть покоївку Вас звільнити. У мене немає на це часу.
+Forget it.  I don't let any Dominant touch my pet.
+Забудьте. Я не дозволяю жодному домінанту чіпати мою улюбленицю.
+Can I release her?
+Можу я її звільнити?
+No.  Don't even dare to try.
+Ні. Навіть не смійте пробувати.
+Forget it girl.  Don't bug me again on that subject.
+Забудьте, дівчино. Більше не набридайте мені на цю тему.
+Fine, and stop staring at my pet.
+Гаразд, і перестаньте витріщатися на мою улюбленицю.
+What requirement?
+Яка умова?
+If you want to play with her, you must join her.  Do you agree?
+Якщо хочете з нею грати, мусите до неї приєднатися. Ви згодні?
+Please tell me.
+Будь ласка, скажіть мені.
+I'm not sure I understand.
+Я не певна, що розумію.
+I'm not going to repeat again.  If you want to play with her, you must join her.
+Я більше не повторюватиму. Якщо хочете з нею грати, мусите до неї приєднатися.
+Alright!  I'll do it!
+Гаразд! Я це зроблю!
+(She smirks.)  Very well, strip girl.
+(Вона шкіриться.) Дуже добре, роздягайтеся.
+I can't do that.
+Я не можу цього зробити.
+Don't waste my time then.  Is there anything else you want?
+Тоді не гайте мій час. Вам ще чогось треба?
+Yes Mistress.  (Strip for her.)
+Так, господине. (Роздягнутися для неї.)
+And it will get tighter.  (She adds more items.)  You two can play now.
+І стане ще тугіше. (Вона додає ще предметів.) Тепер ви двоє можете грати.
+You're a great Mistress.
+Ви чудова господиня.
+I try my best.  (She adds more items.)  You two can play now.
+Я стараюся як можу. (Вона додає ще предметів.) Тепер ви двоє можете грати.
+Enjoy your predicament.  (She adds more items.)  You two can play now.
+Насолоджуйтеся своїм скрутним становищем. (Вона додає ще предметів.) Тепер ви двоє можете грати.
+Play some more, I'm having fun.
+Пограйте ще трохи, мені весело.
+Very well, I will help you.  (She releases you.)  I hope you had fun with my pet.
+Дуже добре, я Вам допоможу. (Вона звільняє Вас.) Сподіваюся, Вам було весело з моєю улюбленицею.
+Can you please release her?
+Чи не могли б Ви, будь ласка, її звільнити?
+No, Mistress Sophie already made plans.  Do not interfere.
+Ні, господиня Софія вже все спланувала. Не втручайтеся.
+She's my property, let her go.
+Вона моя власність, відпустіть її.
+Of course, I will send a maid to warn Mistress Sophie and free your slave.
+Звісно, я пошлю покоївку попередити господиню Софію і звільнити Вашу рабиню.
+Very well, punish her properly then.
+Дуже добре, тоді покарайте її як слід.
+Don't worry, Mistress Sophie will discipline her well.
+Не хвилюйтеся, господиня Софія добре її вишколить.
+Thank you.
+Дякую.
+It's my duty.  Is there something else you need?
+Це мій обов'язок. Вам ще щось потрібно?
+What are the rules for chastity items?
+Які правила щодо предметів цнотливості?
+The maids will not remove your chastity devices.  So if you get locked without a key, you'll need to come and see us.  Bring money.
+Покоївки не зніматимуть Ваші пристрої цнотливості. Тож якщо Вас замкнуть без ключа, доведеться прийти до нас. Принесіть гроші.
+Can a slave with an owner be unlocked?
+Чи можна відімкнути рабиню, у якої є власниця?
+Yes, but we will query the owner first.
+Так, але спершу ми запитаємо власницю.
+I'm stuck, I need your help.
+Я застрягла, мені потрібна Ваша допомога.
+(She smirks.)  So, a subbie girl got herself locked?  What's your story?
+(Вона шкіриться.) Отож, сабмісивна дівчина сама себе замкнула? Яка у Вас історія?
+(She laughs.)  Better learn to enjoy it girl.  I'm not releasing you.
+(Вона сміється.) Краще навчіться цим насолоджуватися, дівчино. Я Вас не звільню.
+A friend of mine needs your help.
+Моїй подрузі потрібна Ваша допомога.
+What friend?  You're alone girl.
+Яка ще подруга? Ви тут самі, дівчино.
+Alright, but make it snappy.
+Гаразд, але швидше.
+I wanted to protect myself.
+Я хотіла себе захистити.
+Since you're not owned, all there is to do is pay the unlocking fee and lick my heels.  (She points to her boot.)
+Оскільки у Вас немає власника, лишається лише заплатити за відмикання і вилизати мені підбори. (Вона вказує на свій чобіт.)
+I was inspecting the device and it locked on me.
+Я оглядала пристрій, і він замкнувся на мені.
+Someone played a prank on me.
+Хтось пожартував наді мною.
+I've played a crazy "Truth or Dare" game.
+Я грала в божевільну гру «Правда або дія».
+I understand.  But since you're owned, I need your Mistress approval to unlock any chastity item from you.
+Я розумію. Але оскільки Ви належите власниці, мені потрібен дозвіл Вашої господині, щоб відімкнути на Вас будь-який предмет цнотливості.
+(She grins.)  Of course.  Since you're owned, I need your Mistress approval to unlock any chastity item from you.
+(Вона шкіриться.) Авжеж. Оскільки Ви належите власниці, мені потрібен дозвіл Вашої господині, щоб відімкнути на Вас будь-який предмет цнотливості.
+I've played a crazy game of: "Truth or Dare".
+Я грала в божевільну гру «Правда або дія».
+I hope you won that game.  Since you're owned, I need your Mistress approval to unlock any chastity item from you.
+Сподіваюся, Ви виграли ту гру. Оскільки Ви належите власниці, мені потрібен дозвіл Вашої господині, щоб відімкнути на Вас будь-який предмет цнотливості.
+My Mistress wanted to protect me.
+Моя господиня хотіла мене захистити.
+Very well, but you know that I need your Mistress approval to unlock any chastity item from you.
+Гаразд, але Ви ж знаєте, що мені потрібен дозвіл Вашої господині, щоб відімкнути на Вас будь-який предмет цнотливості.
+My owner punished me.
+Моя власниця мене покарала.
+I bet you deserved it.  You know that I need your Mistress approval to unlock any chastity item from you.
+Б'юся об заклад, Ви це заслужили. Ви ж знаєте, що мені потрібен дозвіл Вашої господині, щоб відімкнути на Вас будь-який предмет цнотливості.
+I'm not kissing your ass or licking your heels.
+Я не цілуватиму Вам сідниці й не лизатиму підбори.
+You can't blame me for trying.  Just pay the unlocking fee of ${money=-25} then.
+За спробу не винуватіть. Тоді просто заплатіть ${money=-25} за відмикання.
+Lick your heels?  That's the regular procedure?
+Лизати Вам підбори? Це звичайна процедура?
+My duty, my rules.  You lick or your leave?
+Мій обов'язок, мої правила. Лижете чи йдете?
+Fine.  (Lick her heels.)
+Гаразд. (Вилизати їй підбори.)
+(You bend down and slowly lick her heels as she laughs.)  Good girl, the unlocking fee is ${money=-25}.
+(Ви нахиляєтеся і повільно лижете їй підбори, поки вона сміється.) Хороша дівчинко, плата за відмикання — ${money=-25}.
+I won't lick your heels!
+Я не лизатиму Вам підбори!
+(She laughs.)  Then you stay chaste.
+(Вона сміється.) Тоді лишайтеся цнотливими.
+That's extortion!
+Це здирство!
+No, that's a lesson.  You pay or you go?
+Ні, це урок. Платите чи йдете?
+Please unlock the bra.  (Pay her ${money=-25}.)
+Будь ласка, відімкніть бюстгальтер. (Заплатити їй ${money=-25}.)
+Alright.  (You remove your clothes and she unlocks the bra.)  How does it feel?
+Гаразд. (Ви знімаєте одяг, і вона відмикає бюстгальтер.) Які відчуття?
+Please unlock the belt.  (Pay her ${money=-25}.)
+Будь ласка, відімкніть пояс. (Заплатити їй ${money=-25}.)
+Alright.  (You remove your clothes and she unlocks the belt.)  How does it feel?
+Гаразд. (Ви знімаєте одяг, і вона відмикає пояс.) Які відчуття?
+Please unlock the nipple piercings.  (Pay her ${money=-25}.)
+Будь ласка, відімкніть пірсинг сосків. (Заплатити їй ${money=-25}.)
+Alright.  (You remove your clothes and she unlocks the piercings.)  How does it feel?
+Гаразд. (Ви знімаєте одяг, і вона відмикає пірсинг.) Які відчуття?
+Please unlock the clitoris piercing.  (Pay her ${money=-25}.)
+Будь ласка, відімкніть пірсинг клітора. (Заплатити їй ${money=-25}.)
+Alright.  (You remove your clothes and she unlocks the piercing.)  How does it feel?
+Гаразд. (Ви знімаєте одяг, і вона відмикає пірсинг.) Які відчуття?
+Please unlock the vulva.  (Pay her ${money=-25}.)
+Будь ласка, відімкніть вульву. (Заплатити їй ${money=-25}.)
+Alright.  (You remove your clothes and she unlocks the chastity.)  How does it feel?
+Гаразд. (Ви знімаєте одяг, і вона відмикає пристрій цнотливості.) Які відчуття?
+Please unlock the plug.  (Pay her ${money=-25}.)
+Будь ласка, відімкніть пробку. (Заплатити їй ${money=-25}.)
+Alright.  (You remove your clothes and she unlocks the butt plug.)  How does it feel?
+Гаразд. (Ви знімаєте одяг, і вона відмикає анальну пробку.) Які відчуття?
+Get to work then.  I'm not doing any discount.
+Тоді беріться до роботи. Я не роблю жодних знижок.
+Think about ways to stop wasting my time girl.
+Подумайте, як перестати гаяти мій час, дівчино.
+Better!  I'll never get stuck again.
+Краще! Я більше ніколи не застрягну.
+(She laughs.)  They all say that, and they all come back.
+(Вона сміється.) Вони всі так кажуть, і всі повертаються.
+This is great!
+Це чудово!
+Be careful not to get locked again.  I don't do discount for multiple release.
+Стережіться, щоб Вас знову не замкнули. За багаторазове звільнення знижки не даю.
+(Blush.)  This is wonderful, thanks Mistress.
+(Почервоніти.) Це чудово, дякую, господине.
+She pets your head.  Good girl, be careful not to get locked again.
+Вона гладить Вас по голові. Хороша дівчинко, стережіться, щоб Вас знову не замкнули.
+My owner isn't a club member.
+Моя власниця не учасниця клубу.
+That's not a problem girl.  We will call her to get her approval.
+Це не проблема, дівчино. Ми зателефонуємо їй, щоб отримати її дозвіл.
+My Mistress is a college student.
+Моя господиня — студентка коледжу.
+My owner is in my private room.
+Моя власниця у моїй приватній кімнаті.
+Excellent.  I will send a maid to get her approval.
+Чудово. Я пошлю покоївку, щоб отримати її дозвіл.
+Mistress is in the club right now.
+Господиня зараз у клубі.
+Good.  I will send a maid to get her approval.
+Добре. Я пошлю покоївку, щоб отримати її дозвіл.
+I can go get my owner.
+Я можу сходити по свою власницю.
+You don't need to do anything.  I will send a maid to get her approval.
+Вам не треба нічого робити. Я пошлю покоївку, щоб отримати її дозвіл.
+I'm not sure where my owner is.
+Я не знаю, де моя власниця.
+Don't worry, we will find her.  I will send a maid to get her approval.
+Не хвилюйтеся, ми її знайдемо. Я пошлю покоївку, щоб отримати її дозвіл.
+My Mistress isn't around.
+Моєї господині немає поруч.
+That's easy!
+Це ж просто!
+It's not that easy, there's a ${money=-20} fee to contact your Mistress and a ${money=-25} fee for any item to remove.  And you won't get any refund if she refuses.
+Не все так просто: зв'язатися з Вашою господинею коштує ${money=-20}, а зняти кожен предмет — ${money=-25}. Якщо вона відмовить, грошей Вам не повернуть.
+Thanks Mistress.
+Дякую, господине.
+Hold on girl, there's a ${money=-20} fee to contact your Mistress and a ${money=-25} fee for any item to remove.  And you won't get any refund if she refuses.
+Стривайте, дівчино, зв'язатися з Вашою господинею коштує ${money=-20}, а зняти кожен предмет — ${money=-25}. Якщо вона відмовить, грошей Вам не повернуть.
+Does it cost anything?
+Це щось коштує?
+Of course, there's a ${money=-20} fee to contact your Mistress and a ${money=-25} fee for any item to remove.  And you won't get any refund if she refuses.
+Авжеж, зв'язатися з Вашою господинею коштує ${money=-20}, а зняти кожен предмет — ${money=-25}. Якщо вона відмовить, грошей Вам не повернуть.
+Please contact her. (Pay her ${money=-20}.)
+Будь ласка, зв'яжіться з нею. (Заплатити їй ${money=-20}.)
+(She takes your money and sends a maid to contact your owner.)  Come back in a few minutes
+(Вона бере Ваші гроші і посилає покоївку зв'язатися з Вашою власницею.) Повертайтеся за кілька хвилин.
+(She grins.)  Welcome back, chaste girl.
+(Вона шкіриться.) З поверненням, цнотлива дівчино.
+Have you contacted my owner?
+Ви зв'язалися з моєю власницею?
+Not yet, don't be hasty.  Come back in a few minutes.
+Ще ні, не поспішайте. Повертайтеся за кілька хвилин.
+Yes, and your Mistress accepted to get you out.  It cost ${money=-25} for each item to unlock.
+Так, і Ваша господиня погодилася Вас звільнити. Відімкнути кожен предмет коштує ${money=-25}.
+Yes, and your Mistress refused to unlock you.  You will stay chaste girl.
+Так, і Ваша господиня відмовилася Вас відмикати. Ви лишитеся цнотливі, дівчино.
+I'll wait. (Leave her.)
+Я почекаю. (Залишити її.)
+Which chastity device should I unlock?  The fee is ${money=-25} per item.
+Який пристрій цнотливості мені відімкнути? Плата — ${money=-25} за предмет.
+Very well, undress subbie girl.  (You remove your clothes and she unlocks the bra.)
+Дуже добре, роздягайтеся, сабмісивна дівчино. (Ви знімаєте одяг, і вона відмикає бюстгальтер.)
+Very well, undress subbie girl.  (You remove your clothes and she unlocks the belt.)
+Дуже добре, роздягайтеся, сабмісивна дівчино. (Ви знімаєте одяг, і вона відмикає пояс.)
+Very well, undress subbie girl.  (You remove your clothes and she unlocks the piercings.)
+Дуже добре, роздягайтеся, сабмісивна дівчино. (Ви знімаєте одяг, і вона відмикає пірсинг.)
+Very well, undress subbie girl.  (You remove your clothes and she unlocks the piercing.)
+Дуже добре, роздягайтеся, сабмісивна дівчино. (Ви знімаєте одяг, і вона відмикає пірсинг.)
+Very well, undress subbie girl.  (You remove your clothes and she unlocks the chastity.)
+Дуже добре, роздягайтеся, сабмісивна дівчино. (Ви знімаєте одяг, і вона відмикає пристрій цнотливості.)
+Very well, undress subbie girl.  (You remove your clothes and she unlocks the plug.)
+Дуже добре, роздягайтеся, сабмісивна дівчино. (Ви знімаєте одяг, і вона відмикає пробку.)
+I'm fine now.  Thanks.
+Тепер я гаразд. Дякую.
+Alright.  If you ask again, you will have to go through the same procedure.
+Гаразд. Якщо попросите знову, доведеться пройти ту саму процедуру.
+I'll be right back.  (Leave her.)
+Я зараз повернуся. (Залишити її.)
+Yes Mistress.  (Bow your head.)
+Так, господине. (Схилити голову.)
+Good girl.  Enjoy your chaste life.  (She smirks.)
+Хороша дівчинко. Насолоджуйтеся своїм цнотливим життям. (Вона шкіриться.)
+What?  That's unfair!
+Що? Це несправедливо!
+Life isn't fair girl.  I'm not unlocking you.  (She grins.)
+Життя несправедливе, дівчино. Я Вас не відмикаю. (Вона шкіриться.)
+Alright.
+Гаразд.
+Good.  Is there anything else you need?
+Добре. Вам ще щось потрібно?
+She's in my private room.
+Вона у моїй приватній кімнаті.
+I'll make a deal with you then.  I'll send a maid to your room, and she will unlock all of your friends that are not owned by someone else for ${money=-50}.
+Тоді домовимося так. Я пошлю покоївку до Вашої кімнати, і за ${money=-50} вона відімкне всіх Ваших подруг, які не належать комусь іншому.
+In my room Mistress.
+У моїй кімнаті, господине.
+Deal!  (Pay her ${money=-50}.)
+Домовилися! (Заплатити їй ${money=-50}.)
+Very good.  (She takes the money and sends a maid to your private room.)  Anything else?
+Дуже добре. (Вона бере гроші і посилає покоївку до Вашої приватної кімнати.) Щось іще?
+What is a D/s family?
+Що таке D/s родина?
+You can build your own D/s family or join a Dominant family.  A submissive can only have one Mistress.  A Mistress can have many collared submissives.
+Ви можете створити власну D/s родину або приєднатися до родини домінанта. У сабмісива може бути лише одна господиня. У господині може бути багато сабмісивів в ошийниках.
+Is there a fee to collar or be collared?
+Чи є плата за те, щоб надягти ошийник або щоб його надягли?
+Yes, the Dominant must pay ${money=-100} for each pet, we provide the locking collar.  If a slave wants freedom, she will pay ${money=-60} on the first occurrence and ${money=-200} on others.
+Так, домінант сплачує ${money=-100} за кожну улюбленицю, ми надаємо ошийник із замком. Якщо рабиня хоче свободи, вона заплатить ${money=-60} першого разу і ${money=-200} наступних.
+Will you be my Mistress?
+Ви будете моєю господинею?
+I've heard about you girl.  They say you're one of the best slaves around.  You would offer yourself to me?
+Я чула про Вас, дівчино. Кажуть, Ви одна з найкращих рабинь тут. Ви пропонуєте себе мені?
+Girl, my standards are high.  If I get a new slave, she would have to be the perfect submissive.
+Дівчино, у мене високі стандарти. Якщо я візьму нову рабиню, вона має бути ідеальною сабмісив.
+Can I collar and own anyone?
+Чи можу я надягти ошийник і володіти будь-ким?
+BDSM is consensual.  As long as the person isn't already owned and consent to be your slave, you can collar her.
+BDSM — за згодою. Поки людина ще нікому не належить і згодна бути Вашою рабинею, Ви можете надягти на неї ошийник.
+I want to collar a submissive.
+Я хочу надягти ошийник на сабмісива.
+Perfect!  Go get your consenting pet and bring her here.  You will need to pay ${money=-100} for the slave collar and the ceremony.
+Чудово! Приведіть сюди свою згодну улюбленицю. Рабський ошийник і церемонія коштуватимуть ${money=-100}.
+A Dominant wants to collar me.
+Домінант хоче надягти на мене ошийник.
+You must be thrilled sub girl, but your Dominant will arrange the collaring ceremony, not you.  Ask her politely to contact us.
+Ви, певно, в захваті, сабмісивна дівчино, але церемонію надягання ошийника влаштує Ваш домінант, а не Ви. Ввічливо попросіть її зв'язатися з нами.
+I want to break my trial period.
+Я хочу перервати свій випробувальний термін.
+Breaking a trial period is alright, it happens everyday.  But are you totally sure?  You really thought about it?
+Перервати випробувальний термін — це нормально, таке буває щодня. Але Ви цілком певні? Ви справді це обміркували?
+I want to be released from my owner {owner}.
+Я хочу, щоб мене звільнили від мого власника {owner}.
+I'm sorry to hear that.  Breaking a BDSM bond is serious.  Tell me your story, why do you want to leave?
+Мені шкода це чути. Розірвати BDSM-зв'язок — це серйозно. Розкажіть свою історію: чому Ви хочете піти?
+Girl, it's too soon for that.  There's a seven days delay before we will uncollar anyone.
+Дівчино, для цього ще зарано. Ми знімаємо ошийник не раніше ніж за сім днів.
+Girl, I know your owner.  Go to your room and speak with her about it.
+Дівчино, я знаю Вашу власницю. Ідіть до своєї кімнати і поговоріть із нею про це.
+An extreme slave girl like you isn't allowed to leave her owner.  Only your Mistress can release you.  Accept the weight of your choices and go back to her.
+Такій екстремальній рабині, як Ви, не дозволено покинути свою власницю. Звільнити Вас може лише Ваша господиня. Прийміть тягар свого вибору і повертайтеся до неї.
+As long as you don't ask anything idiotic.
+Аби лише Ви не питали нічого ідіотського.
+My Mistress doesn't want to join the club.
+Моя господиня не хоче вступати до клубу.
+I understand.  BDSM is consensual, you have the right to leave your owner.  Since we don't encourage flyby slaves, there's a fee for your freedom.
+Я розумію. BDSM — за згодою, Ви маєте право покинути свою власницю. Оскільки ми не заохочуємо непостійних рабинь, за Вашу свободу є плата.
+My owner is a student, she's not mature enough.
+Моя власниця — студентка, вона ще недостатньо зріла.
+That makes sense.  BDSM is consensual, you have the right to leave your owner.  Since we don't encourage flyby slaves, there's a fee for your freedom.
+У цьому є сенс. BDSM — за згодою, Ви маєте право покинути свою власницю. Оскільки ми не заохочуємо непостійних рабинь, за Вашу свободу є плата.
+My owner disappeared.
+Моя власниця зникла.
+Poor girl, I'm sure you'll find another owner someday.  Since we don't encourage flyby slaves, there's a fee for your freedom.
+Бідолашко, я певна, що колись Ви знайдете іншу власницю. Оскільки ми не заохочуємо непостійних рабинь, за Вашу свободу є плата.
+My limits were broken too many times.
+Мої межі порушували надто багато разів.
+I'm sorry for you, some limits are not meant to be broken.  Since we don't encourage flyby slaves, there's a fee for your freedom.
+Мені шкода Вас: деякі межі не для того, щоб їх порушувати. Оскільки ми не заохочуємо непостійних рабинь, за Вашу свободу є плата.
+I've found a better Mistress.
+Я знайшла кращу господиню.
+The Bondage Club isn't a shopping mall for Dominants.  (She frowns at you.)  Since we don't encourage flyby slaves, there's a fee for your freedom.
+Бондаж Клуб — не торговельний центр для домінантів. (Вона хмуриться на Вас.) Оскільки ми не заохочуємо непостійних рабинь, за Вашу свободу є плата.
+My owner doesn't want me anymore.
+Моя власниця більше мене не хоче.
+Poor girl, I'm sure you'll find a good owner someday.  But since we don't encourage flyby slaves, there's a fee for your freedom.
+Бідолашко, я певна, що колись Ви знайдете добру власницю. Але оскільки ми не заохочуємо непостійних рабинь, за Вашу свободу є плата.
+Mistress wants to become a slave.
+Господиня хоче стати рабинею.
+People change you know.  It can happen to the best of us.  Since we don't encourage flyby slaves, there's a fee for your freedom.
+Люди змінюються, знаєте. Таке може статися і з найкращими з нас. Оскільки ми не заохочуємо непостійних рабинь, за Вашу свободу є плата.
+I guess I don't have any good reason.
+Мабуть, у мене немає жодної доброї причини.
+Then that collar stays around your neck girl.  Go see your Mistress and work things out with her.
+Тоді цей ошийник лишиться у Вас на шиї, дівчино. Ідіть до своєї господині і владнайте це з нею.
+How much does it cost?
+Скільки це коштує?
+The regular cost to be released from your owner bond is ${money=-200}.  But since everyone can make mistakes, it cost ${money=-60} if it's the first time you do it.
+Звичайна плата за звільнення від зв'язку з власником — ${money=-200}. Але оскільки кожен може помилитися, першого разу це коштує ${money=-60}.
+I'm kind of poor.
+Я нібито бідна.
+(Let her talk.)
+(Дати їй виговоритися.)
+Why are there two different prices?
+Чому дві різні ціни?
+We want to make sure that our members take their D/s relationship seriously.  You can see the higher price as a punitive measure.
+Ми хочемо, щоб наші учасники серйозно ставилися до своїх D/s стосунків. Вищу ціну можна вважати каральним заходом.
+I want my freedom from {owner}. (Pay her ${money=-60})
+Я хочу свободи від {owner}. (Заплатити їй ${money=-60})
+Very well, it seems that we've lost a pet.  I will remove the slave collar from your neck.
+Дуже добре, схоже, ми втратили улюбленицю. Я зніму рабський ошийник із Вашої шиї.
+I want my freedom from {owner}. (Pay her ${money=-200})
+Я хочу свободи від {owner}. (Заплатити їй ${money=-200})
+Take your time before getting collared again.  I will remove the slave collar from your neck.
+Не поспішайте, перш ніж знову надягти ошийник. Я зніму рабський ошийник із Вашої шиї.
+Let me think about it.
+Дайте мені подумати.
+Think girl, this is a serious decision.
+Подумайте, дівчино, це серйозне рішення.
+Alright.  (Expose your neck.)
+Гаразд. (Підставити шию.)
+(She gets a special key and unlocks the collar from your neck.)  You're free girl, enjoy the club as you see fit.
+(Вона дістає особливий ключ і відмикає ошийник із Вашої шиї.) Ви вільні, дівчино, насолоджуйтеся клубом, як самі вважаєте за потрібне.
+(Bow your head and expose your neck.)
+(Схилити голову і відкрити шию.)
+I won't get collared again.  (Expose your neck.)
+Я більше не хочу, щоб на мене надягали ошийник. (Підставити шию.)
+Thanks a lot.
+Щиро дякую.
+My pleasure.  Is there anything else you need?
+Із задоволенням. Вам ще щось потрібно?
+I will!
+Я зроблю це!
+(Nod happily.)
+(Радісно кивнути.)
+Is there anything else you need?
+Вам ще щось потрібно?
+Yes Miss.  Would you collar someone like me?
+Так, міс. Ви б надягли ошийник на когось такого, як я?
+I might be interested, but I need to know you better first.  Is there a place we could meet?
+Можливо, мені буде цікаво, але спершу мені треба пізнати Вас краще. Чи є місце, де ми могли б зустрітися?
+I need a strong woman like you to control me.
+Мені потрібна сильна жінка, як Ви, щоб мене контролювати.
+(Nod slowly and bow your head.)
+(Повільно кивнути й схилити голову.)
+Of course, think very carefully slave girl.
+Авжеж, добре подумайте, рабине.
+I have my private room in the club.
+У мене є приватна кімната в клубі.
+That could certainly work.  I'll take my kitty to her cage and go see your place right after.
+Це цілком може спрацювати. Я відведу свою кішечку до клітки і одразу піду подивитися Ваше місце.
+Yes, we could use my room Miss.
+Так, ми могли б скористатися моєю кімнатою, міс.
+I don't know.
+Я не знаю.
+It's fine girl.  Let me know if you can find a good place where we could meet after my shift.
+Нічого, дівчино. Дайте знати, якщо знайдете добре місце, де ми могли б зустрітися після моєї зміни.
+Great, I'll see you there.
+Чудово, побачимося там.
+Take your time Miss.
+Не поспішайте, міс.
+You're welcome any time.
+Ласкаво просимо будь-коли.
+Yes, I want to break my trial.
+Так, я хочу перервати своє випробування.
+(She announces the end of your trial period and makes it official.)  You're free girl, enjoy the club.
+(Вона оголошує кінець Вашого випробувального терміну і робить це офіційно.) Ви вільні, дівчино, насолоджуйтеся клубом.
+Let me think some more.
+Дайте мені ще трохи подумати.
+What are club slaves?
+Що таке клубні рабині?
+Submissive girls can take slavery contracts with the club and get paid for it.  They become prey for anyone to play with while under that contract.
+Сабмісивні дівчата можуть укладати з клубом рабські контракти і отримувати за це плату. Під таким контрактом вони стають здобиччю, з якою може грати будь-хто.
+What are the slave contract terms?
+Які умови рабського контракту?
+The contract lasts for one hour and the girl gets paid ${money=50} at the end of it.  A special collar will be locked for the contract duration.
+Контракт триває одну годину, і наприкінці дівчина отримує ${money=50}. На час контракту на ній замикають особливий ошийник.
+There's a special collar?
+Там є особливий ошийник?
+Regular slaves wear the red collar, which means they are already taken.  Club slaves wear the green collar, which means they are open for anyone.
+Звичайні рабині носять червоний ошийник, це означає, що вони вже зайняті. Клубні рабині носять зелений ошийник, це означає, що вони відкриті для будь-кого.
+What must club slaves do?
+Що мусять робити клубні рабині?
+Club slaves can still enjoy the club but must be naked at all times.  They can be approached by any club member to be restrained or played with.
+Клубні рабині й далі можуть насолоджуватися клубом, але мусять увесь час бути голими. Будь-який учасник клубу може підійти до них, щоб зв'язати або пограти.
+What if the sub is already owned?
+А якщо сабмісив вже комусь належить?
+As long as the owner doesn't disapprove, a regular slave can take a club slave contract for one hour.  We will swap collars and lock the slave collar again in the end.
+Поки власниця не заперечує, звичайна рабиня може на одну годину взяти контракт клубної рабині. Ми поміняємо ошийники і наприкінці знову замкнемо рабський ошийник.
+Can I become a club slave?
+Чи можу я стати клубною рабинею?
+No, you're not submissive enough.
+Ні, Ви недостатньо сабмісивна.
+(She checks your locks.)  No, your Mistress has put an owner lock on you, get released first.
+(Вона перевіряє Ваші замки.) Ні, Ваша господиня наклала на Вас навісний замок власника, спершу добийтеся звільнення.
+(She checks your locks.)  No, your Lover has put a lover lock on you, get released first.
+(Вона перевіряє Ваші замки.) Ні, Ваша кохана наклала на Вас навісний замок коханої, спершу добийтеся звільнення.
+(She checks your locks.)  No, you have family locks on you, get released first.
+(Вона перевіряє Ваші замки.) Ні, на Вас сімейні замки, спершу добийтеся звільнення.
+You could, are you sure you understand the terms and commitments?  Do you accept the contract?
+Могли б, Ви певні, що розумієте умови й зобов'язання? Ви приймаєте контракт?
+Alright girl, but don't waste my time.
+Гаразд, дівчино, але не гайте мій час.
+I accept the terms.  I want to be a club slave.
+Я приймаю умови.  Я хочу бути клубним рабом.
+Very good, it's time to strip girl.
+Дуже добре, час роздягатися, дівчино.
+Since you're already naked, it's time for your collar slave.
+Раз Ви вже роздягнені, час для Вашого ошийника, рабе.
+Let's review the rules first.
+Давайте спершу розглянемо правила.
+Fine, what troubles you?
+Гаразд, що Вас турбує?
+Yes Miss.  (Strip.)
+Так, Міс.  (Роздягнутися.)
+(You strip down as she smirks.)  It's time for your collar slave.
+(Ви роздягаєтеся, поки вона усміхається.)  Час для Вашого ошийника, рабе.
+My pleasure.  (Strip.)
+Із задоволенням.  (Роздягнутися.)
+Very well.  (Present your neck.)
+Дуже добре.  (Підставити шию.)
+(She removes your regular collar and straps a club slave collar around your neck.  She locks it securely with a strong padlock.)  Good girl.
+(Вона знімає Ваш звичайний ошийник і застібає на шиї ошийник клубного раба.  Вона надійно замикає його міцним навісним замком.)  Гарна дівчинка.
+(She straps a club slave collar around your neck.  She locks it securely with a strong padlock.)  Good girl.
+(Вона застібає на Вашій шиї ошийник клубного раба.  Вона надійно замикає його міцним навісним замком.)  Гарна дівчинка.
+Please don't strap it too tight.
+Будь ласка, не затягуйте його надто туго.
+(She removes your regular collar and straps a club slave collar around your neck.  She locks it securely with a strong padlock.)  Don't complain.
+(Вона знімає Ваш звичайний ошийник і застібає на шиї ошийник клубного раба.  Вона надійно замикає його міцним навісним замком.)  Не скаржтеся.
+(She straps a club slave collar around your neck.  She locks it securely with a strong padlock.)  Don't complain.
+(Вона застібає на Вашій шиї ошийник клубного раба.  Вона надійно замикає його міцним навісним замком.)  Не скаржтеся.
+It's an honor to serve the club.
+Для мене честь служити клубу.
+(She removes your regular collar and straps a club slave collar around your neck.  She locks it securely with a strong padlock.)  Slave, make us proud.
+(Вона знімає Ваш звичайний ошийник і застібає на шиї ошийник клубного раба.  Вона надійно замикає його міцним навісним замком.)  Рабе, зробіть так, щоб ми Вами пишалися.
+(She straps a club slave collar around your neck.  She locks it securely with a strong padlock.)  Slave, make us proud.
+(Вона застібає на Вашій шиї ошийник клубного раба.  Вона надійно замикає його міцним навісним замком.)  Рабе, зробіть так, щоб ми Вами пишалися.
+Am I ready Miss?
+Я готова, Міс?
+You're ready slave.  Go in the club and make sure everyone see's you.  Make our customers and members happy.
+Ви готові, рабе.  Ідіть у клуб і подбайте, щоб усі Вас бачили.  Зробіть наших відвідувачів і членів щасливими.
+I should wander in the club?
+Мені варто поблукати клубом?
+Absolutely.  Go in the club and make sure everyone see's you.  Make our customers and members happy.
+Авжеж.  Ідіть у клуб і подбайте, щоб усі Вас бачили.  Зробіть наших відвідувачів і членів щасливими.
+Get going girl!  Go in the club and make sure everyone see's you.  Make our customers and members happy.
+Рушайте, дівчино!  Ідіть у клуб і подбайте, щоб усі Вас бачили.  Зробіть наших відвідувачів і членів щасливими.
+Don't stay here girl, you're on duty.  Go in the club and make sure everyone see's you.  Make our customers and members happy.
+Не залишайтеся тут, дівчино, Ви на службі.  Ідіть у клуб і подбайте, щоб усі Вас бачили.  Зробіть наших відвідувачів і членів щасливими.
+(She slaps your face) Slave!  Why are you standing in my presence?  On your knees immediately.
+(Вона дає Вам ляпаса.) Рабе!  Чому Ви стоїте в моїй присутності?  Негайно на коліна.
+(She looks angry as you kneel down for her.)  Slave,  why are you here?
+(Вона дивиться сердито, коли Ви стаєте перед нею на коліна.)  Рабе,  чому Ви тут?
+Your slave time is done girl.  Are you here to complete your contract?
+Ваш час як раба скінчився, дівчино.  Ви тут, щоб завершити контракт?
+Miss, I wish to complete my contract.
+Міс, я хочу завершити свій контракт.
+Very good, did you enjoy your experience?
+Дуже добре, Вам сподобався цей досвід?
+(Lower your gaze and leave her.)
+(Опустити погляд і піти від неї.)
+It was very kinky Miss.
+Це було дуже кінкі, Міс.
+(She swaps your collars and laughs.)  Very good, here's your money slave.  (She gives you ${money=50}.)
+(Вона міняє Вам ошийники і сміється.)  Дуже добре, ось Ваші гроші, рабе.  (Вона дає Вам ${money=50}.)
+(She removes your collar and laughs.)  Very good, here's your money slave.  (She gives you ${money=50}.)
+(Вона знімає Ваш ошийник і сміється.)  Дуже добре, ось Ваші гроші, рабе.  (Вона дає Вам ${money=50}.)
+I loved it.  I hope to do it again.
+Мені сподобалося.  Сподіваюся зробити це знову.
+(She swaps your collars and grins.)  You can come back anytime.  Here's your money slave.  (She gives you ${money=50}.)
+(Вона міняє Вам ошийники і шкіриться.)  Можете повертатися будь-коли.  Ось Ваші гроші, рабе.  (Вона дає Вам ${money=50}.)
+(She removes your collar and grins.)  You can come back anytime.  Here's your money slave.  (She gives you ${money=50}.)
+(Вона знімає Ваш ошийник і шкіриться.)  Можете повертатися будь-коли.  Ось Ваші гроші, рабе.  (Вона дає Вам ${money=50}.)
+Maybe I'm not fit to be a public slave.
+Можливо, я не годжуся на роль публічного раба.
+(She swaps your collars and nods.)  Going public isn't for everyone.  Here's your money girl.  (She gives you ${money=50}.)
+(Вона міняє Вам ошийники і киває.)  Публічне служіння підходить не всім.  Ось Ваші гроші, дівчино.  (Вона дає Вам ${money=50}.)
+(She removes your collar and nods.)  Going public isn't for everyone.  Here's your money girl.  (She gives you ${money=50}.)
+(Вона знімає Ваш ошийник і киває.)  Публічне служіння підходить не всім.  Ось Ваші гроші, дівчино.  (Вона дає Вам ${money=50}.)
+What are club Mistresses?
+Хто такі господині клубу?
+We Mistresses are the final arbiters in the club.  We make the rules and enforce them.  It's hard work but it's rewarding.
+Ми, господині, — останні арбітри в клубі.  Ми встановлюємо правила і стежимо за їх дотриманням.  Це важка робота, але вона того варта.
+What are the requirements?
+Які вимоги?
+To apply to be a club Mistress, someone must be a club member for at least one month and be known to be really dominant.
+Щоб податися на господиню клубу, треба бути членом клубу щонайменше місяць і мати славу справжнього домінанта.
+Do they get paid?
+Їм платять?
+Absolutely.  The salary is ${money=150} per week and they will receive the official Mistress outfit that I'm wearing right now.
+Авжеж.  Платня становить ${money=150} на тиждень, і вони отримають офіційне вбрання господині, яке зараз на мені.
+Do they have privileges?
+Чи є в них привілеї?
+They have a special privilege that comes with responsibilities.  Every Mistress gets unique club padlocks and keys.
+У них є особливий привілей, що йде разом з обов'язками.  Кожна господиня отримує унікальні клубні навісні замки та ключі.
+What if a Mistress turns submissive?
+А якщо господиня стане сабмісивом?
+She will be kicked out of the group and her Mistress clothes will be confiscated.
+Її виключать із групи, а вбрання господині конфіскують.
+Can I become a club Mistress?
+Чи можу я стати господинею клубу?
+You've made quite a reputation for yourself in the club.  Are you serious about becoming a Mistress?
+Ви здобули собі чималу репутацію в клубі.  Ви серйозно хочете стати господинею?
+We've noticed your good reputation but it's not enough.  Work harder to become an elite Dominant.
+Ми помітили Вашу добру репутацію, але цього замало.  Працюйте наполегливіше, щоб стати елітним домінантом.
+You?  Don't make me laugh.  Being a Mistress is for real Dominants only.
+Ви?  Не смішіть мене.  Бути господинею — лише для справжніх домінантів.
+Girl, you're a new member.  You must be a club member for at least one month before you can apply.
+Дівчино, Ви новий член.  Треба бути членом клубу щонайменше місяць, перш ніж Ви зможете подати заявку.
+I'm here to collect my salary.
+Я тут, щоб отримати свою платню.
+(She checks her book and gives you ${money=150}.)  Here you go Mistress DialogPlayerName.  Come again in seven days for your next pay.
+(Вона звіряється з книгою і дає Вам ${money=150}.)  Ось, господине DialogPlayerName.  Приходьте знову за сім днів по наступну платню.
+(She checks her book and frowns.)  You're too early Mistress DialogPlayerName.  It takes a full week between each payment.
+(Вона звіряється з книгою і хмуриться.)  Ви зарано, господине DialogPlayerName.  Між виплатами минає повний тиждень.
+That's all I wanted to know.
+Це все, що я хотіла знати.
+Good.  Now, get to the point or get going.
+Добре.  А тепер до справи, або йдіть.
+Yes, I'm serious.
+Так, я серйозно.
+Excellent!  First, we need to prepare a perfect outfit for you.  Do you prefer black, red or silver?
+Чудово!  Спершу треба підготувати для Вас ідеальне вбрання.  Ви віддаєте перевагу чорному, червоному чи сріблястому?
+Do you think I can do it?
+Думаєте, я зможу?
+Not with this attitude.  You'll know when you're ready, and it's not now.
+Не з таким ставленням.  Ви зрозумієте, коли будете готові, і це не зараз.
+Sure, take your time.
+Авжеж, не поспішайте.
+Black.
+Чорний.
+Good.  (She snaps her fingers and a submissive girl comes to dress you up.)
+Добре.  (Вона клацає пальцями, і сабмісивна дівчина приходить одягнути Вас.)
+Red.
+Червоний.
+Silver.
+Сріблястий.
+This is perfect, I love it.
+Це ідеально, мені подобається.
+(She smiles.)  It's time for your inauguration party Mistress DialogPlayerName.
+(Вона усміхається.)  Час Вашої урочистої вечірки, господине DialogPlayerName.
+Good girl.  (Spank the dressing girl.)
+Гарна дівчинка.  (Відшльопати дівчину, що одягає.)
+(She grins.)  It's time for your inauguration party Mistress DialogPlayerName.
+(Вона шкіриться.)  Час Вашої урочистої вечірки, господине DialogPlayerName.
+So much power!
+Стільки влади!
+(She nods.)  It's time for your inauguration party Mistress DialogPlayerName.
+(Вона киває.)  Час Вашої урочистої вечірки, господине DialogPlayerName.
+Excellent!  (Do the inauguration party.)
+Чудово!  (Влаштувати урочисту вечірку.)
+This should be fun.  (Do the party.)
+Має бути весело.  (Влаштувати вечірку.)
+What does it mean?
+Що це означає?
+It means that you're not Dominant enough and you're getting kicked out of the Mistresses circle.
+Це означає, що Ви недостатньо домінантні, і Вас виключають із кола господинь.
+You're kicking me out?
+Ви мене виключаєте?
+Correct, you're not Dominant enough, so you're getting kicked out of the Mistresses circle.
+Саме так, Ви недостатньо домінантні, тож Вас виключають із кола господинь.
+Girl, you've really lost your Dominant touch and you're getting kicked out of the Mistresses circle.
+Дівчино, Ви справді втратили домінантну хватку, і Вас виключають із кола господинь.
+That's unfair!
+Це несправедливо!
+Don't make it harder than it should be, you've brought this on yourself.  Now get naked for your shaming.
+Не ускладнюйте це понад міру, Ви самі це накликали.  А тепер роздягніться для присоромлення.
+I understand.
+Я розумію.
+Very good, you did bring this on yourself.  Now get naked for your shaming.
+Дуже добре, Ви самі це накликали.  А тепер роздягніться для присоромлення.
+My shaming?
+Моє присоромлення?
+Yes, your shaming period will last for an hour.  You will have to wander the club naked, so everyone knows you're not a Mistress anymore.
+Так, період Вашого присоромлення триватиме годину.  Вам доведеться блукати клубом оголеною, щоб усі знали, що Ви більше не господиня.
+(Grumble and get naked.)
+(Бурчати і роздягнутися.)
+You're not allowed to wear clothes for the next hour.  Now surrender your Mistress outfit and items.
+Вам не можна носити одяг наступну годину.  А тепер здайте вбрання та предмети господині.
+(Stay silent and get naked.)
+(Мовчати і роздягнутися.)
+Fine, take it.  (Give your Mistress items.)
+Гаразд, беріть.  (Віддати свої предмети господині.)
+(She takes your Mistress items and sighs.)  Such a pity, you had so much potential.  Carry on girl.
+(Вона забирає Ваші предмети господині і зітхає.)  Який жаль, у Вас був такий потенціал.  Ідіть далі, дівчино.
+That sucks!  (Give your Mistress items.)
+Це кепсько!  (Віддати свої предмети господині.)
+What exactly does it mean to be a lover?
+Що саме означає бути коханою?
+The lover's relationship is based on mutual trust and caring.  The details may differ from one relationship to another.
+Стосунки коханих ґрунтуються на взаємній довірі та турботі.  Подробиці можуть відрізнятися від одних стосунків до інших.
+Is there a fee to host a wedding?
+Чи є плата за проведення весілля?
+There's a ${money=-100} fee required from both partners.  But before any wedding, you'll have to spend time with your lover.
+З обох партнерів потрібна плата ${money=-100}.  Але перед будь-яким весіллям Вам доведеться провести час зі своєю коханою.
+Can I ask anyone to be my lover?
+Чи можу я попросити будь-кого стати моєю коханою?
+Yes, but you can only have up to five official lovers at a time.  And as long as that lucky one
+Так, але одночасно можна мати не більше п'яти офіційних коханих.  І поки цей щасливець
+I want to break up with one of my lovers.
+Я хочу розійтися з однією зі своїх коханих.
+Which one are you talking about ?
+Про кого саме Ви говорите?
+The first: {lover=0}.
+Перша: {lover=0}.
+Breaking up while dating is alright, it happens all the time.  But are you totally sure?  Have you really thought about it?
+Розійтися під час залицяння — це нормально, таке трапляється постійно.  Але Ви цілком певні?  Ви справді це обміркували?
+I'm sorry to hear that.  Breaking a lovers bond is a big decision.  Tell me your story, why do you want to end your relationship?
+Мені шкода це чути.  Розірвати зв'язок коханих — серйозне рішення.  Розкажіть свою історію: чому Ви хочете завершити ці стосунки?
+No girl.  Try to fix things up with her first.  I can only officialize a divorce if you've been wed for a least a week.
+Ні, дівчино.  Спершу спробуйте налагодити з нею стосунки.  Я можу офіційно оформити розлучення, лише якщо Ви одружені щонайменше тиждень.
+I know your lover, she's probably in your room right now.  Go talk with her, this is none of my business.
+Я знаю Вашу кохану, вона, мабуть, зараз у Вашій кімнаті.  Ідіть поговоріть із нею, це не моя справа.
+The second: {lover=1}.
+Друга: {lover=1}.
+The third: {lover=2}.
+Третя: {lover=2}.
+The fourth: {lover=3}.
+Четверта: {lover=3}.
+The fifth: {lover=4}.
+П'ята: {lover=4}.
+Yes, I want to break up with {lover=0}.
+Так, я хочу розійтися з {lover=0}.
+(She announces the end of your relationship with {lover=0} and makes it official.)  You're free to go girl, enjoy the club.
+(Вона оголошує про кінець Ваших стосунків із {lover=0} і оформлює це офіційно.)  Можете йти, дівчино, насолоджуйтеся клубом.
+Think carefully girl, this is a serious decision.
+Подумайте гарненько, дівчино, це серйозне рішення.
+Yes, I want to break up with {lover=1}.
+Так, я хочу розійтися з {lover=1}.
+(She announces the end of your relationship with {lover=1} and makes it official.)  You're free to go girl, enjoy the club.
+(Вона оголошує про кінець Ваших стосунків із {lover=1} і оформлює це офіційно.)  Можете йти, дівчино, насолоджуйтеся клубом.
+Yes, I want to break up with {lover=2}.
+Так, я хочу розійтися з {lover=2}.
+(She announces the end of your relationship with {lover=2} and makes it official.)  You're free to go girl, enjoy the club.
+(Вона оголошує про кінець Ваших стосунків із {lover=2} і оформлює це офіційно.)  Можете йти, дівчино, насолоджуйтеся клубом.
+Yes, I want to break up with {lover=3}.
+Так, я хочу розійтися з {lover=3}.
+(She announces the end of your relationship with {lover=3} and makes it official.)  You're free to go girl, enjoy the club.
+(Вона оголошує про кінець Ваших стосунків із {lover=3} і оформлює це офіційно.)  Можете йти, дівчино, насолоджуйтеся клубом.
+Yes, I want to break up with {lover=4}.
+Так, я хочу розійтися з {lover=4}.
+(She announces the end of your relationship with {lover=4} and makes it official.)  You're free to go girl, enjoy the club.
+(Вона оголошує про кінець Ваших стосунків із {lover=4} і оформлює це офіційно.)  Можете йти, дівчино, насолоджуйтеся клубом.
+(Remain silent.)
+(Мовчати.)
+Good, is there anything else you need?
+Добре, Вам ще щось потрібно?
+She doesn't want to join the club.
+Вона не хоче вступати до клубу.
+It's a shame, but I understand. Let me ask again, are you really sure about this?
+Шкода, але я розумію. Дозвольте запитати ще раз: Ви справді цього певні?
+She is a student, she's not mature enough.
+Вона студентка, вона недостатньо зріла.
+That makes sense. Let me ask again, are you really sure about this?
+Це зрозуміло. Дозвольте запитати ще раз: Ви справді цього певні?
+She disappeared.
+Вона зникла.
+Poor girl, I'm sure you'll find another lover someday. Let me ask again, are you really sure about this?
+Бідна дівчина, я певна, що колись Ви знайдете іншу кохану. Дозвольте запитати ще раз: Ви справді цього певні?
+She abused my trust.
+Вона зловжила моєю довірою.
+Poor girl, Some people do not know what they are doing. Let me ask again, are you really sure about this?
+Бідна дівчина. Дехто не розуміє, що робить. Дозвольте запитати ще раз: Ви справді цього певні?
+I've found a better lover.
+Я знайшла кращу кохану.
+(She shakes her head) I only hope that you've discussed this with her before coming here... Let me ask again, are you really sure about this?
+(Вона хитає головою.) Я лише сподіваюся, що Ви обговорили це з нею, перш ніж прийти сюди... Дозвольте запитати ще раз: Ви справді цього певні?
+My lover doesn't want me anymore.
+Моя кохана більше мене не хоче.
+Poor girl, I'm sure you'll find a good lover someday. Let me ask again, are you really sure about this?
+Бідна дівчина, я певна, що колись Ви знайдете добру кохану. Дозвольте запитати ще раз: Ви справді цього певні?
+Then you'd better work things out with her. Take some time to discuss.
+Тоді Вам краще все з'ясувати з нею. Знайдіть час поговорити.

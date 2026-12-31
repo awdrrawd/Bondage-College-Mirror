@@ -11,53 +11,53 @@ BlockAppearanceTitle
 BlockItemGroupTitle
 Позначте зони предметів до яких ваший сабмісив не буде мати доступу.
 BlockItemGroupItemBoots
-Feet & Toes
+Стопи і пальці ніг
 BlockItemGroupItemFeet
-Lower Legs
+Гомілки
 BlockItemGroupItemLegs
-Upper Legs
+Стегна
 BlockItemGroupItemVulva
-Pussy & Vagina
+Кицька і вагіна
 BlockItemGroupItemVulvaPiercings
-Clitoris
+Клітор
 BlockItemGroupItemButt
-Butt / Anal
+Сідниці / анал
 BlockItemGroupItemPelvis
-Pelvis & Belly
+Таз і живіт
 BlockItemGroupItemTorso
-Torso (Left)
+Торс (ліворуч)
 BlockItemGroupItemTorso2
-Torso (Right)
+Торс (праворуч)
 BlockItemGroupItemNipples
-Nipples
+Соски
 BlockItemGroupItemNipplesPiercings
-Nipples Piercings
+Пірсинг сосків
 BlockItemGroupItemBreast
-Breast
+Груди
 BlockItemGroupItemHands
-Hands
+Долоні
 BlockItemGroupItemArms
-Arms & Shoulders
+Руки і плечі
 BlockItemGroupItemNeck
-Neck
+Шия
 BlockItemGroupItemNeckAccessories
-Neck Accessories
+Аксесуари для шиї
 BlockItemGroupItemNeckRestraints
-Neck Restraints
+Обмежувачі для шиї
 BlockItemGroupItemMouth
-Mouth (Left)
+Рот (ліворуч)
 BlockItemGroupItemMouth2
-Mouth (Center)
+Рот (центр)
 BlockItemGroupItemMouth3
-Mouth (Right)
+Рот (праворуч)
 BlockItemGroupItemNose
-Nose
+Ніс
 BlockItemGroupItemEars
-Ears
+Вуха
 BlockItemGroupItemHead
-Head
+Голова
 BlockItemGroupItemHood
-Hood
+Капюшон
 BlockScreenShop
 Магазин Клубу
 BlockScreenPrivate
@@ -112,3 +112,15 @@ BlockScreenArcade
 Аркада
 BlockScreenClubCard
 Кімната Клуб-карт
+Next
+Наступна сторінка
+BlockItemGroupItemHandheld
+У руках
+BlockItemGroupItemMisc
+Різне
+BlockItemGroupItemDevices
+Пристрої
+BlockItemGroupItemAddon
+Додатки
+BlockScreenCollege
+Коледж

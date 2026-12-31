@@ -3872,9 +3872,9 @@ function ChatRoomMessageMentionsCharacter(C, msg) {
 	const nickname = C.Nickname?.normalize('NFKC')?.toLowerCase();
 
 	const regexCJK = /[\u4E00-\u9FFF\uAC00-\uD7AF]/;
-	const nameComponent = (!name || regexCJK.test(name)) ? name : `\\b${name}\\b`;
-	const nicknameComponent = (!nickname || regexCJK.test(nickname)) ? nickname : `\\b${nickname}\\b`;
-	const regex = new RegExp([nameComponent, nicknameComponent ].filter(Boolean).join("|"), 'i');
+	const nameComponent = (!name || regexCJK.test(name)) ? name : `(?<![\\p{L}\\p{N}_])${name}(?![\\p{L}\\p{N}_])`;
+	const nicknameComponent = (!nickname || regexCJK.test(nickname)) ? nickname : `(?<![\\p{L}\\p{N}_])${nickname}(?![\\p{L}\\p{N}_])`;
+	const regex = new RegExp([nameComponent, nicknameComponent ].filter(Boolean).join("|"), 'iu');
 
 	return regex.test(msg);
 }

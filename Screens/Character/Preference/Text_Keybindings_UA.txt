@@ -1,0 +1,160 @@
+action:beep_send_message:desc
+Надсилає повідомлення в чат гудків.
+action:beep_send_message:name
+Надіслати гудок
+action:chat_autocomplete:desc
+Намагається доповнити повідомлення до команди або показати довідку про неї.
+action:chat_autocomplete:name
+Автодоповнення
+action:chat_focus_change:desc
+Перемикає фокус між полем чату та основним виглядом.
+action:chat_focus_change:name
+Зміна фокусу
+action:chat_history_next:desc
+Переходить до наступного повідомлення в історії чату.
+action:chat_history_next:name
+Наступне в історії чату
+action:chat_history_prev:desc
+Переходить до попереднього повідомлення в історії чату.
+action:chat_history_prev:name
+Попереднє в історії чату
+action:chat_send_chat:desc
+Надсилає повідомлення в кімнату чату.
+action:chat_send_chat:name
+Надіслати повідомлення
+action:chat_send_ooc_chat:desc
+Надсилає OOC повідомлення у кімнату чату.
+action:chat_send_ooc_chat:name
+Надіслати OOC повідомлення
+action:chat_send_chat_mobile:desc
+Надсилає повідомлення в кімнату чату (сумісність із віртуальною клавіатурою).
+action:chat_send_chat_mobile:name
+Надіслати повідомлення (мобільний)
+action:chatroom_leave:desc
+Намагається покинути кімнату чату.
+action:chatroom_leave:name
+Покинути кімнату чату.
+action:chatroom_open_admin_screen:desc
+Відкриває екран адміністратора.
+action:chatroom_open_admin_screen:name
+Відкрити екран адміністратора
+action:chatroom_open_profile:desc
+Відкриває Ваш профіль.
+action:chatroom_open_profile:name
+Відкрити Ваш профіль
+action:chatroom_open_wardrobe:desc
+Відкриває Ваш гардероб.
+action:chatroom_open_wardrobe:name
+Відкрити Ваш гардероб
+action:chatroom_prev_page:desc
+Переходить на попередню сторінку.
+action:chatroom_prev_page:name
+Попередня сторінка.
+action:chatroom_next_page:desc
+Переходить на наступну сторінку.
+action:chatroom_next_page:name
+Наступна сторінка.
+action:chatroom_toggle_kneel:desc
+Перемикає стан навколішках.
+action:chatroom_toggle_kneel:name
+Перемкнути навколішки
+action:map_focus_chat:desc
+Переносить фокус у поле введення чату.
+action:map_focus_chat:name
+Фокус на чаті
+action:map_zoom_in:desc
+Збільшує масштаб карти.
+action:map_zoom_in:name
+Збільшити
+action:map_zoom_out:desc
+Зменшує масштаб карти.
+action:map_zoom_out:name
+Зменшити
+action:map_admin_undo:desc
+Скасовує останню зміну карти.
+action:map_admin_undo:name
+Скасувати
+action:maproom_A:desc
+Переміщує персонажа ліворуч у кімнаті чату з картою.
+action:maproom_A:name
+Рух ліворуч
+action:maproom_arrowdown:desc
+Переміщує персонажа вниз у кімнаті чату з картою.
+action:maproom_arrowdown:name
+Рух униз
+action:maproom_arrowleft:desc
+Переміщує персонажа ліворуч у кімнаті чату з картою.
+action:maproom_arrowleft:name
+Рух ліворуч
+action:maproom_arrowright:desc
+Переміщує персонажа праворуч у кімнаті чату з картою.
+action:maproom_arrowright:name
+Рух праворуч
+action:maproom_arrowup:desc
+Переміщує персонажа вгору в кімнаті чату з картою.
+action:maproom_arrowup:name
+Рух угору
+action:maproom_D:desc
+Переміщує персонажа праворуч у кімнаті чату з картою.
+action:maproom_D:name
+Рух праворуч
+action:maproom_S:desc
+Переміщує персонажа вниз у кімнаті чату з картою.
+action:maproom_S:name
+Рух униз
+action:maproom_W:desc
+Переміщує персонажа вгору в кімнаті чату з картою.
+action:maproom_W:name
+Рух угору
+action:navigation_arrowdown:desc
+Прокручує вниз елемент у фокусі.
+action:navigation_arrowdown:name
+Прокрутити вниз
+action:navigation_arrowup:desc
+Прокручує вгору елемент у фокусі.
+action:navigation_arrowup:name
+Прокрутити вгору
+action:navigation_end:desc
+Прокручує елемент у фокусі до кінця.
+action:navigation_end:name
+Прокрутити до кінця
+action:navigation_home:desc
+Прокручує елемент у фокусі до початку.
+action:navigation_home:name
+Прокрутити до початку
+action:navigation_pagedown:desc
+Прокручує вниз елемент у фокусі.
+action:navigation_pagedown:name
+Прокрутити вниз
+action:navigation_pageup:desc
+Прокручує вгору елемент у фокусі.
+action:navigation_pageup:name
+Прокрутити вгору
+category:beep
+Гудок
+category:chat
+Чат
+category:chatroom
+Кімната чату
+category:maproom
+Кімната чату з картою
+category:navigation
+Навігація
+context:always
+Завжди
+context:isBeepMessageFocused
+Фокус на повідомленні-гудку
+context:isChatRoomCharacterMode
+У кімнаті чату в режимі персонажа
+context:isChatRoomChatFocused
+Фокус на чаті
+context:isChatRoomChatNOTFocused
+Фокус не на чаті
+context:isChatRoomMapMode
+У кімнаті чату в режимі карти
+context:isInChatRoom
+У кімнаті чату
+context:isOnChatRoomScreen
+На екрані кімнати чату
+context:noModifiers
+Без модифікаторів

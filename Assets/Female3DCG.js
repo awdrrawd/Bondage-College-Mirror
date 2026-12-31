@@ -10740,7 +10740,6 @@ var AssetFemale3DCG = [
 				Value: -1,
 				BuyGroup: "Catsuit",
 				Hide: ["ItemVulvaPiercings", "BodyLower"],
-				HideItem: ["SocksPantyhose1"],
 				Attribute: ["SuitLower"],
 				Layer: [
 					{ Name: "Base" },
@@ -10794,7 +10793,6 @@ var AssetFemale3DCG = [
 				Value: -1,
 				BuyGroup: "LatexCatsuit",
 				Hide: ["ItemVulvaPiercings"],
-				HideItem: ["SocksPantyhose1"],
 				Attribute: ["SuitLower"],
 				Extended: true,
 				PoseMapping: {
@@ -10836,7 +10834,6 @@ var AssetFemale3DCG = [
 				Value: -1,
 				BuyGroup: "Catsuit",
 				Hide: ["ItemVulvaPiercings", "BodyLower"],
-				HideItem: ["SocksPantyhose1"],
 				Attribute: ["SuitLower"],
 			},
 			{
@@ -10862,7 +10859,6 @@ var AssetFemale3DCG = [
 				Value: -1,
 				BuyGroup: "PilotSuit",
 				Hide: ["ItemVulvaPiercings", "BodyLower", "Pussy"],
-				HideItem: ["SocksPantyhose1"],
 				Attribute: ["SuitLower"],
 				Layer: [
 					{
@@ -10924,7 +10920,6 @@ var AssetFemale3DCG = [
 				Fetish: ["Latex"],
 				Value: -1,
 				BuyGroup: "SeethroughSuit",
-				HideItem: ["SocksPantyhose1"],
 				Attribute: ["SuitLower"],
 			},
 			{
@@ -10936,7 +10931,6 @@ var AssetFemale3DCG = [
 				Fetish: ["Latex"],
 				Value: -1,
 				BuyGroup: "SeethroughSuit",
-				HideItem: ["SocksPantyhose1"],
 				Attribute: ["SuitLower"],
 				Layer: [
 					{ Name: "Base" },
@@ -11037,7 +11031,6 @@ var AssetFemale3DCG = [
 				Value: -1,
 				BuyGroup: "Catsuit",
 				Hide: ["ItemVulvaPiercings", "BodyLower", "Pussy", "ItemVulva"],
-				HideItem: ["SocksPantyhose1"],
 				Attribute: ["SuitLower"],
 				Layer: [
 					{ Name: "Base" },
@@ -11063,7 +11056,6 @@ var AssetFemale3DCG = [
 				Value: -1,
 				BuyGroup: "Catsuit",
 				Hide: ["ItemVulvaPiercings", "Pussy", "ItemVulva"],
-				HideItem: ["SocksPantyhose1"],
 				Attribute: ["SuitLower"],
 				PoseMapping: {
 					Hogtied: PoseType.HIDE,
@@ -33812,6 +33804,7 @@ var AssetFemale3DCG = [
 		Left: 150,
 		Top: 50,
 		AllowNone: false,
+		HasPreviewImages: true,
 		PreviewZone: [140, 40, 220, 220],
 		Asset: [
 			"HairFront1",
@@ -35128,6 +35121,7 @@ var AssetFemale3DCG = [
 		Left: 50,
 		Top: 0,
 		AllowNone: false,
+		HasPreviewImages: true,
 		PreviewZone: [55, 0, 390, 390],
 		Asset: [
 			{ Name: "HairNone", Visible: false },
@@ -36818,6 +36812,7 @@ var AssetFemale3DCG = [
 			"Scared",
 		],
 		MirrorGroup: "Eyes2",
+		HasPreviewImages: true,
 		PreviewZone: [190, 100, 120, 120],
 		Asset: [
 			{ Name: "Eyes1", FullAlpha: false },
@@ -36906,6 +36901,7 @@ var AssetFemale3DCG = [
 			"Scared",
 		],
 		MirrorGroup: "Eyes",
+		HasPreviewImages: true,
 		PreviewZone: [190, 100, 120, 120],
 		Asset: [
 			{ Name: "Eyes1", ParentItem: "Eyes1", FullAlpha: false },
@@ -41997,6 +41993,7 @@ var AssetFemale3DCG = [
 				],
 				Effect: [E.Chaste],
 				Block: ["ItemVulva", "ItemButt", "ItemVulvaPiercings"],
+				AllowActivityOn: ["ItemButt"],
 			},
 			{
 				Name: "LeatherChastityBelt",
@@ -42030,6 +42027,7 @@ var AssetFemale3DCG = [
 				Block: ["ItemVulva", "ItemButt", "ItemVulvaPiercings"],
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
 				Layer: [{ Name: "Belt" }, { Name: "Studs" }, AssetDefaultLockLayer],
+				AllowActivityOn: ["ItemButt"],
 			},
 			{
 				Name: "SleekLeatherChastityBelt",
@@ -42063,6 +42061,7 @@ var AssetFemale3DCG = [
 				Block: ["ItemVulva", "ItemButt", "ItemVulvaPiercings"],
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
 				Layer: [{ Name: "" }, AssetDefaultLockLayer],
+				AllowActivityOn: ["ItemButt"],
 			},
 			{
 				Name: "StuddedChastityBelt",
@@ -42097,6 +42096,7 @@ var AssetFemale3DCG = [
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
 				Extended: true,
 				Layer: [{ Name: "" }, AssetDefaultLockLayer],
+				AllowActivityOn: ["ItemButt"],
 			},
 			{
 				Name: "MetalChastityBelt",
@@ -42137,6 +42137,7 @@ var AssetFemale3DCG = [
 					{ Name: "Keyhole", CopyLayerColor: "Lock" },
 					{ Name: "Lock", LockLayer: true },
 				],
+				AllowActivityOn: ["ItemButt"],
 			},
 			{
 				Name: "ForbiddenChastityBelt",
@@ -42185,6 +42186,7 @@ var AssetFemale3DCG = [
 				],
 				DynamicBeforeDraw: true,
 				DynamicScriptDraw: true,
+				AllowActivityOn: ["ItemButt"],
 			},
 			{
 				Name: "PolishedChastityBelt",
@@ -42218,6 +42220,7 @@ var AssetFemale3DCG = [
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
 				Extended: true,
 				Layer: [{ Name: "" }, AssetDefaultLockLayer],
+				AllowActivityOn: ["ItemButt"],
 			},
 			{
 				Name: "FuturisticChastityBelt",
@@ -42255,6 +42258,7 @@ var AssetFemale3DCG = [
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
 				Extended: true,
 				DynamicScriptDraw: true,
+				AllowActivityOn: ["ItemButt"],
 				Layer: [
 					{
 						Name: "Mesh",
@@ -42416,6 +42420,7 @@ var AssetFemale3DCG = [
 				DrawLocks: false,
 				Attribute: ["FuturisticRecolor", "FuturisticLock"],
 				Audio: "FuturisticApply",
+				AllowActivityOn: ["ItemButt"],
 				Prerequisite: [
 					"AccessCrotch",
 					"VulvaEmpty",
@@ -42468,6 +42473,7 @@ var AssetFemale3DCG = [
 				DrawLocks: false,
 				Audio: "FuturisticApply",
 				Prerequisite: ["AccessCrotch"],
+				AllowActivityOn: ["ItemButt"],
 				HideItem: [
 					"ItemButtAnalBeads2",
 					"ItemVulvaVibratingDildo",
@@ -42557,6 +42563,7 @@ var AssetFemale3DCG = [
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
 				Extended: true,
 				Layer: [{ Name: "Belt" }, { Name: "Gems" }],
+				AllowActivityOn: ["ItemButt"],
 			},
 			{
 				Name: "SteelChastityPanties",
@@ -42577,6 +42584,7 @@ var AssetFemale3DCG = [
 				Effect: [E.Chaste],
 				Block: ["ItemVulva", "ItemButt", "ItemVulvaPiercings"],
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
+				AllowActivityOn: ["ItemButt"],
 			},
 			{
 				Name: "HarnessPanties1",
@@ -42588,7 +42596,7 @@ var AssetFemale3DCG = [
 				AllowLock: true,
 				DrawLocks: false,
 				AllowTighten: true,
-				Prerequisite: ["AccessCrotch", "CanCoverVulva"],
+				Prerequisite: ["CanCoverVulva"],
 				Layer: [{ Name: "" }, AssetDefaultLockLayer],
 				CopyConfig: {
 					GroupName: "Panties",
@@ -42607,7 +42615,7 @@ var AssetFemale3DCG = [
 				AllowTighten: true,
 				Left: 85,
 				Top: 395,
-				Prerequisite: ["AccessCrotch", "HasVagina", "CanCoverVulva"],
+				Prerequisite: ["HasVagina", "CanCoverVulva"],
 				DrawLocks: false,
 				Layer: [
 					{ Name: "" },
@@ -42640,6 +42648,7 @@ var AssetFemale3DCG = [
 				Block: ["ItemVulva", "ItemButt", "ItemVulvaPiercings"],
 				Layer: [{ Name: "" }, { ...AssetDefaultLockLayer, Color: ["#C7C7C7"] }],
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
+				AllowActivityOn: ["ItemButt"],
 				CopyConfig: {
 					AssetName: "LeatherStrapPanties1",
 					GroupName: "Panties",
@@ -42659,6 +42668,7 @@ var AssetFemale3DCG = [
 				RemoveTime: 10,
 				OwnerOnly: true,
 				Prerequisite: ["AccessCrotch", "HasVagina"],
+				AllowActivityOn: ["ItemButt"],
 				HideItem: [
 					"ItemButtAnalBeads2",
 					"ItemVulvaVibratingDildo",
@@ -42749,6 +42759,7 @@ var AssetFemale3DCG = [
 				Top: 395,
 				Effect: [E.Chaste],
 				Block: ["ItemVulva", "ItemButt", "ItemVulvaPiercings"],
+				AllowActivityOn: ["ItemButt"],
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
 				Layer: [
 					{ Name: "" },
@@ -42806,6 +42817,7 @@ var AssetFemale3DCG = [
 				DrawLocks: false,
 				Effect: [E.Chaste],
 				Block: ["ItemVulva", "ItemButt", "ItemVulvaPiercings"],
+				AllowActivityOn: ["ItemButt"],
 				HideItem: [
 					"ItemButtAnalBeads2",
 					"ItemVulvaVibratingDildo",
@@ -42836,6 +42848,7 @@ var AssetFemale3DCG = [
 				DrawLocks: false,
 				Effect: [E.Chaste],
 				Block: ["ItemVulva", "ItemButt", "ItemVulvaPiercings"],
+				AllowActivityOn: ["ItemButt"],
 				HideItem: [
 					"ItemButtAnalBeads2",
 					"ItemVulvaVibratingDildo",
@@ -42911,6 +42924,7 @@ var AssetFemale3DCG = [
 				],
 				Effect: [E.Chaste],
 				Block: ["ItemVulva", "ItemButt", "ItemVulvaPiercings"],
+				AllowActivityOn: ["ItemButt"],
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
 				Layer: [
 					{ Name: "Belt" },
@@ -42936,6 +42950,7 @@ var AssetFemale3DCG = [
 				AllowLock: true,
 				DrawLocks: false,
 				Prerequisite: ["AccessCrotch", "HasVagina"],
+				AllowActivityOn: ["ItemButt"],
 				Effect: [E.CanEdge],
 				Layer: [
 					{ Name: "Base", ColorGroup: "Metal" },
@@ -43041,6 +43056,7 @@ var AssetFemale3DCG = [
 				Effect: [E.UseRemote, E.CanEdge],
 				ArousalZone: "ItemVulva",
 				Block: [],
+				AllowActivityOn: ["ItemButt"],
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
 				HideItem: [
 					"ItemVulvaVibratingLatexPanties",
@@ -43291,6 +43307,7 @@ var AssetFemale3DCG = [
 				DrawLocks: false,
 				Prerequisite: ["AccessCrotch"],
 				HideItem: [],
+				AllowActivityOn: ["ItemButt"],
 				Effect: [E.UseRemote, E.CanEdge],
 				Block: [],
 				Extended: true,
@@ -43417,7 +43434,6 @@ var AssetFemale3DCG = [
 				AllowTighten: true,
 				Time: 10,
 				RemoveTime: 10,
-				Block: ["ItemVulva", "ItemVulvaPiercings", "ItemButt"],
 				CopyConfig: {
 					AssetName: "HipHarness",
 					GroupName: "Panties",
@@ -43485,6 +43501,7 @@ var AssetFemale3DCG = [
 				DrawLocks: false,
 				AllowTighten: true,
 				Extended: true,
+				AllowActivityOn: ["ItemButt"],
 				CopyConfig: {
 					AssetName: "WaistLegHarness",
 					GroupName: "Panties",
@@ -43770,7 +43787,6 @@ var AssetFemale3DCG = [
 				AllowLock: true,
 				DrawLocks: false,
 				AllowTighten: true,
-				Block: ["ItemVulva", "ItemVulvaPiercings", "ItemButt"],
 				Audio: "LeatherStretchingWithMetal",
 				Time: 10,
 				RemoveTime: 10,
@@ -43839,6 +43855,7 @@ var AssetFemale3DCG = [
 				DrawLocks: false,
 				Audio: "CuffsMetal",
 				ParentGroup: {},
+				AllowActivityOn: ["ItemButt"],
 				Prerequisite: ["AccessCrotch", "HasVagina", "CanCoverVulva"],
 				ExpressionTrigger: [{ Name: "Soft", Group: "Eyebrows", Timer: 10 }],
 				Layer: [
@@ -44629,7 +44646,6 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "HipHarness",
-				Block: [],
 				CopyConfig: {
 					AssetName: "HipHarness",
 					GroupName: "ItemPelvis",
@@ -44720,7 +44736,6 @@ var AssetFemale3DCG = [
 			},
 			{
 				Name: "FemPelvisHarness",
-				Block: [],
 				CopyConfig: {
 					AssetName: "FemPelvisHarness",
 					GroupName: "ItemPelvis",
@@ -46448,7 +46463,7 @@ var AssetFemale3DCG = [
 				AllowLock: true,
 				Prerequisite: ["AccessBreast", "AccessBreastSuitZip"],
 				Fetish: ["Metal", "Masochism"],
-				Effect: [E.Wiggling],
+				Effect: [E.Wiggling, E.UseRemote],
 				ExpressionTrigger: [
 					{ Name: "Closed", Group: "Eyes", Timer: 5 },
 					{ Name: "Angry", Group: "Eyebrows", Timer: 5 },
@@ -48752,6 +48767,70 @@ var AssetFemale3DCG = [
 				SetPose: ["Yoked"],
 				Effect: [E.Block, E.BlockWardrobe, E.NotSelfPickable],
 				Layer: [{ Name: "Frame" }, { Name: "Cuffs" }],
+			},
+			{
+				Name: "Fiddle",
+				Audio: "MetalShut",
+				InventoryID: 1460,
+				Fetish: ["Metal"],
+				Priority: 39,
+				Value: 100,
+				Difficulty: 12,
+				SelfBondage: 6,
+				Time: 20,
+				AllowLock: true,
+				Extended: true,
+				EditOpacity: true,
+				ParentGroup: "",
+				Prerequisite: ["NoItemHands"],
+				SetPose: ["BackElbowTouch"],
+				Effect: [E.Block, E.BlockWardrobe, E.NotSelfPickable],
+				Block: ["ItemHands", "ItemHandheld"],
+				Hide: ["Gloves", "ItemHandheld"],
+				Layer: [
+					{
+						Name: "Arms",
+						Priority: 38,
+						InheritColor: "BodyUpper",
+						ColorSuffix: { HEX_COLOR: "White", Default: "White" },
+					},
+					{ Name: "Frame", CreateLayerTypes: ["typed"] },
+					{ Name: "Hardware", CreateLayerTypes: ["typed"] },
+					{
+						Name: "Hands",
+						AllowTypes: { m: 0 },
+						CopyLayerColor: "Arms",
+						InheritColor: "BodyUpper",
+						ColorSuffix: { HEX_COLOR: "White", Default: "White" },
+					},
+					{
+						Name: "Mittens",
+						AllowTypes: { m: [1, 2, 3, 4] },
+						CreateLayerTypes: ["m"],
+					},
+					{
+						Name: "LatexShine",
+						AllowTypes: { m: 3 },
+						AllowColorize: false,
+					},
+					{ Name: "LockPin", CreateLayerTypes: ["typed"] },
+					{
+						Name: "Cylinder",
+						LockLayer: true,
+					},
+					{
+						Name: "Sleeves",
+						Priority: 38,
+						AllowTypes: { s: 1 },
+						MinOpacity: 0,
+					},
+					{
+						Name: "SleeveShine",
+						Priority: 38,
+						AllowTypes: { s: 1 },
+						MinOpacity: 0,
+					},
+				],
 			},
 			{
 				Name: "Pillory",
@@ -83251,7 +83330,7 @@ var ActivityFemale3DCG = [
 		ImageName: "Whisper",
 		ActivityID: 11,
 		MaxProgress: 50,
-		Prerequisite: ["ZoneAccessible", "UseMouth"],
+		Prerequisite: ["IsNotChaste", "ZoneAccessible", "UseMouth"],
 		Target: [
 			"ItemArms",
 			"ItemBoots",
@@ -83373,7 +83452,7 @@ var ActivityFemale3DCG = [
 		Name: "Caress",
 		ActivityID: 17,
 		MaxProgress: 80,
-		Prerequisite: ["ZoneAccessible", "UseHands"],
+		Prerequisite: ["IsNotChaste", "ZoneAccessible", "UseHands"],
 		Target: [
 			"ItemArms",
 			"ItemBreast",
@@ -83409,7 +83488,7 @@ var ActivityFemale3DCG = [
 		Name: "MassageHands",
 		ActivityID: 18,
 		MaxProgress: 60,
-		Prerequisite: ["ZoneAccessible", "UseHands"],
+		Prerequisite: ["IsNotChaste", "ZoneAccessible", "UseHands"],
 		Target: [
 			"ItemArms",
 			"ItemBoots",
@@ -83436,7 +83515,7 @@ var ActivityFemale3DCG = [
 		Name: "Tickle",
 		ActivityID: 20,
 		MaxProgress: 50,
-		Prerequisite: ["ZoneAccessible", "UseHands"],
+		Prerequisite: ["IsNotChaste", "ZoneAccessible", "UseHands"],
 		Target: [
 			"ItemArms",
 			"ItemBoots",
@@ -83463,7 +83542,7 @@ var ActivityFemale3DCG = [
 		Name: "Grope",
 		ActivityID: 22,
 		MaxProgress: 50,
-		Prerequisite: ["UseHands"],
+		Prerequisite: ["IsNotChaste", "UseHands"],
 		Target: [
 			"ItemArms",
 			"ItemBreast",
@@ -83478,7 +83557,7 @@ var ActivityFemale3DCG = [
 		Name: "Pinch",
 		ActivityID: 23,
 		MaxProgress: 20,
-		Prerequisite: ["ZoneAccessible", "UseHands"],
+		Prerequisite: ["IsNotChaste", "ZoneAccessible", "UseHands"],
 		Target: ["ItemArms", "ItemEars", "ItemNipples", "ItemNose", "ItemPelvis"],
 		TargetSelf: true,
 	},
@@ -83495,7 +83574,7 @@ var ActivityFemale3DCG = [
 		ImageName: "Spank",
 		ActivityID: 25,
 		MaxProgress: 30,
-		Prerequisite: ["UseHands"],
+		Prerequisite: ["IsNotChaste", "UseHands"],
 		Target: ["ItemBreast", "ItemHead", "ItemVulva", "ItemVulvaPiercings"],
 		TargetSelf: true,
 	},

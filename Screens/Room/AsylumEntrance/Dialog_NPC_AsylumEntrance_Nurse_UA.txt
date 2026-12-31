@@ -1,0 +1,436 @@
+Lovely gag, but you'll need to get it off if you want to talk with me.
+Гарний кляп, але його доведеться зняти, якщо хочете зі мною говорити.
+Ow!  Well done, you're a tough patient.  I'm not letting you out anyway.
+Ай! Молодці, Ви стійкі. Я все одно Вас не випущу.
+You really thought you could beat me?  You're truly mad, little patient.
+Ви справді думали, що здолаєте мене? Ви справді божевільні, маленька пацієнтко.
+Well done, that was a good game.  (She checks the clock.)  My shift isn't over yet, can I have a rematch?
+Молодці, гарна була партія. (Вона дивиться на годинник.) Моя зміна ще не закінчилася. Можна реванш?
+Victory!  (She does a few dance moves and checks the clock.)  My shift isn't over yet, do you want a rematch?
+Перемога! (Вона робить кілька танцювальних рухів і дивиться на годинник.) Моя зміна ще не закінчилася. Хочете реванш?
+What are you doing here little slave?  Go back to the club and serve our customers.
+Що Ви тут робите, маленький рабе? Повертайтеся до клубу й обслуговуйте наших клієнтів.
+Can we talk about the asylum?
+Чи можемо ми поговорити про психіатричну лікарню?
+No, as a club slave you have work to do.  Get going girl.
+Ні, як клубний раб Ви маєте працювати. Ідіть, дівчино.
+(Leave her.)
+(Залишити її.)
+Greetings doctor DialogPlayerName.  It's always a pleasure to see you.  Are you working today?
+Вітаю, лікарю DialogPlayerName. Завжди приємно Вас бачити. Ви сьогодні працюєте?
+Welcome to the asylum nurse DialogPlayerName.  Our patients are expecting you.  Are you here to work?
+Ласкаво просимо до психіатричної лікарні, медсестро DialogPlayerName. Наші пацієнти на Вас чекають. Ви тут, щоб працювати?
+Hello assistant DialogPlayerName.  It's time to get to work for the asylum!
+Вітаю, асистенте DialogPlayerName. Час братися до роботи в психіатричній лікарні!
+It's always a pleasure to take you in patient DialogPlayerName.  Are you checking in again today?
+Завжди приємно Вас приймати, пацієнте DialogPlayerName. Ви сьогодні знову оформлюєтеся?
+Welcome to the asylum patient DialogPlayerName.  Do you still need our help?
+Ласкаво просимо до психіатричної лікарні, пацієнте DialogPlayerName. Вам усе ще потрібна наша допомога?
+Hello again DialogPlayerName.  Are you here to check in?
+І знову вітаю, DialogPlayerName. Ви тут, щоб оформитися?
+Welcome to the asylum.  Do you need information?
+Ласкаво просимо до психіатричної лікарні. Вам потрібна інформація?
+I want to learn about the asylum.
+Я хочу дізнатися про психіатричну лікарню.
+In the asylum, you can work as a nurse or commit yourself as a patient.  What would you like to know?
+У психіатричній лікарні Ви можете працювати медсестрою або добровільно лягти як пацієнт. Що Ви хотіли б дізнатися?
+I'd like to commit myself
+Я хочу добровільно лягти
+You can, but you will lose your nurse status and reputation.  Are you sure about that?
+Можете, але Ви втратите статус медсестри та репутацію. Ви впевнені?
+By committing yourself, you will be locked down in the asylum until your time is up.
+Добровільно лягаючи, Ви будете замкнені в психіатричній лікарні, доки не спливе Ваш час.
+I'd like to work as a nurse.
+Я хочу працювати медсестрою.
+You can, but you will lose your patient status and reputation.  Are you sure about that?
+Можете, але Ви втратите статус пацієнта та репутацію. Ви впевнені?
+Perfect!  We need staff to take care of our patients.  Are you ready to work now?
+Чудово! Нам потрібен персонал, щоб дбати про пацієнтів. Ви готові працювати зараз?
+Did you join GGTS?
+Ви долучилися до GGTS?
+Not really.  (She sighs.)  There are new rules in the Asylum and nurses must wear the collar while on duty.
+Не зовсім. (Вона зітхає.) У психіатричній лікарні нові правила, і медсестри мають носити ошийник на зміні.
+Can I get my own nurse uniform?
+Чи можу я отримати власну уніформу медсестри?
+Of course.  Here you go nurse DialogPlayerName.  Wear it with pride.  (She gives you a nurse uniform.)
+Звісно. Прошу, медсестро DialogPlayerName. Носіть її з гордістю. (Вона дає Вам уніформу медсестри.)
+Can I get my own set of Asylum restraints?
+Чи можу я отримати власний комплект фіксаторів лікарні?
+We only give our most dedicated patients their own set of restraints. Talk to me again when you've taken some more treatments.
+Власний комплект пут ми даємо лише найвідданішим пацієнтам. Поговоріть зі мною знову, коли пройдете ще кілька сеансів.
+Of course. You're one of our most committed patients.  (She gives you a set of standard-issue Asylum restraints)
+Звісно. Ви серед наших найвідданіших пацієнтів. (Вона дає Вам комплект стандартних фіксаторів лікарні)
+I'm afraid only our top doctors get their own set of restraints. Come back once you're a bit more experienced.
+Боюся, власний комплект фіксаторів отримують лише наші найкращі лікарі. Повертайтеся, коли набудете трохи більше досвіду.
+Of course, doctor DialogPlayerName.  (She gives you a set of standard-issue Asylum restraints)
+Звісно, лікарю DialogPlayerName. (Вона дає Вам комплект стандартних фіксаторів лікарні)
+I must go.  (Leave her.)
+Мені час іти. (Залишити її.)
+What goes in the asylum?
+Що відбувається в психіатричній лікарні?
+The asylum is a place to relax, to forget about your stressful life for a while.  You can get therapies and mingle with patients and nurses.
+Психіатрична лікарня — місце, де можна розслабитися і на якийсь час забути про напружене життя. Ви можете отримувати терапію і спілкуватися з пацієнтами та медсестрами.
+Tell me about patients.
+Розкажіть мені про пацієнтів.
+Patients willingly commit themselves for a set time.  Until that time is up, they will receive therapies and will be locked in the asylum.
+Пацієнти добровільно лягають на визначений час. Доки цей час не спливе, вони отримують терапію і залишаються замкненими в психіатричній лікарні.
+Tell me about nurses.
+Розкажіть мені про медсестер.
+Nurses are paid by the asylum to take care of patients.  They give the therapies and strap-up feisty customers.  (She grins.)
+Медсестрам платить психіатрична лікарня за догляд за пацієнтами. Вони проводять терапію і пристібають норовливих клієнтів. (Вона шкіриться.)
+What are the therapies?
+Які є терапії?
+There are lots of therapies available, depending on the patient needs.  They are bondage, pain, tickling and orgasm therapies.
+Є багато терапій, залежно від потреб пацієнта. Це терапії бондажем, болем, лоскотом і оргазмом.
+Can I send my slaves here?
+Чи можу я відправити сюди своїх рабів?
+Yes, if your submissive doesn't behave the way you want it.  You can send her here to correct her behavior.  Talk with her first.
+Так, якщо Ваш сабмісив поводиться не так, як Ви хочете. Ви можете відправити її сюди, щоб виправити її поведінку. Спершу поговоріть із нею.
+This is boring.  Wanna play cards?
+Це нудно. Хочете зіграти в карти?
+(She checks around her.)  Sure, since we're alone at the entrance, we can play a card game.
+(Вона озирається.) Звісно, раз біля входу нікого, крім нас, можемо зіграти в карти.
+Thanks for the information.
+Дякую за інформацію.
+My pleasure.  Do you need anything else?
+Із задоволенням. Вам потрібно ще щось?
+Yes, I want to transfer from nurse to patient.
+Так, я хочу перейти з медсестри на пацієнта.
+Very well.  By committing yourself, you will be locked down in the asylum until your time is up.
+Дуже добре. Добровільно лягаючи, Ви будете замкнені в психіатричній лікарні, доки не спливе Ваш час.
+Let me think about it.
+Дайте мені подумати.
+Of course.  Do you need anything else?
+Звісно. Вам потрібно ще щось?
+I accept to be locked down.
+Я погоджуюся, щоб мене замкнули.
+(She grins.)  Perfect!  First thing first, you need to change and wear patient clothes.
+(Вона шкіриться.) Чудово! Насамперед Вам треба перевдягтися в одяг пацієнта.
+(She grins.)  Perfect!  But you need to get out of these restraints first.  Go get a maid to help you, I'm busy.
+(Вона шкіриться.) Чудово! Але спершу Вам треба звільнитися від цих пут. Покличте покоївку на допомогу, я зайнята.
+I'm already dressed like that.
+На мені вже такий одяг.
+(She nods.) For how long you wish to commit yourself?
+(Вона киває.) На який термін Ви хочете лягти?
+Can you help me to change?
+Ви можете допомогти мені перевдягтися?
+I certainly can.  (She helps you to get dressed as a patient.)  For how long you wish to commit yourself?
+Звісно, можу. (Вона допомагає Вам одягтися як пацієнт.) На який термін Ви хочете лягти?
+15 minutes.
+15 хвилин.
+You're taking it easy, don't you?  Very well, step inside.  (She locks the door behind you.)
+Ви не поспішаєте, чи не так? Дуже добре, заходьте. (Вона замикає за Вами двері.)
+1 hour.
+1 година.
+It should give you some time to relax.  Very well, step inside.  (She locks the door behind you.)
+Цього має вистачити, щоб трохи розслабитися. Дуже добре, заходьте. (Вона замикає за Вами двері.)
+4 hours.
+4 години.
+It should give you plenty of time to relax.  Very well, step inside.  (She locks the door behind you.)
+Цього має вистачити, щоб добре розслабитися. Дуже добре, заходьте. (Вона замикає за Вами двері.)
+1 day.
+1 день.
+Impressive!  I'll prepare a bed for you, step inside.  (She locks the door behind you.)
+Вражає! Я приготую Вам ліжко, заходьте. (Вона замикає за Вами двері.)
+Where do I start?
+З чого мені почати?
+The social room is a good place to start.  Or get to the beds to relax.  Now get going girl.
+Спільна кімната — гарне місце, щоб почати. Або ідіть до ліжок відпочити. А тепер ідіть, дівчино.
+You're locking the door?
+Ви замикаєте двері?
+Don't be afraid, it's for your own good.  Now get going girl, you can explore the asylum freely.
+Не бійтеся, це для Вашого ж блага. А тепер ідіть, дівчино, Ви можете вільно досліджувати психіатричну лікарню.
+By wearing this.  (She straps a straitjacket on you.)  Patients like you must be kept under control.  Now carry on, you know the place.
+Ось у цьому. (Вона застібає на Вас гамівну сорочку.) Таких пацієнтів, як Ви, треба тримати під контролем. А тепер ідіть далі, Ви знаєте це місце.
+Here we go again.
+І знову спочатку.
+You know the drill.  (She straps a straitjacket on you.)  Patients like you must be kept under control.  Now carry on, you know the place.
+Ви знаєте порядок. (Вона застібає на Вас гамівну сорочку.) Таких пацієнтів, як Ви, треба тримати під контролем. А тепер ідіть далі, Ви знаєте це місце.
+Thanks.  (Leave her.)
+Дякую. (Залишити її.)
+Yes, I want to transfer from patient to nurse.
+Так, я хочу перейти з пацієнта на медсестру.
+I'm ready to work right now.
+Я можу працювати просто зараз.
+Great!  But before you enter, you must wear the nurse uniform.
+Чудово! Але перш ніж увійти, Ви маєте вдягти уніформу медсестри.
+No, you're not.  (She giggles.)  You're restrained girl.  Go get a maid to help you, I'm busy.
+Ні, не можете. (Вона хихоче.) Ви у путах, дівчино. Покличте покоївку на допомогу, я зайнята.
+I'm already dressed up.
+На мені вже ця форма.
+Wonderful!  Come inside then, there are lots of patients to take care of.
+Чудово! Тоді заходьте, там багато пацієнтів, про яких треба дбати.
+(She gives you the nurse clothes.)  Come inside, there are lots of patients to take care of.
+(Вона дає Вам одяг медсестри.) Заходьте, там багато пацієнтів, про яких треба дбати.
+Thanks!  (Leave her.)
+Дякую! (Залишити її.)
+Can I tie you up if I win?
+Чи можу я зв'язати Вас, якщо виграю?
+No, I still have my shift to finish.  I cannot get in bondage.
+Ні, мені ще треба закінчити зміну. Мені не можна в бондаж.
+Will you restrain me if I loose?
+Ви зв'яжете мене, якщо я програю?
+(She shakes head from left to right.)  Get into therapy and we can strap you up.  (She laughs.)
+(Вона хитає головою з боку в бік.) Запишіться на терапію, і ми зможемо Вас пристебнути. (Вона сміється.)
+(Play Club Card with her.)
+(Зіграти з нею в клубні карти.)
+Let's do something else.
+Займімося чимось іншим.
+Yeah, we can play cards when my shift is over.
+Так, можемо зіграти в карти, коли закінчиться моя зміна.
+If it isn't the famous patient DialogPlayerName.  As usual, I hope your stay in the asylum is going well.
+Та це ж знаменитий пацієнт DialogPlayerName. Як завжди, сподіваюся, Ваше перебування в психіатричній лікарні минає добре.
+Hello again patient DialogPlayerName.  I hope your stay in the asylum is going well.
+І знову вітаю, пацієнте DialogPlayerName. Сподіваюся, Ваше перебування в психіатричній лікарні минає добре.
+Hello there.  I hope your stay in the asylum is going well.
+Вітаю. Сподіваюся, Ваше перебування в психіатричній лікарні минає добре.
+Can you release me?
+Ви можете мене відпустити?
+If you're restrained, there must be good reasons.  Think about it.
+Якщо Ви у путах, на те мають бути вагомі причини. Подумайте про це.
+Release me or I'll scream.
+Відпустіть мене, або я закричу.
+(She straps a muzzle gag on you and giggles.)  Scream all you want.
+(Вона застібає на Вас кляп-намордник і хихоче.) Кричіть скільки завгодно.
+When do I get out of the asylum?
+Коли я вийду з психіатричної лікарні?
+Check the clock girl, it's on the wall behind you.
+Подивіться на годинник, дівчино, він на стіні позаду Вас.
+Can I go out temporarily?
+Чи можу я вийти на якийсь час?
+No, the rules are strict, you cannot get out until your time is up.
+Ні, правила суворі: Ви не можете вийти, доки не спливе Ваш час.
+You need to let me out now.
+Ви маєте випустити мене зараз.
+(She frowns and stares at you.)  No!  The rules are the rules!  Do your time.
+(Вона хмуриться і дивиться на Вас.) Ні! Правила є правила! Відбувайте свій час.
+Fine, I'll do my time.
+Гаразд, я відбуватиму свій час.
+Alright.  Try to get some rest or make some friends.
+Добре. Спробуйте відпочити або завести друзів.
+(Sigh and cross your arms.)
+(Зітхнути і схрестити руки.)
+Try to get some rest or make some friends.
+Спробуйте відпочити або завести друзів.
+Do I have to force my way out?
+Мені доведеться пробиватися силою?
+(She clinches her fists.)  What does it mean?
+(Вона стискає кулаки.) Що це означає?
+It means war!  (Fight her.)
+Це означає війну! (Битися з нею.)
+Nothing, forget it.
+Нічого, забудьте.
+(She grumbles.)  Fine.  Try to get some rest or make some friends.
+(Вона бурчить.) Гаразд. Спробуйте відпочити або завести друзів.
+I'm getting out girl.
+Я виходжу, дівчино.
+No, you're not.  They won't let you go patient.
+Ні, не виходите. Вас не відпустять, пацієнте.
+I have a plan for that.
+У мене є план.
+Forget it patient, they won't let you go.
+Забудьте, пацієнте, Вас не відпустять.
+That's what you think.  (Strip her.)
+Це Ви так думаєте. (Роздягти її.)
+What are you doing?  I have work to do, it's not a good time to get kinky.
+Що Ви робите? У мене робота, зараз не час для пікантностей.
+They will let me go.  (Strip her.)
+Вони мене відпустять. (Роздягти її.)
+(Stay silent and strip her.)
+(Мовчати і роздягти її.)
+You'll understand soon.  (Strip.)
+Скоро зрозумієте. (Роздягти.)
+What the hell?  You're not going to rape me, are you?
+Якого біса? Ви ж не збираєтеся мене зґвалтувати, правда?
+Be quiet little nurse.  (Strip.)
+Тихо, маленька медсестро. (Роздягти.)
+You're not my type.  (Wear her clothes.)
+Ви не в моєму смаку. (Вдягти її одяг.)
+Don't touch my uniform!  Are you thinking what I'm thinking?
+Не чіпайте мою уніформу! Ви думаєте про те саме, що й я?
+You're so clueless.  (Wear her clothes.)
+Ви такі нетямущі. (Вдягти її одяг.)
+(Blush and wear her clothes.)
+(Почервоніти і вдягти її одяг.)
+You're thinking too much.  (Dress her up.)
+Ви надто багато думаєте. (Одягти її.)
+(She struggles frenetically.)  Oh no you don't!  You're in deep trouble girl!
+(Вона шалено пручається.) О ні, не смійте! У Вас будуть великі неприємності, дівчино!
+A patient should relax.  (Dress her up.)
+Пацієнтка має розслабитися. (Одягти її.)
+You will enjoy your stay.  (Dress her up.)
+Вам сподобається перебування тут. (Одягти її.)
+Let's wrap this.  (Strap her up.)
+Завершімо це. (Пристебнути її.)
+(You strap her up in a straitjacket and gag her with medical restraints.)  You traitor!
+(Ви застібаєте її в гамівну сорочку і затикаєте кляпом медичними фіксаторами.) Зрадник!
+You will have fun.  (Strap her up.)
+Вам буде весело. (Пристебнути її.)
+Enough talking girl.  (Strap her up.)
+Досить балачок, дівчино. (Пристебнути її.)
+(She still struggles madly and bites hard on her gag.)  Let me out!
+(Вона досі шалено пручається і сильно кусає свій кляп.) Випустіть мене!
+Have fun struggling!  (Leave her.)
+Розважайтеся, борсаючись! (Залишити її.)
+You were lucky.
+Вам пощастило.
+It's not about luck, it's about control.  And you will feel my control.
+Справа не в удачі, а в контролі. І Ви відчуєте мій контроль.
+I'll have my revenge.
+Я помщуся.
+When hell freezes.  Now it's time to control you girl.
+Коли пекло замерзне. А тепер час узяти Вас під контроль, дівчино.
+You're really strong.
+Ви справді сильні.
+(She grins.)  Indeed.  And now it's time to control you girl.
+(Вона шкіриться.) Авжеж. А тепер час узяти Вас під контроль, дівчино.
+What does that mean?
+Що це означає?
+(She restrains your arms in a straitjacket and straps it snug.)  That's what it means.
+(Вона фіксує Ваші руки в гамівній сорочці і туго її стягує.) Ось що це означає.
+Do your worst.
+Робіть найгірше.
+(She restrains your arms in a straitjacket and straps it tight.)  You're not getting out of that.
+(Вона фіксує Ваші руки в гамівній сорочці і туго її затягує.) Вам із цього не вибратися.
+(Stay silent.)
+(Мовчати.)
+(She restrains your arms in a straitjacket and straps it behind your back.)  This will control you.
+(Вона фіксує Ваші руки в гамівній сорочці і закріплює їх за спиною.) Це Вас стримає.
+Fuck you!  This is unfair!
+Ідіть на хуй! Це несправедливо!
+Such a dirty mouth.  (She straps a muzzle gag on you and smiles.)  Carry on girl, I have work to do.
+Який брудний рот. (Вона застібає на Вас кляп-намордник і посміхається.) Ідіть далі, дівчино, у мене є робота.
+This is tight.
+Це туго.
+And don't force me to make it tighter.  Now carry on girl, I have work to do.
+І не змушуйте мене затягнути ще тугіше. А тепер ідіть далі, дівчино, у мене є робота.
+You will leave me like that?
+Ви залишите мене отак?
+Absolutely.  Now carry on girl, I have work to do.
+Авжеж. А тепер ідіть далі, дівчино, у мене є робота.
+(Whimper.)
+(Скиглити.)
+Stop crying girl and carry on, I have work to do.
+Перестаньте плакати, дівчино, і йдіть далі, у мене є робота.
+Wait!  Do I know you?  Who are you?
+Стривайте! Я Вас знаю? Хто Ви?
+Hello.  I'm DialogPlayerName.
+Вітаю. Я DialogPlayerName.
+It's you!  You're the patient that escaped.  Get her girls!  (Lots of nurses come to help her.)
+Це Ви! Ви та пацієнтка, що втекла. Хапайте її, дівчата! (Багато медсестер прибігають їй на допомогу.)
+Know me?  It's my first visit here.
+Знаєте мене? Це мій перший візит сюди.
+I know!  You're the patient that escaped.  Get her girls!  (Lots of nurses come to help her.)
+Я знаю! Ви та пацієнтка, що втекла. Хапайте її, дівчата! (Багато медсестер прибігають їй на допомогу.)
+You should know me.  (Grin.)
+Ви мали б мене знати. (Ошкіритися.)
+You're the patient that escaped.  Get her girls!  (Lots of nurses come to help her.)
+Ви та пацієнтка, що втекла. Хапайте її, дівчата! (Багато медсестер прибігають їй на допомогу.)
+Uh oh.  I must go.  (Leave her.)
+Ой-ой. Мені треба йти. (Залишити її.)
+You're mistaken.
+Ви помиляєтеся.
+(They quickly jump on you, force you to dress as a patient and strap you tight in a straitjacket.)
+(Вони швидко накидаються на Вас, змушують одягтися як пацієнт і туго затягують гамівну сорочку.)
+What's going on?
+Що відбувається?
+(Try to fight them.)
+(Спробувати битися з ними.)
+(They quickly overpower you, force you to dress as a patient and strap you tight in a straitjacket.)
+(Вони швидко Вас долають, змушують одягтися як пацієнт і туго затягують гамівну сорочку.)
+What the hell?
+Якого біса?
+Welcome back patient, I'm sure your forced day here will teach you a lesson.
+З поверненням, пацієнте. Я певна, що цей вимушений день тут Вас провчить.
+That's unfair!
+Це несправедливо!
+It's very fair.  Welcome back patient, I'm sure your forced day here will teach you a lesson.
+Це цілком справедливо. З поверненням, пацієнте. Я певна, що цей вимушений день тут Вас провчить.
+One full day?  Are you insane?
+Цілий день? Ви з глузду з'їхали?
+From your current look, I'd say you're the insane one.  (She giggles.)  Now carry on, I have work to do.
+Судячи з Вашого теперішнього вигляду, божевільні тут Ви. (Вона хихоче.) А тепер ідіть далі, у мене є робота.
+Yes Miss.  (Bow your head.)
+Так, міс. (Схилити голову.)
+Good girl.  (She smirks.)  Now carry on, I have work to do.
+Хороша дівчинка. (Вона криво посміхається.) А тепер ідіть далі, у мене є робота.
+Fine.  I'll do it.
+Гаразд. Я це зроблю.
+Very well.  (She smiles.)  Now carry on, I have work to do.
+Дуже добре. (Вона посміхається.) А тепер ідіть далі, у мене є робота.
+Hello there.  I see that you've got punished by GGTS.
+Вітаю. Бачу, Вас покарав GGTS.
+Can you unlock the asylum doors?
+Чи можете Ви відімкнути двері психіатричної лікарні?
+(She shakes her head no.)  I can't, GGTS has taken control of the doors.  You must stay inside until your punishment time is done.
+(Вона заперечно хитає головою.) Не можу, GGTS перебрала контроль над дверима. Ви маєте лишатися всередині, доки не спливе час покарання.
+I cannot help you.  The doors are locked by the computer.  Do your time.
+Я не можу Вам допомогти. Двері замкнені комп'ютером. Відбувайте свій час.
+How do you feel about GGTS?
+Як Ви ставитеся до GGTS?
+(She lowers her voice.)  Let's not speak about that.  I think he can hear us.
+(Вона стишує голос.) Не говоримо про це. Гадаю, він нас чує.
+You must be wondering why you're here.  Your owner sent you to participate in the Good Girl Training System or GGTS.
+Вам, мабуть, цікаво, чому Ви тут. Ваш власник відправив Вас брати участь у Системі тренування хороших дівчат, або GGTS.
+What is going on Miss?
+Що відбувається, міс?
+What the fuck?
+Якого хріна?
+What is that?
+Що це таке?
+GGTS is a computer intelligence installed in the asylum to train obedience.  You've been selected to participate.
+GGTS — це комп'ютерний розум, установлений у психіатричній лікарні, щоб тренувати слухняність. Вас обрано для участі.
+I know GGTS.
+Я знаю GGTS.
+Very good, it will be easy for you to participate then.  Your owner will be pleased.
+Дуже добре, тоді Вам буде легко взяти участь. Ваш власник буде задоволений.
+When do I start?
+Коли я починаю?
+(The asylum door locks automatically.)  Right now.  Go to the Good Girl Training System room to begin.
+(Двері психіатричної лікарні замикаються самі.) Просто зараз. Ідіть до кімнати Системи тренування хороших дівчат, щоб почати.
+I don't want to do that!
+Я не хочу цього робити!
+(The asylum door locks automatically.)  You don't have much choice.  Go to the Good Girl Training System room to begin.
+(Двері психіатричної лікарні замикаються самі.) Вибору у Вас мало. Ідіть до кімнати Системи тренування хороших дівчат, щоб почати.
+(The asylum door locks automatically.)  Go to the Good Girl Training System room to begin.
+(Двері психіатричної лікарні замикаються самі.) Ідіть до кімнати Системи тренування хороших дівчат, щоб почати.
+How much time do I need to do?
+Скільки часу мені треба відпрацювати?
+(She looks at you and nods.)  Hello drone.
+(Вона дивиться на Вас і киває.) Вітаю, дроне.
+Why are you calling me drone?
+Чому Ви кличете мене дроном?
+Look at you girl.  You're a drone, a total GGTS slave.
+Погляньте на себе, дівчино. Ви дрон, цілковитий раб GGTS.
+Can I still use the asylum?
+Чи можу я й далі користуватися психіатричною лікарнею?
+Yes, drones have full access to the asylum.
+Так, дрони мають повний доступ до психіатричної лікарні.
+Can you let me out?
+Ви можете мене випустити?
+(She nods.)  Drones can leave the asylum if they spend ten GGTS minutes.
+(Вона киває.) Дрони можуть покинути психіатричну лікарню, якщо витратять десять хвилин GGTS.
+It's the rule, you should read the fine prints before signing a contract.
+Таке правило. Дрібний шрифт варто читати, перш ніж підписувати угоду.
+I'll pay for it.  (Spend ten GGTS minutes.)
+Я за це заплачу. (Витратити десять хвилин GGTS.)
+(She scans your futuristic items and the door open.)  Get out before the door closes again.
+(Вона сканує Ваші футуристичні предмети, і двері відчиняються.) Виходьте, поки двері знову не зачинилися.
+I have a better currency.  (Bribe her with ${money=-10}.)
+У мене є краща валюта. (Підкупити її на ${money=-10}.)
+(She counts the money discretely.)  I'll use my minutes to let you out.  You better return soon or we'll both get punished.
+(Вона непомітно рахує гроші.) Я витрачу свої хвилини, щоб Вас випустити. Краще поверніться скоро, інакше покарають нас обох.
+Please!  I'm so helpless!
+Будь ласка! Я така безпорадна!
+(She looks at you and sighs.)  Look drone, I'm not making the rules here.  Don't get us in trouble.
+(Вона дивиться на Вас і зітхає.) Слухайте, дроне, правила тут установлюю не я. Не втягуйте нас у халепу.
+I'll force my way out.
+Я пробьюся силою.
+(She smirks.)  Good luck, the doors are bolted with magnets.
+(Вона криво посміхається.) Удачі, двері замкнені магнітами.
+Fine!  Forget it.
+Гаразд! Забудьте.
+(She nods.)  Do you need anything else?
+(Вона киває.) Вам потрібно ще щось?
+(Nod and go to the club.)
+(Кивнути і піти до клубу.)

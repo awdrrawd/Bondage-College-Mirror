@@ -1,0 +1,88 @@
+Exit
+Вийти з конструктора колод
+SelectDeck
+Виберіть колоду для зміни
+DeckNumber
+Колода #
+RenameDeck
+Перейменувати
+RenameThisDeck
+Введіть нову назву цієї колоди
+Clear
+Очистити
+Default
+За замовчуванням
+SelectCards
+Виберіть карти для
+ClickCard
+Натисніть на карту, щоб збільшити її
+UndoChanges
+Скасувати зміни
+SaveChanges
+Зберегти свою колоду
+NextCards
+Наступні 30 карт
+PreviousCards
+Попередні 30 карт
+ClearHover
+Зняти вибір з усіх карт
+DefaultHover
+Скинути до колоди за замовчуванням
+GroupAll
+Усі карти
+GroupEvent
+Карти подій
+GroupNoGroup
+Без групи
+GroupLiability
+Тягар
+GroupStaff
+Персонал
+GroupPolice
+Поліція
+GroupCriminal
+Злочинець
+GroupFetishist
+Фетишист
+GroupPornActress
+Порноакторка
+GroupMaid
+Покоївка
+GroupAsylumPatient
+Пацієнт дурки
+GroupAsylumNurse
+Медсестра дурки
+GroupDominant
+Домінант
+GroupMistress
+Господиня
+GroupABDLBaby
+ABDL-дитина
+GroupABDLMommy
+ABDL-матуся
+GroupCollegeStudent
+Студент коледжу
+GroupCollegeTeacher
+Викладач коледжу
+GroupShibari
+Шибарі
+GroupKnot
+Вузол
+GroupPet
+Домашня тваринка
+GroupOwner
+Власник
+GroupPlayer
+Онлайн-гравець
+GroupReward
+Карти нагород
+ChangeCardBack
+Змінити сорочку
+ChangeCardBackGround
+Змінити тло карткової гри
+SaveCardBack
+Зберегти вибрану сорочку
+NextCardBacks
+Наступні 30 сорочок
+PreviousCardBacks
+Попередні 30 сорочок

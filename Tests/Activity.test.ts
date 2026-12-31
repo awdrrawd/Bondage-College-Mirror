@@ -244,3 +244,26 @@ describe("ActivityFemale3DCG tests", () => {
 		expect(missingFiles, "Missing activity .png icon files").toEqual(new Set());
 	});
 });
+
+describe("CharacterItemsForActivity tests", () => {
+	const activities:{ name: ActivityName }[] = ([
+		"GagItem",
+		"MouthBlockedItem",
+	] as const).map(name => ({ name }));
+
+	it.each(activities)("with item-level effects - $name", ({ name }) => {
+		const item = character.inventoryWear(char, { Group: "ItemMouth", Name: "CupholderGag" }, { refresh: true });
+		item.Property.Effect ??= [];
+
+		const activityItems: Item[] = Game.CharacterItemsForActivity(char, name);
+		expect(activityItems).toContain(item);
+	});
+
+	it.each(activities)("with asset-level effects - $name", ({ name }) => {
+		const item = character.inventoryWear(char, { Group: "ItemMouth", Name: "CupholderGag" }, { refresh: true });
+		delete item.Property.Effect;
+
+		const activityItems: Item[] = Game.CharacterItemsForActivity(char, name);
+		expect(activityItems).toContain(item);
+	});
+});

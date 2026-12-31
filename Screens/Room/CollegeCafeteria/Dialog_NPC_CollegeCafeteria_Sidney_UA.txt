@@ -1,0 +1,252 @@
+(She gives you a curious look.)  Why are you wearing that?  Are you on a fucking diet?
+(Вона дивиться на Вас з цікавістю.) Чому Ви це носите? Ви на якійсь чортовій дієті?
+(A teacher comes and separates you.  You both clean up as she catches her breath.)  Fuck this!  I'm too hungry to fight anyway.
+(Підходить учителька і розділяє Вас. Ви обоє прибираєте, поки вона відсапується.) Та до біса! Я й так занадто голодна, щоб битися.
+(A teacher comes and separates you.  You both clean up as she smirks.)  This is what you get for messing with me bitch.
+(Підходить учителька і розділяє Вас. Ви обоє прибираєте, а вона криво всміхається.) Ось що Ви отримуєте, коли лізете до мене, суко.
+(Sidney is waiting in line to get her food.)  Hey DialogPlayerName.  Don't you dare cut in front of me.
+(Sidney стоїть у черзі за їжею.) Гей, DialogPlayerName. Не смійте лізти поперед мене.
+Sweetheart!  (She holds your hands and smiles.)  Are you having lunch with me?
+Люба! (Вона бере Вас за руки й усміхається.) Пообідаєте зі мною?
+(She snubs you.)  You broke with me fucking fast.  What do you want now?
+(Вона Вас зневажає.) Ви порвали зі мною чортово швидко. Чого Вам тепер треба?
+(She doesn't dare to look you in the eyes.)  Hello Mistress, would you like to step in front of me?
+(Вона не сміє дивитися Вам в очі.) Вітаю, господине, чи не хочете стати поперед мене?
+(She laughs.)  My slut is back!  Stay behind me, you will carry my lunch.
+(Вона сміється.) Моя шлюшка повернулася! Станьте позаду мене, понесете мій обід.
+(She frowns.)  Hey ex-slut.  Don't you dare cut in front of me.
+(Вона хмуриться.) Гей, колишня шлюхо. Не смійте лізти поперед мене.
+(She doesn't seem to recognize you.)  Hey!  Don't you dare cut in front of me.
+(Здається, вона Вас не впізнає.) Гей! Не смійте ставати поперед мене.
+Who are you?
+Хто Ви?
+That's none of your business.  Get lost, I'm waiting to eat.
+Це не Ваша справа. Забирайтеся, я чекаю, щоб поїсти.
+How have you been?
+Як Ваші справи?
+Hungry as shit!  This line is taking forever.
+Голодна, як чорт! Ця черга тягнеться вічність.
+What is that hat?
+Що це за капелюх?
+(She grumbles.)  Let's change subject please.
+(Вона бурчить.) Змінімо тему, будь ласка.
+Shut up!  Don't talk about it.
+Замовкніть! Не говоріть про це.
+What are you eating?
+Що Ви їсте?
+I'll take your cunt.  (She laughs out loud.)  Seriously, they better have some red meat.  What are you getting my love?
+Я візьму Вашу пизду. (Вона голосно сміється.) Серйозно, хай краще буде червоне м'ясо. Що візьмете, любов моя?
+I don't know, but they better have some red meat.  What are you getting?
+Не знаю, але хай краще буде червоне м'ясо. Що Ви візьмете?
+I'll check the menu.  (Leave her.)
+Я гляну меню. (Залишити її.)
+Only a soup.  I'm not hungry.
+Лише суп. Я не голодна.
+That's lame.  Try something better like a steak.  I'm broke so I'll have the cheap ass fried chicken.
+Це кволо. Візьміть щось краще, наприклад стейк. Я на мілині, тож візьму дешеву чортову смажену курку.
+Probably a hamburger.
+Мабуть, гамбургер.
+Good choice, I would go for two burgers also, but I don't have enough money.
+Добрий вибір, я б теж узяла два гамбургери, але грошей не вистачає.
+A grilled cheese.
+Гріль-сендвіч із сиром.
+A bloody steak.
+Стейк із кров'ю.
+Hell yeah!  I would eat a steak also, but it's too expensive.
+Та чорт, так! Я б теж з'їла стейк, але він задорогий.
+I'll try the big salad.
+Я спробую великий салат.
+Fried chicken for me.
+Мені смажену курку.
+Same here, I would go for a steak, but I'm broke as shit.
+Те саме: я б узяла стейк, але я на мілині, як лайно.
+You can't afford your lunch?
+Ви не можете дозволити собі обід?
+Yeah, I spent all my money on we...  on schoolbooks.  Can I borrow ${money=-20} from you?  I'll repay you next week.
+Так, я витратила всі гроші на тра... на підручники. Можна позичити у Вас ${money=-20}? Поверну наступного тижня.
+How much do you need?
+Скільки Вам потрібно?
+${money=-20} for a good meal, can I borrow it from you?  I'll repay you next week.
+${money=-20} на добру їжу, можна позичити у Вас? Поверну наступного тижня.
+I'm also broke.
+Я теж на мілині.
+Yeah, life is a bitch.  (She replaces her hat.)  Fucking Mildred and her fucking rules.
+Так, життя — сука. (Вона повертає капелюх на місце.) Клята Mildred і її кляті правила.
+No way, I'm keeping my money.
+Нізащо, я залишаю свої гроші.
+Fine, I don't care.  (She replaces her hat.)  Fucking Mildred and her fucking rules.
+Гаразд, мені байдуже. (Вона повертає капелюх на місце.) Клята Mildred і її кляті правила.
+I would, but I don't have enough cash.
+Я б дала, але готівки не вистачає.
+The economy is crap.  (She replaces her hat.)  Fucking Mildred and her fucking rules.
+Економіка — лайно. (Вона повертає капелюх на місце.) Клята Mildred і її кляті правила.
+Here's ${money=-20}, repay me next week.
+Ось ${money=-20}, поверніть мені наступного тижня.
+Thanks!  (She takes your ${money=-20}.)  Come to think of it, can I borrow ${money=-40} more for boo... supper later?
+Дякую! (Вона забирає Ваші ${money=-20}.) До речі, можна позичити ще ${money=-40} на бух... на вечерю пізніше?
+Here's ${money=-20}, no need to repay me.
+Ось ${money=-20}, повертати не треба.
+Fuck yeah!  (She takes your ${money=-20}.)  Come to think of it, can I borrow ${money=-40} more for boo... for supper later?
+Та бля, так! (Вона забирає Ваші ${money=-20}.) До речі, можна позичити ще ${money=-40} на бух... на вечерю пізніше?
+Not ${money=-40}, but I can give you another ${money=-20}.
+Не ${money=-40}, але я можу дати Вам ще ${money=-20}.
+Wow!  Thanks!  (She replaces her hat.)  Fucking Mildred and her fucking rules.
+Ого! Дякую! (Вона повертає капелюх на місце.) Клята Mildred і її кляті правила.
+Here's ${money=-40} for your "supper".
+Ось ${money=-40} на Вашу «вечерю».
+Jackpot!  (She takes your money and replaces her hat.)  Fucking Mildred and her fucking rules.
+Джекпот! (Вона забирає Ваші гроші й повертає капелюх на місце.) Клята Mildred і її кляті правила.
+No, you're pushing your luck.
+Ні, Ви випробовуєте долю.
+Can't blame me for trying.  (She replaces her hat.)  Fucking Mildred and her fucking rules.
+Не звинувачуйте мене за спробу. (Вона повертає капелюх на місце.) Клята Mildred і її кляті правила.
+That dunce hat is a punishment?
+Цей ковпак дурня — покарання?
+Yeah, for texting in class.  That bitch Mildred won't give me back my phone if I don't wear it all day.
+Так, за переписку на уроці. Та сука Mildred не поверне мені телефон, якщо я не носитиму його весь день.
+That hat is ridiculous.
+Цей капелюх безглуздий.
+I know!  (She looks angry.)  That bitch Mildred won't give me back my phone if I don't wear it all day.
+Знаю! (Вона виглядає сердитою.) Та сука Mildred не поверне мені телефон, якщо я не носитиму його весь день.
+Mildred is making you wear it?
+Mildred змушує Вас його носити?
+Fuck yeah, for texting in class.  That bitch won't give me back my phone if I don't wear it all day.
+Та бля, так, за переписку на уроці. Та сука не поверне мені телефон, якщо я не носитиму його весь день.
+This is illegal!
+Це незаконно!
+Damn right!  We think alike.  (She turns to the other girls.)  That line is slow as shit!
+Авжеж, чорт забирай! Ми думаємо однаково. (Вона обертається до інших дівчат.) Ця черга повільна, як лайно!
+She can't do that.
+Вона не може так чинити.
+Yeah, she's the worst.  (She turns to the other girls.)  That line is slow as shit!
+Так, вона найгірша. (Вона обертається до інших дівчат.) Ця черга повільна, як лайно!
+It's a fair punishment.
+Це справедливе покарання.
+Fuck that.  (She turns to the other girls.)  That line is slow as shit!
+Та до біса. (Вона обертається до інших дівчат.) Ця черга повільна, як лайно!
+We should skip it.
+Нам варто це пропустити.
+I agree, but I'm already in trouble.  I hate this school.
+Згодна, але я й так уже в біді. Ненавиджу цю школу.
+There's not much to do.
+Тут особливо нічого робити.
+I guess.  (She sighs.)  I hate this school.
+Мабуть. (Вона зітхає.) Ненавиджу цю школу.
+We should go elsewhere.
+Нам варто піти деінде.
+What's your plan?  I hate this school.
+Який у Вас план? Ненавиджу цю школу.
+We could skip school and go downtown to eat.
+Можна прогуляти школу й піти в центр поїсти.
+(She seems to agree.)  I'm game!  But why should we go downtown?
+(Здається, вона згодна.) Я за! Але навіщо нам у центр?
+(She shakes her head no.)  No way.  I'm not going downtown.  (She turns back to the line.)
+(Вона хитає головою.) Нізащо. Я не піду в центр. (Вона знову повертається до черги.)
+Let's wait in line.
+Почекаймо в черзі.
+(She shrugs.)  Not much else to do.
+(Вона знизує плечима.) Більше й нічого робити.
+I have a room in a club downtown.
+У мене є кімната в клубі в центрі.
+A club?  What kind of club?  It better not be managed by the college.
+Клуб? Який клуб? Краще б ним не керував коледж.
+You're right, let's stay here.
+Ви маєте рацію, лишімося тут.
+Fine, let's wait in the stupid line.
+Гаразд, почекаймо в цій дурній черзі.
+Come with me, I will explain on the road.
+Ходімо зі мною, дорогою поясню.
+Adios suckers!  (She gives the middle finger to everyone in the line.)
+Adios, лохи! (Вона показує середній палець усім у черзі.)
+(Bring her to your room.)
+(Привести її до своєї кімнати.)
+(Sidney is waiting in line to get her food.)  This line is fucking ridiculous.
+(Sidney стоїть у черзі за їжею.) Ця черга чортово безглузда.
+Is the line moving?
+Черга рухається?
+(She checks in front and shakes her head.)  Nope, this is hell.
+(Вона дивиться вперед і хитає головою.) Ні, це пекло.
+(Try to cut in front of her.)
+(Спробувати стати поперед неї.)
+(She blocks you.)  What the fuck do you think you're doing?
+(Вона Вас блокує.) Якого біса Ви робите?
+(Wait in line and leave her.)
+(Почекати в черзі й залишити її.)
+I will eat before you.
+Я поїм раніше за Вас.
+(She gets ready to fight.)  Over my dead body!
+(Вона готується битися.) Тільки через мій труп!
+Nothing, I'm sorry.
+Нічого, вибачте.
+You're pathetic!  Now stay in your place and shut up.  (She smirks and ignores you.)
+Ви жалюгідні! А тепер стійте на своєму місці й замовкніть. (Вона криво всміхається й ігнорує Вас.)
+You're going down!  (Fight her.)
+Я Вас укладу! (Битися з нею.)
+Wait!  Calm down!  (Don't fight.)
+Зачекайте! Заспокойтеся! (Не битися.)
+(She ignores you.)
+(Вона Вас ігнорує.)
+Hey!  Can we talk?
+Гей! Можемо поговорити?
+That was quite a fight!
+Оце був бій!
+(She recovers her breath and nods.)  Yeah, you're dangerous.
+(Вона відсапується й киває.) Так, Ви небезпечні.
+You're such a loser.
+Ви така невдаха.
+(She recovers her breath and frowns.)  I'll get my revenge someday.
+(Вона відсапується й хмуриться.) Колись я помщуся.
+(Stare at her.)
+(Пильно дивитися на неї.)
+(She recovers her breath and stares back.)  This isn't over.
+(Вона відсапується й дивиться у відповідь.) Це ще не кінець.
+(Crack your knuckles.)
+(Хруснути кісточками.)
+(She also cracks her knuckles as a teacher lectures both of you on fighting and makes sure you won't do it again.)
+(Вона теж хрустить кісточками, поки вчителька вичитує Вас обох за бійку і стежить, щоб це не повторилося.)
+We should ally instead of fighting each other.
+Нам варто об'єднатися, а не битися одна з одною.
+(She nods as a teacher lectures both of you on fighting and makes sure you won't do it again.)
+(Вона киває, поки вчителька вичитує Вас обох за бійку і переконується, що це не повториться.)
+Don't cross my path again.
+Не ставайте мені на дорозі знову.
+(She grumbles as a teacher lectures both of you on fighting and makes sure you won't do it again.)
+(Вона бурчить, поки вчителька вичитує Вас обох за бійку і стежить, щоб це не повторилося.)
+(A teacher is making sure you don't fight again.  Sidney is ignoring you.)
+(Вчителька стежить, щоб Ви більше не билися. Sidney Вас ігнорує.)
+Pssst!  Wanna skip the line and go out with me?
+Пссс! Хочете проскочити чергу й піти зі мною?
+(She seems intrigued.)  Anything to get out of here.  Where should we go?
+(Здається, їй цікаво.) Будь-що, аби звідси вибратися. Куди підемо?
+Can we talk?
+Можемо поговорити?
+Forget it then.
+Тоді забудьте.
+Fine, leave me alone.
+Гаразд, залиште мене в спокої.
+Well done.  That was quite a fight.
+Молодець. Оце був бій.
+(She ignores you as a teacher lectures both of you on fighting, and makes sure you won't do it again.)
+(Вона ігнорує Вас, поки вчителька вичитує Вас обох за бійку і стежить, щоб це не повторилося.)
+You fight like a dirty bitch.
+Ви б'єтеся, як брудна сука.
+(A student is waiting in line in front of you.)  Hey there.  Be patient, the line is long today.
+(Попереду Вас у черзі стоїть студентка.) Привіт. Наберіться терпіння, сьогодні черга довга.
+I study music, I don't think I've seen you before.
+Я вивчаю музику, здається, я Вас раніше не бачила.
+I'm DialogPlayerName.
+Я DialogPlayerName.
+Pleased to meet you.  I hope you're not too hungry, this line isn't moving much.
+Рада знайомству. Сподіваюся, Ви не надто голодні, ця черга майже не рухається.
+What's on the menu?
+Що в меню?
+The usual stuff.  Yesterday's salad is today's soup.  (She giggles.)
+Звичне. Вчорашній салат — це сьогоднішній суп. (Вона хихоче.)
+Can I cut in front of you?
+Можна стати поперед Вас?
+No.  I've been here for longer than you.
+Ні. Я тут довше за Вас.
+Can I eat with you?
+Можна поїсти з Вами?
+Sure, if that line gets moving before the bell rings.
+Звісно, якщо ця черга зрушить до дзвінка.

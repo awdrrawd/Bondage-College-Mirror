@@ -186,6 +186,18 @@ function ActivityCheckPrerequisite(prereq, acting, acted, group) {
 			if (group.Name === "ItemHead")
 				return !acted.IsFixedHead();
 			break;
+		case "IsNotChaste": {
+			/** @type {AssetGroupItemName[]} */
+			const vulvaGroups = ["ItemVulva", "ItemVulvaPiercings"];
+			/** @type {AssetGroupItemName[]} */
+			const breastGroups = ["ItemBreast", "ItemNipples", "ItemNipplesPiercings"];
+			if (vulvaGroups.includes(group.Name) ) {
+				return !acted.IsVulvaChaste();
+			} if (breastGroups.includes(group.Name) ) {
+				return !acted.IsBreastChaste();
+			}
+			break;
+		}
 		case "ZoneAccessible":
 		case "TargetZoneAccessible": {
 			// FIXME: The original ZoneAccessible should have been prefixed with Target, which is why those are reversed

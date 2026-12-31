@@ -1,0 +1,28 @@
+CurrentBid
+Поточна ставка:
+HighestBidder
+Найвищий учасник торгів:
+IBid
+Я ставлю
+Bid
+Ставка
+You
+Ви
+SomeoneElse
+Хтось інший
+Nobody
+Ніхто
+YourMoney
+Ваші гроші:
+GiveUp
+Здатися
+Return
+Повернутися
+DoIHear
+Чи чую я
+GoingOnce
+Раз!
+GoingTwice
+Два!
+Sold
+Продано!

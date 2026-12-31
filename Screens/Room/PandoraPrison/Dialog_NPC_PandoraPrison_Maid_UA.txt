@@ -1,0 +1,48 @@
+(She checks your gag.)  Gags are such a perfect fit for prisoners.
+(Вона перевіряє Ваш кляп.) Кляпи так ідеально пасують ув'язненим.
+(A maid steps in carefully, escorted by guards.)  I've heard you're dangerous Miss DialogPlayerName.  Don't hurt me, I'm here to release you.
+(Покоївка обережно заходить у супроводі охоронниць.) Я чула, що Ви небезпечні, Міс DialogPlayerName. Не кривдьте мене, я тут, щоб Вас звільнити.
+(A maid steps in slowly, escorted by guards.)  You're Miss DialogPlayerName from the Bondage Club?  I'm here to release you.
+(Покоївка повільно заходить у супроводі охоронниць.) Ви Міс DialogPlayerName з Бондаж Клубу? Я тут, щоб Вас звільнити.
+(A maid steps in, escorted by a guard.)  You're the prisoner from the Bondage Club?  I'm here to release you.
+(Покоївка заходить у супроводі охоронниці.) Ви ув'язнена з Бондаж Клубу? Я тут, щоб Вас звільнити.
+(A maid steps in carelessly, escorted by a guard.)  Hello there, I'm here to release you.
+(Покоївка недбало заходить у супроводі охоронниці.) Вітаю, я тут, щоб Вас звільнити.
+My time is done?
+Мій час скінчився?
+(She nods.)  Yes Miss.  I will escort you out of the buidling when you're ready.
+(Вона киває.) Так, Міс. Я проведу Вас із будівлі, коли будете готові.
+I was having fun.
+Мені було весело.
+(She giggles.)  Well you can stay for a few more minutes, there's no hurry.
+(Вона хихикає.) Що ж, можете лишитися ще на кілька хвилин, поспіху немає.
+Thanks Maid.
+Дякую, покоївко.
+(She nods, helps you out and escorts you out of Pandora's Box.)  I trust you've learned your lesson.
+(Вона киває, допомагає Вам вийти і проводить Вас зі Скриньки Пандори.) Сподіваюся, Ви засвоїли урок.
+Finally!  You took your time.
+Нарешті! Ви не квапилися.
+(She sighs, helps you out and escorts you out of Pandora's Box.)  I trust you've learned your lesson.
+(Вона зітхає, допомагає Вам вийти і проводить Вас зі Скриньки Пандори.) Сподіваюся, Ви засвоїли урок.
+(Mumble in your gag.)
+(Мичати у кляп.)
+(She helps you out and escorts you out of the building.)  I trust you've learned your lesson.
+(Вона допомагає Вам вийти і проводить Вас із будівлі.) Сподіваюся, Ви засвоїли урок.
+(Struggle in your restraints.)
+(Борсатися у своїх путах.)
+(Stay silent.)
+(Мовчати.)
+(Look around.)
+(Озирнутися.)
+Wait!  What about my clothes?
+Стривайте! А як же мій одяг?
+We will mail them to you.  Some fresh air will be an extra lesson.  You better run.  (She giggles.)
+Ми надішлемо його Вам поштою. Трохи свіжого повітря буде додатковим уроком. Краще біжіть. (Вона хихикає.)
+Lesson learned, I won't get caught again.
+Урок засвоєно, я більше не попадуся.
+You will understand the next lesson.
+Наступний урок Ви зрозумієте.
+Yes Miss, I understand.
+Так, Міс, я розумію.
+(Go back to the club.)
+(Повернутися до клубу.)

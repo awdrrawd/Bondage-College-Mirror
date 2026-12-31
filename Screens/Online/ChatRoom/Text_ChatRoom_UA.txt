@@ -1,0 +1,412 @@
+ActionGrabbedToServeDrinksIntro
+(Дві покоївки хапають Вас і ведуть до своїх покоїв.  Інша покоївка звертається до Вас.)  Ваш власник надіслав Вас сюди працювати.
+PublicChat
+Говорити з усіма
+WhisperTo
+Шепіт до
+WhisperFrom
+Шепіт від
+WhisperTargetGone
+Персонаж, якому Ви шепотіли, вийшов.
+WhisperTargetOutOfRange
+Ціль шепоту поза досяжністю.  Повернення до звичайного чату.
+MenuCut
+Залишити 20 або всі повідомлення поточної кімнати
+MenuProfile
+Профіль Вашого персонажа
+MenuRoomAdmin
+Адміністрування кімнати
+MenuCustomizationOn
+Увімкнути оформлення кімнати
+MenuCustomizationOff
+Вимкнути оформлення кімнати
+MenuNextCharacters
+Показати наступних 10 персонажів
+MenuPreviousCharacters
+Показати попередніх 10 персонажів
+MenuCharacterView
+Перейти до перегляду персонажа
+MenuMapView
+Перейти до перегляду мапи
+MenuKneel
+Стати навколішки / Встати
+MenuIcons
+Показати / сховати значки персонажа
+MenuCamera
+Зробити знімок
+MenuDress
+Вдягнути Вашого персонажа
+MenuExit
+Покинути цю кімнату чату
+MenuCancel
+Скасувати вихід
+MenuGameOption
+Налаштування гри
+PandoraInvalidSource
+Ви маєте бути охоронцем Пандори, щоб скористатися цією командою.
+PandoraInvalidTarget
+Ваша ціль не є в'язнем Пандори.
+PandoraInvalidActivity
+Недійсна дія Пандори, використайте `/pandora help`, щоб отримати список.
+PandoraActivityHelp
+Підтримувані дії:
+PandoraInvalidActivityForTarget
+Цю дію не можна виконати над цією ціллю.
+OrgasmComing
+Наближається оргазм!
+OrgasmResist
+Опирайтеся!
+OrgasmTryResist
+Спробуйте опиратися
+OrgasmSurrender
+Здатися
+OrgasmRecovering
+Відновлення після оргазму...
+ChatRoomStruggleStruggling
+Вибираємось...
+ChatRoomStruggleLoosening
+Послаблення...
+ChatRoomStruggleImpossible
+Неможливо!
+ChatRoomStruggleLoosen
+Послабити
+ChatRoomStruggleGiveUp
+Здатися
+ChatRoomReply
+Відповідь для
+ChatRoomNoMessageFound
+Повідомлення не знайдено.
+CommandBeepInvalidTarget
+Недійсний номер учасника для цілі: $target.
+CommandBeepLink
+(Гудок для {NAME} ({NUMBER}): {MESSAGE})
+CommandBeepNotFriend
+Ми не друзі з учасником $target.
+CommandBeepEmptyMessage
+Будь ласка, введіть текст гудка.
+CommandHelp
+<strong>Довідка: KeyWord</strong>
+CommandNoSuchCommand
+команда: такої команди немає
+CommandPrerequisiteFailed
+команда: перевірку передумов не пройдено
+CommandHelpMissing
+ДОВІДКУ НЕ ЗНАЙДЕНО
+CommandFriendlist
+Список друзів:
+CommandGhostlist
+Список привидів:
+CommandWhitelist
+Білий список:
+CommandBlacklist
+Чорний список:
+FocusEnabledWarningIcon
+<img src='Icons/FocusEnabledWarning.png' style='display: inline-block; height: 1em; vertical-align: middle; transform: translateY(-0.15em);' aria-hidden='true'>
+FocusEnabled
+<strong>УВАГА</strong>: FocusEnabledWarningIcon <strong>список фокусу</strong> FocusEnabledWarningIcon тепер <strong>увімкнено</strong>. <i>У кімнаті чату Вам будуть видимі лише персонажі з Вашого списку фокусу</i>. Щоб вимкнути це, використайте <code>/focus clear</code> або кнопку на панелі меню.
+CommandFocusTargeterAmbiguous
+ПРОПУЩЕНО 'Targeter': знайдено кілька збігів.
+CommandFocusTargeterDuplicate
+ПРОПУЩЕНО 'Targeter': цей результат уже було зіставлено.
+CommandFocusTargeterNoMatch
+ПРОПУЩЕНО 'Targeter': збігів не знайдено.
+CommandFocusNoTargets
+<strong>НЕВДАЧА</strong>: цілей не знайдено (цілевказівники не збіглися або їх не було вказано) -- змін не внесено.
+CommandFocusSuccessAdd
+<strong>УСПІХ</strong>: До Вашого списку фокусу додано такі цілі: Changed.
+CommandFocusSuccessRemove
+<strong>УСПІХ</strong>: З Вашого списку фокусу вилучено такі цілі: Changed.
+CommandFocusSuccessClear
+<strong>УСПІХ</strong>: Ваш список фокусу очищено.
+CommandFocusList
+Список фокусу:
+CommandFocusHelpSyntax
+/focus add/remove/list/clear/help [targeter(s)]
+CommandFocusHelpSummary
+Змінює Ваш список фокусу. Коли у Вашому списку фокусу є користувачі, персонажі, яких Ви бачите в кімнаті чату, обмежуються лише тими, хто є у Вашому списку фокусу. Коли список фокусу ввімкнено, Ви бачитимете значок FocusEnabledWarningIcon на всіх персонажах. Щоб знову бачити всіх персонажів, використайте <code>/focus clear</code> або кнопку на панелі меню.
+CommandFocusHelpNotesHeader
+Примітки:
+CommandFocusHelpNotes
+<li>Якщо Ви зазвичай не можете бачити персонажа з Вашого списку фокусу (наприклад, через сенсорну депривацію), він усе одно не буде Вам видимий.</li><li>Ані повідомлення чату, ані кімнати на мапі не залежать від списку фокусу.</li><li>Якщо гравець з Вашого списку фокусу виходить із кімнати, його вилучають зі списку.</li>
+CommandFocusHelpSubcommandsHeader
+Підкоманди:
+CommandFocusHelpAdd
+Додає учасників до Вашого списку фокусу
+CommandFocusHelpRemove
+Вилучає учасників з Вашого списку фокусу
+CommandFocusHelpList
+Показує учасників у Вашому списку фокусу
+CommandFocusHelpClear
+Очищає Ваш список фокусу (повертає перегляд усіх учасників)
+CommandFocusHelpHelp
+Показати це довідкове повідомлення
+CommandFocusHelpTargeters
+Targeters: список імен або номерів учасників для підкоманди, через пробіл. Імена можуть бути неповними, але мають бути унікальними. Точний збіг імені має пріоритет над частковим.
+CommandChangeLogClear
+Очистити журнал змін
+CommandChangeLogCollapse
+Згорнути розділ
+CommandChangeLogCollapseShift
+{shift}, щоб згорнути все
+CommandNoWhisperTarget
+Ціль шепоту не знайдено:
+CommandNoMessage
+Повідомлення не вказано.
+CommandMultipleWhisperTargets
+Ви можете шепотіти: $TargetsКлацніть на ім'я або використайте номер учасника.
+CommandWhisperTargetSuccess
+Шепіт для
+CommandWhisperStopSuccess
+Ви більше не шепочете.
+CommandNoWhisperTargetSelected
+Вкажіть номер учасника або ім'я, кому шепотіти.
+CommandHelpEscape
+Надішліть повідомлення, що починається з \, і воно екранує будь-яке повідомлення. Приклад: \/message надішле /message. \*emote надішле *emote.
+GGTSIntro
+(Дві медсестри у футуристичному спорядженні хапають Вас і несуть до лікарні.  Там на Вас чекає інша медсестра.)  Вітаємо.  Не лякайтеся.
+OwnerPresenceBlockTalk
+Говорити заборонено, коли присутній Ваш власник.
+OwnerPresenceBlockEmote
+Емоції заборонені, коли присутній Ваш власник.
+OwnerPresenceBlockWhisper
+Шепотіти іншим заборонено, коли присутній Ваш власник.
+OwnerPresenceBlockChangePose
+Змінювати позу заборонено, коли присутній Ваш власник.
+OwnerPresenceBlockAccessSelf
+Доступ до себе заборонено, коли присутній Ваш власник.
+OwnerPresenceBlockAccessOther
+Доступ до інших заборонено, коли присутній Ваш власник.
+MapCopyDone
+Поточні дані мапи скопійовано до Вашого буфера обміну.  Вставте їх деінде, щоб зберегти.
+MapCopyError
+Немає даних мапи для копіювання.
+MapPasteDone
+Вставлені Вами дані мапи завантажено.
+MapPasteError
+Вставлені Вами дані мапи не вдається завантажити.
+MapPasteAdmin
+Лише адміністратори кімнати можуть вставляти мапу.
+MenuDressIsRestrained
+Ви зв'язані
+MenuDressIsClubSlave
+Ви клубний раб
+MenuDressGameBlocked
+Гра це блокує
+MenuDressGGTSBlocked
+GGTS це блокує
+MenuDressRuleBlocked
+Правило це блокує
+MenuDressOwnerBlocked
+Ваш власник це забороняє
+PonyNotJoin
+Ви не приєдналися до поні
+PonyInvalidActivity
+Недійсна дія поні, введіть /help, щоб отримати список.
+FriendRequestMessage
+SourceCharacter просить стати Вашим другом. {buttons}
+FriendAcceptMessage
+SourceCharacter приймає Ваш запит у друзі.
+FriendRemoveMessage
+SourceCharacter вилучає Вас зі списку друзів.
+FriendAddback
+Додати у відповідь
+FriendAddbackMessage
+SourceCharacter додано до друзів.
+FriendGhost
+Приховати SourceCharacter
+FriendGhostMessage
+SourceCharacter тепер приховано.
+FriendIgnore
+Ігнорувати запит
+InvalidNumber
+Недійсний номер.
+ArousalNotChangeable
+Режим активації збудження має бути Manual або Hybrid, щоб змінити Ваше збудження.
+CommandModsListTitle
+Завантажені моди
+CommandModsListSummaryOne
+$count зареєстрований мод
+CommandModsListSummaryMany
+$count зареєстрованих модів
+CommandModsVersionFormat
+v$version
+CommandModsRepositoryLink
+Репозиторій
+CommandModsHelpList
+Показати в журналі чату моди Mod SDK, завантажені у Вашому клієнті (назва, версія, необов'язкове посилання на репозиторій).
+CommandModsHelpRemote
+Запитати моди, встановлені в інших гравців; необов'язковий аргумент вказує одного гравця в кімнаті. Інші мають дозволити відповіді в мережевих параметрах.
+CommandModsRemoteTitle
+Результати віддаленого Mod SDK
+CommandModsRemoteAriaLabel
+Результати запиту віддаленого Mod SDK
+CommandModsRemoteProgress
+Відповіді $done / $total
+CommandModsRemoteNoMods
+(Модів не зареєстровано)
+CommandModsRemoteUnknownMember
+Учасник $member
+CommandModsRemoteStatusOk
+Відповів
+CommandModsRemoteStatusDeclined
+Відхилив
+CommandModsRemoteStatusError
+Помилка
+CommandModsRemoteStatusYou
+Ви
+CommandModsRemoteStatusTimeout
+Немає відповіді
+CommandModsRemoteDeclinedBody
+Цей гравець відхиляє віддалені запити Mod SDK (мережевий параметр).
+CommandModsRemoteErrorBody
+Не вдалося прочитати список модів.
+CommandModsRemoteTimeoutBody
+Час очікування відповіді вичерпано (список привидів або з'єднання можуть блокувати відповіді).
+CommandModsRemoteNotInRoom
+Ви маєте перебувати в кімнаті чату, щоб скористатися цією командою.
+CommandModsRemoteInvalidTarget
+У цій кімнаті немає гравця з таким ім'ям або номером учасника.
+CommandModsListCopyDone
+Список модів скопійовано до Вашого буфера обміну.
+CommandModsListCopyError
+Не вдалося скопіювати список модів до буфера обміну.
+CommandModsListCopyTooltip
+Копіювати список модів
+ChatRoomMapViewRecentItemsLabel
+Нещодавні предмети
+MapViewTetherPoint
+Точка кріплення
+MapViewTetherPointToggle
+До неї можна прив'язати повідки
+MapViewTetherTieSelf
+Прив'яжіть Ваш повідок тут
+MapViewTetherTieOther
+Прив'яжіть тут повідок TargetCharacterName
+MapViewTetherUntieSelf
+Відв'яжіть Ваш повідок
+MapViewTetherUntieOther
+Відв'яжіть повідок TargetCharacterName
+MapViewTetherNobody
+Жоден досяжний повідок не можна тут прив'язати.
+TileTypeNameWall
+Стіни
+TileTypeNameFloor
+Підлоги
+TileTypeNameFloorExterior
+Зовнішні підлоги
+TileTypeNameWater
+Вода
+ObjectTypeNameEmptySpace
+Порожній простір
+ObjectTypeNameLivingRoom
+Вітальня
+ObjectTypeNameBathroom
+Ванна
+ObjectTypeNameBedroom
+Спальня
+ObjectTypeNameKitchen
+Кухня
+ObjectTypeNameOffice
+Кабінет
+ObjectTypeNameSchool
+Школа
+ObjectTypeNameABDL
+ABDL
+ObjectTypeNameFloorDecorationThemed
+Тематичні
+ObjectTypeNameFloorDecorationParty
+Вечірка
+ObjectTypeNameFloorDecorationCamping
+Кемпінг
+ObjectTypeNameFloorDecorationExpanding
+Розширення
+ObjectTypeNameFloorDecorationAnimal
+Тварини
+ObjectTypeNameFloorItem
+Предмети
+ObjectTypeNameFloorObstacle
+Перешкоди
+ObjectTypeNameFloorNumber
+Числа
+ObjectTypeNameFloorLetter
+Літери
+ObjectTypeNameFloorIcon
+Значки
+ObjectTypeNameWallDecoration
+Настінні прикраси
+ObjectTypeNameWallPath
+Двері
+ObjectTypeNameBanners
+Банери
+ObjectTypeNameFloorFoamTiles
+Пінні плитки
+ObjectTypeNameFunctional
+Функціональні
+EffectTypeNameStaticLighting
+Ефекти
+EditorButtonTextUndo
+Скасувати
+EditorButtonTextEditRange
+Редагувати діапазон
+EditorButtonTextZoomIn
+Збільшити
+EditorButtonTextZoomOut
+Зменшити
+EditorButtonTextToggleFog
+Перемкнути туман
+EditorButtonTextEditTiles
+Плитки
+EditorButtonTextEditObjects
+Предмети
+EditorButtonTextEditEffects
+Ефекти
+EditorButtonTextObjectSettings
+Налаштування об'єкта
+EditorColorReset
+Скинути
+EditorColorPasteFormat
+Формат вставки
+EditorColorStopPaste
+Припинити вставку
+EditorColorPasteTitle
+Формат вставки:
+EditorButtonTextBack
+Спина
+EditorButtonTextEraser
+Гумка
+EditorButtonTextEraserAlt
+Гумка. Утримуйте Alt, щоб малювати непрохідний порожній простір
+TeleportPadTitle
+Платформа телепорту
+TeleportPadNoDestination
+Поки що нікуди не переносить
+TeleportPadSendsTo
+Переносить на обведену плитку
+TeleportPadSendsBothWays
+Переносить на обведену платформу і назад
+TeleportPadPick
+Виберіть на мапі
+TeleportPadPicking
+Клацніть плитку, куди має бути перенесення
+TeleportPadCancel
+Скасувати
+TeleportPadTwoWay
+Двосторонній
+TeleportPadRemove
+Вилучити
+TeleportPadColor
+Колір
+TeleportPadInvalid
+Не можна перенести на себе або на стіну
+ObjectSettingsRotation
+Поворот
+ObjectSettingsSize
+Розмір
+ObjectSettingsReset
+Скинути
+ObjectSettingsColor
+Колір
+ObjectSettingsDecal
+Наліпка
+ObjectSettingsDecalNone
+Жодного

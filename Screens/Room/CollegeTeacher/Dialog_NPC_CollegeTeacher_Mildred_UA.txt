@@ -1,0 +1,486 @@
+(She smirks and makes fun of your mumblings.)
+(Вона криво всміхається і висміює Ваше бурмотіння.)
+(A gray-haired woman stares at you as you enter the teacher's lounge.)  What are you doing here?
+(Сива жінка пильно дивиться на Вас, коли Ви заходите до учительської.) Що Ви тут робите?
+Who are you?
+Хто Ви?
+I'm teacher Mildred.  How did you get here little miss?
+Я вчителька Mildred. Як Ви сюди потрапили, маленька міс?
+Hello teacher Mildred.
+Вітаю, вчителько Mildred.
+Greetings little miss DialogPlayerName.  How did you get here?
+Вітаю, маленька міс DialogPlayerName. Як Ви сюди потрапили?
+The door was open.
+Двері були відчинені.
+That's impossible.  I always double-check it.  You sneaked in, didn't you?
+Це неможливо. Я завжди перевіряю двічі. Ви прокралися, чи не так?
+I've found this key.
+Я знайшла цей ключ.
+You've stolen it!  And now you're sneaking in to steal our belongings?
+Ви його вкрали! А тепер прокрадаєтеся, щоб украсти наші речі?
+Julia let me in.
+Julia мене впустила.
+Even an eccentric like her wouldn't do that.  You sneaked in, didn't you?
+Навіть така дивачка, як вона, цього б не зробила. Ви прокралися, чи не так?
+Yuki let me in.
+Yuki мене впустила.
+That's impossible.  Teacher Yuki knows the rules.  You sneaked in, didn't you?
+Це неможливо. Вчителька Yuki знає правила. Ви прокралися, чи не так?
+Sorry, I will leave.  (Leave her.)
+Вибачте, я піду. (Залишити її.)
+I was looking for a place to relax.
+Я шукала місце, щоб відпочити.
+That's not valid reason little miss.  You should not be here.
+Це не поважна причина, маленька міс. Вам не слід тут бути.
+I was curious.  Is that a crime?
+Мені було цікаво. Це злочин?
+(She gets angry.)  Yes, it's against the rules!  You should not be here little miss.
+(Вона сердиться.) Так, це проти правил! Вам не слід тут бути, маленька міс.
+I want to be a teacher someday.
+Я хочу колись стати вчителькою.
+(She relaxes.)  And you've came to see our quarters?  That's not valid reason little miss.
+(Вона розслабляється.) І Ви прийшли подивитися наші покої? Це не поважна причина, маленька міс.
+Why are you still in the lounge?  Get out.
+Чому Ви досі в учительській? Геть звідси.
+Can I do my homework here?
+Можна зробити домашнє завдання тут?
+It can be hard to find a quiet place to study, but you should not be here.  Now get out before I get mad.
+Тихого місця для навчання годі знайти, але Вам не слід тут бути. А тепер забирайтеся, поки я не розсердилася.
+Can we talk?
+Можемо поговорити?
+This is not the time.  I have dozens of exams to correct.  Now get out before I get mad.
+Зараз не час. Мені треба перевірити десятки іспитів. А тепер забирайтеся, поки я не розсердилася.
+Can I smoke here?
+Можна тут палити?
+Absolutely not.  This is not a tavern.  Now get out before I get mad.
+Аж ніяк. Це не корчма. А тепер забирайтеся, поки я не розсердилася.
+Fine, I will go.  (Leave her.)
+Гаразд, я піду. (Залишити її.)
+I'll do whatever I want.
+Я робитиму все, що захочу.
+(She bangs her fist on her desk.)  Little miss!  If you don't get out right now, I will discipline you.
+(Вона б'є кулаком по столу.) Маленька міс! Якщо Ви зараз же не вийдете, я Вас покараю.
+I'm sorry Miss.  Are you mad at me?
+Пробачте, міс. Ви на мене сердитеся?
+(She sighs.)  Little miss.  If you don't get out right now, I will discipline you.
+(Вона зітхає.) Маленька міс. Якщо Ви зараз же не вийдете, я Вас покараю.
+I'll just look around and I'll go.
+Я лише оглянуся і піду.
+(She shakes her head.)  Little miss!  If you don't get out right now, I will discipline you.
+(Вона хитає головою.) Маленька міс! Якщо Ви зараз же не вийдете, я Вас покараю.
+This is your last warning.  Get out or you will learn the meaning of discipline.
+Це Ваше останнє попередження. Забирайтеся, інакше дізнаєтеся, що таке дисципліна.
+Please!  Only two minutes!
+Будь ласка! Лише дві хвилини!
+In the good old days, students would never dare to defy their teachers like that.
+У старі добрі часи студентки ніколи б не посміли так суперечити своїм вчителькам.
+(Take a chair and check your phone.)
+(Взяти стілець і перевірити телефон.)
+(She clinches her fists.)  In the good old days, students would never dare to defy their teachers like that.
+(Вона стискає кулаки.) У старі добрі часи студентки ніколи б не посміли так суперечити своїм вчителькам.
+I could help you grade these exams.
+Я могла б допомогти Вам перевірити ці іспити.
+(Pour yourself a cup of coffee.)
+(Налити собі чашку кави.)
+These days are long dead.
+Ті часи давно минули.
+Absolutely not.  I have a device from the good old days to discipline you.
+Аж ніяк. У мене є пристрій зі старих добрих часів, щоб Вас провчити.
+Times have changed.
+Часи змінилися.
+Don't be so sure.  I have a device from the good old days to discipline you.
+Не будьте такі впевнені. У мене є пристрій зі старих добрих часів, щоб Вас провчити.
+I guess it was better back then.
+Гадаю, тоді було краще.
+Absolutely.  And to prove it, I have a device from the good old days to discipline you.
+Абсолютно. І щоб це довести, у мене є пристрій зі старих добрих часів, щоб Вас провчити.
+What kind of device?
+Що за пристрій?
+(She gets a large wooden plank with three holes and a locking mechanism.)  This is your demise.
+(Вона бере велику дерев'яну дошку з трьома отворами і запірним механізмом.) Це Ваша погибель.
+Something as old as you?
+Щось таке саме старе, як Ви?
+I'm curious Miss.
+Мені цікаво, міс.
+I didn't think that pillories were still used.
+Не думала, що ганебні стовпи ще вживають.
+I'm surprised you know the proper name.  Little miss, you will experience it.
+Я здивована, що Ви знаєте правильну назву. Маленька міс, Ви це зазнаєте.
+I didn't think that stocks were still used.
+Не думала, що колодки ще вживають.
+Stocks are for legs.  The proper name is pillory.  And you will experience it little miss.
+Колодки — для ніг. Правильна назва — ганебний стовп. І Ви це зазнаєте, маленька міс.
+That's a glory hole from the previous century?
+Це глоріхол із минулого століття?
+He who laughs last, laughs best.  You will experience it little miss.
+Добре сміється той, хто сміється останнім. Ви це зазнаєте, маленька міс.
+Funny!  You should be a comedian.
+Кумедно! Вам варто стати комікесою.
+What is that?
+Що це таке?
+It's a pillory little miss.  And you will experience.
+Це ганебний стовп, маленька міс. І Ви його зазнаєте.
+Oh, hell no!
+Ні, чорта з два!
+Do not resist or I will call security.  Now raise your arms and give me your neck.
+Не опирайтеся, інакше я викличу охорону. А тепер підніміть руки й підставте шию.
+(Bow your head slowly.)
+(Повільно схилити голову.)
+Good girl.  Now raise your arms and give me your neck.
+Хороша дівчинко. А тепер підніміть руки й підставте шию.
+You can't be serious.
+Ви ж не серйозно.
+(Try to run away.)
+(Спробувати втекти.)
+(She blocks your path and locks the pillory on your wrists and neck.)
+(Вона заступає Вам шлях і замикає ганебний стовп на Ваших зап'ястках і шиї.)
+(Scream for help.)
+(Кричати по допомогу.)
+Nobody will come little miss.  (She locks the pillory on your wrists and neck.)
+Ніхто не прийде, маленька міс. (Вона замикає ганебний стовп на Ваших зап'ястках і шиї.)
+(Let her restrain you.)
+(Дозволити їй Вас зафіксувати.)
+(She smiles and locks the pillory on your wrists and neck.)
+(Вона всміхається і замикає ганебний стовп на Ваших зап'ястках і шиї.)
+(Struggle to escape.)
+(Боротися, щоб вирватися.)
+You're not getting out of that.  But to be certain.  (She shows you an old padlock.)
+Вам звідти не вибратись. Але щоб напевне. (Вона показує Вам старий навісний замок.)
+What the fuck?
+Якого хріна?
+You truly deserve this discipline.  (She shows you an old padlock.)
+Ви справді заслуговуєте на цю дисципліну. (Вона показує Вам старий навісний замок.)
+Please teacher Mildred.  It's too heavy.
+Будь ласка, вчителько Mildred. Він занадто важкий.
+You will be fine little miss.  (She shows you an old padlock.)
+З Вами все буде гаразд, маленька міс. (Вона показує Вам старий навісний замок.)
+(Stay silent.)
+(Мовчати.)
+(She gets an old padlock and shows it to you.)
+(Вона бере старий навісний замок і показує його Вам.)
+I guess this is fair.
+Гадаю, це справедливо.
+(She pinches your cheek and nods.)  Stand still little miss.  (She locks the pillory.)
+(Вона щипає Вас за щоку і киває.) Стійте спокійно, маленька міс. (Вона замикає ганебний стовп.)
+(She easily blocks you.)  Stand still little miss.  (She locks the pillory.)
+(Вона легко Вас зупиняє.) Стійте спокійно, маленька міс. (Вона замикає ганебний стовп.)
+Do you really need to lock it?
+Вам справді треба його замикати?
+It's for your own good.  Now stand still.  (She locks the pillory.)
+Це для Вашого ж добра. А тепер стійте спокійно. (Вона замикає ганебний стовп.)
+This is cruel.
+Це жорстоко.
+That was the easy part.  I have more articles from the good old days to demonstrate.  (She gets a leather crop.)
+Це була легка частина. У мене є ще знаряддя зі старих добрих часів, щоб показати. (Вона бере шкіряний стек.)
+I hate the good old days.
+Ненавиджу старі добрі часи.
+Too bad, I have more articles from the good old days to demonstrate.  (She gets a leather crop.)
+Шкода, у мене є ще знаряддя зі старих добрих часів, щоб показати. (Вона бере шкіряний стек.)
+(Struggle and test the lock.)
+(Спробувати вирватися й перевірити замок.)
+You're not getting out until I decide so.  I have more articles from the good old days to demonstrate.  (She gets a leather crop.)
+Ви не вийдете, поки я сама не вирішу. У мене є ще знаряддя зі старих добрих часів, щоб показати. (Вона бере шкіряний стек.)
+This is so humiliating Miss.
+Це так принизливо, міс.
+Is it a real one?
+Він справжній?
+(She whips your butt swiftly.)  Does it feel real enough for you?
+(Вона швидко шмагає Вас по дупі.) Досить справжнє для Вас?
+Please don't hurt me Miss.
+Будь ласка, не кривдіть мене, міс.
+(She whips your butt slowly.)  It's for your own good little Miss.
+(Вона повільно шмагає Вас по дупі.) Це для Вашого ж добра, маленька міс.
+You can't scare me!
+Вам мене не налякати!
+(She whips your butt furiously.)  We'll see about that!
+(Вона люто шмагає Вас по дупі.) Ще побачимо!
+I'll be good.  I promise.
+Я буду доброю. Обіцяю.
+Of course you will.  (She whips your butt carefully.)
+Авжеж будете. (Вона обережно шмагає Вас по дупі.)
+(Give her a defiant look.)
+(Кинути їй зухвалий погляд.)
+(She whips your butt twice at the same spot.)
+(Вона двічі шмагає Вас по дупі в те саме місце.)
+(Jump from the pain.)
+(Підскочити від болю.)
+(She whips your butt at the same spot.)
+(Вона шмагає Вас по дупі в те саме місце.)
+Fuck, it hurts!
+Чорт, як болить!
+(She swings the crop faster and harder.)  Your torment will bring you salvation.
+(Вона змахує стеком швидше й сильніше.) Ваші муки принесуть Вам спасіння.
+That's all that you've got?
+Це все, на що Вас стало?
+(Bite your lips not to scream.)
+(Прикусити губи, щоб не кричати.)
+(She swings the crop once again.)  Your torment will bring you salvation.
+(Вона знову змахує стеком.) Ваші муки принесуть Вам спасіння.
+(Whimper and make pleading eyes.)
+(Скиглити й робити благальні очі.)
+(Pretend it doesn't hurt.)
+(Вдавати, що не болить.)
+I will break you little miss.  (She whips your butt again.)
+Я Вас зламаю, маленька міс. (Вона знову шмагає Вас по дупі.)
+I promise I won't come back here.
+Обіцяю, я сюди не повернуся.
+And I will make sure you keep that promise.  (She whips your butt again.)
+І я подбаю, щоб Ви дотримали цієї обіцянки. (Вона знову шмагає Вас по дупі.)
+Nobody will come.  (She whips your butt again.)
+Ніхто не прийде. (Вона знову шмагає Вас по дупі.)
+Please stop!  I beg you.
+Будь ласка, зупиніться! Я Вас благаю.
+Promise me you'll respect the teacher's jurisdiction and I'll stop.  (She whips you again.)
+Пообіцяйте, що поважатимете юрисдикцію вчительки, і я зупинюся. (Вона знову Вас шмагає.)
+(Cringe your fists in anger.)
+(Стиснути кулаки від люті.)
+(Try to look away.)
+(Спробувати відвести погляд.)
+Never!
+Ніколи!
+(She whips you again.)  I will break you girl!  Promise or you will be in anguish for weeks.
+(Вона знову Вас шмагає.) Я Вас зламаю, дівчинко! Обіцяйте, інакше мучитиметеся тижнями.
+(She whips you again.)  You know what to do.  Promise to respect the teachers from now on.
+(Вона знову Вас шмагає.) Ви знаєте, що робити. Пообіцяйте відтепер поважати вчительок.
+I cannot promise that.
+Я не можу цього обіцяти.
+(She whips you again.)  You can and you will make that oath.
+(Вона знову Вас шмагає.) Ви можете і Ви складете цю клятву.
+I promise I will respect the teachers.
+Обіцяю, що поважатиму вчительок.
+Fine, you've learned your lesson.  You seem to be a good student after all.
+Гаразд, Ви засвоїли урок. Врешті, Ви, здається, добра студентка.
+And I will make sure you never forget that promise.
+І я подбаю, щоб Ви ніколи не забули цієї обіцянки.
+Thanks teacher Mildred.
+Дякую, вчителько Mildred.
+I miss the days when we could punish students like that all the time.  The real discipline.  (She releases you.)
+Я сумую за тими днями, коли ми могли постійно так карати студенток. Справжня дисципліна. (Вона звільняє Вас.)
+I try to be good.
+Я намагаюся бути доброю.
+(Nod slowly.)
+(Повільно кивнути.)
+You can still give punishments.
+Ви й досі можете карати.
+I know, but I need something stronger.  I need to push the limits.
+Знаю, але мені потрібно щось сильніше. Мені треба розсунути межі.
+Discipline still exist nowadays.
+Дисципліна існує і нині.
+Times are changing.
+Часи змінюються.
+Indeed.  Well that's enough little miss.  You must go now.
+Саме так. Ну, досить, маленька міс. Вам уже треба йти.
+There's not much to do about that.
+Із цим особливо нічого не вдієш.
+There's a place you could go.
+Є місце, куди Ви могли б піти.
+Disclose some more little miss.
+Розкажіть трохи більше, маленька міс.
+I know a spot for you.
+Я знаю одне місце для Вас.
+That's only a dream.
+Це лише мрія.
+There's a BDSM club downtown.
+У центрі є BDSM-клуб.
+I'm genuinely interested.  Can you give me the address?
+Мені щиро цікаво. Можете дати адресу?
+There's a club for those who enjoy discipline.
+Є клуб для тих, хто любить дисципліну.
+I'll do better.  I'll show you the place.
+Я зроблю краще. Я покажу Вам це місце.
+You're a sweet little lady.  Very well, let's go then.  I'll finish grading these exams later.
+Ви мила маленька леді. Гаразд, тоді ходімо. Ці іспити я перевірю пізніше.
+Here it is.  (Give her the club address.)
+Ось. (Дати їй адресу клубу.)
+Thanks little miss.  I might visit the place someday.  Now you need to go.
+Дякую, маленька міс. Можливо, колись завітаю. Тепер Вам треба йти.
+I'll give it next time we meet.
+Я дам її наступного разу, коли зустрінемося.
+Very well little miss.  Now you need to go.
+Дуже добре, маленька міс. Тепер Вам треба йти.
+(Invite her to your private room.)
+(Запросити її до своєї приватної кімнати.)
+That's enough little miss.  You must go now.
+Досить, маленька міс. Вам уже треба йти.
+Can I stay a little longer?
+Можна мені лишитися ще трохи?
+No.  I have many exams to grade.  You need to go now.  (She points at the door.)
+Ні. Мені треба перевірити багато іспитів. Вам уже треба йти. (Вона показує на двері.)
+Thanks for the lesson.  (Leave her.)
+Дякую за урок. (Залишити її.)
+I'll never come back.  (Leave her.)
+Я ніколи не повернуся. (Залишити її.)
+(Leave her.)
+(Залишити її.)
+Get out before I call security.
+Забирайтеся, поки я не викликала охорону.
+What do you mean?
+Що Ви маєте на увазі?
+It means we are going to take a little walk around school.
+Це означає, що ми трохи прогуляємося школою.
+Isn't that enough?
+Хіба цього не досить?
+No.  We are going to take a little walk around school.
+Ні. Ми трохи прогуляємося школою.
+We are going to take a little walk around school.
+Ми трохи прогуляємося школою.
+It means we are going to take a little walk around school.  And you will be muzzled like a bitch.
+Це означає, що ми трохи прогуляємося школою. І Ви будете в наморднику, як сука.
+No.  We are going to take a little walk around school.  And you will be muzzled like a bitch.
+Ні. Ми трохи прогуляємося школою. І Ви будете в наморднику, як сука.
+We are going to take a little walk around school.  And you will be muzzled like a bitch.
+Ми трохи прогуляємося школою. І Ви будете в наморднику, як сука.
+Muzzled?  Are you crazy?
+У наморднику? Ви не при своєму розумі?
+(She straps a muzzle gag on your head and smirks.)  You will never forget this humiliation little bitch.
+(Вона застібає Вам на голову кляп-намордник і криво всміхається.) Ви ніколи не забудете цього приниження, маленька суко.
+This is inhumane!
+Це нелюдсько!
+Yes, teacher Mildred.
+Так, вчителько Mildred.
+Please don't be too harsh.
+Будь ласка, не будьте надто жорстокі.
+Come, let's parade around the college.  (She whips you and takes you outside, so everyone can see you.)
+Ходімо, пройдемося парадом коледжем. (Вона шмагає Вас і виводить надвір, щоб усі Вас бачили.)
+I will get you for that.
+Я Вам це пригадаю.
+(Try to struggle out.)
+(Спробувати вибратись.)
+(Bow your head.)
+(Схилити голову.)
+Hello everyone!
+Усім привіт!
+Yes, hello everyone, come see our model student.  (She pushes you to the college theater stage.)
+Так, усім привіт, ходіть подивитися на нашу зразкову студентку. (Вона штовхає Вас на сцену театру коледжу.)
+This is so embarrassing.
+Це так соромно.
+And this is far from over.  (She pushes you to the college theater stage.)
+І це ще далеко не кінець. (Вона штовхає Вас на сцену театру коледжу.)
+(Try to kick her.)
+(Спробувати її копнути.)
+I can also restrain your legs you know.  (She pushes you to the college theater stage.)
+Я можу скувати Вам і ноги, знаєте. (Вона штовхає Вас на сцену театру коледжу.)
+(Blush red.)
+(Густо почервоніти.)
+It's only the beginning.  (She pushes you to the college theater stage.)
+Це лише початок. (Вона штовхає Вас на сцену театру коледжу.)
+You're a comedian?
+Ви комікеса?
+(She stays silent and whips you again.  Making you walk to the cafeteria where everyone stares at you.)
+(Вона мовчить і знову Вас шмагає. Змушує йти до їдальні, де всі на Вас витріщаються.)
+To be or not to be!
+Бути чи не бути!
+(Grumble.)
+(Бурчати.)
+How can the college allow this?
+Як коледж може це дозволяти?
+It's a wonderful establishment isn't it?  (She guides you to a class.  To humiliate you in front of the students.)
+Чудовий заклад, чи не так? (Вона веде Вас на урок. Щоб принизити Вас перед студентками.)
+You're enjoying this?
+Вам це до вподоби?
+(She smirks and guides you to a class.  To humiliate you in front of the students.)
+(Вона криво всміхається і веде Вас на урок. Щоб принизити Вас перед студентками.)
+(Turn your head.)
+(Відвернути голову.)
+It's time to see your friends.  (She guides you to a class.  To humiliate you in front of the students.)
+Час побачити Ваших подруг. (Вона веде Вас на урок. Щоб принизити Вас перед студентками.)
+(Take loud breathes.)
+(Гучно вдихнути.)
+That's enough!
+Досить!
+Almost.  (She takes you back to the entrance for one last tour outside.)
+Майже. (Вона веде Вас назад до входу на останню прогулянку надворі.)
+Alright Miss.  I get the lesson.
+Гаразд, міс. Я зрозуміла урок.
+Very good.  (She takes you back to the entrance for one last tour outside.)
+Дуже добре. (Вона веде Вас назад до входу на останню прогулянку надворі.)
+(Try to break away.)
+(Спробувати вирватися.)
+Don't make me laugh.  (She takes you back to the entrance for one last tour outside.)
+Не смішіть мене. (Вона веде Вас назад до входу на останню прогулянку надворі.)
+We are almost done.  (She takes you back to the entrance for one last tour outside.)
+Ми майже закінчили. (Вона веде Вас назад до входу на останню прогулянку надворі.)
+This is horrible.
+Це жахливо.
+It's over little miss, let's go back.  (She whips you one last time as you both get back to the lounge.)
+Усе скінчено, маленька міс, вернімося. (Вона шмагає Вас востаннє, коли ви обоє повертаєтеся до учительської.)
+Can we go in now?
+Можна вже зайти?
+(Roll your eyes up.)
+(Закотити очі.)
+That was humiliating.
+Це було принизливо.
+That's the point.  From now on, will you be a good student?
+У тому й сенс. Відтепер Ви будете доброю студенткою?
+Finally!  We're back.
+Нарешті! Ми повернулися.
+That was a nice walk.  From now on, will you be a good student?
+Гарна була прогулянка. Відтепер Ви будете доброю студенткою?
+You're a cruel teacher.
+Ви жорстока вчителька.
+Cruel for your own good.  From now on, will you be a good student?
+Жорстока для Вашого ж добра. Відтепер Ви будете доброю студенткою?
+(Sigh loudly.)
+(Гучно зітхнути.)
+From now on, will you be a good student?
+Відтепер Ви будете доброю студенткою?
+Yes Miss.
+Так, Міс.
+Good girl.  (She releases you.)  Now get out before I call security.
+Хороша дівчинко. (Вона звільняє Вас.) А тепер забирайтеся, поки я не викликала охорону.
+Forget it.
+Забудьте про це.
+Stay like that and get lost then.  Get out before I call security.
+Лишайтеся такою і провалюйте. Забирайтеся, поки я не викликала охорону.
+(Nod yes.)
+(Кивнути, що так.)
+(Shake your head no.)
+(Заперечно похитати головою.)
+I'll have my revenge someday.  (Leave her.)
+Колись я помщуся. (Залишити її.)
+About the quiz in Literature Class...
+Щодо контрольної з літератури...
+(She noticably pauses and raises an eyebrow.)
+(Вона помітно замовкає і зводить брову.)
+I wanted to ask you a math question.
+Я хотіла поставити Вам питання з математики.
+It's not my office hours, and I don't leave the door unlocked. You sneaked in, didn't you?
+Зараз не мої приймальні години, і я не лишаю двері відчиненими. Ви прокралися, чи не так?
+I need discipline to improve my grades.
+Мені потрібна дисципліна, щоб поліпшити оцінки.
+That much is clear. It's a pity that even the school has limits.
+Це й так зрозуміло. Шкода, що навіть у школи є межі.
+You clearly don't have the discipline to lead.
+Вам явно бракує дисципліни, щоб керувати.
+(She sighs.) I thought discipline was lacking in today's students, but it turns out it was me.
+(Вона зітхає.) Я думала, нинішнім студенткам бракує дисципліни. Виявилося, що мені самій.
+I'm not clear about question 69.
+Мені незрозуміле питання 69.
+Can you tutor me? I have a private room.
+Позаймаєтеся зі мною? У мене є приватна кімната.
+I'm glad you're seeking discipline. However, I require strict obedience. Do you accept? (She shows you a collar.)
+Рада, що Ви прагнете дисципліни. Однак я вимагаю суворого послуху. Згодні? (Вона показує Вам ошийник.)
+Yes, Miss. (You kneel and the collar is locked.)
+Так, міс. (Ви стаєте на коліна, і ошийник замикають.)
+Good. Now take me to your room so we can start your lessons.
+Добре. Тепер відведіть мене до своєї кімнати, і почнемо уроки.
+(You gulp.) No, that's too much!
+(Ви ковтаєте.) Ні, це вже занадто!
+Then you snuck in here without a reason?
+Тобто Ви прокралися сюди без причини?
+(Bring her to your room.)
+(Привести її до своєї кімнати.)
+I can give you "Professional Development".
+Я можу влаштувати Вам «підвищення кваліфікації».
+You would do that for me? I would be eternally grateful.
+Ви зробите це для мене? Я буду вічно вдячна.
+I'll need your compliance. (Show her a collar.)
+Мені потрібен Ваш послух. (Показати їй ошийник.)
+Yes Miss, anything to be more disciplined.
+Так, міс, що завгодно, аби стати дисциплінованішою.
+Actually, that sounds like too much work.
+Взагалі-то це забагато роботи.
+(She fumes.) You think this is funny? Why are you really here?
+(Вона кипить.) По-вашому, це кумедно? Навіщо Ви насправді прийшли?
+Come with me now.
+Ходіть зі мною зараз.

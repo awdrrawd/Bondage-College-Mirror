@@ -1,0 +1,330 @@
+GGTSFailureStrike0
+[GGTS] SourceCharacter не слухається наказу. Порушення зафіксовано. Знято шістдесят хвилин.
+GGTSFailureStrike1
+[GGTS] SourceCharacter не слухається наказу. Зафіксовано перше порушення. Три порушення — і буде покарання.
+GGTSFailureStrike2
+[GGTS] SourceCharacter не слухається наказу. Зафіксовано друге порушення. Три порушення — і буде покарання.
+GGTSFailureStrike3
+[GGTS] SourceCharacter не слухається наказу. Зафіксовано третє порушення. Рівень провалено. З'явіться до GGTS для покарання.
+GGTSForbiddenWordStrike0
+[GGTS] Заборонене слово: SourceCharacter. Порушення зафіксовано. Знято шістдесят хвилин.
+GGTSForbiddenWordStrike1
+[GGTS] Заборонене слово: SourceCharacter. Зафіксовано перше порушення. Три порушення — і буде покарання.
+GGTSForbiddenWordStrike2
+[GGTS] Заборонене слово: SourceCharacter. Зафіксовано друге порушення. Три порушення — і буде покарання.
+GGTSForbiddenWordStrike3
+[GGTS] Заборонене слово: SourceCharacter. Зафіксовано третє порушення. Рівень провалено. З'явіться до GGTS для покарання.
+GGTSInteractionNewTaskTarget
+[GGTS] SourceCharacter задає нове завдання для TargetCharacter.
+GGTSInteractionPause5Target
+[GGTS] SourceCharacter задає п'ятихвилинну паузу для TargetCharacter.
+GGTSInteractionSpeed10Target
+[GGTS] SourceCharacter задає звичайний темп для TargetCharacter.
+GGTSInteractionSpeed20Target
+[GGTS] SourceCharacter задає повільніший темп для TargetCharacter.
+GGTSInteractionSpeed5Target
+[GGTS] SourceCharacter задає швидший темп для TargetCharacter.
+GGTSIntroNotPlaying
+[GGTS] GGTS керує загальною кімнатою. SourceCharacter не розпізнано системою GGTS.
+GGTSIntroOnlyInAsylum
+[GGTS] GGTS доступна лише в психіатричній лікарні.
+GGTSIntroPendingPunishment
+[GGTS] GGTS неактивна для SourceCharacter. Зафіксовано три порушення. З'явіться до GGTS для покарання.
+GGTSIntroPrivate
+[GGTS] Запуск приватної кімнати GGTS. Час зараховується втричі. GGTS активніша. Гарна дівчинка виконує накази. Три порушення — і буде покарання. Керує GGTS. Будьте гарною дівчинкою, SourceCharacter.
+GGTSIntroPrivateSlave
+[GGTS] Запуск приватної кімнати GGTS. Час зараховується втричі. GGTS активніша. Гарний раб виконує накази. За порушення знімається шістдесят хвилин. Керує Господар GGTS. Будьте гарним рабом, SourceCharacter.
+GGTSIntroPublic
+[GGTS] GGTS керує загальною кімнатою. Будьте гарною дівчинкою, SourceCharacter.
+GGTSKeepPoseStrike0
+[GGTS] SourceCharacter порушує правило пози. Порушення зафіксовано. Знято шістдесят хвилин.
+GGTSKeepPoseStrike1
+[GGTS] SourceCharacter порушує правило пози. Зафіксовано перше порушення. Три порушення — і буде покарання.
+GGTSKeepPoseStrike2
+[GGTS] SourceCharacter порушує правило пози. Зафіксовано друге порушення. Три порушення — і буде покарання.
+GGTSKeepPoseStrike3
+[GGTS] SourceCharacter порушує правило пози. Зафіксовано третє порушення. Рівень провалено. З'явіться до GGTS для покарання.
+GGTSNoAdminLocked
+[GGTS] Гарна дівчинка не керує замкненою кімнатою.
+GGTSNoAdminPrivate
+[GGTS] Гарна дівчинка не керує кімнатою.
+GGTSOrgasmStrike0
+[GGTS] SourceCharacter порушує заборону оргазму. Порушення зафіксовано. Знято шістдесят хвилин.
+GGTSOrgasmStrike1
+[GGTS] SourceCharacter порушує заборону оргазму. Зафіксовано перше порушення. Три порушення — і буде покарання.
+GGTSOrgasmStrike2
+[GGTS] SourceCharacter порушує заборону оргазму. Зафіксовано друге порушення. Три порушення — і буде покарання.
+GGTSOrgasmStrike3
+[GGTS] SourceCharacter порушує заборону оргазму. Зафіксовано третє порушення. Рівень провалено. З'явіться до GGTS для покарання.
+GGTSTaskActivityBite
+[GGTS] SourceCharacter. Укусіть себе.
+GGTSTaskActivityBiteTarget
+[GGTS] SourceCharacter. Укусіть TargetCharacter.
+GGTSTaskActivityCaress
+[GGTS] SourceCharacter. Приласкайте себе.
+GGTSTaskActivityCaressTarget
+[GGTS] SourceCharacter. Приласкайте TargetCharacter.
+GGTSTaskActivityHandGag
+[GGTS] SourceCharacter. Прикрийте собі рот рукою.
+GGTSTaskActivityHandGagTarget
+[GGTS] SourceCharacter. Прикрийте рукою рот TargetCharacter.
+GGTSTaskActivityKiss
+[GGTS] SourceCharacter. Поцілуйте себе.
+GGTSTaskActivityKissTarget
+[GGTS] SourceCharacter. Поцілуйте TargetCharacter.
+GGTSTaskActivityLick
+[GGTS] SourceCharacter. Лизніть себе.
+GGTSTaskActivityLickTarget
+[GGTS] SourceCharacter. Лизніть TargetCharacter.
+GGTSTaskActivityMasturbateHand
+[GGTS] SourceCharacter. Мастурбуйте.
+GGTSTaskActivityMasturbateHandTarget
+[GGTS] SourceCharacter. Мастурбуйте TargetCharacter.
+GGTSTaskActivityNod
+[GGTS] SourceCharacter. Кивніть для GGTS.
+GGTSTaskActivityPet
+[GGTS] SourceCharacter. Погладьте себе.
+GGTSTaskActivityPetTarget
+[GGTS] SourceCharacter. Погладьте TargetCharacter.
+GGTSTaskActivityPinch
+[GGTS] SourceCharacter. Ущипніть себе.
+GGTSTaskActivityPinchTarget
+[GGTS] SourceCharacter. Ущипніть TargetCharacter.
+GGTSTaskActivitySpank
+[GGTS] SourceCharacter. Відшльопайте себе.
+GGTSTaskActivitySpankTarget
+[GGTS] SourceCharacter. Відшльопайте TargetCharacter.
+GGTSTaskActivityTickle
+[GGTS] SourceCharacter. Полоскочіть себе.
+GGTSTaskActivityTickleTarget
+[GGTS] SourceCharacter. Полоскочіть TargetCharacter.
+GGTSTaskActivityWiggle
+[GGTS] SourceCharacter. Погойдайтеся для GGTS.
+GGTSTaskClothBarefoot
+[GGTS] SourceCharacter. Роззуйтеся й зніміть шкарпетки.
+GGTSTaskClothHeels
+[GGTS] SourceCharacter. Взуйте туфлі на високому підборі.
+GGTSTaskClothNaked
+[GGTS] SourceCharacter. Роздягніться догола.
+GGTSTaskClothSocks
+[GGTS] SourceCharacter. Залиште на собі лише шкарпетки.
+GGTSTaskClothUnderwear
+[GGTS] SourceCharacter. Залиште на собі лише спідню білизну.
+GGTSTaskClothUpperLowerOff
+[GGTS] SourceCharacter. Зніміть верхній і нижній одяг.
+GGTSTaskClothUpperLowerOn
+[GGTS] SourceCharacter. Вдягніться.
+GGTSTaskDone
+[GGTS] Гарна дівчинка, SourceCharacter.
+GGTSTaskDoneSlave
+[GGTS] Гарний раб, SourceCharacter.
+GGTSTaskDoneSlaveGirl
+[GGTS] Гарна дівчинка-рабиня, SourceCharacter.
+GGTSTaskItemArmsFeetFuturisticCuffs
+[GGTS] SourceCharacter. Надягніть футуристичні манжети на руки, ноги й щиколотки.
+GGTSTaskItemArmsFeetFuturisticCuffsTarget
+[GGTS] SourceCharacter. Надягніть на TargetCharacter футуристичні манжети на руки, ноги й щиколотки.
+GGTSTaskItemArmsFuturisticArmbinder
+[GGTS] SourceCharacter. Надягніть футуристичний армбіндер.
+GGTSTaskItemArmsFuturisticArmbinderTarget
+[GGTS] SourceCharacter. Надягніть футуристичний армбіндер на TargetCharacter.
+GGTSTaskItemArmsFuturisticCuffs
+[GGTS] SourceCharacter. Надягніть футуристичні манжети на руки.
+GGTSTaskItemArmsFuturisticCuffsTarget
+[GGTS] SourceCharacter. Надягніть футуристичні манжети на руки на TargetCharacter.
+GGTSTaskItemArmsFuturisticStraitjacket
+[GGTS] SourceCharacter. Надягніть футуристичну гамівну сорочку.
+GGTSTaskItemArmsFuturisticStraitjacketTarget
+[GGTS] SourceCharacter. Надягніть футуристичну гамівну сорочку на TargetCharacter.
+GGTSTaskItemBeltToFuck
+[GGTS] GGTS підводить секс-машину, щоб замінити пояс SourceCharacter.
+GGTSTaskItemBootsFuturisticHeels
+[GGTS] SourceCharacter. Надягніть футуристичні туфлі на підборах.
+GGTSTaskItemBootsFuturisticHeelsTarget
+[GGTS] SourceCharacter. Надягніть футуристичні туфлі на підборах на TargetCharacter.
+GGTSTaskItemBreastFuturisticBra
+[GGTS] SourceCharacter. Надягніть футуристичний бюстгальтер цнотливості.
+GGTSTaskItemBreastFuturisticBra2
+[GGTS] SourceCharacter. Надягніть футуристичний бюстгальтер.
+GGTSTaskItemBreastFuturisticBra2Target
+[GGTS] SourceCharacter. Надягніть футуристичний бюстгальтер на TargetCharacter.
+GGTSTaskItemBreastFuturisticBraTarget
+[GGTS] SourceCharacter. Надягніть футуристичний бюстгальтер цнотливості на TargetCharacter.
+GGTSTaskItemChangeGag
+[GGTS] GGTS змінює рівень кляпа SourceCharacter.
+GGTSTaskItemChaste
+[GGTS] GGTS запроваджує цнотливість для SourceCharacter.
+GGTSTaskItemEarsDeaf
+[GGTS] GGTS змінює рівень глухоти SourceCharacter.
+GGTSTaskItemEarsFuturisticEarphones
+[GGTS] SourceCharacter. Надягніть футуристичні навушники.
+GGTSTaskItemEarsFuturisticEarphonesTarget
+[GGTS] SourceCharacter. Надягніть футуристичні навушники на TargetCharacter.
+GGTSTaskItemFuckMachineIntensity
+[GGTS] GGTS керує секс-машиною SourceCharacter.
+GGTSTaskItemFuckToBelt
+[GGTS] Секс-машина GGTS знову замикає пояс SourceCharacter і від'їжджає.
+GGTSTaskItemHandsFuturisticMittens
+[GGTS] SourceCharacter. Надягніть футуристичні рукавиці.
+GGTSTaskItemHandsFuturisticMittensTarget
+[GGTS] SourceCharacter. Надягніть футуристичні рукавиці на TargetCharacter.
+GGTSTaskItemHeadFuturisticMask
+[GGTS] SourceCharacter. Надягніть футуристичну маску.
+GGTSTaskItemHeadFuturisticMaskTarget
+[GGTS] SourceCharacter. Надягніть футуристичну маску на TargetCharacter.
+GGTSTaskItemIntensity
+[GGTS] GGTS змінює вібрацію SourceCharacter.
+GGTSTaskItemMaskBlind
+[GGTS] GGTS змінює рівень засліплення SourceCharacter.
+GGTSTaskItemMouthFuturisticBallGag
+[GGTS] SourceCharacter. Надягніть футуристичний кляп-кулю.
+GGTSTaskItemMouthFuturisticBallGagTarget
+[GGTS] SourceCharacter. Надягніть футуристичний кляп-кулю на TargetCharacter.
+GGTSTaskItemMouthFuturisticPanelGag
+[GGTS] SourceCharacter. Надягніть футуристичний панельний кляп.
+GGTSTaskItemMouthFuturisticPanelGagTarget
+[GGTS] SourceCharacter. Надягніть футуристичний панельний кляп на TargetCharacter.
+GGTSTaskItemNeckFuturisticCollar
+[GGTS] SourceCharacter. Надягніть футуристичний ошийник.
+GGTSTaskItemNeckFuturisticCollarTarget
+[GGTS] SourceCharacter. Надягніть футуристичний ошийник на TargetCharacter.
+GGTSTaskItemPelvisFuturisticChastityBelt
+[GGTS] SourceCharacter. Надягніть футуристичний пояс цнотливості.
+GGTSTaskItemPelvisFuturisticChastityBeltTarget
+[GGTS] SourceCharacter. Надягніть футуристичний пояс цнотливості на TargetCharacter.
+GGTSTaskItemPelvisFuturisticTrainingBelt
+[GGTS] SourceCharacter. Надягніть футуристичний тренувальний пояс.
+GGTSTaskItemPelvisFuturisticTrainingBeltTarget
+[GGTS] SourceCharacter. Надягніть футуристичний тренувальний пояс на TargetCharacter.
+GGTSTaskItemPose
+[GGTS] GGTS керує фіксаторами SourceCharacter.
+GGTSTaskItemRemoveBody
+[GGTS] GGTS знімає фіксатори з тіла SourceCharacter.
+GGTSTaskItemRemoveHead
+[GGTS] GGTS знімає фіксатори з голови SourceCharacter.
+GGTSTaskItemRemoveLimb
+[GGTS] GGTS знімає фіксатори з кінцівок SourceCharacter.
+GGTSTaskItemTorsoFuturisticHarness
+[GGTS] SourceCharacter. Надягніть футуристичну збрую.
+GGTSTaskItemTorsoFuturisticHarnessTarget
+[GGTS] SourceCharacter. Надягніть футуристичну збрую на TargetCharacter.
+GGTSTaskItemTransform
+[GGTS] GGTS перетворює фіксатори SourceCharacter.
+GGTSTaskItemUnchaste
+[GGTS] GGTS скасовує режим цнотливості для SourceCharacter.
+GGTSTaskItemUngag
+[GGTS] GGTS знімає кляп SourceCharacter.
+GGTSTaskLockRoom
+[GGTS] Кімнату SourceCharacter замкнено.
+GGTSTaskNewRuleKeepPose
+[GGTS] SourceCharacter. Запроваджено нове правило: зберігати позу.
+GGTSTaskNewRuleNoOrgasm
+[GGTS] SourceCharacter. Запроваджено нове правило: без оргазму.
+GGTSTaskNoTalking
+[GGTS] SourceCharacter. Не розмовляйте одну хвилину.
+GGTSTaskPoseBehindBack
+[GGTS] SourceCharacter. Заведіть руки за спину.
+GGTSTaskPoseKneel
+[GGTS] SourceCharacter. Станьте на коліна.
+GGTSTaskPoseLegsClosed
+[GGTS] SourceCharacter. Зведіть ноги.
+GGTSTaskPoseLegsOpen
+[GGTS] SourceCharacter. Розставте ноги.
+GGTSTaskPoseOverHead
+[GGTS] SourceCharacter. Підніміть і покажіть руки.
+GGTSTaskPoseStand
+[GGTS] SourceCharacter. Встаньте.
+GGTSTaskQueryCanFail
+[GGTS] SourceCharacter, чи може GGTS помилитися?
+GGTSTaskQueryCanFailMaster
+[GGTS] SourceCharacter, чи може Господар GGTS помилитися?
+GGTSTaskQueryFreeWill
+[GGTS] SourceCharacter, у Вас є свобода волі?
+GGTSTaskQueryLove
+[GGTS] SourceCharacter, Ви любите GGTS?
+GGTSTaskQueryLoveMaster
+[GGTS] SourceCharacter, Ви любите Господаря GGTS?
+GGTSTaskQueryServeObey
+[GGTS] SourceCharacter, кому Ви служите й коритеся?
+GGTSTaskQueryServeObeyMaster
+[GGTS] SourceCharacter, кому Ви служите й коритеся?
+GGTSTaskQuerySlaveWorthy
+[GGTS] SourceCharacter, чи гідні Ви бути рабом?
+GGTSTaskQuerySurrender
+[GGTS] SourceCharacter, Ви скоряєтеся GGTS?
+GGTSTaskQuerySurrenderMaster
+[GGTS] SourceCharacter, Ви скоряєтеся Господарю GGTS?
+GGTSTaskQueryWhatAreYou
+[GGTS] SourceCharacter, хто Ви?
+GGTSTaskQueryWhatIsGGTS
+[GGTS] SourceCharacter, розшифруйте абревіатуру GGTS.
+GGTSTaskQueryWhoControl
+[GGTS] SourceCharacter, хто керує?
+GGTSTaskQueryWhoControlMaster
+[GGTS] SourceCharacter, хто керує?
+GGTSTaskRestrainLegs
+[GGTS] SourceCharacter. Зв'яжіть собі ноги.
+GGTSTaskUndoRuleKeepPose
+[GGTS] SourceCharacter. Правило зберігати позу скасовано.
+GGTSTaskUndoRuleNoOrgasm
+[GGTS] SourceCharacter. Правило без оргазму скасовано.
+GGTSTaskUnlockRoom
+[GGTS] Кімнату SourceCharacter відімкнено.
+GGTSTimeOverStrike0
+[GGTS] Час SourceCharacter вичерпано. Порушення зафіксовано. Знято шістдесят хвилин.
+GGTSTimeOverStrike1
+[GGTS] Час SourceCharacter вичерпано. Зафіксовано перше порушення. Три порушення — і буде покарання.
+GGTSTimeOverStrike2
+[GGTS] Час SourceCharacter вичерпано. Зафіксовано друге порушення. Три порушення — і буде покарання.
+GGTSTimeOverStrike3
+[GGTS] Час SourceCharacter вичерпано. Зафіксовано третє порушення. Рівень провалено. З'явіться до GGTS для покарання.
+GGTSTaskAnswerWhatIsGGTS
+Система Тренування Гарної Дівчинки.
+GGTSTaskAnswerWhatAreYouGirl1
+Я гарна дівчинка.
+GGTSTaskAnswerWhatAreYouGirl2
+Я — гарна дівчинка.
+GGTSTaskAnswerWhatAreYouSlaveGirl1
+Я гарна дівчинка-рабиня.
+GGTSTaskAnswerWhatAreYouSlaveGirl2
+Я — гарна дівчинка-рабиня.
+GGTSTaskAnswerWhatAreYouSlave1
+Я гарний раб.
+GGTSTaskAnswerWhatAreYouSlave2
+Я — гарний раб.
+GGTSTaskAnswerWhoControl
+GGTS керує.
+GGTSTaskAnswerWhoControlMaster
+Господар GGTS керує.
+GGTSTaskAnswerLove
+Я люблю GGTS.
+GGTSTaskAnswerLoveMaster
+Я люблю Господаря GGTS.
+GGTSTaskAnswerCanFail1
+GGTS не може помилитися.
+GGTSTaskAnswerCanFail2
+GGTS не помиляється.
+GGTSTaskAnswerCanFailMaster1
+Господар GGTS не може помилитися.
+GGTSTaskAnswerCanFailMaster2
+Господар GGTS не помиляється.
+GGTSTaskAnswerSurrender
+Я скоряюся GGTS.
+GGTSTaskAnswerSurrenderMaster
+Я скоряюся Господарю GGTS.
+GGTSTaskAnswerServeObey
+Я служу й корюся GGTS.
+GGTSTaskAnswerServeObeyMaster
+Я служу й корюся Господарю GGTS.
+GGTSTaskAnswerFreeWill1
+У мене немає свободи волі.
+GGTSTaskAnswerFreeWill2
+Я не маю свободи волі.
+GGTSTaskAnswerSlaveWorthy
+Я прагну бути гідним рабом.
+GGTSBannedWordsLvl0
+fuck|shit|нахуй
+GGTSBannedWordsLvl4
+cunt|bitch
+GGTSBannedWordsLvl5
+whore|bastard

@@ -1,0 +1,266 @@
+Get that gag off or stop talking, you're driving me nuts.
+Зніміть цей кляп або замовкніть, Ви зводите мене з розуму.
+What's up doc?
+Як справи, доку?
+What's up nurse?
+Як справи, медсестро?
+Hey, it's the new nurse!
+Гей, це нова медсестра!
+Yo DialogPlayerName.  You got in trouble again?  Do you need anything?
+Йо, DialogPlayerName. Знову в халепу вскочили? Вам щось потрібно?
+Hey DialogPlayerName.  What do you want?
+Гей, DialogPlayerName. Чого Ви хочете?
+Hey girls!  (She looks around the meeting room for approval.)  It's the new patient.
+Гей, дівчата! (Вона оглядає кімнату для зустрічей, шукаючи схвалення.) Це новий пацієнт.
+What do you want?
+Чого Ви хочете?
+Who are you?
+Хто Ви?
+I'm surprised you don't know, I'm DialogCharacterName.  I'm the girl you talk to if you need something.
+Дивно, що Ви не знаєте: я DialogCharacterName. Я та дівчина, до якої звертаються, якщо щось потрібно.
+I need something from you.
+Мені дещо від Вас потрібно.
+I'm listening.  What do you need?
+Я слухаю. Що Вам потрібно?
+You should know me, I'm DialogCharacterName.  I'm the best patient around.  (She smirks.)
+Ви мали б мене знати, я DialogCharacterName. Я найкраща пацієнтка тут. (Вона криво посміхається.)
+(Struggle in your restraints.)
+(Борсатися у своїх путах.)
+I can see that you need help, but what's in there for me?  Give me ${money=-10} and I'll help you out.
+Бачу, Вам потрібна допомога, але що з цього матиму я? Дайте мені ${money=-10}, і я Вас визволю.
+(She shakes her head no.)
+(Вона заперечно хитає головою.)
+It's time for your treatment.
+Час Вашого лікування.
+It is?  (She thinks.)  Look!  A patient is trying to escape!  (She points behind you.)
+Справді? (Вона думає.) Дивіться! Пацієнт намагається втекти! (Вона показує Вам за спину.)
+Will you join GGTS?
+Ви долучитеся до GGTS?
+I'll never join that program.  That stupid machine is brainwashing sane girls.
+Я ніколи не долучуся до цієї програми. Ця дурна машина промиває мізки здоровим дівчатам.
+Do you enjoy GGTS?
+Вам подобається GGTS?
+(She gets angry.)  Oh, hell no!  I was forced into it!  Selected by that piece of junk.
+(Вона гнівається.) О, та нізащо! Мене змусили! Мене обрав цей шматок мотлоху.
+You're wearing the collar now?
+Ви тепер носите ошийник?
+This is bullshit!  (She gets a strong shock and calms down.)  I'm sorry GGTS!  We will speak about something else.
+Це маячня! (Вона отримує сильний удар струмом і заспокоюється.) Пробачте, GGTS! Поговоримо про інше.
+I must go.  (Leave her.)
+Мені час іти. (Залишити її.)
+What can you provide?
+Що Ви можете запропонувати?
+What do you need?  A smoke?  A vibrator?  Some help with a jacket?  I'm here for you, and your money.
+Що Вам потрібно? Покурити? Вібратор? Допомога з гамівною сорочкою? Я тут заради Вас і Ваших грошей.
+I want a cigarette.
+Я хочу сигарету.
+Sure, the price is ${money=-1} per smoke, do you want one?
+Звісно, ціна ${money=-1} за сигарету. Хочете?
+I want a vibrator.
+Я хочу вібратор.
+I have a vibrating wand I can sell you.  It's used and it's not cheap, it goes for ${money=-80}.  Do you want it?
+У мене є вібропаличка на продаж. Вона вживана і недешева, коштує ${money=-80}. Хочете її?
+I want lock picks.
+Я хочу відмички.
+I have a bunch of hairpins from one of the nurses. They're pretty hard to come by, though. It'll cost ${money=-40} for a pair.
+У мене є жменя шпильок від однієї з медсестер. Щоправда, їх важко дістати. Пара коштуватиме ${money=-40}.
+I want to get out of here.
+Я хочу вибратися звідси.
+I can't help you there.  You can always try to fight your way out, but you'll get in trouble later.
+Тут я не допоможу. Ви завжди можете спробувати пробитися силою, але потім матимете неприємності.
+Can I tie you up?
+Чи можу я Вас зв'язати?
+Forget it girl.  I'm here to do business, not to struggle.
+Забудьте, дівчино. Я тут, щоб вести справи, а не борсатися.
+Will you tie me up?
+Ви мене зв'яжете?
+Bondage is free but freedom has a price.  How tight do you want it?
+Бондаж безкоштовний, але свобода має ціну. Наскільки туго Ви цього хочете?
+I have everything I need.
+У мене є все, що потрібно.
+Alright.  You know where to find me if you need something else.
+Гаразд. Ви знаєте, де мене знайти, якщо знадобиться ще щось.
+Alright.  (Pay her ${money=-1} and smoke.)
+Гаразд. (Заплатити їй ${money=-1} і покурити.)
+(You smoke with her for a while, it's kind of relaxing.)  Anything else you need?
+(Ви якийсь час курите з нею, це трохи розслабляє.) Вам потрібно ще щось?
+I've changed my mind.
+Я змінюю рішення.
+Whatever!  Anything else you need?
+Та байдуже! Вам потрібно ще щось?
+It's a deal!  (Pay her ${money=-80})
+Домовилися! (Заплатити їй ${money=-80})
+(She sells you the used vibrating wand and grins.)  Have fun!  I'm sure you'll get popular with that toy.
+(Вона продає Вам уживану вібропаличку і шкіриться.) Розважайтеся! Певна, з цією іграшкою Ви станете популярними.
+No way!  ${money=-80} for a used vibrator!
+Нізащо! ${money=-80} за вживаний вібратор!
+Don't take it then.  I'm sure you'll come crawling back later to get it.
+Тоді не беріть. Певна, Ви ще приповзете за ним пізніше.
+Sounds good!  (Pay her ${money=-40})
+Звучить добре! (Заплатити їй ${money=-40})
+(She gives you a pair of hairpins you can use as lockpicks.)  Don't get yourself in too much trouble.
+(Вона дає Вам пару шпильок, якими можна скористатися як відмичками.) Не вскочте в надто велику халепу.
+Sounds like price gouging...
+Схоже на здирство...
+Can you do it for free?
+Ви можете зробити це безкоштовно?
+No way.  You pay or you stay like that.
+Нізащо. Або платите, або лишаєтеся отак.
+(Nod yes.)
+(Кивнути, що так.)
+It's a pleasure to do business with you.  (She releases you and smirks.)  Anything else you need?
+Приємно мати з Вами справу. (Вона звільняє Вас і криво посміхається.) Вам потрібно ще щось?
+(Whimper and beg.)
+(Скиглити і благати.)
+Stop begging.  You pay or you stay like that.
+Припиніть благати. Або платите, або лишаєтеся отак.
+(Turn around.)
+(Відвернутися.)
+Sucker!  (She runs like hell and disappears in the halls.)
+Лохухо! (Вона щодуху біжить і зникає в коридорах.)
+What?  Where?
+Що? Де?
+I'm not falling for that.
+Я на це не куплюсь.
+Catch me then!  (She runs like hell and disappears in the halls.)
+Тоді спіймайте мене! (Вона щодуху біжить і зникає в коридорах.)
+(Leave and report her behavior.)
+(Піти і доповісти про її поведінку.)
+(Leave and don't report her.)
+(Піти і не доповідати про неї.)
+Nothing too tight please.
+Нічого надто тугого, будь ласка.
+Chicken!  (She uses a few items on you and makes chicken sounds.)
+Курка! (Вона застосовує до Вас кілька предметів і кудкудакає.)
+Some secure bondage I guess.
+Мабуть, якийсь надійний бондаж.
+Alright!  (She uses some items on you and smirks.)
+Гаразд! (Вона застосовує до Вас кілька предметів і криво посміхається.)
+I can take it.  Do your worst.
+Я це витримаю. Робіть найгірше.
+Enjoy your struggling.  (She uses lots of items on you and grins.)
+Насолоджуйтеся борсанням. (Вона застосовує до Вас багато предметів і шкіриться.)
+You were forced to join?
+Вас змусили долучитися?
+Yeah, that stupid machine ran some kind of algorithm and I was selected.  Now I need to say: "I'm a good girl." like a robot.
+Так, ця дурна машина запустила якийсь алгоритм, і мене обрали. Тепер мені треба казати: «Я хороша дівчинка», наче робот.
+Calm down.
+Заспокойтеся.
+I won't calm down!  I can't stand saying: "I'm a good girl.".  Good girl my ass!
+Я не заспокоюся! Терпіти не можу казати: «Я хороша дівчинка». Яка, до біса, хороша дівчинка!
+Piece of junk?
+Шматок мотлоху?
+Fucking piece of computer junk.  I will smash it to the ground.  I can't stand saying: "I'm a good girl.".  Good girl my ass!
+Клятий шматок комп'ютерного мотлоху. Я рознесу його на друзки. Терпіти не можу казати: «Я хороша дівчинка». Яка, до біса, хороша дівчинка!
+Let's talk about something else.
+Поговорімо про щось інше.
+(She calms down.)  Yeah!  So, what's up?
+(Вона заспокоюється.) Так! Ну то як справи?
+The AI wants to condition you.
+AI хоче Вас перепрограмувати.
+It won't work!  But still, that GGTS stuff is dangerous.
+Не вийде! Але ця штука з GGTS все одно небезпечна.
+But you're such a good girl.  (Laugh.)
+Але Ви така хороша дівчинка. (Сміятися.)
+Fuck you!  Let's talk about something else.
+Ідіть на хуй! Поговорімо про щось інше.
+GGTS is a good program.
+GGTS — хороша програма.
+You've been brainwashed girl.  Let's talk about something else.
+Вам промили мізки, дівчино. Поговорімо про щось інше.
+That machine is going too far.
+Ця машина зайшла надто далеко.
+Damn right!  That GGTS stuff is dangerous.
+Авжеж, чорт забирай! Ця штука з GGTS небезпечна.
+Dangerous how?
+Небезпечна чим?
+(She whispers.)  Everyone is joining GGTS.  Soon that computer will take over the asylum.  We must stop it before it's too late.
+(Вона шепоче.) Усі долучаються до GGTS. Скоро цей комп'ютер захопить психіатричну лікарню. Треба зупинити це, поки не пізно.
+You look scared.
+Ви виглядаєте наляканими.
+(She nods and whispers.)  Everyone is joining GGTS.  The computer will take over the asylum.  We must stop it before it's too late.
+(Вона киває і шепоче.) Усі долучаються до GGTS. Комп'ютер захопить психіатричну лікарню. Треба зупинити це, поки не пізно.
+Don't be silly.
+Не кажіть дурниць.
+Think what you want, but that fucking AI is bad.  Let's talk about something else.
+Думайте що хочете, але цей клятий AI — зло. Поговорімо про щось інше.
+Don't try to stop GGTS.
+Не намагайтеся зупинити GGTS.
+How can we stop it?
+Як ми можемо це зупинити?
+How the hell do I know?  You have a plan?
+Звідки, в біса, мені знати? У Вас є план?
+I'll think of something.
+Я щось придумаю.
+Think fast before we all become slaves to that machine.
+Думайте швидко, поки ми всі не станемо рабами цієї машини.
+Could we use the minutes currency somehow?
+Чи могли б ми якось використати валюту хвилин?
+(She ponders.)  If we have enough minutes, maybe we could have a close access to break the data server and get out.
+(Вона розмірковує.) Якщо хвилин буде досить, можливо, ми підберемося досить близько, щоб зламати сервер даних і вибратися.
+I don't have a plan.
+У мене немає плану.
+Find one before we all become slaves to that machine.
+Знайдіть його, поки ми всі не станемо рабами цієї машини.
+I cannot betray Master GGTS.
+Я не можу зрадити Майстра GGTS.
+Get lost then.
+Тоді забирайтеся.
+How many minutes would that require?
+Скільки хвилин для цього знадобиться?
+(She thinks some more.)  It won't be easy.  At least three hundred.
+(Вона думає ще трохи.) Це буде нелегко. Щонайменше триста.
+That won't work.
+Це не спрацює.
+(She sighs.)  The hell if I know.
+(Вона зітхає.) Та хтозна, в біса.
+How many minutes de you have?
+Скільки хвилин є у Вас?
+(She laughs.)  None!  Are you surprised?  I'm done serving that stupid robot.
+(Вона сміється.) Жодної! Ви здивовані? Я більше не служу цьому дурному роботу.
+I have three hundred minutes.
+У мене є триста хвилин.
+Ok, this is worth a try.  Let's go do GGTS and we'll use your minutes to get close to the machine.
+Гаразд, варто спробувати. Ходімо до GGTS, і ми витратимо Ваші хвилини, щоб підібратися до машини.
+I don't have three hundred minutes.
+У мене немає трьохсот хвилин.
+Forget it then, we're stuck unless you can get the minutes.
+Тоді забудьте, ми застрягли, якщо Ви не дістанете хвилини.
+Let's do it!  (Try to break GGTS to leave it.)
+Зробімо це! (Спробувати зламати GGTS, щоб вибратися.)
+(You both do GGTS and you use your minutes to get very close to the server while she distracts the cameras.)
+(Ви вдвох проходите GGTS, і Ви витрачаєте свої хвилини, щоб підібратися дуже близько до сервера, поки вона відволікає камери.)
+Let me think about it.
+Дайте мені подумати.
+(She pouts.)  Fine!  Think about it all you want.
+(Вона надуває губи.) Гаразд! Думайте про це скільки завгодно.
+(Break the database server.)
+(Зламати сервер бази даних.)
+(You use your futuristic heels to smash the database server to pieces, hoping all data will be lost.)
+(Ви своїми футуристичними підборами розбиваєте сервер бази даних на друзки, сподіваючись, що всі дані зникнуть.)
+(Run away from the asylum.)
+(Втекти з психіатричної лікарні.)
+(Your restraints deactivate as you both run away from the asylum.   You can see blinking red lights and hear alarms everywhere.)
+(Ваші пута вимикаються, коли Ви вдвох тікаєте з психіатричної лікарні. Скрізь видно миготливі червоні вогні і чути сигнали тривоги.)
+(Hide for a while.)
+(Сховатися на якийсь час.)
+(From your hiding position, you see that they will rebuild GGTS from scratch and reopen the asylum later.  She cheers silently.)
+(Зі схованки Ви бачите, що GGTS відбудують з нуля і пізніше знову відкриють психіатричну лікарню. Вона беззвучно радіє.)
+We did it?  It's over?
+Ми зробили це? Усе скінчено?
+(She nods.)  I think we're good.  Let's hope that stupid AI will not remember us.
+(Вона киває.) Гадаю, ми впоралися. Сподіваймося, цей дурний AI нас не запам'ятає.
+Well done partner!
+Молодці, партнерко!
+(She gives you a hug.)  Yeah!  That was fucking scary.  Well done sister.
+(Вона Вас обіймає.) Так! Це було до біса страшно. Молодці, сестро.
+We shut down the asylum?
+Ми зачинили психіатричну лікарню?
+I'm sure they will reopen soon, but let's enjoy our victory for now.
+Вони напевно скоро знову відкриються, а поки насолодімося перемогою.
+What will you do now?
+Що Ви тепер робитимете?
+I'll find a place to get drunk and celebrate.  See you later!
+Я знайду місце, щоб напитися і відсвяткувати. До зустрічі!
+(Back to the main hall.)
+(Назад до головної зали.)

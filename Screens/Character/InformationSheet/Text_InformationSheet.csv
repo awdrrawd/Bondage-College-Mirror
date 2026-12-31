@@ -3,8 +3,8 @@ Nickname,Also known as
 Title,Title:
 Pronouns,Pronouns:
 MemberNumber,Member Number:
-NoMemberNumber,—
-Relationships,Significant others
+NoMemberNumber,-
+Relationships,Lovers
 YourRelations,Your relations
 Lover,Lover:
 Owner,Owner
@@ -41,7 +41,7 @@ ReputationHouseVinculaPositive,House Vincula
 ReputationHouseAmplectorPositive,House Amplector
 ReputationHouseCorporisPositive,House Corporis
 DifficultyTitle,difficulty
-DifficultyDaysTillCanChange, — Can change again in NumberOfDays day(s)
+DifficultyDaysTillCanChange, - Can change again in NumberOfDays day(s)
 DifficultyLevel0,Roleplay
 DifficultyLevel1,Regular
 DifficultyLevel2,Hardcore

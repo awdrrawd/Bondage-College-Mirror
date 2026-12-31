@@ -24,3 +24,79 @@ TypeSubmissive
 Сабмісив
 TypeFriend
 Друг
+MemberName
+Ім'я
+MemberNickname
+Псевдонім
+ChatRoomType
+Тип кімнати
+ChatRoomMemberCount
+Розмір кімнати
+RelationType
+Тип стосунків
+ActionRead
+Прочитати гудок
+ActionActions
+Дії
+ActionsNone
+Немає доступних дій
+AutoRefresh
+Автооновлення кожні 30 секунд
+ResetSorting
+Скинути сортування
+Exit
+Вийти
+PrevMode
+Попередній режим
+NextMode
+Наступний режим
+TypePending
+Запит у друзі...
+TypeFemale
+Кімната лише для жінок
+TypeMale
+Кімната лише для чоловіків
+TypeMixed
+Змішана кімната
+TypeAsylum
+Кімната дурки
+TypePrivate
+Приватна кімната
+AddFriends
+Додати друзів
+AddFriendsPrompt
+Додати друзів (номери учасників через кому)
+AddFriendsError
+Не вказано жодного дійсного номера учасника.
+AddFriendsSuccess
+Додано друзів з номерами: $addedMembers.
+AddFriendsNoNewFriends
+Нових друзів не додано.
+ConfirmDelete
+Видалити $memberName ($memberNumber)?
+Unknown
+Невідомо
+ScrollToBottom
+Прокрутити вниз
+IncludeRoom
+Вказати назву кімнати
+NewMessages
+Нові повідомлення
+Reply
+Відповісти
+Copy
+Копіювати
+CopyDone
+Повідомлення скопійовано до буфера обміну
+CopyFailed
+Не вдалося скопіювати повідомлення до буфера обміну
+React
+Додати реакцію
+ReplyTo
+Відповісти $memberName
+CancelReply
+Скасувати відповідь
+ReactionPickerTitle
+Оберіть реакцію
+ReplyTapScroll
+Перейти до цитованого повідомлення

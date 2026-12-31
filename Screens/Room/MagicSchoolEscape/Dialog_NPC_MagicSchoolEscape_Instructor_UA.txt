@@ -1,0 +1,96 @@
+(She looks at your gag and smiles.)  You'll need to find a spell to remove that gag.
+(Вона дивиться на Ваш кляп і усміхається.) Вам треба знайти заклинання, щоб зняти цей кляп.
+(She congratulates you.)  Well done!  You're a true escape artist.  Here's your salary.  (She gives you $MoneyAmount.)
+(Вона Вас вітає.) Молодець! Ви справжня майстриня втеч. Ось Ваша платня. (Вона дає Вам $MoneyAmount.)
+(She releases you.)  I'm sorry you've failed.  I hope you will try again.
+(Вона Вас звільняє.) Шкода, що Ви провалилися. Сподіваюся, Ви спробуєте ще.
+Hello!  Are you ready to try a magical escape challenge?
+Вітаю! Готові спробувати магічне випробування на втечу?
+Who are you?
+Хто Ви?
+I'm grey witch DialogCharacterName, challenger of wizards.
+Я сіра відьма DialogCharacterName, суперниця чарівниць.
+What is this place?
+Що це за місце?
+You're in the escape challenge oubliette.  We prepare escape challenges and magic puzzles for kinky sorcerers.
+Ви в ублієті випробування на втечу. Ми готуємо випробування на втечу і магічні головоломки для розпусних чаклунок.
+Tell me about the challenge.
+Розкажіть про випробування.
+(She nods.)  What would you like to know?
+(Вона киває.) Що бажаєте знати?
+I'd like to do an escape challenge.
+Я хотіла б пройти випробування на втечу.
+Perfect!  What kind of challenge will you try?
+Ідеально! Яке випробування спробуєте?
+I need to go.  (Leave her.)
+Мені треба йти. (Залишити її.)
+How does it work?
+Як це працює?
+First, we restrain you from head to toe and lock you up in the oubliette.  Then you try to escape using magic.
+Спершу ми зв'язуємо Вас з голови до п'ят і замикаємо в ублієті. Тоді Ви намагаєтеся втекти за допомогою магії.
+How do I escape from bondage?
+Як мені вирватися з бондажу?
+Your first spell is to remove your gag, then free your arms and legs.  The last spell is to unlock the door.
+Перше заклинання знімає Ваш кляп, потім звільняє руки й ноги. Останнє заклинання відмикає двері.
+What if I fail my spell?
+Що, якщо я провалю заклинання?
+If you fail your spell, it might backfire on you and strip you down.  You can try to cast it again afterward.
+Якщо провалите заклинання, воно може вдарити у відповідь і роздягнути Вас. Після того можете спробувати накласти його знову.
+Is there a reward for escaping?
+Чи є винагорода за втечу?
+It's a race against the clock.  The faster you escape, the higher the salary.  Your attempt will certainly please our customers.
+Це перегони з годинником. Що швидше Ви втечете, то вища платня. Ваша спроба напевне потішить наших відвідувачок.
+That's all I wanted to know.
+Це все, що я хотіла знати.
+(She smiles.)  Are you ready to try a magical escape challenge then?
+(Вона усміхається.) Тоді Ви готові спробувати магічне випробування на втечу?
+An easy one please.
+Легке, будь ласка.
+(She nods.)  You'll have 2 minutes to escape.  Are you ready to begin?  (She opens a box of bondage gear.)
+(Вона киває.) У Вас буде 2 хвилини на втечу. Готові почати? (Вона відкриває ящик зі спорядженням для бондажу.)
+A regular one I guess.
+Звичайне, гадаю.
+(She smiles.)  You'll have 80 seconds to escape.  Are you ready to begin?  (She opens a box of bondage gear.)
+(Вона усміхається.) У Вас буде 80 секунд на втечу. Готові почати? (Вона відкриває ящик зі спорядженням для бондажу.)
+Give me a true challenge.
+Дайте мені справжнє випробування.
+(She grins.)  You'll have 45 seconds to escape.  Are you ready to begin?  (She opens a box of bondage gear.)
+(Вона шкіриться.) У Вас буде 45 секунд на втечу. Готові почати? (Вона відкриває ящик зі спорядженням для бондажу.)
+Send me to magic hell.
+Пошліть мене в магічне пекло.
+(She smirks.)  You'll have 30 seconds to escape.  Are you ready to begin?  (She opens a box of bondage gear.)
+(Вона усміхається краєчком губ.) У Вас буде 30 секунд на втечу. Готові почати? (Вона відкриває ящик зі спорядженням для бондажу.)
+I'm ready!  (Start the challenge.)
+Я готова! (Почати випробування.)
+Wait!  I need more time.
+Стривайте! Мені треба більше часу.
+(She sighs.)  Is there anything else you need from me?
+(Вона зітхає.) Вам від мене ще щось потрібно?
+I can't right now.
+Зараз не можу.
+(She nods.)  No problem.  Is there anything else you need from me?
+(Вона киває.) Без проблем. Вам від мене ще щось потрібно?
+That was a fun challenge.
+Випробування було веселе.
+(She smiles.)  I'm glad you had fun.  Let me know if you want to try another challenge.
+(Вона усміхається.) Рада, що Вам сподобалося. Скажіть, якщо захочете спробувати інше випробування.
+Nothing can stop a true Domme.
+Справжню домінантку ніщо не зупинить.
+(She bows her head.)  Yes Miss.  Let me know if you want to try another challenge.
+(Вона схиляє голову.) Так, міс. Скажіть, якщо захочете спробувати інше випробування.
+A subbie needs the best escape techniques.
+Сабмісив потрібні найкращі техніки втечі.
+(She pets your head.)  Good girl.  Let me know if you want to try another challenge.
+(Вона гладить Вас по голові.) Хороша дівчина. Скажіть, якщо захочете спробувати інше випробування.
+It was kind of easy.
+Це було доволі легко.
+Try to beat your current time then.  Challenging yourself is the best way to learn.
+Тоді спробуйте побити свій теперішній час. Кидати виклик собі — найкращий спосіб навчитися.
+I got too aroused to focus.  (Blush.)
+Я надто збудилася, щоб зосередитися. (Червоніє.)
+(She pets your head.)  You did fine.  Let me know if you want to try another challenge.
+(Вона гладить Вас по голові.) Ви впоралися добре. Скажіть, якщо захочете спробувати інше випробування.
+It was too hard.
+Це було надто важко.
+Try an easier challenge or take more time to focus.  Let me know if you want to try another challenge.
+Спробуйте легше випробування або дайте собі більше часу на зосередження. Скажіть, якщо захочете спробувати інше випробування.

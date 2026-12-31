@@ -1,0 +1,28 @@
+CurrentBid
+Поточна ставка:
+HighestBidder
+Найвищий учасник торгів:
+IBid
+Я ставлю
+Nobody
+Ніхто
+Customer0
+Перший
+Customer1
+Другий
+Customer2
+Третій
+Plead
+Благати
+DoIHear
+Чи чую я
+GoingOnce
+Раз!
+GoingTwice
+Два!
+Sold
+Продано!
+Silence
+Тиша!
+Return
+Повернутися

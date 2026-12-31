@@ -8,3 +8,9 @@ LeaveSave
 Прийняти зміни
 LeaveNoSave
 Скасувати зміни
+EnterOwnersNotes
+Введіть публічні нотатки для CharacterName (не більше MAXLEN символів)
+ViewOwnersNotes
+Нотатки від OwnerName, власника CharacterName
+OwnersNotes
+Нотатки власника

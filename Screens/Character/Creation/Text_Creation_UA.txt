@@ -24,3 +24,37 @@ InfoTooLong
 Ім'я облікогово запису, персонажа або пароль не можуть бути довже ніж 20 символів.
 CharacterNamePermanent
 Ім'я персонажа є постійним і не може бути змінене. Пізніше ви зможете встановити псевдонім.
+CharacterName
+Ім'я персонажа
+AccountName
+Ім'я облікового запису
+Password
+Пароль облікового запису
+ConfirmPassword
+Підтвердьте пароль
+CharacterNameDesc
+(літери та пробіли)
+AccountNameDesc
+(літери та цифри)
+PasswordDesc
+(літери та цифри)
+ConfirmPasswordDesc
+(літери та цифри)
+Email
+Електронна пошта
+InvalidCharacters
+Недопустимі символи: $invalidCharacters
+InvalidFormat
+$inputName: невірний формат ($maxLength).\n$invalidCharacters
+Required
+$inputName: обов'язкове поле.
+TooLong
+$inputName: занадто довге значення ($maxLength).
+MaxLength
+не більше $maxLength
+MaxLengthUndefined
+максимальна довжина
+ContainsInvalidCharacters
+$inputName: містить недопустимі символи.\n$invalidCharacters
+InvalidEmail
+$inputName: невірна адреса електронної пошти.

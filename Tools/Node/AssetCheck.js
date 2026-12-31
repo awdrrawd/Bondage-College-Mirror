@@ -984,7 +984,7 @@ function testActivePose(assets, poseMap) {
 function testHasPreview(assets) {
 	for (const asset of assets) {
 		const assetPath = `${BASE_PATH}Assets/${asset.Group.Family}/${asset.DynamicGroupName}/Preview/${asset.Name}.png`;
-		if (asset.Visible && asset.Group.AllowNone && !fs.existsSync(assetPath)) {
+		if (asset.Visible && asset.Group.HasPreviewImages && !fs.existsSync(assetPath)) {
 			error(`${asset.Group.Name}:${asset.Name}: Missing preview image at "${assetPath}"`);
 		}
 	}
@@ -1811,7 +1811,7 @@ function testLayerFileStorage(assets, extendedDataRecords, poseRecord) {
 		}
 	}
 	for (const asset of assets) {
-		if (asset.Visible && asset.Group.AllowNone) {
+		if (asset.Visible && asset.Group.HasPreviewImages) {
 			const assetID = `${asset.Group.Name}/${asset.Name}`;
 			const expectedFiles = expectedFilesByAsset.get(assetID) ?? new Set();
 			expectedFiles.add(`${asset.DynamicGroupName}/Preview/${asset.Name}.png`);

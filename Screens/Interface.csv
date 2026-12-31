@@ -398,10 +398,10 @@ ReceivedBeep,Received at
 RemoveItemWithTimer,Remove item when the lock timer runs out
 Removing,Removing...
 ReputationABDL,ABDL
-ReputationAsylumNegative,Asylum — Patient
-ReputationAsylumPositive,Asylum — Nurse
-ReputationDominantNegative,D/s — Submissive
-ReputationDominantPositive,D/s — Dominant
+ReputationAsylumNegative,Asylum - Patient
+ReputationAsylumPositive,Asylum - Nurse
+ReputationDominantNegative,D/s - Submissive
+ReputationDominantPositive,D/s - Dominant
 ReputationGambling,Gambling Hall
 ReputationGaming,Dungeoneer
 ReputationKidnap,Kidnappers League

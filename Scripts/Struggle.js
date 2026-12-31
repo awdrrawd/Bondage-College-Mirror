@@ -1013,7 +1013,7 @@ function StruggleFlexibilityDraw(C) {
 	// Advance the minigame's state
 	StruggleFlexibilityProcess();
 
-	StruggleMinigameDrawCommon(-150);
+	StruggleMinigameDrawCommon(-130);
 
 	// Draw the current operation and progress
 	if (StruggleProgressAuto < 0) {

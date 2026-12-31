@@ -58,10 +58,12 @@ class NotificationEventHandler {
 	raise(data) {
 		// This is grabbed here so the debugger doesn't make it confusing since it steals focus
 		const hasFocus = document.hasFocus();
+		// Settings test is raised from a focused click, so it must still preview.
+		const notifyWhenFocused = this.eventType === NotificationEventType.TEST;
 		if (this.settings.AlertType !== NotificationAlertType.NONE) {
 			this.raisedCount++;
 
-			if (hasFocus) {
+			if (hasFocus && !notifyWhenFocused) {
 				// We don't do any kind of notification stuff when we're focused
 			}
 			else if (this.settings.AlertType === NotificationAlertType.POPUP) {
@@ -78,7 +80,7 @@ class NotificationEventHandler {
 				NotificationDrawFavicon(false);
 			}
 
-			const shouldAlarm = !hasFocus || data.alarmWhenFocused;
+			const shouldAlarm = !hasFocus || data.alarmWhenFocused || notifyWhenFocused;
 			if (shouldAlarm && this.playAudio()) {
 				AudioPlayInstantSound("Audio/BeepAlarm.mp3");
 			}

@@ -1,0 +1,186 @@
+(She laughs.)  If you play tennis like that, I'll keep the score.
+(Вона сміється.) Якщо Ви так гратимете в теніс, рахунок вестиму я.
+(She catches her breath.)  Good game!  Do you want a rematch?  I know I can do better.
+(Вона переводить подих.) Гарна гра! Хочете реванш? Я знаю, що можу краще.
+(She looks happy.)  Good game!  But you need some practice.  We can play again if you want.
+(Вона виглядає щасливою.) Гарна гра! Але Вам треба трохи потренуватися. Можемо зіграти ще, якщо хочете.
+It's nice to see you DialogPlayerName.  Would you like to play tennis with me?
+Приємно Вас бачити, DialogPlayerName. Хочете зіграти зі мною в теніс?
+Darling!  (She gives you a loving kiss on the lips.)  Would you like to play tennis with me?
+Кохана! (Вона ніжно цілує Вас у губи.) Хочете зіграти зі мною в теніс?
+Oh, it's you DialogPlayerName.  (She sighs, seeming a little heartbroken.)  Are you here to play tennis?
+О, це Ви, DialogPlayerName. (Вона зітхає, здається трохи зранена.) Ви прийшли пограти в теніс?
+(She bows respectfully.)  It's wonderful to see you Mentor.  Would you like to play tennis with me?
+(Вона шанобливо вклоняється.) Чудово бачити Вас, Наставнице. Хочете зіграти зі мною в теніс?
+(She smirks.)  My little protege is here!  Are you here to get trained at tennis?
+(Вона шкіриться.) Моя маленька протеже тут! Ви прийшли тренуватися в тенісі?
+(She frowns.)  Hello my ex-protege.  Are you here to play some tennis?
+(Вона хмуриться.) Вітаю, моя колишня протеже. Ви прийшли пограти в теніс?
+Hello there.  Would you like to play tennis with me?
+Вітаю. Хочете зіграти зі мною в теніс?
+Who are you?
+Хто Ви?
+I'm Jennifer, pleased to meet you.  I study and live here at the college.
+Я Jennifer, приємно познайомитися. Я навчаюся й живу тут, у коледжі.
+How have you been?
+Як Ваші справи?
+(She shrugs.)  Not too bad, I guess.  Nothing exciting is going on right now.
+(Вона стенає плечима.) Не так уже й погано, гадаю. Зараз нічого цікавого не відбувається.
+You're playing alone?
+Ви граєте самі?
+(She sighs.)  Yeah, I'm practicing alone today.
+(Вона зітхає.) Так, сьогодні я тренуюся сама.
+How do tennis points work?
+Як нараховуються тенісні очки?
+The first point is 15, second is 30 and third is 40.  You win if you score after 40.  There's a tie breaker if we are both at 40.
+Перше очко — 15, друге — 30, третє — 40. Ви виграєте, якщо наберете очко після 40. Якщо в обох по 40, є тай-брейк.
+We could play a tennis game.
+Ми могли б зіграти в теніс.
+Alright!  It's time for some sport.  (She starts to warm up.)
+Гаразд! Час для спорту. (Вона починає розминатися.)
+My love, I've found a wonderful club.
+Кохана, я знайшла чудовий клуб.
+A club darling?  What kind of club?
+Клуб, кохана? Що це за клуб?
+Mentor, I've found a wonderful club.
+Наставнице, я знайшла чудовий клуб.
+A club my protege?  What kind of club?
+Клуб моєї протеже? Що це за клуб?
+My girl, I've found a wonderful club.
+Моя дівчинко, я знайшла чудовий клуб.
+A club Mentor?  What kind of club?
+Клуб Наставниці? Що це за клуб?
+I need to go.  (Leave her.)
+Мені треба йти. (Залишити її.)
+An easy game ok?  (Play tennis.)
+Легка гра, гаразд? (Зіграти в теніс.)
+A game for honor?  (Play tennis.)
+Гра заради честі? (Зіграти в теніс.)
+You'll bite the dust.  (Play tennis.)
+Ви ще ковтнете пилу. (Зіграти в теніс.)
+Maybe we can play later.
+Може, зіграємо пізніше.
+Of course.  You can come back whenever you want.
+Звісно. Можете повертатися, коли забажаєте.
+It's called the Bondage Club.
+Він називається Бондаж Клуб.
+(She giggles.)  I've heard of it.  It's an adult club downtown?
+(Вона хихоче.) Я чула про нього. Це клуб для дорослих у центрі міста?
+Its a BDSM club.
+Це BDSM-клуб.
+Oh yes, I've heard of the adult club downtown.
+О так, я чула про клуб для дорослих у центрі міста.
+You should come there with me.
+Вам варто піти туди зі мною.
+(She looks intrigued.)  Sure, I'm curious to see your club.  Should we go there now?
+(Вона виглядає заінтригованою.) Звісно, мені цікаво побачити Ваш клуб. Підемо туди зараз?
+One day I will show you.
+Колись я Вам його покажу.
+Thanks, I'm curious now.  I'm not sure this is a place for me though.  Invite me over if you have room for me.
+Дякую, тепер мені цікаво. Хоча я не певна, що це місце для мене. Запросіть мене, якщо знайдеться для мене місце.
+Let's go now!  (Bring her to your room.)
+Ходімо зараз! (Відвести її до своєї кімнати.)
+Not now.
+Не зараз.
+Very well.  Would you like to play tennis with me?
+Дуже добре. Хочете зіграти зі мною в теніс?
+Another match?  Sure!
+Ще один матч? Звісно!
+That's the spirit!  I'm glad you still have some energy left.
+Ось це дух! Я рада, що у Вас ще лишилася енергія.
+That was a great game.
+Це була чудова гра.
+(She smiles.)  Yes!  I love a good challenge.  Winning or losing isn't very important.
+(Вона усміхається.) Так! Я люблю добрий виклик. Перемога чи поразка не дуже важливі.
+I love your attitude.
+Мені подобається Ваше ставлення.
+Thanks a lot!  I'm glad you came to the court today.
+Щиро дякую! Я рада, що Ви сьогодні прийшли на корт.
+You won't win with that attitude.
+З таким ставленням Ви не виграєте.
+(She sighs.)  Yes, maybe you're right.  Let's talk about something else.
+(Вона зітхає.) Так, можливо, Ви маєте рацію. Поговорімо про щось інше.
+I need to go though.
+Але мені треба йти.
+(She nods.)  Alright.  Come back whenever you want.
+(Вона киває.) Гаразд. Повертайтеся, коли забажаєте.
+We could become friends.
+Ми могли б стати друзями.
+(She seems very excited.)  Wow!  I'd love to have a fr...  I mean...  I'd love to be your friend.
+(Вона здається дуже схвильованою.) Ого! Я б дуже хотіла мати по... Я маю на увазі... Я б хотіла бути Вашою подругою.
+Alright friend!
+Гаразд, подруго!
+You're so nice.  Do you live near the campus?
+Ви така мила. Ви живете біля кампусу?
+Another game my friend?
+Ще одна гра, моя подруго?
+(She nods happily.)  Absolutely!  I want my revenge.
+(Вона радісно киває.) Авжеж! Я хочу реваншу.
+I live out of town.
+Я живу за містом.
+That's fine.  Would you like to play another match?
+Це нічого. Хочете зіграти ще один матч?
+I live with my parents.
+Я живу з батьками.
+I own a place in a club.
+У мене є місце в клубі.
+In a club?  That's very special.  What kind of club?
+У клубі? Це дуже незвично. Що це за клуб?
+It's a sex club for adults.
+Це секс-клуб для дорослих.
+(She looks baffled.)  Oh my!  Anyway.  Would you like to play another game?
+(Вона виглядає спантеличеною.) О боже! Втім. Хочете зіграти ще одну гру?
+It's hard to describe, would you like to see it?
+Це важко описати, хотіли б Ви його побачити?
+(She looks curious.)  Sure, should we go there right now?  You can tell me about it on the road.
+(Вона виглядає зацікавленою.) Звісно, підемо туди просто зараз? Можете розповісти мені про нього дорогою.
+It's a torture dungeon.
+Це катівня.
+(She looks shocked.)  Oh my!  Anyway.  Would you like to play another game?
+(Вона виглядає враженою.) О боже! Втім. Хочете зіграти ще одну гру?
+Yes, I want my revenge.
+Так, я хочу реваншу.
+No, that's enough.
+Ні, цього досить.
+Very well.  We can play later if you want.
+Дуже добре. Можемо зіграти пізніше, якщо хочете.
+Hey!  Are you up for a tennis match against me?
+Гей! Ви готові до тенісного матчу проти мене?
+I'm a student here.  Tennis is my favorite sport.  Do you want to play?
+Я тут студентка. Теніс — мій улюблений спорт. Хочете зіграти?
+I'm DialogPlayerName.
+Я DialogPlayerName.
+It's nice to meet you.  Do you want to play against me?
+Приємно познайомитися. Хочете зіграти проти мене?
+No.  I'm waiting for a challenger.
+Ні. Я чекаю на суперницю.
+Absolutely, have you played before?  I can go easy on you if you're a beginner.
+Авжеж, Ви вже грали? Можу бути з Вами м’якшою, якщо Ви лише починаєте.
+Please go easy.  (Play tennis.)
+Будь ласка, м’якше. (Зіграти в теніс.)
+Let's do a regular game.  (Play tennis.)
+Зіграймо звичайну гру. (Зіграти в теніс.)
+We can bet some money on the game.
+Можемо поставити трохи грошей на гру.
+Are you willing to bet ${money=-25} on the game?  The winner keeps everything.  I won't go easy on you.
+Ви готові поставити ${money=-25} на гру? Переможниця забирає все. Я не піддаватимуся.
+You're too poor for that.  Get ${money=-25} and we can bet it on a real tennis match.
+Ви надто бідні для цього. Здобудьте ${money=-25}, і ми поставимо їх на справжній тенісний матч.
+Sure, let me know when you're ready.
+Звісно, скажіть, коли будете готові.
+Here's ${money=-25}, you're going down.  (Play tennis.)
+Ось ${money=-25}, Вам не перемогти. (Зіграти в теніс.)
+Forget it.
+Забудьте про це.
+Chicken!
+Боягузко!
+Perfect, this time I will crush you.
+Чудово, цього разу я Вас розчавлю.
+Alright, you can come back to play anytime.
+Гаразд, можете повертатися пограти будь-коли.
+I want my revenge!
+Я хочу реваншу!
+That's the only way to get better.  Should I go easy on you?
+Це єдиний спосіб стати кращою. Мені бути з Вами м’якшою?
+That's enough.
+Цього досить.

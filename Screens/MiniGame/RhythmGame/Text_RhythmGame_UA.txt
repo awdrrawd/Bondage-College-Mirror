@@ -1,0 +1,6 @@
+AudiencePatienceLevel
+Рівень терпіння публіки
+Acc
+Точність
+Score
+Бонус

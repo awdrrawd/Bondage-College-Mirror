@@ -1,0 +1,70 @@
+PagePrev
+Переглянути попередні предмети
+PageNext
+Переглянути наступні предмети
+Exit
+Вийти
+ClothesModeClothes
+Одяг
+ClothesModeUnderwear
+Спідня білизна
+ClothesModeCosplay
+Косплей
+ClothesModeNude
+Голяка
+ExtendedItemButton
+Використати предмет
+Color
+Змінити колір предмета
+BuyModePreview
+Режим крамниці: примірка
+BuyModeSell
+Режим крамниці: продаж
+BuyModeBuy
+Режим крамниці: купівля
+InputSearch
+Фільтр за назвою предмета
+GroupSelectHeader
+Фільтр за групою предметів
+GroupSelectCollapse
+Показати фільтр груп предметів
+GroupSelectAll
+Вибрати все
+GroupSelectNone
+Зняти вибір
+LayeringButton
+Змінити нашарування предмета
+MaleOnly
+Лише для чоловіків
+FemaleOnly
+Лише для жінок
+ItemHeader00
+Примірка предметів: сторінка 0
+ItemHeader01
+Купівля предметів: сторінка 0
+ItemHeader02
+Продаж предметів: сторінка 0
+ItemHeader10
+Примірка предметів лише для жінок: сторінка 0
+ItemHeader11
+Купівля предметів лише для жінок: сторінка 0
+ItemHeader12
+Продаж предметів лише для жінок: сторінка 0
+ItemHeader20
+Примірка предметів лише для чоловіків: сторінка 0
+ItemHeader21
+Купівля предметів лише для чоловіків: сторінка 0
+ItemHeader22
+Продаж предметів лише для чоловіків: сторінка 0
+AssetGroupCategoryAppearance
+Тіло й одяг
+AssetGroupCategoryItem
+Іграшки й фіксатори
+AssetGroupCategoryScript
+Різне
+PoseSelectHeader
+Оберіть позу
+PoseSelectCollapse
+Показати меню поз
+PoseSelectReset
+Скинути позу

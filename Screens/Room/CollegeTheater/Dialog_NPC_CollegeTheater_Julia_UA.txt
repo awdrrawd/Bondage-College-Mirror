@@ -1,0 +1,524 @@
+Pupil!  This is not a silent play.  (She laughs.)
+Ученице! Це не німа вистава. (Вона сміється.)
+(A large woman greets you warmly.)  Oooooh!  Are you here to audition for the next play?
+(Огрядна жінка тепло Вас вітає.) Оооооо! Ви прийшли на прослуховування до наступної вистави?
+Who are you?
+Хто Ви?
+I'm Julia!  An art teacher is this wonderful institution.  I'm pleased to meet you pupil.
+Я Julia! Вчителька мистецтва в цьому чудовому закладі. Рада познайомитися, ученице.
+It's nice to see you again Julia.
+Приємно знову Вас бачити, Julia.
+(She gives you a warm hug.)  It's grande to see you again young pupil!
+(Вона міцно Вас обіймає.) Це grande — знову бачити Вас, юна ученице!
+Theater is for losers.
+Театр для невдах.
+No, no, no, no.  Teatro is one of the oldest and greatest form or art, it transcends time and your soul.
+Ні, ні, ні, ні. Teatro — одна з найдавніших і найвеличніших форм мистецтва, він перевершує час і Вашу душу.
+I'm not a great actor.
+Я не велика акторка.
+Practice makes perfect!  Teatro is one of the oldest and greatest form or art, it transcends time and your soul.
+Практика веде до досконалості! Teatro — одна з найдавніших і найвеличніших форм мистецтва, він перевершує час і Вашу душу.
+I would love to audition.
+Я б радо пройшла прослуховування.
+Magnifico!  Teatro is one of the oldest and greatest form or art, it transcends time and your soul.
+Magnifico! Teatro — одна з найдавніших і найвеличніших форм мистецтва, він перевершує час і Вашу душу.
+Not now, maybe later.  (Leave her.)
+Не зараз, може, пізніше. (Залишити її.)
+Young pupil!  Are you ready to try for the play?
+Юна ученице! Ви готові спробувати себе у виставі?
+I'm ready for teatro!
+Я готова до Teatro!
+Si, si , si, si!  Amaze me with your flame and presence.  And improvise!
+Si, si, si, si! Вразіть мене своїм полум'ям і присутністю. І імпровізуйте!
+Can I audition now?
+Можна пройти прослуховування зараз?
+Si, si!  Amaze me with your flame and presence.  And improvise!
+Si, si! Вразіть мене своїм полум'ям і присутністю. І імпровізуйте!
+You do the audition?
+Прослуховування проводите Ви?
+Si!  Amaze me with your flame and presence.  And improvise!
+Si! Вразіть мене своїм полум'ям і присутністю. І імпровізуйте!
+Give me a minute please.  (Leave her.)
+Дайте мені хвилинку, будь ласка. (Залишити її.)
+I don't know what to do.
+Я не знаю, що робити.
+(She analyzes you and smiles.)  You will play the sinister old witch, who desire the beauty of the fragile young maiden.
+(Вона Вас роздивляється і всміхається.) Ви гратимете зловісну стару відьму, яка прагне краси тендітної юної діви.
+Ignite me teacher!
+Запаліть мене, вчителько!
+What's my role?
+Яка моя роль?
+(She analyzes you and smiles.)  You will play the fragile young maiden, who must convince the old witch to keep her beauty.
+(Вона Вас роздивляється і всміхається.) Ви гратимете тендітну юну діву, яка має переконати стару відьму лишити їй красу.
+(She seems undecided.)  Would you prefer to play the fragile young maiden or the sinister old witch who craves her beauty?
+(Здається, вона не вирішила.) Ви б воліли зіграти тендітну юну діву чи зловісну стару відьму, яка жадає її краси?
+The sinister old witch.
+Зловісна стара відьма.
+(She smiles.)  Si!  You will play the sinister old witch, who desire the beauty of the fragile young maiden.
+(Вона всміхається.) Si! Ви гратимете зловісну стару відьму, яка прагне краси тендітної юної діви.
+The fragile young maiden.
+Тендітна юна діва.
+(She smiles.)  Si!  You will play the fragile young maiden, who must convince the old witch to keep her beauty.
+(Вона всміхається.) Si! Ви гратимете тендітну юну діву, яка має переконати стару відьму лишити їй красу.
+I'm ready for it!
+Я до цього готова!
+(She smiles as you both dress up.)  As the old witch, you can use magic powers on me the maiden.  Be creative!
+(Вона всміхається, коли ви обоє вбираєтеся.) Як стара відьма, Ви можете застосувати магічні сили до мене, діви. Будьте вигадливі!
+Alright.  Let's try that.
+Гаразд. Спробуймо.
+(She nods as you both dress up.)  As the old witch, you can use magic powers on me the maiden.  Be creative!
+(Вона киває, коли ви обоє вбираєтеся.) Як стара відьма, Ви можете застосувати магічні сили до мене, діви. Будьте вигадливі!
+You should be the ugly witch.
+Вам бути бридкою відьмою.
+(She frowns as you both dress up.)  As the old witch, you can use magic powers on me the maiden.  Be creative!
+(Вона хмуриться, коли ви обоє вбираєтеся.) Як стара відьма, Ви можете застосувати магічні сили до мене, діви. Будьте вигадливі!
+(Stay silent.)
+(Мовчати.)
+(She sighs as you both dress up.)  As the old witch, you can use magic powers on me the maiden.  Be creative!
+(Вона зітхає, коли ви обоє вбираєтеся.) Як стара відьма, Ви можете застосувати магічні сили до мене, діви. Будьте вигадливі!
+(Freeze and stay silent.)
+(Завмерти і мовчати.)
+(She whispers to be more creative and starts to act.)  A pleasant evening milady.  What brings you to my lonely cottage?
+(Вона шепоче, щоб Ви були вигадливіші, і починає грати.) Приємного вечора, міледі. Що привело Вас до моєї самотньої хатини?
+Good evening fair maiden.
+Добрий вечір, прекрасна діво.
+(She seems impressed and starts to act.)  A pleasant evening milady.  What brings you to my lonely cottage?
+(Здається, вона вражена і починає грати.) Приємного вечора, міледі. Що привело Вас до моєї самотньої хатини?
+Well...  Hello maiden.
+Ну... Вітаю, діво.
+(She nods and starts to act.)  A pleasant evening milady.  What brings you to my lonely cottage?
+(Вона киває і починає грати.) Приємного вечора, міледі. Що привело Вас до моєї самотньої хатини?
+I've been stalking you.
+Я Вас переслідувала.
+Oh!  You were the shadow in my window.  Why are you following me?
+О! Ви були тінню в моєму вікні. Чому Ви за мною йдете?
+I don't know.
+Я не знаю.
+(She frowns and continues.)  I've seen your shadow in my window, were you spying on me?
+(Вона хмуриться і продовжує.) Я бачила Вашу тінь у своєму вікні, Ви за мною шпигували?
+I've had a vision of you.
+У мене було видіння про Вас.
+(She smiles and continues.)  A vision you say...  You've been watching me?
+(Вона всміхається і продовжує.) Видіння, кажете... Ви за мною спостерігали?
+I think I'm lost.
+Здається, я заблукала.
+Lost you say?  I've seen your shadow in my window, were you spying on me?
+Заблукали, кажете? Я бачила Вашу тінь у своєму вікні, Ви за мною шпигували?
+I'm admiring your youth and vitality.
+Я захоплююся Вашою молодістю і життєвою силою.
+My youth?  Well I thank you deeply, but I have no merit on that matter.
+Моєю молодістю? Що ж, я глибоко Вам дякую, але в цьому немає моєї заслуги.
+You're cute girl.
+Ви мила дівчина.
+Thanks, but I was made like that, I have no merit.
+Дякую, але мене такою створено, у цьому немає моєї заслуги.
+Do you know that you're beautiful?
+Ви знаєте, що Ви вродлива?
+Well I thank you, but I was made like that, I have no merit.
+Що ж, дякую, але мене такою створено, у цьому немає моєї заслуги.
+I want your beauty.
+Я хочу Вашої краси.
+What do you mean milady?  I'm afraid I don't understand what you require from me.
+Що Ви маєте на увазі, міледі? Боюся, я не розумію, чого Ви від мене хочете.
+I want your youth.
+Я хочу Вашої молодості.
+I want you.
+Я хочу Вас.
+I desire what I have lost.
+Я прагну того, що втратила.
+Magic!  Remove thy clothes!
+Магія! Зніміть одяг!
+(She swiftly gets into her underwear.)  Gosh!  Where is my dress?  Was that a curse?
+(Вона швидко лишається в спідньому.) Боже! Де моя сукня? Це було прокляття?
+(Whisper to her that you do a spell to remove her clothes.)
+(Шепнути їй, що Ви накладаєте заклинання, щоб зняти з неї одяг.)
+(She reluctantly gets into her underwear.)  Gosh!  Where is my dress?  Was that a curse?
+(Вона неохоче лишається в спідньому.) Боже! Де моя сукня? Це було прокляття?
+Magic!  Make her naked!
+Магія! Зробіть її голою!
+(She swiftly gets naked.)  Gosh!  Where are my clothes?  Was that a curse?
+(Вона швидко роздягається догола.) Боже! Де мій одяг? Це було прокляття?
+(Whisper to her that you do a spell to fully strip her.)
+(Шепнути їй, що Ви накладаєте заклинання, щоб повністю її роздягнути.)
+(She reluctantly gets naked.)  Gosh!  Where are my clothes?  Was that a curse?
+(Вона неохоче роздягається догола.) Боже! Де мій одяг? Це було прокляття?
+Magic!  Remove thy dress!
+Магія! Зніміть сукню!
+(She sighs and stops the play.)  I'm sorry little pupil, this is not working.  You don't have what it takes to be in the play.
+(Вона зітхає і зупиняє виставу.) Вибачте, маленька ученице, це не працює. Вам бракує того, що треба для вистави.
+(Whisper to her that you do a spell to remove her dress.)
+(Шепнути їй, що Ви накладаєте заклинання, щоб зняти з неї сукню.)
+Uh?  What do I do now?
+Га? І що мені тепер робити?
+Shut up!
+Замовкніть!
+(She gives you a suspicious look.)  Lady, I beg and implore you not to hurt me.
+(Вона кидає на Вас підозріливий погляд.) Леді, я благаю і заклинаю Вас не кривдити мене.
+This is black magic!
+Це чорна магія!
+(She gives you a scared look.)  Lady, I beg and implore you not to hurt me.
+(Вона кидає на Вас переляканий погляд.) Леді, я благаю і заклинаю Вас не кривдити мене.
+Yes, you are cursed young one.
+Так, Ви прокляті, юна.
+(She gives you an intimidated look.)  Lady, I beg and implore you not to hurt me.
+(Вона кидає на Вас заляканий погляд.) Леді, я прошу і благаю Вас не кривдити мене.
+(Masturbate her.)
+(Мастурбувати їй.)
+(She pushes you away and stops the play.)  Pupil!  What are you doing?  I'm sorry, you cannot be in the play.
+(Вона відштовхує Вас і зупиняє виставу.) Ученице! Що Ви робите? Вибачте, Ви не можете бути у виставі.
+Maiden, thy youth will be mine.
+Діво, Ваша молодість буде моєю.
+You cannot steal my youth!  Return to your cauldron old witch!
+Вам не вкрасти моєї молодості! Повертайтеся до свого казана, стара відьмо!
+Gimme your look.
+Віддайте мені свій вигляд.
+You cannot steal my look!  Return to your cauldron old witch!
+Вам не вкрасти мого вигляду! Повертайтеся до свого казана, стара відьмо!
+I will steal your beauty.
+Я вкраду Вашу красу.
+You cannot steal my beauty!  Return to your cauldron old witch!
+Вам не вкрасти моєї краси! Повертайтеся до свого казана, стара відьмо!
+On your knees, girl.
+На коліна, дівчинко.
+Never!  (She starts to run around you, pretending to run away.)
+Ніколи! (Вона починає бігати навколо Вас, удаючи, що тікає.)
+Bow to my magic.
+Вклоніться моїй магії.
+Surrender or feel my wrath.
+Здайтеся або спізнаєте мій гнів.
+(Whisper to her that you do a rope spell.)
+(Шепнути їй, що Ви накладаєте заклинання мотузки.)
+(You pick some random theater ropes and tie her up, pretending it's magic.)  By golly!  Your wickedness knows no end!
+(Ви берете кілька випадкових театральних мотузок і зв'язуєте її, удаючи, що це магія.) Їй-богу! Вашій злобі немає кінця!
+Magika ropa!  (Pick some ropes and tie her up.)
+Magika ropa! (Взяти кілька мотузок і зв'язати її.)
+(Point at some belts to notice her you're doing magic.)
+(Вказати на кілька ременів, щоб вона помітила, що Ви творите магію.)
+(You pick some random theater belts and strap her up, pretending it's magic.)  By golly!  Your wickedness knows no end!
+(Ви берете кілька випадкових театральних ременів і затягуєте їх на ній, удаючи, що це магія.) Їй-богу! Вашій злобі немає кінця!
+Beltus magicus!  (Pick some belts and tie her up.)
+Beltus magicus! (Взяти кілька ременів і зв'язати її.)
+Magika ropa!  (Pick a rope and tie her up.)
+Magika ropa! (Взяти мотузку і зв'язати її.)
+I'm out of ideas Julia.
+У мене скінчилися ідеї, Julia.
+Struggle for me fair maiden.
+Боріться для мене, прекрасна діво.
+(She struggles playfully to get free.)  Sorceress!  You will not get away with that!
+(Вона грайливо борсається, щоб звільнитися.) Чаклунко! Вам це так не минеться!
+Savor thy beauty and youth one last time.
+Скуштуйте свою красу і молодість востаннє.
+(She struggles with fervor to get free.)  Sorceress!  You will not get away with that!
+(Вона затято борсається, щоб звільнитися.) Чаклунко! Вам це так не минеться!
+You're fucked girl.
+Вам кінець, дівчинко.
+(She barely struggles to get free.)  Sorceress!  You will not get away with that!
+(Вона ледве борсається, щоб звільнитися.) Чаклунко! Вам це так не минеться!
+Feel the power of my magic.
+Відчуйте силу моєї магії.
+(Cover her eyes with your hand.)
+(Закрити їй очі рукою.)
+(She tilts her head and still watches you.)  You fiend!  I will resist!  I will be strong!
+(Вона схиляє голову і все одно дивиться на Вас.) Потворо! Я опиратимуся! Я буду сильною!
+Close your eyes and surrender.
+Заплющте очі і здайтеся.
+(She stares defiantly at you.)  You fiend!  I will resist!  I will be strong!
+(Вона зухвало дивиться на Вас.) Потворо! Я опиратимуся! Я буду сильною!
+Shut your eyes and darkness will possess you.
+Заплющте очі, і темрява Вами оволодіє.
+Darkana!  (Dance and put a random blindfold on her.)
+Darkana! (Танцювати і надягнути їй випадкову пов'язку на очі.)
+(You pick a theater blindfold and put it on her while doing a magical dance.)  No!  I beg you!  Noooo!
+(Ви берете театральну пов'язку і надягаєте її, виконуючи магічний танець.) Ні! Я Вас благаю! Ніііі!
+Darkana!  (Dance and blindfold her with a piece of cloth.)
+Darkana! (Танцювати і зав'язати їй очі шматком тканини.)
+(You blindfold her with a piece of cloth while doing a magical dance.)  No!  I beg you!  Noooo!
+(Ви зав'язуєте їй очі шматком тканини, виконуючи магічний танець.) Ні! Я Вас благаю! Ніііі!
+(Give her a French kiss.)
+(Подарувати їй французький поцілунок.)
+(She grumbles and stops the play.)  I'm sorry little pupil, this is not appropriated.  You don't have what it takes to be in the play.
+(Вона бурчить і зупиняє виставу.) Вибачте, маленька ученице, це недоречно. Вам бракує того, що треба для вистави.
+(Blindfold her with a leather blindfold.)
+(Зав'язати їй очі шкіряною пов'язкою.)
+(You pick a theater blindfold and put it on her.)  No!  I beg you!
+(Ви берете театральну пов'язку і надягаєте її.) Ні! Я Вас благаю!
+(Blindfold her with a piece of cloth.)
+(Зав'язати їй очі шматком тканини.)
+(You blindfold her with a piece of cloth.)  No!  I beg you!
+(Ви зав'язуєте їй очі шматком тканини.) Ні! Я Вас благаю!
+(Stop acting.)  And now what?
+(Припинити грати.) І що тепер?
+(She stops the play.)  Nice try little pupil.  But you're not exactly who I'm looking for.  It's time to release me.
+(Вона зупиняє виставу.) Гарна спроба, маленька ученице. Але Ви не зовсім та, кого я шукаю. Час мене звільнити.
+Muahahaha!  (Dance and chant a youth ritual.)
+Муахахаха! (Танцювати і наспівувати ритуал молодості.)
+(She jumps on joy in her bondage.)  Bravo!  Magnifico!  You are a wonderful actress!
+(Вона підстрибує від радості у своєму бондажі.) Браво! Magnifico! Ви чудова акторка!
+(Check in her purse.)
+(Зазирнути в її сумочку.)
+(Since she's blindfolded, she cannot see you searching in her purse.  You find a teacher lounge key in it.)
+(Оскільки їй зав'язані очі, вона не бачить, як Ви риєтеся в її сумочці. Ви знаходите там ключ від учительської.)
+(Since she's blindfolded, she cannot see you searching in her purse.  You don't find anything interesting in it.)
+(Оскільки їй зав'язані очі, вона не бачить, як Ви риєтеся в її сумочці. Ви не знаходите там нічого цікавого.)
+Thanks a lot.
+Щиро дякую.
+You get the role little pupil, you're excellent.  Where did you learn to act like that?
+Роль Ваша, маленька ученице, Ви чудові. Де Ви навчилися так грати?
+Do I get the role?
+Я отримаю роль?
+Si!  You were excellent.  Where did you learn to act like that?
+Si! Ви були чудові. Де Ви навчилися так грати?
+In a club downtown.
+У клубі в центрі.
+A club where I could meet artists?  An acting club?  An impro club?
+Клуб, де я могла б зустріти мисткинь? Акторський клуб? Клуб імпровізації?
+I've had great teachers.
+У мене були чудові вчительки.
+I would love to meet them, are they in a school in town?  Or in a theater group?
+Я б радо з ними зустрілася, вони в школі в місті? Чи в театральному гуртку?
+That's my secret.
+Це моя таємниця.
+I respect that.  Check the school board, as soon as all the actors are found, we will start repeating.
+Я це поважаю. Перевірте шкільну дошку оголошень: щойно знайдуться всі акторки, ми почнемо репетиції.
+I could bring you there.
+Я могла б відвести Вас туди.
+I would love to go there.  But there's a small problem.  (She struggles in her bondage.)
+Я б радо туди пішла. Але є маленька проблема. (Вона борсається у своєму бондажі.)
+Maybe another day.  For now, check the school board, as soon as all the actors are found, we will start repeating.
+Може, іншого дня. А поки перевірте шкільну дошку оголошень: щойно знайдуться всі акторки, ми почнемо репетиції.
+I'll tell you more another time.
+Докладніше розкажу іншим разом.
+Very well.  Check the school board, as soon as all the actors are found, we will start repeating.
+Дуже добре. Перевірте шкільну дошку оголошень: щойно знайдуться всі акторки, ми почнемо репетиції.
+That's not a problem.  I'll explain on the road.
+Це не проблема. Поясню дорогою.
+If you say so.  Let's change and let's go young pupil.
+Якщо Ви так кажете. Переодягнімося і ходімо, юна ученице.
+(Bring her to your room.)
+(Привести її до своєї кімнати.)
+(She smiles as you both dress up.)  Beware of my magical powers and be creative!
+(Вона всміхається, коли ви обоє вбираєтеся.) Стережіться моїх магічних сил і будьте вигадливі!
+(She nods as you both dress up.)  Beware of my magical powers and be creative!
+(Вона киває, коли ви обоє вбираєтеся.) Стережіться моїх магічних сил і будьте вигадливі!
+You will be great as the fat witch.
+Ви будете чудові в ролі товстої відьми.
+(She frowns as you both dress up.)  Beware of my magical powers and be creative!
+(Вона хмуриться, коли ви обоє вбираєтеся.) Стережіться моїх магічних сил і будьте вигадливі!
+(She sighs as you both dress up.)  Beware of my magical powers and be creative!
+(Вона зітхає, коли ви обоє вбираєтеся.) Стережіться моїх магічних сил і будьте вигадливі!
+What?  We start now?
+Що? Ми починаємо зараз?
+(She frowns and nods.)  Young maiden!  Are you alone in this cold night?
+(Вона хмуриться і киває.) Юна діво! Ви самі цієї холодної ночі?
+Hello old witch.
+Вітаю, стара відьмо.
+Young maiden!  Are you alone in this cold night?
+Юна діво! Ви самі цієї холодної ночі?
+What are you doing here milady?
+Що Ви тут робите, міледі?
+(She smiles and catches on.)  Young maiden!  Are you alone in this cold night?
+(Вона всміхається і підхоплює.) Юна діво! Ви самі цієї холодної ночі?
+My lovely husband will be coming back soon.
+Мій любий чоловік скоро повернеться.
+Then I must hurry.  I've seen you in my dream's young lady.
+Тоді мені треба поспішати. Я бачила Вас уві сні, панночко.
+(She sighs and continues.)  I've seen you in my dream's young lady.
+(Вона зітхає і продовжує.) Я бачила Вас уві сні, панночко.
+Yes.  Why do you ask?
+Так. Чому Ви питаєте?
+No reasons.  I've seen you in my dream's young lady.
+Без причини. Я бачила Вас уві сні, панночко.
+Naughty dreams?  (Giggle.)
+Непристойні сни? (Хихотіти.)
+In my dreams, your flesh was young, beautiful, perfect and desirable.
+У моїх снах Ваша плоть була молодою, вродливою, досконалою і бажаною.
+How is that possible?
+Як це можливо?
+Dream of something else.
+Мрійте про щось інше.
+Dreams can deceive you milady.
+Сни можуть Вас обманути, міледі.
+My flesh isn't yours to desire.
+Моя плоть не для Ваших бажань.
+(She smiles.)  It is.  Magic!  Unveil thy flesh!  (She does a magic incantation on you.)
+(Вона всміхається.) Належить. Магія! Оголіть свою плоть! (Вона накладає на Вас магічне заклинання.)
+You have wicked dreams.
+У Вас лихі сни.
+(She nods.)  Magic!  Unveil thy flesh!  (She does a magic incantation on you.)
+(Вона киває.) Магія! Оголіть свою плоть! (Вона накладає на Вас магічне заклинання.)
+Are you flirting with me?
+Ви зі мною фліртуєте?
+(She grumbles and continues.)  Magic!  Unveil thy flesh!  (She does a magic incantation on you.)
+(Вона бурчить і продовжує.) Магія! Оголіть свою плоть! (Вона накладає на Вас магічне заклинання.)
+Oh heavens!  (Act like magic is removing your dress.)
+О небеса! (Грати так, ніби магія знімає з Вас сукню.)
+(She seems impressed by your courage.)  Magnifico!  Let me inspect your young and perfect body.
+(Здається, її вразила Ваша сміливість.) Magnifico! Дозвольте оглянути Ваше молоде і досконале тіло.
+(Strip to your underwear.)
+(Роздягнутися до спідньої білизни.)
+(She watches you strip.)  Magnifico!  Let me inspect your young and perfect body.
+(Вона дивиться, як Ви роздягаєтеся.) Magnifico! Дозвольте оглянути Ваше молоде і досконале тіло.
+Oh heavens!  (Act like magic is stripping you naked.)
+О небеса! (Грати так, ніби магія роздягає Вас догола.)
+(Strip naked.)
+(Роздягнутися догола.)
+What happened to my clothes?
+Що сталося з моїм одягом?
+Your smile, your vitality, it shall be mine!
+Ваша усмішка, Ваша життєва сила — вони будуть мої!
+Gosh!  Did you curse me old lady?
+Боже! Ви мене прокляли, стара?
+(She seems impressed by your acting.)  Your smile, your vitality, it shall be mine!
+(Здається, її вразила Ваша гра.) Ваша усмішка, Ваша життєва сила — вони будуть мої!
+Enjoy the show.
+Насолоджуйтеся виставою.
+(She doesn't seem impressed by your acting.)  Your smile, your vitality, it shall be mine!
+(Здається, її не вразила Ваша гра.) Ваша усмішка, Ваша життєва сила — вони будуть мої!
+Fuck off witch!
+Відчепіться, відьмо!
+You can't do that!
+Ви не можете цього зробити!
+Oh yes, little maiden.  You will come with me, and I shall steal thy youth.
+О так, маленька діво. Ви підете зі мною, і я вкраду Вашу юність.
+Old woman, maybe we can make a deal.
+Стара, може, домовимося.
+No, precious little maiden.  You will come with me, and I shall steal thy youth.
+Ні, дорогоцінна маленька діво. Ви підете зі мною, і я вкраду Вашу юність.
+Mercy Milady!  I implore you!
+Пощади, міледі! Я Вас благаю!
+I shall never follow you!
+Я ніколи за Вами не піду!
+Oh, but you shall!  I just need to prepare you for your long trip.  Alambra Magika!  (She chants a magic spell.)
+О, але підете! Мені лише треба підготувати Вас до довгої подорожі. Alambra Magika! (Вона проказує магічне заклинання.)
+I'm not moving from here witch.
+Я звідси не зрушу, відьмо.
+Forget it lady.
+Забудьте, леді.
+(She frowns.)  A feisty one?  I just need to prepare you for your long trip.  Alambra Magika!  (She chants a magic spell.)
+(Вона хмуриться.) Норовлива? Мені лише треба підготувати Вас до довгої подорожі. Alambra Magika! (Вона проказує магічне заклинання.)
+(Lock some theater hand cuffs on yourself.)
+(Замкнути на собі театральні наручники.)
+(You pick some hand cuffs from the theater props and lock them on yourself.)  Muahahaha!  You are now my prisoner.
+(Ви берете наручники з театрального реквізиту і замикаєте їх на собі.) Муахахаха! Тепер Ви моя бранка.
+Sorcery!  (Act like magic is locking theater hand cuffs.)
+Чари! (Грати так, ніби магія замикає театральні наручники.)
+(Lock some theater leg cuffs on yourself.)
+(Замкнути на собі театральні кайданки на ноги.)
+(You pick some leg cuffs from the theater props and lock them on yourself.)  Muahahaha!  You are now my prisoner.
+(Ви берете кайданки на ноги з театрального реквізиту і замикаєте їх на собі.) Муахахаха! Тепер Ви моя бранка.
+Sorcery!  (Act like magic is locking theater leg cuffs.)
+Чари! (Грати так, ніби магія замикає театральні кайданки на ноги.)
+(Lock a theater ankle iron ball on yourself.)
+(Замкнути на собі театральну залізну кулю на щиколотку.)
+(You pick an iron ball from the theater props and lock it on yourself.)  Muahahaha!  You are now my prisoner.
+(Ви берете залізну кулю з театрального реквізиту і замикаєте її на собі.) Муахахаха! Тепер Ви моя бранка.
+Sorcery!  (Act like magic is locking an ankle iron ball.)
+Чари! (Грати так, ніби магія замикає залізну кулю на щиколотку.)
+I'm confused.  What are you doing?
+Я заплуталася. Що Ви робите?
+(Struggle a little.)
+(Трохи поборсатися.)
+Do not resist.  I will carry you to my lair in the woods.  To drain your precious youth.
+Не опирайтеся. Я віднесу Вас до свого лігва в лісі. Щоб випити Вашу дорогоцінну молодість.
+(Struggle like a mad woman.)
+(Боротися, як несамовита.)
+(Don't struggle.)
+(Не опиратися.)
+Good luck with that.
+Удачі Вам із цим.
+(She frowns.)  I don't need chance.  I need magic to turn you into a fairy.  Magika faeria!  (She chants a spell to turn you into a fairy.)
+(Вона хмуриться.) Мені не потрібна удача. Мені потрібна магія, щоб перетворити Вас на фею. Magika faeria! (Вона проказує заклинання, що перетворює Вас на фею.)
+And how will you transport me?
+І як Ви мене повезете?
+That's easy, I'll use magic to turn you into a fairy.  Magika faeria!  (She chants a spell to turn you into a fairy.)
+Це легко, я скористаюся магією, щоб перетворити Вас на фею. Magika faeria! (Вона проказує заклинання, що перетворює Вас на фею.)
+The guards will arrest you.
+Варта Вас заарештує.
+If only they could see you, I'll use magic to turn you into a fairy.  Magika faeria!  (She chants a spell to turn you into a fairy.)
+Якби ж вони могли Вас побачити, я скористаюся магією, щоб перетворити Вас на фею. Magika faeria! (Вона проказує заклинання, що перетворює Вас на фею.)
+Nooooo!  (Act like you're being changed into a fairy.)
+Нііііі! (Грати так, ніби Вас перетворюють на фею.)
+(She smiles and straps some wings on your back.)  How do you like your new form mini maiden?
+(Вона всміхається і пристібає Вам крила на спину.) Як Вам нова подоба, мінідіво?
+(Pretend that you're being changed into a fairy.)
+(Удати, що Вас перетворюють на фею.)
+(She straps some wings on your back.)  How do you like your new form mini maiden?
+(Вона пристібає Вам крила на спину.) Як Вам нова подоба, мінідіво?
+(Wait for her next line.)
+(Зачекати її наступної репліки.)
+(She frowns and straps some wings on your back.)  How do you like your new form mini maiden?
+(Вона хмуриться і пристібає Вам крила на спину.) Як Вам нова подоба, мінідіво?
+(She stops the play.)  Nice try little pupil.  But you're not exactly who I'm looking for.  I will release you.
+(Вона зупиняє виставу.) Гарна спроба, маленька ученице. Але Ви не зовсім та, кого я шукаю. Я Вас звільню.
+Oh tragedy!  I'm doomed!
+О трагедіє! Я приречена!
+(She jumps on joy.)  Bravo!  Magnifico!  You are a wonderful actress!
+(Вона підстрибує від радості.) Браво! Magnifico! Ви чудова акторка!
+I love that I can fly.  (Pretend to fly away.)
+Мені до вподоби, що я вмію літати. (Удати, що відлітаєте.)
+You're stopping the audition?
+Ви зупиняєте прослуховування?
+(She nods as you both dress up.)  You don't have what it takes for the role.  You can try again on the next play.
+(Вона киває, коли ви обоє вбираєтеся.) Вам бракує того, що треба для цієї ролі. Можете спробувати знову в наступній виставі.
+Can you give me another chance?
+Можете дати мені ще один шанс?
+(She shakes her head as you both dress up.)  I'm sorry, it wouldn't be fair to the other students.  Everyone gets one try.
+(Вона хитає головою, поки ви обоє вбираєтеся.) Вибачте, це було б нечесно щодо інших студенток. У кожної одна спроба.
+I would love to go there with you, but you cannot go out like that.
+Я б радо пішла туди з Вами, але в такому вигляді виходити не можна.
+Sorry little pupil, I cannot give you the role.  You can try again on the next play.
+Вибачте, маленька ученице, я не можу дати Вам роль. Можете спробувати знову в наступній виставі.
+Alright, take care.  (Leave her.)
+Гаразд, бережіть себе. (Залишити її.)
+Fine, get lost.  (Leave her.)
+Гаразд, провалюйте. (Залишити її.)
+Great!  See you soon.
+Чудово! До скорої зустрічі.
+(You both dress up as she smiles.)  You have lots of potential, see you soon little pupil.
+(Ви обоє вбираєтеся, і вона всміхається.) У Вас великий потенціал, до скорої зустрічі, маленька ученице.
+I'll do that.
+Я так і зроблю.
+See you soon little pupil.  If you see the next student, you can tell her to come in.
+До скорої зустрічі, маленька ученице. Якщо побачите наступну студентку, можете сказати їй зайти.
+See you soon.  (Leave her.)
+До скорого. (Залишити її.)
+Doth my queen need ministrations from this servant?
+Чи потребує моя королева послуг цієї служниці?
+(She smiles broadly) Surely your services are indeed valuable, alas, this is but a fleeting moment.
+(Вона широко всміхається.) Ваші послуги, безперечно, цінні, та, на жаль, це лише швидкоплинна мить.
+My damsel dearest, your services were most enjoyable.
+Моя найдорожча діво, Ваші послуги були надзвичайно приємні.
+(She giggles) And would I adore to serve you again, alas this is but a fleeting moment.
+(Вона хихоче.) І я б обожнювала знову Вам служити, та, на жаль, це лише швидкоплинна мить.
+I see you're running another show, can I audition?
+Бачу, у Вас нова вистава. Можна пройти прослуховування?
+Of course dear!
+Авжеж, люба!
+Maybe not. I have room at a club downtown.
+Може, й ні. У мене є кімната в клубі в центрі.
+Si! And you could continue to serve me there!
+Si! І Ви могли б далі служити мені там!
+And what a pity, but maybe we have a different story?
+Як шкода. Але, може, у нас знайдеться інша історія?
+Teatro always has more stories to tell!
+У Teatro завжди є ще історії!
+The club does not take relationships lightly.
+У клубі до стосунків ставляться серйозно.
+(She turns serious and offers you a collar) I've seen this around campus as a symbol of service, do you promise to serve me?
+(Вона стає серйозною і простягає Вам ошийник.) У кампусі я бачила це як символ служіння. Обіцяєте мені служити?
+I do, Queen. (Kneel and allow her to lock the collar.)
+Обіцяю, королево. (Стати на коліна і дозволити їй замкнути ошийник.)
+Splendid! Take me to thy domicile, servant!
+Чудово! Відведіть мене до своєї оселі, служнице!
+I cannot. Maybe we can discover another relationship?
+Не можу. Може, знайдемо інший зв'язок?
+Magnifico! How about auditioning for my new show?
+Magnifico! Як щодо прослуховування до моєї нової вистави?
+Si! And I could continue to serve you there!
+Si! І я могла б далі служити Вам там!
+(She kneels and offers you a collar) I've seen this around campus as a symbol of service, can you take me as your servant?
+(Вона стає на коліна і простягає Вам ошийник.) У кампусі я бачила це як символ служіння. Візьмете мене за свою служницю?
+I do, my girl. (Lock the collar on her.)
+Так, моя дівчинко. (Замкнути на ній ошийник.)
+Thank you Mistress! I promise to obey and serve you!
+Дякую, господине! Обіцяю слухатися і служити Вам!

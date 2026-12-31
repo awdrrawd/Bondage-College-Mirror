@@ -1,0 +1,214 @@
+You've visited some kinky rooms recently?  (She laughs.)
+Ви останнім часом заходили до якихось розпусних кімнат? (Вона сміється.)
+(She shakes her head from left to right but you're able to silence her.)
+(Вона хитає головою з боку в бік, але Вам вдається змусити її замовкнути.)
+(You remove her gag and she smiles.)  Thanks!  Do you think I should go back to work?
+(Ви виймаєте їй кляп, і вона усміхається.) Дякую! Як гадаєте, мені варто повернутися до роботи?
+(You push some earplugs into place.) How can I hear the clients now?
+(Ви вставляєте на місце кілька берушів.) Як мені тепер чути клієнтів?
+(You pull the earplugs out.) Thank you, I can hear you clearly again.
+(Ви витягуєте беруші.) Дякую, я знову добре Вас чую.
+(She doesn't resist much and allows you to restrain her.)  It will be a fun shift after all.
+(Вона не дуже опирається й дозволяє Вам себе зв'язати.) Зрештою, зміна буде весела.
+(You free her arms and she claps her hands.)  Well done!  You know your bondage.
+(Ви звільняєте їй руки, і вона плеще в долоні.) Молодець! Ви знаєтеся на бондажі.
+(you restrain her hands while she watches you.)  This is going be a very kinky shift.
+(Ви зв'язуєте їй руки, поки вона на Вас дивиться.) Це буде дуже розпусна зміна.
+(You release her hands and she nods a little.)  Thanks, you seem like you know what you're doing.
+(Ви звільняєте їй руки, і вона трохи киває.) Дякую, здається, Ви знаєте, що робите.
+(She shakes her butt as you restrain her.)  You went to the shop recently?
+(Вона виляє задом, коли Ви її зв'язуєте.) Ви нещодавно були в крамниці?
+(You release her legs as she shakes her butt again.)  Shake your booty!
+(Ви звільняєте їй ноги, коли вона знову виляє задом.) Повиляйте задом!
+(She tries to keep her balance as you restrain her feet.)  Don't worry, I won't fall.
+(Вона намагається втримати рівновагу, коли Ви зв'язуєте їй ступні.) Не хвилюйтеся, я не впаду.
+(You release her feet and she stands up.)  Any other restraints I could try?
+(Ви звільняєте їй ступні, і вона встає.) Який ще бондаж я могла б спробувати?
+(You fasten the collar around her neck.)  I'm not looking for an owner you know.
+(Ви застібаєте ошийник їй на шиї.) Я не шукаю власника, знаєте.
+(You remove the collar from her neck.)  Keep that collar, you can bring subs in your room.
+(Ви знімаєте ошийник з її шиї.) Залиште собі цей ошийник, можете приводити сабмісивів до своєї кімнати.
+(You lock the belt on her as she giggles.)  Strangely, not being able to touch is a turn on for me.
+(Ви застібаєте на ній пояс, і вона хихоче.) Як не дивно, неможливість торкатися мене збуджує.
+(You unlock the device from her waist.)  Great!  Metal detectors would have been problematic.
+(Ви знімаєте пристрій з її талії.) Чудово! Металошукачі були б проблемою.
+(You strap it on her head as she grumbles.)  I've never been a fan of these.
+(Ви застібаєте це їй на голову, а вона бурчить.) Я ніколи не була їхньою прихильницею.
+(You remove the device as she nods quickly.)  This is much better, thanks!
+(Ви знімаєте пристрій, і вона швидко киває.) Так набагато краще, дякую!
+(She whimpers as you whip her breast.)  Ow!  You won't whip a discount out of me.
+(Вона квилить, коли Ви хльоскаєте її по грудях.) Ай! Ви не виб'єте з мене знижку.
+(You swing the crop on her torso.)  That's pretty unfair, I'm only trying to do my job.
+(Ви б'єте стеком по її торсу.) Це досить несправедливо, я лише намагаюся робити свою роботу.
+(You whip her butt as she whimpers from the pain.)  Bring subs to your place and whip them, not me!
+(Ви хльоскаєте її по заду, і вона квилить від болю.) Приводьте сабмісивів до себе й хльоскайте їх, а не мене!
+(You lash the leather crop pretty hard on her.)  Oooow!  I'm glad I'm not your slave.
+(Ви досить сильно б'єте її шкіряним стеком.) Оооой! Я рада, що я не Ваша рабиня.
+Welcome to the Bondage Club private rooms.  Are you looking to rent a room?
+Ласкаво просимо до приватних кімнат Бондаж Клубу. Ви хочете зняти кімнату?
+Welcome to the Bondage Club private rooms.  Do you want to improve your room?
+Ласкаво просимо до приватних кімнат Бондаж Клубу. Ви хочете поліпшити свою кімнату?
+Hi, I'm DialogPlayerName.
+Привіт, я DialogPlayerName.
+Nice to meet you, I'm DialogCharacterName.  I manage the private room rentals and improvements.
+Приємно познайомитися, я DialogCharacterName. Я веду оренду приватних кімнат і їхнє поліпшення.
+Can you help me?
+Ви можете мені допомогти?
+No, I'm not allowed to play with customers.  And I prefer to see you like that.  (She winks.)
+Ні, мені не можна гратися з клієнтами. І я волію бачити Вас отак. (Вона підморгує.)
+I have a few questions.
+У мене є кілька питань.
+Of course.  What would you like to know?
+Звісно. Що б Ви хотіли знати?
+I'd like to rent my own room.
+Я хотіла б зняти власну кімнату.
+The rent is ${money=-250}.  Do you have enough money?
+Оренда коштує ${money=-250}. У Вас досить грошей?
+I'd like to improve my room.
+Я хотіла б поліпшити свою кімнату.
+Excellent!  The club can provide wardrobes, cages, security and expansions for private rooms.  What would you like?
+Чудово! Клуб може надати гардероби, клітки, охорону й розширення для приватних кімнат. Чого б Ви хотіли?
+Can we play some kinky games?
+Можемо пограти в якісь розпусні ігри?
+I don't have much to do and it's a quiet day.  I guess we can play.
+У мене небагато справ, і день тихий. Гадаю, можемо пограти.
+I'd love to, but I have rooms and items to rent.
+Я б радо, але в мене є кімнати й предмети для оренди.
+Let's talk later.  (Leave her.)
+Поговорімо пізніше. (Залишити її.)
+How much is a room?
+Скільки коштує кімната?
+The price for a regular room is ${money=-250}.
+Звичайна кімната коштує ${money=-250}.
+How long do I have the room for?
+Як довго кімната буде моєю?
+It's yours as long as you're a club member.
+Вона Ваша, доки Ви член клубу.
+Can I invite friends over?
+Можу я запросити друзів?
+Of course.  The room isn't huge, but it's big enough for four people.
+Звісно. Кімната не величезна, але місця вистачить на чотирьох.
+Can I make my room bigger?
+Можу я зробити свою кімнату більшою?
+Yes, you can get two room expansions.  Each of them will allow you to receive four more friends.
+Так, Ви можете отримати два розширення кімнати. Кожне дозволить приймати ще чотирьох друзів.
+What are the improvements I can get?
+Які поліпшення я можу отримати?
+Wardrobe, fancy beds, cages, security and expansions for now.  But the club is always improving, you can check again later.
+Поки що гардероб, розкішні ліжка, клітки, охорона й розширення. Але клуб увесь час поліпшується, можете зазирнути пізніше.
+That's all the questions I had.
+Це всі запитання, які в мене були.
+Alright.  What can I do for you then?
+Гаразд. Чим я тоді можу Вам допомогти?
+Can I tie you up?
+Чи можу я Вас зв'язати?
+Alright, you can use anything you want on me.  I won't complain too much.
+Гаразд, можете використати на мені все, що захочете. Я не надто скаржитимуся.
+A subbie like you?  No way!  (She grabs your arms and restrains them.)  This is much better.
+Сабмісивка як Ви? Нізащо! (Вона хапає Вас за руки й зв'язує їх.) Так набагато краще.
+Will you tie me up?
+Ви мене зв'яжете?
+Sure!  Give me your hands.  (She restrains your arms.)  Anything else I can do for you?
+Звісно! Дайте мені руки. (Вона зв'язує Вам руки.) Чим ще я можу Вам допомогти?
+Miss, I cannot tie you up.  I don't want to get in trouble with a Domme.
+Міс, я не можу Вас зв'язати. Я не хочу мати халепу з домінанткою.
+I've changed my mind.
+Я змінюю рішення.
+Here's the money. (Pay ${money=-250})
+Ось гроші. (Заплатити ${money=-250})
+Marvelous!  Here are your room keys.  (She gives you keys for your own room.)
+Чудово! Ось ключі від Вашої кімнати. (Вона дає Вам ключі від власної кімнати.)
+I don't have enough money.
+У мене бракує грошей.
+You can get work as a maid or take kidnapping bounties if you need money.
+Ви можете влаштуватися покоївкою або брати винагороди за викрадення, якщо потрібні гроші.
+Great!  This room is mine now?
+Чудово! Ця кімната тепер моя?
+Make yourself at home.  You can contact me anytime if you need improvements.
+Почувайтеся як удома. Можете зв'язатися зі мною будь-коли, якщо потрібні поліпшення.
+Thanks!  (Check your room.)
+Дякую! (Оглянути свою кімнату.)
+I would like a wardrobe.
+Я хотіла б гардероб.
+An excellent choice.  The price is ${money=-100}.  Can you afford it?
+Чудовий вибір. Ціна — ${money=-100}. Можете собі це дозволити?
+What kind of beds do you have?
+Які у Вас є ліжка?
+(She opens a catalog and shows you the beds.)  All our beds are ${money=-150}, which one would you like?
+(Вона відкриває каталог і показує Вам ліжка.) Усі наші ліжка коштують ${money=-150}, яке Ви хочете?
+I want some cages.
+Я хочу кілька кліток.
+We have a kinky tenant.  (She giggles.)  We can prepare cages for your room for ${money=-150}, do you have the funds?
+А в нас постоялиця з розпусними фантазіями! (Вона хихоче.) Ми можемо поставити клітки у Вашу кімнату за ${money=-150}, у Вас є кошти?
+I'd like to invite more people.
+Я хотіла б запрошувати більше людей.
+Of course, we can double the size of your room for ${money=-200}, do you have the funds?
+Звісно, ми можемо подвоїти площу Вашої кімнати за ${money=-200}, у Вас є кошти?
+I'd like even more space.
+Я хотіла б ще більше місця.
+(She ponders.)  It could be done, but we'll need to renovate to get you a bigger room.  Can you cover the ${money=-400} fees for it?
+(Вона розмірковує.) Це можна зробити, але доведеться зробити ремонт, щоб дати Вам більшу кімнату. Можете покрити плату ${money=-400}?
+Can I get a security service?
+Чи можу я отримати службу охорони?
+(She nods.)  Since Pandora's Box moved in town, security is a must to protect your friends.  For ${money=-200}, they will never get kidnapped again.
+(Вона киває.) Відколи Скринька Пандори переїхала до міста, охорона необхідна, щоб захистити Ваших друзів. За ${money=-200} їх більше ніколи не викрадуть.
+I want to cancel the security service.
+Я хочу скасувати службу охорони.
+Are you sure?  The ${money=-200} security fee isn't refundable.  And Pandora's Box might strike again.
+Ви певні? Плата за охорону ${money=-200} не повертається. І Скринька Пандори може вдарити знову.
+How can I use the wardrobe?
+Як мені користуватися гардеробом?
+The wardrobe allows you to sort your clothes and items.  To change from one look to another quickly.
+Гардероб дає змогу сортувати одяг і предмети. Швидко переходити від одного вигляду до іншого.
+Here's the money. (Pay ${money=-100})
+Ось гроші. (Заплатити ${money=-100})
+Wonderful!  Give us a few seconds and we'll prepare your wardrobe.
+Чудово! Дайте нам кілька секунд, і ми підготуємо Ваш гардероб.
+Why do I need cages?
+Навіщо мені клітки?
+To keep your submissives locked down of course.  You don't want to lose your properties.
+Щоб тримати Ваших сабмісивів під замком, звісно. Ви ж не хочете втратити свою власність.
+Here's the money. (Pay ${money=-150})
+Ось гроші. (Заплатити ${money=-150})
+Wonderful!  We'll move the cages in your room right now.
+Чудово! Ми зараз же перенесемо клітки до Вашої кімнати.
+How does it work?
+Як це працює?
+It's easy, just navigate to check on your friends in the expanded part of your room.  Four more friends will be able to join.
+Це просто: просто перейдіть перевірити друзів у розширеній частині Вашої кімнати. Ще четверо друзів зможуть приєднатися.
+Here's the money. (Pay ${money=-200})
+Ось гроші. (Заплатити ${money=-200})
+Wonderful!  Here are the keys for the expansion doors.  (She gives you the room expansion keys.)
+Чудово! Ось ключі від дверей розширення. (Вона дає Вам ключі від розширення кімнати.)
+Here's the money. (Pay ${money=-400})
+Ось гроші. (Заплатити ${money=-400})
+This is great!  I'll call the maintenance team right now.  (They renovate your room to give you even more space.)
+Це чудово! Я зараз же викличу ремонтну бригаду. (Вони ремонтують Вашу кімнату, щоб дати Вам ще більше місця.)
+Wonderful!  Security will start patrolling right away.  Pandora's Box will not annoy you anymore.
+Чудово! Охорона почне патрулювати негайно. Скринька Пандори більше Вас не діставатиме.
+Why do I need security?
+Навіщо мені охорона?
+Security will patrol around your room and make sure that nobody from Pandora's Box touches your friends.
+Охорона патрулюватиме навколо Вашої кімнати й стежитиме, щоб ніхто зі Скриньки Пандори не чіпав Ваших друзів.
+Can I cancel that deal later?
+Чи можу я пізніше скасувати цю угоду?
+(She nods.)  You can, but there's no refund for the ${money=-200} fee.
+(Вона киває.) Можете, але плату ${money=-200} не повертають.
+Yes, cancel the security service.
+Так, скасуйте службу охорони.
+Very well, the security team will not patrol around your room anymore.  Beware of Pandora's spies.
+Дуже добре, команда охорони більше не патрулюватиме навколо Вашої кімнати. Остерігайтеся шпигунів Скриньки Пандори.
+No, I need to think about it.
+Ні, мені треба це обміркувати.
+Can I change my bed later?
+Чи зможу я змінити ліжко пізніше?
+Of course, but you will need to pay ${money=-150} again.
+Авжеж, але Вам доведеться знову заплатити ${money=-150}.
+I'll take the white bed. (Pay ${money=-150})
+Я візьму біле ліжко. (Заплатити ${money=-150})
+Great!  We'll deliver your new bed right now.
+Чудово! Ми доставимо Ваше нове ліжко просто зараз.
+I'll take the pink bed. (Pay ${money=-150})
+Я візьму рожеве ліжко. (Заплатити ${money=-150})
+I'll take the black bed. (Pay ${money=-150})
+Я візьму чорне ліжко. (Заплатити ${money=-150})

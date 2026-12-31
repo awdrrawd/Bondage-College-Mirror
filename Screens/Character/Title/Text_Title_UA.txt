@@ -176,3 +176,65 @@ TitleAmplector
 Мудрець
 TitleCorporis
 Відьма
+SearchTitle
+Шукати титул
+Nickname
+Псевдонім
+TitleKing
+Король
+TitleQueen
+Королева
+TitleGoddess
+Богиня
+TitleGod
+Бог
+TitleFreeUse
+Вільне користування
+TitleArchbishop
+Архієпископ
+TitleBishop
+Єпископ
+TitleArchjudge
+Верховний суддя
+TitleJudge
+Суддя
+TitleChampion
+Чемпіон
+TitleMatron
+Матрона
+TitlePatriarch
+Патріарх
+TitlePrimaris
+Примаріс
+TitleAnimeGirl
+Супергероїня
+TitleAnimeBoy
+Супергерой
+TitlePuddleMaker
+Творець калюж
+TitleDiaperPrincess
+Принцеса підгузків
+TitleDiaperPrince
+Принц підгузків
+TitleDragon
+Дракон
+TitleWolf
+Вовк
+TitleMonster
+Монстр
+TitleShapeshifter
+Перевертень
+TitleVampire
+Вампір
+TitleTurtle
+Черепаха
+TitleThing
+Річ
+TitleElf
+Ельф
+TitleDrow
+Дроу
+TitlePixie
+Піксі
+TitleDominatrix
+Домінатрикс

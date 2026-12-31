@@ -1,0 +1,240 @@
+Accept
+Створіть свій предмет
+AcceptInvalid
+: предмет не вибрано
+AddProperty
+Додати/посилити ефект
+Cancel
+Скасувати
+DescriptionArousing
+Важче стримати оргазм.
+DescriptionComfy
+Комфортніше для того, хто носить.
+DescriptionDecoy
+Завжди можна вибратись.
+DescriptionDull
+Легче стримати оргазм.
+DescriptionEdging
+Не дає тому, хто носить, кінчити
+DescriptionFlexible
+Не можна витиснутись, щоб вибратись.
+DescriptionHeavy
+Сповільнює ходьбу.
+DescriptionLarge
+Важче зрозуміти мову з кляпом.
+DescriptionLight
+Пришвидшує ходьбу.
+DescriptionLoose
+Легше вибратись.
+DescriptionMalleable
+Менше часу на надягання і зняття.
+DescriptionNimble
+Не можна відстібнути, щоб вибратись.
+DescriptionNormal
+Немає особливого ефекту.
+DescriptionPainful
+Болючіше для того, хто носить.
+DescriptionPuzzling
+Важче відкрити відмичкою.
+DescriptionRigid
+Більше часу на надягання і зняття.
+DescriptionSecure
+Важче вибратись.
+DescriptionSimple
+Легше відкрити відмичкою.
+DescriptionSmall
+Легше зрозуміти мову з кляпом.
+DescriptionStrong
+Не можна вибратись грубою силою.
+DescriptionThick
+Важче бачити наскрізь.
+DescriptionThin
+Легше бачити наскрізь.
+DescriptionDeaf
+Важче чути наскрізь.
+DescriptionAudible
+Легше чути наскрізь.
+Destroy
+Знищити предмет
+Download
+Експортувати код створення
+DownloadSuccess
+Код створення скопійовано в буфер обміну
+EmptySlot
+Порожньо
+EnterColor
+Введіть або виберіть кольори
+EnterDescription
+Вигравіювати опис
+EnterDescriptionLong
+Вигравіювати розширений опис
+EnterExtendedDescription
+Дозволити довші описи (лише літери й цифри)
+EnterName
+Назва створеного предмета
+EnterPriority
+Пріоритет малювання предмета
+EnterPrivate
+Приватний (лише Ви можете ним користуватися)
+EnterTighten
+Затягнути або послабити предмет
+EnterType
+Налаштувати розширений предмет
+Exit
+Повернутися до головного залу
+FilterAsset
+Фільтр предметів
+FilterCrafts
+Фільтр створених предметів
+FilterLock
+Фільтр навісних замків
+FilterProperty
+Фільтр ефектів
+JSONCancel
+Скасувати
+JSONDescription0
+Завантажте новий інвентар створених предметів за такими кроками, замінивши {all} наявні предмети:
+JSONDescription1
+Імпортуйте файл {json} з експортованими даними створення (кнопка {download-tooltip} у головному меню створення)
+JSONDescription2
+(Необов'язково) виберіть, які саме нові створені предмети імпортувати; типово — усі
+JSONDescription3
+(Необов'язково) змініть порядок нових створених предметів, перетягуючи їх
+JSONDescriptionAll
+усі
+JSONDownload
+Завантажити всі створені предмети
+JSONError
+Помилка розбору створеного предмета
+JSONSelectNew
+Нові створені предмети (вибрати всі)
+JSONSelectOld
+Старі створені предмети (вибрати всі)
+JSONToggle
+Перемкнути текст статусу
+JSONUpload
+Імпортувати новий інвентар створення
+LabelDelete
+Видалити
+LabelReorder
+Змінити порядок
+LabelSelectCraft
+Виберіть режим створення
+LabelSlot
+Редагувати
+Layering
+Змінити розташування предмета
+ModeAcceptDelete
+Режим видалення:{br}{click} або {shift} + {click} на слоти створення, які треба видалити, а потім натисніть цю кнопку, щоб підтвердити їх {permanent} видалення
+ModeAcceptReorder
+Режим зміни порядку:{br}{click} або {shift} + {click} на слоти створення, які треба перемістити, перетягніть їх на бажане місце і натисніть цю кнопку, щоб підтвердити переміщення
+ModeAcceptSlot
+Режим редагування:{br}{click} на слот створення, щоб змінити створений предмет або, якщо слот порожній, створити новий
+ModeDeleteFail
+Не вдалося видалити жодного створеного предмета
+ModeDeleteSuccess
+Успішно видалено створених предметів: {nItems}
+ModeReorderFail
+Не вдалося змінити порядок жодного створеного предмета
+ModeReorderSuccess
+Успішно змінено порядок створених предметів: {nItems}
+MultipleProperties
+Кілька ефектів
+Next
+Наступний
+NoLock
+Без замка
+OpenColorpicker
+Відкрити палітру кольорів
+Page
+Сторінка
+Previous
+Попередній
+PropertyAudible
+Звукопідсилювальний
+PropertyArousing
+Збуджувальний
+PropertyComfy
+Зручний
+PropertyDecoy
+Муляж
+PropertyDeaf
+Оглушливий
+PropertyDull
+Матовий
+PropertyEdging
+Кант
+PropertyFlexible
+Гнучкий
+PropertyHeavy
+Сильна
+PropertyLarge
+Великий
+PropertyLight
+Легка
+PropertyLoose
+Вільно
+PropertyMalleable
+Податливий
+PropertyNimble
+Спритний
+PropertyNormal
+Звичайний
+PropertyPainful
+Болючий
+PropertyPuzzling
+Заплутаний
+PropertyRigid
+Жорсткий
+PropertySecure
+Надійний
+PropertySimple
+Простий
+PropertySmall
+Малий
+PropertyStrong
+Міцний
+PropertyThick
+Товстий
+PropertyThin
+Тонкий
+RemoveProperty
+Прибрати/послабити ефект
+Return
+Повернутися до налаштування предмета
+SelectColor
+Виберіть кольори предмета
+SelectDelete
+Видалити предмети створення: {n}
+SelectItem
+Виберіть предмет
+SelectItemSuffix
+Виберіть предмет для GroupName
+SelectLock
+Виберіть замок
+SelectName
+Налаштуйте створений предмет
+SelectPriority
+Налаштуйте пріоритет шарів
+SelectProperty
+Виберіть ефекти предмета
+SelectReorder
+Змінити порядок предметів створення: {n}
+SelectSlot
+Редагувати або створити новий предмет
+TermMouseClick
+клацніть
+TermPermanent
+остаточне
+TermShift
+Shift
+Undress
+Роздягнути персонажа в попередньому перегляді
+Upload
+Імпортувати код створення
+UploadFailure
+Не вдалося розібрати переданий код створення
+UploadPrompt
+Вставте код створення. Імпорт коду створення перезапише наявні налаштування. Ви впевнені?
+UploadSuccess
+Код створення успішно розібрано

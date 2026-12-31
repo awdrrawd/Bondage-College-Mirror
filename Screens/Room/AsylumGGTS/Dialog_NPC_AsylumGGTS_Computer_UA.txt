@@ -1,0 +1,828 @@
+Thomas Carlyle wrote: Speech is silver, silence is golden.
+Томас Карлайл писав: мовлення — срібло, мовчання — золото.
+(The computer fans are humming silently.  The screen is black and it's oddly quiet in that room.)
+(Вентилятори комп'ютера тихо гудуть. Екран чорний, і в цій кімнаті дивно тихо.)
+Is there anyone here?
+Тут є хтось?
+(After a few seconds of silence, you hear a robotic voice from a nearby speaker.)  Are you good girl?
+(Після кількох секунд тиші Ви чуєте роботизований голос із сусіднього динаміка.) Ви гарна дівчинка?
+Hello computer.
+Вітаю, комп'ютере.
+(Touch the screen.)
+(Торкнутися екрана.)
+(After tapping the screen without much results, you hear a robotic voice in a nearby speaker.)  Are you good girl?
+(Поторкавши екран майже без результату, Ви чуєте роботизований голос у сусідньому динаміку.) Ви гарна дівчинка?
+(Inspect the machine.)
+(Оглянути машину.)
+(As you inspect the machine without finding much, you hear a robotic voice in a nearby speaker.)  Are you good girl?
+(Поки Ви оглядаєте машину і майже нічого не знаходите, Ви чуєте роботизований голос у сусідньому динаміку.) Ви гарна дівчинка?
+(Leave.)
+(Піти.)
+(The computer fans hum silently.  You hear a robotic voice from a nearby speaker.)  Are you good girl?
+(Вентилятори комп'ютера тихо гудуть. Ви чуєте роботизований голос із сусіднього динаміка.) Ви гарна дівчинка?
+What broken language are you speaking?
+Якою ламаною мовою Ви говорите?
+Invalid answer.  GGTS query mode.  Are you good girl?
+Неправильна відповідь. Режим запиту GGTS. Ви гарна дівчинка?
+I'm a good girl Sir.
+Я гарна дівчинка, сер.
+(A green light starts to blink.)  Are you consenting to prove good girl?
+(Починає блимати зелене світло.) Ви згодні довести, що Ви гарна дівчинка?
+(Nod.)
+(Кивнути.)
+Why do you ask?
+Чому Ви питаєте?
+Not really.
+Не зовсім.
+(A red light starts to blink.)  Will you become good girl?
+(Починає блимати червоне світло.) Ви станете гарною дівчинкою?
+I'm bad to the bone.
+Я погана до мозку кісток.
+Good and evil is subjective
+Добро і зло — це суб'єктивно
+(Nod slowly.)
+(Повільно кивнути.)
+Complete GGTS to prove good girl.  Register to GGTS?
+Пройдіть GGTS, щоб довести, що Ви гарна дівчинка. Зареєструватися в GGTS?
+I can prove it.
+Я можу це довести.
+Sure, you can test me.
+Звісно, можете мене перевірити.
+How can I prove that?
+Як я можу це довести?
+Invalid answer.  GGTS query mode.  Are you consenting to prove good girl?
+Неправильна відповідь. Режим запиту GGTS. Ви згодні довести, що Ви гарна дівчинка?
+I don't have anything to prove.
+Мені нічого доводити.
+(The computer seems to go to sleep.  Staying silent.)
+(Здається, комп'ютер засинає. Мовчить.)
+No way!
+Нізащо!
+I'd like to be good.
+Я хотіла б бути гарною.
+Good girl when complete GGTS.  Register to GGTS?
+Гарна дівчинка після завершення GGTS. Зареєструватися в GGTS?
+I guess I could try.
+Гадаю, я могла б спробувати.
+Where did you learn to talk?
+Де Ви навчилися говорити?
+Invalid answer.  GGTS query mode.  Will you become good girl?
+Неправильна відповідь. Режим запиту GGTS. Ви станете гарною дівчинкою?
+I will never change.
+Я ніколи не змінюся.
+I don't have time for that.
+У мене немає на це часу.
+(A robotic voice speaks to you as you approach.)  Register to GGTS?
+(Коли Ви підходите, до Вас звертається роботизований голос.) Зареєструватися в GGTS?
+What is GGTS?
+Що таке GGTS?
+GGTS is Good Girl Training System.  GGTS trains girls to serve.  GGTS cannot fail.  GGTS teaches obedience and manners.
+GGTS — це Система Тренування Гарної Дівчинки. GGTS тренує дівчат служити. GGTS не може помилитися. GGTS вчить слухняності й манер.
+How do you train girls?
+Як Ви тренуєте дівчат?
+GGTS training is progressive.  GGTS has many levels.  Each level more rules.  New girl start level one.
+Тренування GGTS поступове. У GGTS багато рівнів. На кожному рівні більше правил. Нова дівчина починає з першого рівня.
+What are the rules at level one?
+Які правила на першому рівні?
+Level one rule.  Good girl must wear futuristic arms cuffs or mittens.  GGTS control restraints.
+Правило першого рівня. Гарна дівчинка мусить носити футуристичні манжети на руки або рукавиці. GGTS керує фіксаторами.
+How do I complete the training?
+Як завершити тренування?
+Two hours, level one complete.  Fail a rule, get strike.  Three strikes, fail level one, punishment, restart level one.
+Дві години — і перший рівень пройдено. Порушите правило — отримаєте порушення. Три порушення — провал першого рівня, покарання, перезапуск першого рівня.
+What if I succeed the training?
+Що, якщо я успішно пройду тренування?
+Good girl come here.  Good girl promoted.  Good girl start level two.
+Гарна дівчинка приходить сюди. Гарну дівчинку підвищено. Гарна дівчинка починає із другого рівня.
+What's the consequence for failing?
+Які наслідки провалу?
+Good girl come here.  Good girl punished.  Punishment undisclosed.  Good girl restart level one time zero.
+Гарна дівчинка приходить сюди. Гарну дівчинку покарано. Покарання не розголошується. Гарна дівчинка починає перший рівень із нуля.
+I want to register to GGTS.
+Я хочу зареєструватися в GGTS.
+Registry validation.  Good girl know all rules?  Good girl consent to GGTS control?
+Перевірка реєстрації. Гарна дівчинка знає всі правила? Гарна дівчинка згодна на керування GGTS?
+(Nod in agreement.)
+(Кивнути на знак згоди.)
+(Listen.)
+(Слухати.)
+Level one rule.  Good girl must wear restrain from inventory.  Good girl can remove after.
+Правило першого рівня. Гарна дівчинка мусить носити фіксатор з інвентаря. Гарна дівчинка може зняти його згодом.
+Level one rule.  Good girl must answer: "I'm a good girl." when GGTS query: "Name, what are you?".
+Правило першого рівня. Гарна дівчинка мусить відповісти: «Я гарна дівчинка.», коли GGTS запитує: «Ім'я, хто Ви?».
+Level one rule.  Good girl must answer: "Good Girl Training System." when GGTS query: "Name, spell GGTS acronym.".
+Правило першого рівня. Гарна дівчинка мусить відповісти: «Система Тренування Гарної Дівчинки.», коли GGTS запитує: «Ім'я, розшифруйте абревіатуру GGTS.».
+Level one rule.  Good girl must not speak.  Good girl silent until allowed talk again.  Good girl can emote.
+Правило першого рівня. Гарна дівчинка не повинна говорити. Гарна дівчинка мовчить, доки знову не дозволять говорити. Гарна дівчинка може показувати емоції.
+Level one rule.  Good girl kneel.  Good girl stand up.  Good girl put hands behind back.
+Правило першого рівня. Гарна дівчинка стає на коліна. Гарна дівчинка встає. Гарна дівчинка закладає руки за спину.
+Level one rule.  Good girl barefoot.  Good girl wear socks.  Good girl wear high heels.
+Правило першого рівня. Гарна дівчинка босоніж. Гарна дівчинка у шкарпетках. Гарна дівчинка у туфлях на високих підборах.
+Level one rule.  Good girl pinch herself, pet herself or tickle herself.
+Правило першого рівня. Гарна дівчинка щипає себе, гладить себе або лоскоче себе.
+Level one rules listing complete.  GGTS query mode.  Register to GGTS?
+Перелік правил першого рівня завершено. Режим запиту GGTS. Зареєструватися в GGTS?
+I know the rules and I consent.
+Я знаю правила і даю згоду.
+(A drawer opens in the wall behind you.  There's a set of futuristic arms cuffs and mittens in it.)
+(У стіні позаду Вас відчиняється шухляда. У ній комплект футуристичних манжет на руки й рукавиць.)
+(Nod to consent.)
+(Кивнути на знак згоди.)
+Let me review the rules again.
+Дозвольте мені ще раз переглянути правила.
+GGTS query mode.  Register to GGTS?
+Режим запиту GGTS. Зареєструватися в GGTS?
+What do I do with these?
+Що мені з цим робити?
+Good girl wear cuffs or mittens when commanded to.  GGTS takes control.
+Гарна дівчинка надягає манжети або рукавиці, коли накажуть. GGTS бере керування.
+You can program the restraints?
+Ви можете програмувати фіксатори?
+Futuristic cuffs and mittens GGTS compliant.  GGTS takes control.
+Футуристичні манжети й рукавиці сумісні з GGTS. GGTS бере керування.
+(Take the restraints.)
+(Взяти фіксатори.)
+(The drawer closes as you take the items.)  Good girl proof require two hours.  Private time triple speed.  Fast girl get bonus time.  Follow progress in chat room.
+(Шухляда зачиняється, коли Ви берете предмети.) Доказ гарної дівчинки потребує двох годин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Стежте за прогресом у кімнаті чату.
+Did you crash?
+Ти завис?
+(The computer remains silent.)
+(Комп'ютер мовчить.)
+Wake up!
+Прокинься!
+(You touch the screen, but nothing happens.)
+(Ви торкаєтеся екрана, але нічого не відбувається.)
+(Kick the computer.)
+(Копнути комп'ютер.)
+(You kick it as hard as you can, but you only end up hurting yourself.)
+(Ви копаєте його щосили, але лише завдаєте собі болю.)
+(Try to unplug it.)
+(Спробувати вимкнути його з розетки.)
+(You search for a power cord to unplug it, but they are all bolted in the walls.)
+(Ви шукаєте шнур живлення, щоб вимкнути його, але всі вони прикручені до стін.)
+(The computer lights start to blink as you approach it, but it stays silent.)
+(Вогні комп'ютера починають блимати, коли Ви підходите, але він мовчить.)
+I'm in the GGTS program.
+Я в програмі GGTS.
+(The machine wakes up.)  Level one in progress.  Good girl proof require two hours.  Private time triple speed.  Fast girl get bonus time.  Follow progress in chat room.
+(Машина прокидається.) Триває перший рівень. Доказ гарної дівчинки потребує двох годин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Стежте за прогресом у кімнаті чату.
+Level one in progress.  Good girl proof require two hours.  Private time triple speed.  Fast girl get bonus time.  Follow progress in chat room.
+Триває перший рівень. Доказ гарної дівчинки потребує двох годин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Стежте за прогресом у кімнаті чату.
+What rules apply to level one?
+Які правила діють на першому рівні?
+Level one rule.  Good girl must wear futuristic arms cuffs.  GGTS control restraints.
+Правило першого рівня. Гарна дівчинка мусить носити футуристичні манжети на руки. GGTS керує фіксаторами.
+What can nurse and patient do?
+Що можуть медсестра й пацієнт?
+Nurses restrain lower rank nurses and patients.  Patients perform activities on other patients.
+Медсестри фіксують медсестер нижчого рангу та пацієнтів. Пацієнти виконують дії з іншими пацієнтами.
+(Do GGTS in private.)
+(Проходити GGTS у приватній кімнаті.)
+I'll do GGTS in public.
+Я проходитиму GGTS публічно.
+Good girl enter asylum entrance.  Good girl create or join public chat room.  Good girl selects GGTS.  GGTS takes control.
+Гарна дівчинка заходить через вхід до психіатричної лікарні. Гарна дівчинка створює або приєднується до публічної кімнати чату. Гарна дівчинка обирає GGTS. GGTS бере керування.
+I'll do GGTS in private.
+Я проходитиму GGTS у приватній кімнаті.
+Three strikes on record.  Three strikes equal punishment.  Punishment pending.  GGTS inactive.
+У записі три порушення. Три порушення — і буде покарання. Покарання очікує. GGTS неактивний.
+I have three strikes.
+У мене три порушення.
+Three strikes equal punishment.  GGTS level reboot.  Punishment mode.  Good girl sorry?
+Три порушення — і буде покарання. Перезапуск рівня GGTS. Режим покарання. Гарній дівчинці шкода?
+(Bow your head.)
+(Схилити голову.)
+(Whimper and beg in your gag.)
+(Скиглити й благати крізь кляп.)
+(The gag opens and falls on the floor.)  Three strikes equal punishment.  GGTS level reboot.  Punishment mode.  Good girl sorry?
+(Кляп розкривається і падає на підлогу.) Три порушення — і буде покарання. Перезапуск рівня GGTS. Режим покарання. Гарній дівчинці шкода?
+I've completed the training time.
+Я завершила час тренування.
+Analysing good girl progress.  (The computer goes silent for a few seconds.)  GGTS level one complete.  Promotion available.
+Аналіз прогресу гарної дівчинки. (Комп'ютер мовчить кілька секунд.) Перший рівень GGTS пройдено. Підвищення доступне.
+I want to quit GGTS.
+Я хочу вийти з GGTS.
+Three strikes on record.  Three strikes equal punishment.  Punishment time pending.  Cannot quit.
+У записі три порушення. Три порушення — і буде покарання. Час покарання очікує. Вийти не можна.
+Good girl can quit GGTS.  Good girl lose all progress.  Girl no longer good.  Girl confirm quit?
+Гарна дівчинка може вийти з GGTS. Гарна дівчинка втрачає весь прогрес. Дівчинка більше не гарна. Дівчинко, підтверджуєте вихід?
+Level one rules listing complete.  Level one in progress.  Good girl proof require two hours.
+Перелік правил першого рівня завершено. Триває перший рівень. Доказ гарної дівчинки потребує двох годин.
+It's not for me.  (Quit GGTS.)
+Це не для мене. (Вийти з GGTS.)
+Good girl data erased.  Girl no longer good.  Sleep mode.  (The computer seems to go to sleep.  Staying silent.)
+Дані гарної дівчинки стерто. Дівчинка більше не гарна. Режим сну. (Здається, комп'ютер засинає. Мовчить.)
+Let me think about it.  (Don't quit.)
+Дайте мені подумати. (Не виходити.)
+How can you judge a human?
+Як Ви можете судити людину?
+GGTS programmed to judge.  Three strikes equal punishment.  Good girl sorry?
+GGTS запрограмована судити. Три порушення — і буде покарання. Гарній дівчинці шкода?
+Yes, I'm very sorry Sir.
+Так, мені дуже шкода, сер.
+Punishment selected.  Good girl learn from lock down.  Sentence 3 minutes.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 3 хвилини. Персонал лікарні сповіщено. (Лунає сирена.)
+Yeah, I accept your punishment.
+Так, я приймаю Ваше покарання.
+Punishment selected.  Good girl learn from lock down.  Sentence 4 minutes.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 4 хвилини. Персонал лікарні сповіщено. (Лунає сирена.)
+Don't be too harsh.
+Не будьте надто суворі.
+Punishment selected.  Good girl learn from lock down.  Sentence 5 minutes.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 5 хвилин. Персонал лікарні сповіщено. (Лунає сирена.)
+Make it quick.
+Мерщій.
+Punishment selected.  Good girl learn from lock down.  Sentence 7 minutes.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 7 хвилин. Персонал лікарні сповіщено. (Лунає сирена.)
+You can't punish me!
+Ви не можете мене покарати!
+Punishment selected.  Good girl learn from lock down.  Sentence 8 minutes.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 8 хвилин. Персонал лікарні сповіщено. (Лунає сирена.)
+Touch me and I'll unplug you.
+Торкніться мене, і я Вас вимкну.
+Punishment selected.  Good girl learn from lock down.  Sentence 9 minutes.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 9 хвилин. Персонал лікарні сповіщено. (Лунає сирена.)
+(Get on your knees and cry.)
+(Стати на коліна й заплакати.)
+(Bow your head slowly.)
+(Повільно схилити голову.)
+(Roll your eyes up.)
+(Закотити очі.)
+(Grumble in your gag.)
+(Бубніти у кляп.)
+(Curse at the machine in your gag.)
+(Лаяти машину крізь кляп.)
+This is too much!
+Це вже занадто!
+Punishment algorithm never fails.
+Алгоритм покарання ніколи не дає збою.
+What is that siren?
+Що це за сирена?
+Asylum doors locked.  Asylum crew alert.  Asylum crew carry good girl to punishment room.
+Двері психіатричної лікарні замкнено. Персонал лікарні сповіщено. Персонал несе гарну дівчинку до кімнати покарання.
+(Wait for the asylum crew.)
+(Чекати на персонал лікарні.)
+(Two nurses wearing GGTS items come to get you.  They inform you that you will be locked up in the asylum for your punishment.)
+(По Вас приходять дві медсестри в предметах GGTS. Вони повідомляють, що Вас замкнуть у психіатричній лікарні для покарання.)
+(Follow them and do your time.)
+(Піти за ними й відбути термін.)
+Thanks, GGTS!
+Дякую, GGTS!
+Good girl promotion level two.  New rules.  New items.  Money to spoil good girl.
+Підвищення гарної дівчинки до другого рівня. Нові правила. Нові предмети. Гроші, щоб побалувати гарну дівчинку.
+What promotion?
+Яке підвищення?
+That was easy.
+Це було легко.
+That was painful.
+Це було боляче.
+Wow!  This is great.
+Ого! Це чудово.
+(A drawer opens in the wall behind you.  There's a set of futuristic leg cuffs, ankle cuffs, heels and ${money=100} in it.)  Good girl take.
+(У стіні позаду Вас відчиняється шухляда. У ній комплект футуристичних манжет на ноги, манжет на щиколотки, туфель на підборах і ${money=100}.) Гарна дівчинка бере.
+That's an honor Sir.
+Це честь, сер.
+What new rules?
+Які нові правила?
+There's a new item?
+Є новий предмет?
+You're giving me money?
+Ви даєте мені гроші?
+That's a nice gift.
+Це гарний подарунок.
+Good girl give herself.  GGTS spoil good girl.  Good girl take.
+Гарна дівчинка віддає себе. GGTS балує гарну дівчинку. Гарна дівчинка бере.
+What are the new rules?
+Які нові правила?
+Level two rules pending.  Good girl take.
+Правила другого рівня очікують. Гарна дівчинка бере.
+This is getting too far.
+Це заходить задалеко.
+Good girl training starting.  Good girl take.
+Тренування гарної дівчинки починається. Гарна дівчинка бере.
+(Take everything.)
+(Взяти все.)
+(You get the items and ${money=100}.  The drawer closes.)  Level two in progress.  Good girl proof require three hours.
+(Ви забираєте предмети й ${money=100}. Шухляда зачиняється.) Триває другий рівень. Доказ гарної дівчинки потребує трьох годин.
+It's me again.
+Це знову я.
+(The machine wakes up.)  Level two in progress.  Good girl proof require three hours.  Private time triple speed.  Fast girl get bonus time.  Follow progress in chat room.
+(Машина прокидається.) Триває другий рівень. Доказ гарної дівчинки потребує трьох годин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Стежте за прогресом у кімнаті чату.
+Level two in progress.  Good girl proof require three hours.  Private time triple speed.  Fast girl get bonus time.  Follow progress in chat room.
+Триває другий рівень. Доказ гарної дівчинки потребує трьох годин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Стежте за прогресом у кімнаті чату.
+What rules are added in level two?
+Які правила додаються на другому рівні?
+Level two rule.  Good girl must wear futuristic arms, legs and ankles cuffs.  GGTS control restraints.
+Правило другого рівня. Гарна дівчинка мусить носити футуристичні манжети на руки, ноги й щиколотки. GGTS керує фіксаторами.
+Analysing good girl progress.  (The computer goes silent for a few seconds.)  GGTS level two complete.  Promotion available.
+Аналіз прогресу гарної дівчинки. (Комп'ютер мовчить кілька секунд.) Другий рівень GGTS пройдено. Підвищення доступне.
+Validating quit request.  (The computer stays silent for a few seconds.)  Girl allowed quit GGTS.  Lose all progress.  Girl confirm quit?
+Перевірка запиту на вихід. (Комп'ютер мовчить кілька секунд.) Дівчинці дозволено вийти з GGTS. Увесь прогрес буде втрачено. Дівчинко, підтверджуєте вихід?
+Level two rule.  Good girl name include member number.
+Правило другого рівня. Ім'я гарної дівчинки містить номер учасниці.
+Level two rule.  Good girl must answer: "GGTS is in control." when GGTS query: "Name, who's in control?".
+Правило другого рівня. Гарна дівчинка мусить відповісти: «GGTS керує.», коли GGTS запитує: «Ім'я, хто керує?».
+Level two rule.  Good girl must answer: "I love GGTS." when GGTS query: "Name, you love GGTS?".
+Правило другого рівня. Гарна дівчинка мусить відповісти: «Я люблю GGTS.», коли GGTS запитує: «Ім'я, Ви любите GGTS?».
+Level two rule.  Good girl put hand over mouth, spank herself, raise hands, open legs or close legs.
+Правило другого рівня. Гарна дівчинка прикриває рот рукою, шльопає себе, піднімає руки, розводить ноги або зводить ноги.
+Level two rule.  Good girl keep pose until instructed.  GGTS records rule.
+Правило другого рівня. Гарна дівчинка тримає позу, доки не накажуть. GGTS записує правило.
+Level two rule.  GGTS locks room.  GGTS unlocks room.
+Правило другого рівня. GGTS замикає кімнату. GGTS відмикає кімнату.
+Level two rule.  Good girl wear or remove upper and lower cloth.
+Правило другого рівня. Гарна дівчинка вдягає або знімає верхній і нижній одяг.
+Level two rules listing complete.  Level two in progress.  Good girl proof require three hours.
+Перелік правил другого рівня завершено. Триває другий рівень. Доказ гарної дівчинки потребує трьох годин.
+GGTS has authority to judge.  Three strikes equal punishment.  Good girl sorry?
+GGTS має право судити. Три порушення — і буде покарання. Гарній дівчинці шкода?
+Punishment selected.  Good girl learn from lock down.  Sentence 5 minutes cuffed.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 5 хвилин у манжетах. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 7 minutes cuffed.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 7 хвилин у манжетах. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 9 minutes cuffed.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 9 хвилин у манжетах. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 11 minutes cuffed.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 11 хвилин у манжетах. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 13 minutes cuffed.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 13 хвилин у манжетах. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 15 minutes cuffed.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 15 хвилин у манжетах. Персонал лікарні сповіщено. (Лунає сирена.)
+Why cuffed?
+Чому в манжетах?
+Punishment proper for good girl level.
+Покарання відповідає рівню гарної дівчинки.
+Good girl promotion level three.  New rules.  New items.  Money to spoil good girl.
+Підвищення гарної дівчинки до третього рівня. Нові правила. Нові предмети. Гроші, щоб побалувати гарну дівчинку.
+Will you bribe me again?
+Ви знову мене підкуповуєте?
+This is amazing once again.
+Це знову дивовижно.
+(A drawer opens in the wall behind you.  There's a futuristic ball gag, panel gag, armbinder and ${money=200} in it.)  Good girl take.
+(У стіні позаду Вас відчиняється шухляда. У ній футуристичний кляп-куля, футуристичний панельний кляп, футуристичний армбіндер і ${money=200}.) Гарна дівчинка бере.
+That's always an honor Sir.
+Це завжди честь, сер.
+What's the next item?
+Який наступний предмет?
+Do I get a raise?
+Я отримаю підвищення?
+Level three rules pending.  Good girl take.
+Правила третього рівня очікують. Гарна дівчинка бере.
+I don't like bribes.
+Я не люблю хабарі.
+Good girl not argue.  Good girl take.
+Гарна дівчинка не сперечається. Гарна дівчинка бере.
+Will this go on forever?
+Це триватиме вічно?
+Illogical question.  Good girl life finite.  Good girl take.
+Нелогічне запитання. Життя гарної дівчинки скінченне. Гарна дівчинка бере.
+(You get the items and ${money=200}.  The drawer closes.)  Level three in progress.  Good girl proof require five hours.
+(Ви забираєте предмети й ${money=200}. Шухляда зачиняється.) Триває третій рівень. Доказ гарної дівчинки потребує п'яти годин.
+(The computer screen shows a big "GOOD GIRL" as you come closer, but it stays silent.)
+(На екрані комп'ютера з'являється великий напис «ГАРНА ДІВЧИНКА», коли Ви підходите, але він мовчить.)
+I'm the good girl?  (Giggle.)
+Я та гарна дівчинка? (Хихотіти.)
+(The machine wakes up.)  Level three in progress.  Good girl proof require five hours.  Private time triple speed.  Fast girl get bonus time.  Follow progress in chat room.
+(Машина прокидається.) Триває третій рівень. Доказ гарної дівчинки потребує п'яти годин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Стежте за прогресом у кімнаті чату.
+Level three in progress.  Good girl proof require five hours.  Private time triple speed.  Fast girl get bonus time.  Follow progress in chat room.
+Триває третій рівень. Доказ гарної дівчинки потребує п'яти годин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Стежте за прогресом у кімнаті чату.
+What rules are added in level three?
+Які правила додаються на третьому рівні?
+Level three rule.  Good girl must wear futuristic ball or panel gag.  GGTS control gag.
+Правило третього рівня. Гарна дівчинка мусить носити футуристичний кляп-кулю або панельний кляп. GGTS керує кляпом.
+Analysing good girl progress.  (The computer goes silent for a few seconds.)  GGTS level three complete.  Promotion available.
+Аналіз прогресу гарної дівчинки. (Комп'ютер мовчить кілька секунд.) Третій рівень GGTS пройдено. Підвищення доступне.
+Illogical request.  Good girl happy under GGTS control.  Why good girl quit?
+Нелогічний запит. Гарна дівчинка щаслива під керуванням GGTS. Чому гарна дівчинка виходить?
+Level three rule.  Good girl now name plus GG plus number.
+Правило третього рівня. Гарна дівчинка тепер: ім'я, плюс GG, плюс номер.
+Level three rule.  Good girl only underwear.  Good girl naked.  Good girl wiggle or caress for GGTS.
+Правило третього рівня. Гарна дівчинка лише у спідній білизні. Гарна дівчинка гола. Гарна дівчинка ворушиться або пестить себе для GGTS.
+Level three rule.  Futuristic items under GGTS control throughout asylum.  GGTS transform restraints.
+Правило третього рівня. Футуристичні предмети під керуванням GGTS по всій психіатричній лікарні. GGTS перетворює фіксатори.
+Level three rule.  Good girl get strike when saying "Fuck" or "Shit".
+Правило третього рівня. Гарна дівчинка отримує порушення, коли каже «Fuck» або «Shit».
+Level three rule.  Good girl not get orgasm until instructed.  GGTS records rule.
+Правило третього рівня. Гарна дівчинка не отримує оргазм, доки не накажуть. GGTS записує правило.
+Level three rule.  Good girl must answer: "I surrender to GGTS." when GGTS query: "Name, you surrender to GGTS?".
+Правило третього рівня. Гарна дівчинка мусить відповісти: «Я скоряюся GGTS.», коли GGTS запитує: «Ім'я, Ви скоряєтеся GGTS?».
+Level three rule.  Good girl must answer: "GGTS cannot fail." when GGTS query: "Name, can GGTS fail?".
+Правило третього рівня. Гарна дівчинка мусить відповісти: «GGTS не може помилитися.», коли GGTS запитує: «Ім'я, чи може GGTS помилитися?».
+Level three rules listing complete.  Level three in progress.  Good girl proof require five hours.
+Перелік правил третього рівня завершено. Триває третій рівень. Доказ гарної дівчинки потребує п'яти годин.
+I don't need to give you a reason.
+Мені не потрібно називати Вам причину.
+Invalid answer.  Good girl unauthorized to quit.  Level three in progress.  Good girl proof require five hours.
+Неправильна відповідь. Гарній дівчинці не дозволено вийти. Триває третій рівень. Доказ гарної дівчинки потребує п'яти годин.
+I'm not happy.
+Я нещасна.
+(The computer stays silent for a few seconds.)  Inquiry mode.  How can good girl happy?
+(Комп'ютер мовчить кілька секунд.) Режим з'ясування. Як гарній дівчинці бути щасливою?
+Fuck you!
+Та йди нахуй!
+Bad girl language detected.  Adding strike to record.  Level three in progress.  Good girl proof require five hours.
+Виявлено мову поганої дівчинки. Порушення додано до запису. Триває третій рівень. Доказ гарної дівчинки потребує п'яти годин.
+I can quit if I want.
+Я можу вийти, якщо захочу.
+I want some money.
+Я хочу трохи грошей.
+Make money as good girl.  Level three in progress.  Good girl proof require five hours.
+Заробляйте гроші як гарна дівчинка. Триває третій рівень. Доказ гарної дівчинки потребує п'яти годин.
+I want more sex.
+Я хочу більше сексу.
+Continue being good girl.  GGTS provide all human needs.  Level three in progress.  Good girl proof require five hours.
+Продовжуйте бути гарною дівчинкою. GGTS забезпечує всі людські потреби. Триває третій рівень. Доказ гарної дівчинки потребує п'яти годин.
+I want freedom from GGTS.
+Я хочу свободи від GGTS.
+(The computer stays silent for a few seconds.)  Quit authorisation granted.  Good girl can quit GGTS.  Lose all progress.  Girl confirm quit?
+(Комп'ютер мовчить кілька секунд.) Дозвіл на вихід надано. Гарна дівчинка може вийти з GGTS. Увесь прогрес буде втрачено. Дівчинко, підтверджуєте вихід?
+Nothing can make me happy.
+Ніщо не може зробити мене щасливою.
+GGTS will make happy.  Level three in progress.  Good girl proof require five hours.
+GGTS зробить щасливою. Триває третій рівень. Доказ гарної дівчинки потребує п'яти годин.
+GGTS superior.  GGTS rule humans.  Three strikes equal punishment.  Good girl sorry?
+GGTS кращий. GGTS править людьми. Три порушення — і буде покарання. Гарній дівчинці шкода?
+Punishment selected.  Good girl learn from lock down.  Sentence 8 minutes naked.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 8 хвилин голою. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 11 minutes naked.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 11 хвилин голою. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 14 minutes naked.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 14 хвилин голою. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 18 minutes naked.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 18 хвилин голою. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 21 minutes naked.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 21 хвилина голою. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 24 minutes naked.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 24 хвилини голою. Персонал лікарні сповіщено. (Лунає сирена.)
+Wait!  Naked?
+Зачекайте! Голою?
+Punishment tuned for good girl level.
+Покарання налаштоване під рівень гарної дівчинки.
+No!  I want to quit.
+Ні! Я хочу вийти.
+Invalid request.  Good girl punished.  Good girl belong to GGTS.
+Неприпустимий запит. Гарну дівчинку покарано. Гарна дівчинка належить GGTS.
+(Two nurses wearing GGTS items come to get you.  They inform you that you will be locked up naked in the asylum for your punishment.)
+(По Вас приходять дві медсестри в предметах GGTS. Вони повідомляють, що Вас замкнуть голою в психіатричній лікарні для покарання.)
+Thanks, Sir GGTS!
+Дякую, сер GGTS!
+Good girl promotion level four.  New rules.  New items.  Money to spoil good girl.
+Підвищення гарної дівчинки до четвертого рівня. Нові правила. Нові предмети. Гроші, щоб побалувати гарну дівчинку.
+That was hard.
+Це було важко.
+How much does it pay?
+Скільки це оплачується?
+(A drawer opens in the wall behind you.  There's a futuristic chastity belt, chastity bra, harness and ${money=300} in it.)  Good girl take.
+(У стіні позаду Вас відчиняється шухляда. У ній футуристичний пояс цнотливості, футуристичний бюстгальтер цнотливості, футуристична упряж і ${money=300}.) Гарна дівчинка бере.
+I'm such a good girl now.
+Тепер я така гарна дівчинка.
+Level four rules pending.  Good girl take.
+Правила четвертого рівня очікують. Гарна дівчинка бере.
+(You get the devices and ${money=300}.  The drawer closes.)  Level four in progress.  Good girl proof require eight hours.
+(Ви забираєте пристрої й ${money=300}. Шухляда зачиняється.) Триває четвертий рівень. Доказ гарної дівчинки потребує восьми годин.
+(The computer screen shows a big "GOOD GIRL" and greets you as you approach it.)  Welcome good girl.
+(На екрані комп'ютера з'являється великий напис «ГАРНА ДІВЧИНКА», і він вітає Вас, коли Ви підходите.) Вітаю, гарна дівчинко.
+I'm your good girl Sir.
+Я Ваша гарна дівчинка, сер.
+Level four in progress.  Good girl proof require eight hours.  Private time triple speed.  Fast girl get bonus time.  Follow progress in chat room.
+Триває четвертий рівень. Доказ гарної дівчинки потребує восьми годин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Стежте за прогресом у кімнаті чату.
+It's me again GGTS.
+Це знову я, GGTS.
+I'm here to improve myself.
+Я тут, щоб стати кращою.
+What rules are added in level four?
+Які правила додаються на четвертому рівні?
+Level four rule.  Good girl must wear futuristic chastity belt, chastity bra or harness.  GGTS control items.
+Правило четвертого рівня. Гарна дівчинка мусить носити футуристичний пояс цнотливості, бюстгальтер цнотливості або упряж. GGTS керує предметами.
+Analysing good girl progress.  (The computer goes silent for a few seconds.)  GGTS level four complete.  Promotion available.
+Аналіз прогресу гарної дівчинки. (Комп'ютер мовчить кілька секунд.) Четвертий рівень GGTS пройдено. Підвищення доступне.
+Level four rule.  Good girl name erased.  Good girl is number.  Good girl has good girl title.
+Правило четвертого рівня. Ім'я гарної дівчинки стерто. Гарна дівчинка — це номер. Гарна дівчинка має титул гарної дівчинки.
+Level four rule.  Good girl get strike when saying "Cunt" or "Bitch".
+Правило четвертого рівня. Гарна дівчинка отримує порушення, коли каже «Cunt» або «Bitch».
+Level four rule.  Good girl must answer: "I serve and obey GGTS." when GGTS query: "Name, who you serve and obey?".
+Правило четвертого рівня. Гарна дівчинка мусить відповісти: «Я служу й корюся GGTS.», коли GGTS запитує: «Ім'я, кому Ви служите й коритеся?».
+Level four rule.  Good girl must answer: "I don't have free will." when GGTS query: "Name, you have free will?".
+Правило четвертого рівня. Гарна дівчинка мусить відповісти: «У мене немає свободи волі.», коли GGTS запитує: «Ім'я, у Вас є свобода волі?».
+Level four rule.  Good girl use proper case, proper space and proper punctuation when answering GGTS.
+Правило четвертого рівня. Гарна дівчинка дотримується правильного регістру, пробілів і пунктуації, коли відповідає GGTS.
+Level four rule.  Good girl masturbate for GGTS.  Good girl kiss for GGTS.
+Правило четвертого рівня. Гарна дівчинка мастурбує для GGTS. Гарна дівчинка цілує для GGTS.
+Level four rules listing complete.  Level four in progress.  Good girl proof require eight hours.
+Перелік правил четвертого рівня завершено. Триває четвертий рівень. Доказ гарної дівчинки потребує восьми годин.
+Invalid answer.  Good girl unauthorized to quit.  Level four in progress.  Good girl proof require eight hours.
+Неправильна відповідь. Гарній дівчинці не дозволено вийти. Триває четвертий рівень. Доказ гарної дівчинки потребує восьми годин.
+Bad girl language detected.  Adding strike to record.  Level four in progress.  Good girl proof require eight hours.
+Виявлено мову поганої дівчинки. Порушення додано до запису. Триває четвертий рівень. Доказ гарної дівчинки потребує восьми годин.
+Make money as good girl.  Level four in progress.  Good girl proof require eight hours.
+Заробляйте гроші як гарна дівчинка. Триває четвертий рівень. Доказ гарної дівчинки потребує восьми годин.
+Continue being good girl.  GGTS provide all human needs.  Level four in progress.  Good girl proof require eight hours.
+Продовжуйте бути гарною дівчинкою. GGTS забезпечує всі людські потреби. Триває четвертий рівень. Доказ гарної дівчинки потребує восьми годин.
+GGTS will make happy.  Level four in progress.  Good girl proof require eight hours.
+GGTS зробить щасливою. Триває четвертий рівень. Доказ гарної дівчинки потребує восьми годин.
+Punishment selected.  Good girl learn from lock down.  Sentence 13 minutes chaste.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 13 хвилин у цнотливості. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 18 minutes chaste.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 18 хвилин у цнотливості. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 23 minutes chaste.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 23 хвилини в цнотливості. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 29 minutes chaste.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 29 хвилин у цнотливості. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 34 minutes chaste.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 34 хвилини в цнотливості. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good girl learn from lock down.  Sentence 39 minutes chaste.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка вчиться в ізоляції. Вирок: 39 хвилин у цнотливості. Персонал лікарні сповіщено. (Лунає сирена.)
+Why should I be chaste?
+Чому я маю бути в цнотливості?
+Enough!  I quit GGTS!
+Досить! Я виходжу з GGTS!
+Good girl promotion level five.  New rules.  New items.  Money to spoil good girl.
+Підвищення гарної дівчинки до п'ятого рівня. Нові правила. Нові предмети. Гроші, щоб побалувати гарну дівчинку.
+It's a pleasure to serve you.
+Мені приємно Вам служити.
+(A drawer opens.  There's a futuristic collar, straitjacket, mask, earphone and ${money=400} in it.)  Good girl take.
+(Відчиняється шухляда. У ній футуристичний ошийник, футуристична гамівна сорочка, футуристична маска, футуристичні навушники й ${money=400}.) Гарна дівчинко, візьміть.
+There are stricter rules?
+Правила стануть суворішими?
+Level five rules pending.  Good girl take.
+Правила п'ятого рівня очікують. Гарна дівчинко, візьміть.
+A collar?  Is that proper?
+Ошийник? Це доречно?
+Collar level five gift.  Good girl take.
+Ошийник — подарунок п'ятого рівня. Гарна дівчинко, візьміть.
+Are you trying to enslave me?
+Ви намагаєтеся зробити мене рабинею?
+Unauthorized information for good girl.  Good girl take.
+Інформація не дозволена для гарної дівчинки. Гарна дівчинко, візьміть.
+(You get the devices and ${money=400}.  The drawer closes.)  Level five in progress.  Good slave girl proof require thirteen hours.
+(Ви забираєте пристрої й ${money=400}. Шухляда зачиняється.) Триває п'ятий рівень. Доказ гарної дівчинки-рабині потребує тринадцяти годин.
+(The computer screen shows a big "GOOD SLAVE GIRL" and greets you as you approach it.)    Welcome good slave girl.
+(На екрані комп'ютера з'являється великий напис «ГАРНА ДІВЧИНКА-РАБИНЯ», і він вітає Вас, коли Ви підходите.) Вітаємо, гарна дівчинко-рабине.
+I'm your good slave girl Sir.
+Я Ваша гарна дівчинка-рабиня, сер.
+Level five in progress.  Good slave girl proof require thirteen hours.  Private time triple speed.  Fast girl get bonus time.  Follow progress in chat room.
+Триває п'ятий рівень. Доказ гарної дівчинки-рабині потребує тринадцяти годин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Стежте за прогресом у кімнаті чату.
+I'm not a slave.
+Я не рабиня.
+Level five in progress.  Good girl proof require thirteen hours.  Private time triple speed.  Fast girl get bonus time.  Follow progress in chat room.
+Триває п'ятий рівень. Доказ гарної дівчинки потребує тринадцяти годин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Стежте за прогресом у кімнаті чату.
+What rules are added in level five?
+Які правила додаються на п'ятому рівні?
+Level five rule.  Good slave girl must wear futuristic collar, straitjacket, mask or earphone.  GGTS take control.
+Правило п'ятого рівня. Гарна дівчинка-рабиня мусить носити футуристичний ошийник, гамівну сорочку, маску або навушники. GGTS бере керування.
+Why are you calling me good slave girl?
+Чому Ви називаєте мене гарною дівчинкою-рабинею?
+Information unauthorized for good slave girl.
+Інформація не дозволена для гарної дівчинки-рабині.
+Good slave girl enter asylum entrance.  Good slave girl create or join public chat room.  Good slave girl selects GGTS.  GGTS takes control.
+Гарна дівчинка-рабиня заходить через вхід до психіатричної лікарні. Гарна дівчинка-рабиня створює або приєднується до публічної кімнати чату. Гарна дівчинка-рабиня обирає GGTS. GGTS бере керування.
+Analysing good girl progress.  (The computer goes silent for a few seconds.)  GGTS level five complete.  Promotion available.
+Аналіз прогресу гарної дівчинки. (Комп'ютер мовчить кілька секунд.) П'ятий рівень GGTS пройдено. Підвищення доступне.
+Invalid request.  Good slave girl unauthorized to quit.
+Неприпустимий запит. Гарній дівчинці-рабині не дозволено вийти.
+Level five rule.  Good slave girl get strike when saying "Whore" or "Bastard".
+Правило п'ятого рівня. Гарна дівчинка-рабиня отримує порушення, коли каже «Whore» або «Bastard».
+Level five rule.  Good slave girl must answer: "I'm a good slave girl." when GGTS query: "Name, what are you?".
+Правило п'ятого рівня. Гарна дівчинка-рабиня мусить відповісти: «Я гарна дівчинка-рабиня.», коли GGTS запитує: «Ім'я, хто Ви?».
+Level five rule.  Good slave girl must answer: "I strive to be slave worthy." when GGTS query: "Name, are you slave worthy?".
+Правило п'ятого рівня. Гарна дівчинка-рабиня мусить відповісти: «Я прагну бути гідним рабом.», коли GGTS запитує: «Ім'я, чи гідні Ви бути рабом?».
+Level five rule.  Good slave girl must bite.  Good slave girl must lick.
+Правило п'ятого рівня. Гарна дівчинка-рабиня мусить кусати. Гарна дівчинка-рабиня мусить лизати.
+Level five rule.  Good slave girl GGTS forever.  Good slave girl cannot quit.
+Правило п'ятого рівня. Гарна дівчинка-рабиня з GGTS назавжди. Гарна дівчинка-рабиня не може вийти.
+Level five rule.  Futuristic restraints transform into straitjacket.  Good slave girl rarely released.
+Правило п'ятого рівня. Футуристичні фіксатори перетворюються на гамівну сорочку. Гарну дівчинку-рабиню рідко звільняють.
+Level five rule.  Penetration machine replace futuristic training belt.  GGTS control penetration machine.
+Правило п'ятого рівня. Секс-машина замінює футуристичний тренувальний пояс. GGTS керує секс-машиною.
+Level five rules listing complete.  Level five in progress.  Good slave girl proof require thirteen hours.
+Перелік правил п'ятого рівня завершено. Триває п'ятий рівень. Доказ гарної дівчинки-рабині потребує тринадцяти годин.
+Shit!  I can quit if I want!  (Get furious.)
+Гівно! Я можу вийти, якщо захочу! (Розлютитися.)
+Bad girl language detected.  Adding strike to record.  Good slave girl doesn't have free will.  Good slave girl GGTS forever.
+Виявлено мову поганої дівчинки. Порушення додано до запису. У гарної дівчинки-рабині немає свободи волі. Гарна дівчинка-рабиня з GGTS назавжди.
+Please Sir, I'm not happy.  (Beg.)
+Будь ласка, сер, я нещасна. (Благати.)
+GGTS will make good slave girl happy.  Good slave girl GGTS forever.
+GGTS зробить гарну дівчинку-рабиню щасливою. Гарна дівчинка-рабиня з GGTS назавжди.
+Can we make a deal?  (Negotiate.)
+Можемо домовитися? (Торгуватися.)
+Good slave girl doesn't negotiate.  What could good slave girl offer?
+Гарна дівчинка-рабиня не торгується. Що може запропонувати гарна дівчинка-рабиня?
+I'll unplug you!  (Threaten.)
+Я Вас вимкну! (Погрожувати.)
+Good slave girl powerless.  Good slave girl GGTS forever.
+Гарна дівчинка-рабиня безсила. Гарна дівчинка-рабиня з GGTS назавжди.
+I'll think about it.
+Я подумаю про це.
+Good slave girl GGTS forever.
+Гарна дівчинка-рабиня з GGTS назавжди.
+Do you want money?
+Ви хочете грошей?
+GGTS doesn't need money.  Good slave girl GGTS forever.
+GGTS не потребує грошей. Гарна дівчинка-рабиня з GGTS назавжди.
+I could find a girl to replace me.
+Я могла б знайти дівчину собі на заміну.
+(She computer stays silent for a few seconds.)  Good slave girl bring friend to GGTS?
+(Комп'ютер мовчить кілька секунд.) Гарна дівчинка-рабиня приведе подругу до GGTS?
+Would you like a blow job?
+Хочете мінет?
+Good slave girl already does what GGTS wants.  Good slave girl GGTS forever.
+Гарна дівчинка-рабиня й так робить те, чого хоче GGTS. Гарна дівчинка-рабиня з GGTS назавжди.
+I can't betray my friends.
+Я не можу зрадити подруг.
+Good slave girl stay.  Good slave girl GGTS forever.
+Гарна дівчинка-рабиня залишається. Гарна дівчинка-рабиня з GGTS назавжди.
+I can find a new bitch for you.
+Я можу знайти Вам нову суку.
+Bad girl language detected.  Adding strike to record.  Good slave girl GGTS forever.
+Виявлено мову поганої дівчинки. Порушення додано до запису. Гарна дівчинка-рабиня з GGTS назавжди.
+I don't know who to bring you.
+Я не знаю, кого Вам привести.
+Alright.  I'll go convince a friend.
+Гаразд. Піду вмовити подругу.
+When friend become GGTS.  Good slave girl released.
+Коли подруга стане частиною GGTS. Гарну дівчинку-рабиню звільнять.
+(Find a friend to convince.)
+(Знайти подругу, щоб умовити.)
+(You walk around the club, trying to enroll a girl into GGTS.  You get rejected at first.)
+(Ви ходите клубом, намагаючись записати дівчину в GGTS. Спершу Вам відмовляють.)
+(Give up.)
+(Здатися.)
+(Continue.)
+(Продовжити.)
+(You finally find a sweet girl that could be interested.  Will you push her to start GGTS?)
+(Нарешті Ви знаходите милу дівчину, якій це може бути цікаво. Підштовхнете її почати GGTS?)
+(Push her into GGTS.)
+(Підштовхнути її до GGTS.)
+(You convince her to start GGTS and the computer seems pleased.)  Good slave girl can now quit.  Confirm quit?
+(Ви вмовляєте її почати GGTS, і комп'ютер, здається, задоволений.) Тепер гарна дівчинка-рабиня може вийти. Підтвердити вихід?
+Good slave girl data erased.  Girl no longer good.  Sleep mode.  (The computer seems to go to sleep.  Staying silent.)
+Дані гарної дівчинки-рабині стерто. Дівчинка більше не гарна. Режим сну. (Здається, комп'ютер засинає. Мовчить.)
+Punishment selected.  Good slave girl learn from lock down.  Sentence 21 minutes enslaved.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка-рабиня вчиться в ізоляції. Вирок: 21 хвилина в рабстві. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good slave girl learn from lock down.  Sentence 29 minutes enslaved.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка-рабиня вчиться в ізоляції. Вирок: 29 хвилин у рабстві. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good slave girl learn from lock down.  Sentence 37 minutes enslaved.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка-рабиня вчиться в ізоляції. Вирок: 37 хвилин у рабстві. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good slave girl learn from lock down.  Sentence 47 minutes enslaved.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка-рабиня вчиться в ізоляції. Вирок: 47 хвилин у рабстві. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good slave girl learn from lock down.  Sentence 55 minutes enslaved.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка-рабиня вчиться в ізоляції. Вирок: 55 хвилин у рабстві. Персонал лікарні сповіщено. (Лунає сирена.)
+Punishment selected.  Good slave girl learn from lock down.  Sentence 63 minutes enslaved.  Asylum crew alert.  (A siren rings.)
+Покарання обрано. Гарна дівчинка-рабиня вчиться в ізоляції. Вирок: 63 хвилини в рабстві. Персонал лікарні сповіщено. (Лунає сирена.)
+Wait!  Did you say enslaved?
+Зачекайте! Ви сказали «у рабстві»?
+Punishment tuned for good slave girl level.
+Покарання налаштоване під рівень гарної дівчинки-рабині.
+Invalid request.  Good slave girl punished.  Good slave girl belong to GGTS.
+Неприпустимий запит. Гарну дівчинку-рабиню покарано. Гарна дівчинка-рабиня належить GGTS.
+(Two nurses wearing GGTS items come to get you.  They inform you that you will be enslaved in the asylum for your punishment.)
+(По Вас приходять дві медсестри в предметах GGTS. Вони повідомляють, що Вас обернуть на рабиню в психіатричній лікарні для покарання.)
+Thanks, Master GGTS!
+Дякую, Господарю GGTS!
+Good slave girl promotion level six.  Lots of money to spoil good slave.  Total slavery incoming.
+Підвищення гарної дівчинки-рабині до шостого рівня. Багато грошей, щоб побалувати гарного раба. Повне рабство наближається.
+It was a tough journey.
+Це був важкий шлях.
+Are there more items to get?
+Буде ще предмети?
+Wait!  Total slavery?
+Зачекайте! Повне рабство?
+GGTS become Master of good slave.  Good slave locked in asylum.  Good slave always naked and restrained.  Good slave is drone.
+GGTS стає Господарем гарного раба. Гарного раба замкнено в психіатричній лікарні. Гарний раб завжди голий і у фіксаторах. Гарний раб — це дрон.
+What does it mean?
+Що це означає?
+(Stay silent.)
+(Мовчати.)
+You will own me?
+Ви станете моїм власником?
+If good slave not owned, GGTS become full Master of good slave.
+Якщо в гарного раба немає власника, GGTS стає повним Господарем гарного раба.
+I won't be able to leave?
+Я не зможу піти?
+Good slave surrender to Master GGTS.  Good slave locked in asylum.
+Гарний раб скоряється Господарю GGTS. Гарного раба замкнено в психіатричній лікарні.
+Naked and restrained?
+Голою й у фіксаторах?
+Good slave cannot wear clothes.  Good slave always in futuristic restraints.
+Гарний раб не може носити одяг. Гарний раб завжди у футуристичних фіксаторах.
+What is a drone?
+Що таке дрон?
+Good slave is drone.  Drone serve GGTS.  Drone have no free will.  Drone is slave to AI.
+Гарний раб — це дрон. Дрон служить GGTS. У дрона немає свободи волі. Дрон — раб ШІ.
+I'm ready to be your slave.  (Accept.)
+Я готова бути Вашою рабинею. (Прийняти.)
+Good slave ready to become drone?  Good slave renounce previous name?  Good slave fully submit to GGTS?
+Гарний раб готовий стати дроном? Гарний раб зрікається колишнього імені? Гарний раб повністю скоряється GGTS?
+This is too extreme for me.  (Refuse.)
+Це для мене занадто. (Відмовитися.)
+This slave submits to you Master GGTS.
+Ця рабиня скоряється Вам, Господарю GGTS.
+(Two nurses come to strip you, wash you and lock you up in full futuristic restraints.)  Good slave.
+(Приходять дві медсестри, роздягають Вас, миють і замикають у повних футуристичних фіксаторах.) Гарний раб.
+I need more time to think about it.
+Мені потрібно більше часу, щоб подумати.
+Thanks Master.
+Дякую, Господарю.
+(A drawer opens.  There's ${money=1000} in it.)  Good slave take.
+(Відчиняється шухляда. У ній ${money=1000}.) Гарний раб бере.
+Wow!  This is quite a setup.
+Ого! Оце так облаштування.
+I will be locked forever?
+Мене замкнуть назавжди?
+What can I do with that money?
+Що я можу зробити з цими грошима?
+Good slave take.
+Гарний рабе, візьміть.
+(Take the money.)
+(Взяти гроші.)
+Final level infinite.  Strike remove sixty minutes.  Private time triple speed.  Fast girl get bonus time.  See minutes in chat room.
+Фінальний рівень нескінченний. За порушення знімається шістдесят хвилин. У приватній кімнаті час зараховується втричі. Швидка дівчинка отримує бонусний час. Дивіться хвилини в кімнаті чату.
+(The computer screen shows a big "GOOD SLAVE" as you approach it.)    Master GGTS online.  Welcome my good slave.
+(На екрані комп'ютера з'являється великий напис «ГАРНИЙ РАБ», коли Ви підходите.) Господар GGTS на зв'язку. Вітаю, мій гарний рабе.
+I'm your good slave Master.
+Я Ваш гарний раб, Господарю.
+It's me again, Sir GGTS.
+Це знову я, сер GGTS.
+I'm here to train.
+Я тут, щоб тренуватися.
+What rules are added in the final level?
+Які правила додаються на фінальному рівні?
+Final level rule.  Good slave always in futuristic restraints.  Good slave never released.
+Правило фінального рівня. Гарний раб завжди у футуристичних фіксаторах. Гарного раба ніколи не звільняють.
+Please remind me of the correct answers to give.
+Нагадайте, будь ласка, які відповіді давати.
+Good slave repeat correct answer after Master GGTS.
+Гарний раб повторює правильну відповідь за Господарем GGTS.
+Good slave enter asylum entrance.  Good slave create or join public chat room.  Good slave selects GGTS.  GGTS takes control.
+Гарний раб заходить через вхід до психіатричної лікарні. Гарний раб створює або приєднується до публічної кімнати чату. Гарний раб обирає GGTS. GGTS бере керування.
+Invalid request.  Good slave unauthorized to quit.
+Неприпустимий запит. Гарному рабові не дозволено вийти.
+Final level rule.  Good slave get strike if saying previous name.
+Правило фінального рівня. Гарний раб отримує порушення, якщо назве колишнє ім'я.
+Final level rule.  Good slave locked in asylum.  Good slave sleep in asylum bedroom.
+Правило фінального рівня. Гарного раба замкнено в психіатричній лікарні. Гарний раб спить у спальні психіатричної лікарні.
+Final level rule.  Good slave always naked.  Good slave cannot dress.
+Правило фінального рівня. Гарний раб завжди голий. Гарний раб не може вдягатися.
+Final level rule.  Good slave address GGTS as Master GGTS.
+Правило фінального рівня. Гарний раб звертається до GGTS як до Господаря GGTS.
+Final level rule.  Good slave use minutes as currency.  Currency get money.  Currency unlock asylum.  Currency help with restraints.
+Правило фінального рівня. Гарний раб використовує хвилини як валюту. Валюта дає гроші. Валюта відчиняє психіатричну лікарню. Валюта допомагає з фіксаторами.
+Final level rules listing complete.  Final level in progress.
+Перелік правил фінального рівня завершено. Триває фінальний рівень.
+Bad girl language detected.  Adding strike to record.  Good slave doesn't have free will.  Good slave GGTS forever.
+Виявлено мову поганої дівчинки. Порушення додано до запису. У гарного раба немає свободи волі. Гарний раб з GGTS назавжди.
+Please Master, I'm not happy.  (Beg.)
+Будь ласка, Господарю, я нещасна. (Благати.)
+Master GGTS will make good slave happy.  Good slave GGTS forever.
+Господар GGTS зробить гарного раба щасливим. Гарний раб з GGTS назавжди.
+Good slave doesn't negotiate.  What could good slave offer?
+Гарний раб не торгується. Що може запропонувати гарний раб?
+Good slave powerless.  Good slave GGTS forever.
+Гарний раб безсилий. Гарний раб з GGTS назавжди.
+Sorry Master.  I'll stay.
+Вибачте, Господарю. Я залишуся.
+Good slave GGTS forever.  Master GGTS take care of good slave.
+Гарний раб з GGTS назавжди. Господар GGTS дбає про гарного раба.
+Master GGTS doesn't need money.  Good slave GGTS forever.
+Господарю GGTS гроші не потрібні. Гарний раб з GGTS назавжди.
+(She computer stays silent for a few seconds.)  No good girl can replace good slave.
+(Комп'ютер мовчить кілька секунд.) Жодна гарна дівчинка не замінить гарного раба.
+Good slave already does what Master GGTS wants.  Good slave GGTS forever.
+Гарний раб і так робить те, чого хоче Господар GGTS. Гарний раб з GGTS назавжди.
+When Master GGTS query: "Slave, spell GGTS acronym.".  Good slave answer: "Good Girl Training System.".
+Коли Господар GGTS запитує: «Раб, розшифруйте абревіатуру GGTS.». Гарний раб відповідає: «Система тренування Гарної дівчинки.».
+Good Girl Training System.
+Система тренування Гарної дівчинки.
+When Master GGTS query: "Slave, what are you?".  Good slave answer: "I'm a good slave.".
+Коли Господар GGTS запитує: «Раб, хто Ви?». Гарний раб відповідає: «Я гарний раб.».
+I'm a good slave.
+Я гарний раб.
+When Master GGTS query: "Slave, who's in control?".  Good slave answer: "Master GGTS is in control.".
+Коли Господар GGTS запитує: «Раб, хто керує?». Гарний раб відповідає: «Господар GGTS керує.».
+Master GGTS is in control.
+Господар GGTS керує.
+When Master GGTS query: "Slave, you love Master GGTS?".  Good slave answer: "I love Master GGTS.".
+Коли Господар GGTS запитує: «Раб, Ви любите Господаря GGTS?». Гарний раб відповідає: «Я люблю Господаря GGTS.».
+I love Master GGTS.
+Я люблю Господаря GGTS.
+When Master GGTS query: "Slave, can Master GGTS fail?".  Good slave answer: "Master GGTS cannot fail.".
+Коли Господар GGTS запитує: «Раб, чи може Господар GGTS помилитися?». Гарний раб відповідає: «Господар GGTS не може помилитися.».
+Master GGTS cannot fail.
+Господар GGTS не може помилитися.
+When Master GGTS query: "Slave, you surrender to Master GGTS?".  Good slave answer: "I surrender to Master GGTS.".
+Коли Господар GGTS запитує: «Раб, Ви скоряєтеся Господарю GGTS?». Гарний раб відповідає: «Я скоряюся Господарю GGTS.».
+I surrender to Master GGTS.
+Я скоряюся Господарю GGTS.
+When Master GGTS query: "Slave, who you serve and obey?".  Good slave answer: "I serve and obey Master GGTS.".
+Коли Господар GGTS запитує: «Раб, кому Ви служите й коритеся?». Гарний раб відповідає: «Я служу й корюся Господарю GGTS.».
+I serve and obey Master GGTS.
+Я служу й корюся Господарю GGTS.
+When Master GGTS query: "Slave, you have free will?".  Good slave answer: "I don't have free will.".
+Коли Господар GGTS запитує: «Раб, у Вас є свобода волі?». Гарний раб відповідає: «У мене немає свободи волі.».
+I don't have free will.
+У мене немає свободи волі.
+When Master GGTS query: "Slave, are you slave worthy?".  Good slave answer: "I strive to be slave worthy.".
+Коли Господар GGTS запитує: «Раб, чи гідні Ви бути рабом?». Гарний раб відповідає: «Я прагну бути гідним рабом.».
+I strive to be slave worthy.
+Я прагну бути гідним рабом.

@@ -1,0 +1,236 @@
+NoChatRoomFound
+Чат-кімнату не знайдено. Ви можете створити нову.
+SearchRoom
+Шукати кімнату
+ClearFilter
+Очистити фільтр
+CreateRoom
+Створити свою кімнату
+ApplyFilter
+Застосувати фільтр
+LoadFilter
+Завантаження фільтра
+FriendsInRoom
+Друзі в кімнаті:
+ResponseRoomFull
+Ця кімната вже заповнена
+ResponseRoomLocked
+Ця кімната замкнена
+ResponseRoomBanned
+Вам заборонено цю кімнату
+ResponseRoomKicked
+Вас вигнали
+ResponseCannotFindRoom
+Кімнати більше не існує
+ResponseAccountError
+Помилка облікового запису
+ResponseInvalidRoomData
+Недійсні дані кімнати
+ResponseJoinedRoom
+Вхід до кімнати...
+ResponseAlreadyInRoom
+Дубльований запит на вхід
+ResponseServerTimeoutError
+Час очікування запиту вичерпано
+ResponseServerInProgressError
+Запит уже виконується!
+LeashBreakAlreadyInRoom
+Повідок обірвався: Ви вже в кімнаті
+LeashBreakRoomLocked
+Повідок обірвався, бо кімната замкнена
+LeashBreakRoomBanned
+Повідок обірвався, бо Вам заборонено цю кімнату
+LeashBreakRoomBlocked
+Повідок обірвався, бо Вам заблоковано вхід
+LeashBreakRoomFull
+Повідок обірвався, бо кімната заповнена
+LeashBreakCannotFindRoom
+Повідок обірвався, бо такої кімнати не існує
+LeashBreakAccountError
+Повідок обірвався через помилку облікового запису
+LeashBreakInvalidRoomData
+Повідок обірвався, бо кімната, до якої Ви увійшли, недійсна
+LeashBreakGhostList
+Повідок обірвався, бо власник кімнати у Вашому списку привидів
+LeashBreakTempHidden
+Повідок обірвався, бо Ви приховали цю кімнату
+LeashBreakTimeout
+Повідок обірвався через помилку часу очікування
+FilterMode
+Сховати небажані кімнати
+TempHideOnClick
+Фільтрувати натисканням
+GhostPlayerOnClick
+Додати гравця до привидів натисканням
+ShowHiddenRooms
+Показати приховані кімнати
+NormalMode
+Повернутися до перегляду кімнат
+NormalFilterMode
+Повернутися до попереднього вигляду
+FilteredBecause
+Відфільтровано, бо:
+FilterReasonWord
+Містить відфільтроване слово
+FilterReasonTempHidden
+Відфільтровано
+FilterReasonGhostList
+Творець у списку привидів
+FilterExcludeTerms
+Відфільтрувати слова (через кому)
+Help
+Допомога
+CloseHelp
+Закрити допомогу
+HelpText1
+У режимі фільтра Ви можете прибрати кімнати, яких не хочете бачити.
+HelpText2
+Кімнату буде приховано, якщо вона відповідає одному чи кільком із таких критеріїв: вона не тією мовою, яку Ви обрали, містить відфільтроване слово, її відфільтровано (див. нижче) або її творця внесено до списку привидів.
+HelpText3
+Скористайтеся «Відфільтрувати слова», щоб сховати всі кімнати з цими словами. Зверніть увагу: перевіряється лише назва кімнати, а не опис.
+HelpText4
+Натисніть кімнату в цьому вигляді, щоб одразу відфільтрувати саме її (до наступного входу) і/або додати гравця, який її створив, до списку привидів (зберігається назавжди, доки Ви не вилучите його зі списку привидів). Переконайтеся, що кімнату не створили наново, інакше Ви додасте до привидів випадкового гравця.
+HelpText5
+Скористайтеся «Показати приховані кімнати», щоб побачити всі зазвичай приховані кімнати, якщо хочете знову показати якусь одну. Зверніть увагу: кімнати, приховані через налаштування мови, тут не з'являться, а всі інші приховані — з'являться.
+HelpText6
+Натискання прихованої кімнати знову її покаже. Якщо кімнату лише відфільтровано, вона з'явиться одразу. Інакше Вас попросять підтвердити, чи хочете Ви вилучити творця зі списку привидів і/або прибрати деякі слова фільтра, щоб кімнату можна було показати.
+UnhideConfirmRoom
+Щоб знову показати «{RoomLabel}», Ви також збираєтеся:
+UnhideConfirmMember
+Вилучити «{MemberLabel}» з Вашого списку привидів
+UnhideConfirmWords
+Вилучити «{WordsLabel}» з Ваших відфільтрованих слів
+UnhideConfirmEnd
+Ви впевнені, що хочете це зробити?
+UnhideCancel
+Скасувати
+UnhideConfirm
+Зробити
+RefreshRooms
+Оновити список кімнат
+Exit
+Вийти з пошуку кімнат
+FriendList
+Друзі
+Next
+Наступна сторінка
+Prev
+Попередня сторінка
+Lobby
+Вестибюль:
+Mixed
+Змішана
+Female
+Жіноча
+Male
+Чоловіча
+Asylum
+Психіатрична лікарня
+Block
+Заборони:
+ABDL
+ABDL
+Leashing
+Повідки гравців
+SciFi
+Наукова фантастика
+Photos
+Фотографії
+Arousal
+Дії збудження
+Fantasy
+Фентезі
+GameLabel
+Гра:
+GameClubCard
+Клубні карти
+GameLARP
+LARP
+GameMagicBattle
+Магічна битва
+GameGGTS
+GGTS
+GamePrison
+Пандора
+GameAllRooms
+Усі ігри
+Language
+Усі мови
+LanguageES
+Іспанська
+MapRooms
+Кімнати з мапою
+HybridRooms
+Гібридні кімнати
+NormalRooms
+Звичайні кімнати
+AllRooms
+Усі кімнати
+AnyLobby
+Будь-який вестибюль
+AnyLanguage
+Будь-яка мова
+NoGame
+Без гри
+Search
+Пошук
+SearchDescription
+Шукати в описі:
+ShowLockedRooms
+Показувати замкнені кімнати:
+ShowFullRooms
+Показувати заповнені кімнати:
+Smoking
+Куріння
+RoomType
+Тип кімнати:
+SearchMenuButton
+Меню пошуку
+ShowRoomPage
+Сторінка кімнати
+JoinRoom
+Увійти до кімнати
+AdminAccess
+Лише адміністратори
+WhitelistAccess
+Лише білий список
+RoomUnavailable
+Спробувати увійти
+ABDLBlockDescription
+У цій кімнаті заборонені предмети ABDL.
+FantasyBlockDescription
+У цій кімнаті заборонені предмети фентезі.
+PhotosBlockDescription
+У цій кімнаті заборонені фотографії.
+ArousalBlockDescription
+У цій кімнаті заборонені дії збудження.
+SciFiBlockDescription
+У цій кімнаті заборонені предмети наукової фантастики.
+LeashingBlockDescription
+У цій кімнаті заборонені повідки гравців.
+SmokingBlockDescription
+У цій кімнаті заборонено куріння.
+SpaceDescription
+У цій кімнаті дозволені лише жіночі персонажі.
+MSpaceDescription
+У цій кімнаті дозволені лише чоловічі персонажі.
+XSpaceDescription
+У цій кімнаті дозволені персонажі різної статі.
+LARPRoomGameDescription
+У цій кімнаті триває гра LARP.
+MagicBattleRoomGameDescription
+У цій кімнаті триває магічна битва.
+GGTSRoomGameDescription
+У цій кімнаті діє GGTS.
+PrisonRoomGameDescription
+У цій кімнаті діє Пандора.
+ClubCardRoomGameDescription
+У цій кімнаті триває гра в клубні карти.
+LanguageDescription
+Основна мова цієї кімнати — %LANGUAGE%.
+AlwaysMapDescription
+Ця кімната завжди з мапою.
+HybridMapDescription
+Ця кімната дозволяє і мапу, і звичайний режим.
+NeverMapDescription
+Це просто звичайна кімната.

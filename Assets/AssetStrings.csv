@@ -3629,6 +3629,31 @@ ItemArmsDuctTapeSetFull,SourceCharacter creates a duct tape mummy on TargetChara
 ItemArmsDuctTapeSetPetTape,SourceCharacter folds DestinationCharacter arms and wraps duct tape around them.
 ItemArmsDuctTapeSetTop,SourceCharacter creates a duct tape top on TargetCharacter and traps TargetPronounPossessive arms in it.
 ItemArmsDuctTapeTop,Torso
+ItemArmsFiddleModuleFinish,Steel Finish
+ItemArmsFiddleModuleMittens,Mittens
+ItemArmsFiddleModuleSleeves,Sleeves
+ItemArmsFiddleOptionm0,Bare Hands
+ItemArmsFiddleOptionm1,Steel Balls
+ItemArmsFiddleOptionm2,Leather Mittens
+ItemArmsFiddleOptionm3,Latex Bondage Mitts
+ItemArmsFiddleOptionm4,Duct Tape
+ItemArmsFiddleOptions0,Bare Arms
+ItemArmsFiddleOptions1,Latex Sleeves
+ItemArmsFiddleOptiontyped0,Matte Steel
+ItemArmsFiddleOptiontyped1,Polished Steel
+ItemArmsFiddleSelectBase,Adjust the steel fiddle
+ItemArmsFiddleSelectFinish,Select the steel finish
+ItemArmsFiddleSelectMittens,Select a hand covering
+ItemArmsFiddleSelectSleeves,Select the arm covering
+ItemArmsFiddleSetm0,SourceCharacter uncovers DestinationCharacter hands in the steel fiddle.
+ItemArmsFiddleSetm1,SourceCharacter encloses DestinationCharacter hands in steel balls.
+ItemArmsFiddleSetm2,SourceCharacter fastens leather mittens over DestinationCharacter hands.
+ItemArmsFiddleSetm3,SourceCharacter fits latex bondage mitts over DestinationCharacter hands.
+ItemArmsFiddleSetm4,SourceCharacter wraps DestinationCharacter hands in duct tape.
+ItemArmsFiddleSets0,SourceCharacter removes the latex sleeves from DestinationCharacter arms.
+ItemArmsFiddleSets1,SourceCharacter covers DestinationCharacter arms with latex sleeves.
+ItemArmsFiddleSettyped0,SourceCharacter gives DestinationCharacter steel fiddle a matte finish.
+ItemArmsFiddleSettyped1,SourceCharacter polishes DestinationCharacter steel fiddle.
 ItemArmsFullLatexSuitLatex,Zipped Up
 ItemArmsFullLatexSuitSelect,Select suit type and wand attachment
 ItemArmsFullLatexSuitSetLatex,SourceCharacter zips up DestinationCharacter suit.

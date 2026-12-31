@@ -1,0 +1,20 @@
+HorseWalkCarrotSpots
+Рухайтеся до морквин ($CARROTS) і уникайте стеків ($CROPS)
+HorseWalkCarrotStart
+Рухайтеся до морквин і уникайте стеків.  Торкніться, щоб почати.
+CarrotVictory
+Вітаємо!  (Морква: $CARROTS, стеки: $CROPS)
+CarrotDefeat
+Шкода, Ви не впоралися.  (Морква: $CARROTS, стеки: $CROPS)
+HorseWalkHurdleSpots
+Перестрибуйте бар'єри. Перемоги: ($HURDLEWIN), Невдачі: ($HURDLEFAIL)
+HorseWalkHurdleStart
+Перестрибуйте бар'єри.  Торкніться, щоб почати.
+HurdleVictory
+Вітаємо!  (Перемоги: $HURDLEWIN, Невдачі: $HURDLEFAIL)
+HurdleDefeat
+Шкода, Ви не впоралися.  (Перемоги: $HURDLEWIN, Невдачі: $HURDLEFAIL)
+HorseWalkHitSpots
+Шмагайте поні ($PONY), а не тренера ($TRAINER).
+HorseWalkHitStart
+Шмагайте поні, а не тренера.  Торкніться, щоб почати.

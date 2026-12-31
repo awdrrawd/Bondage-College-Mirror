@@ -1,0 +1,542 @@
+(She frowns at you.)  Go see a maid girl.  I don't have time for this.
+(Вона хмуриться на Вас.) Підіть до покоївки, дівчино. Мені ніколи з цим возитися.
+Well done comrade.  Your tactical skills will certainly be helpful in Pandora's missions.  Would you like to play again?
+Молодець, товаришко. Ваші тактичні навички напевне знадобляться в місіях проти Пандори. Хочете зіграти ще?
+You'll need to review your strategies comrade.  Losing is part of learning, would you like a rematch?
+Вам варто переглянути стратегії, товаришко. Поразки — частина навчання. Хочете реванш?
+Comrade DialogPlayerName!  (She gives you a military salute.)  The bunker is yours to command.
+Товаришко DialogPlayerName! (Вона віддає Вам військове вітання.) Бункер у Вашому розпорядженні.
+Comrade DialogPlayerName!  (She gives you a military salute.)  We were waiting for you to review the planning.
+Товаришко DialogPlayerName! (Вона віддає Вам військове вітання.) Ми чекали, коли Ви переглянете план.
+Comrade DialogPlayerName!  (She gives you a military salute.)  Are you ready for duty?
+Товаришко DialogPlayerName! (Вона віддає Вам військове вітання.) Ви готові до служби?
+It's a pleasure to see you comrade DialogPlayerName.
+Приємно бачити Вас, товаришко DialogPlayerName.
+Don't waste my time comrade DialogPlayerName, this is serious.
+Не марнуйте мій час, товаришко DialogPlayerName, це серйозно.
+Are you lost?  We do serious business here.
+Ви заблукали? У нас тут серйозна справа.
+Who are you?
+Хто Ви?
+My name isn't important, I serve the Bondage Club best interests and give infiltration missions.
+Моє ім'я не важливе. Я служу інтересам Бондаж Клубу і даю місії з проникнення.
+Greetings comrade.  (Salute her.)
+Вітаю, товаришко. (Віддати їй честь.)
+(She salutes you back.)  Greetings, we have lots of work ahead.
+(Вона віддає Вам честь у відповідь.) Вітаю, попереду багато роботи.
+What's going on here?
+Що тут відбувається?
+You're in the bunker.  This is where we plan missions against Pandora's Box, our rival club.
+Ви в бункері. Тут ми плануємо місії проти Скриньки Пандори, нашого клубу-суперника.
+What are the perks?
+Що за перки?
+You can train some perks to help you, before going into a mission.  Do you need details?
+Перед місією можете натренувати кілька перків собі на допомогу. Потрібні подробиці?
+I'd like to take a mission.
+Я хотіла б узяти місію.
+Very good!  What kind of challenge are you up to?
+Дуже добре! На який виклик Ви готові?
+You're already registered as a guard, you cannot take a new mission.
+Вас уже зареєстровано як охоронницю, нову місію взяти не можна.
+Let's talk about Pandora Penitentiary.
+Поговорімо про в'язницю Скриньки Пандори.
+(She nods.)  What would you like to know comrade?
+(Вона киває.) Що бажаєте знати, товаришко?
+Comrade, I've got a prisoner from Pandora in my private room.
+Товаришко, у моїй приватній кімнаті є в'язень зі Скриньки Пандори.
+Very good comrade DialogPlayerName! We can send someone to pick her up for interrogation!
+Дуже добре, товаришко DialogPlayerName! Можемо послати когось забрати її на допит!
+Would you like to play Club Cards?
+Хочете зіграти в клубні карти?
+(She thinks aloud.)  I guess we could do a game between two missions.  It's not too busy right now.
+(Вона міркує вголос.) Гадаю, між двома місіями можна зіграти. Зараз не надто клопітно.
+I need to go.  (Leave her.)
+Мені треба йти. (Залишити її.)
+Pandora's Box?
+Скринька Пандори?
+Yes, they opened their BDSM club right next to us a few months ago.  At first it was healthy competition, until they started to play dirty.
+Так, кілька місяців тому вони відкрили свій BDSM-клуб просто поруч із нами. Спершу це була здорова конкуренція, аж поки вони не почали грати брудно.
+They play dirty?
+Вони грають брудно?
+They sell our slaves, attack our Mistresses, jail our members, hack our computers and steal our money.  Is that dirty enough?
+Вони продають наших рабів, нападають на наших господинь, саджають наших учасниць до в'язниці, зламують наші комп'ютери й крадуть наші гроші. Досить брудно?
+You're at war with that club?
+Ви у війні з тим клубом?
+It's too risky for BDSM clubs to do a public war, we could both get closed.  That's why we created this bunker and do infiltration missions.
+Публічна війна для BDSM-клубів надто ризикована: нас обох можуть закрити. Тому ми створили цей бункер і проводимо місії з проникнення.
+Tell me about the missions.
+Розкажіть мені про місії.
+Make it quick, what would you like to know?
+Коротше, що бажаєте знати?
+That's all I wanted to know.
+Це все, що я хотіла знати.
+Fine.  Do you want to take a mission now?
+Гаразд. Хочете взяти місію зараз?
+Anyone can take missions?
+Місії може брати будь-хто?
+If you've never done an infiltration before, you will get easy missions.  Once we trust you, you will get more important missions.
+Якщо Ви ще ніколи не ходили на проникнення, отримаєте легкі місії. Коли ми Вам довіримося, місії стануть важливіші.
+What kind of missions can I do?
+Які місії я можу виконувати?
+You can rescue a kidnapped girl, capture someone for a prisoner exchange, find a stolen item or steal documents from them.
+Можете врятувати викрадену дівчину, схопити когось для обміну в'язнями, знайти вкрадений предмет або викрасти в них документи.
+Do I need a disguise?
+Мені потрібне маскування?
+Yes, we will disguise you before all missions.  Having different clothes will help you to blend into Pandora's Box.
+Так, перед усіма місіями ми Вас замаскуємо. Інший одяг допоможе злитися з Скринькою Пандори.
+Will I get paid?
+Мені заплатять?
+Of course, the higher the danger, the higher you get paid.
+Авжеж, чим вища небезпека, тим більша плата.
+What happens if I fail?
+Що буде, якщо я провалюся?
+We leave no one behind.  If you get captured, we will bribe them or plan your escape, just be patient.
+Ми нікого не кидаємо. Якщо Вас схоплять, ми їх підкупимо або сплануємо Вашу втечу. Просто наберіться терпіння.
+Can I get some training?
+Чи можу я пройти вишкіл?
+There's no better training than going to the battlefield.  The more missions you do, the more perks you will be able to train.
+Немає кращого вишколу, ніж поле бою. Що більше місій Ви виконаєте, то більше перків зможете натренувати.
+What kind of perks are there?
+Які бувають перки?
+There are two categories of perks you can train.  The first one will help you in battles.  The second will help you in infiltration.  You can change them before any mission.
+Є дві категорії перків, які можна тренувати. Перша допоможе в боях. Друга — у проникненні. Їх можна змінити перед будь-якою місією.
+Tell me about battle perks.
+Розкажіть про бойові перки.
+Training these perks will only change your battles in Pandora's Box.  It will give you passive bonuses to hit harder or stand your ground against your opponents.
+Тренування цих перків змінить лише Ваші бої в Скриньці Пандори. Вони дадуть пасивні бонуси, щоб бити сильніше або встояти проти суперниць.
+Do I recover after a battle?
+Чи відновлююся я після бою?
+You will not recover your willpower after a battle, so fight wisely.  Your willpower will also go down when you fail in your infiltration tasks like lockpicking.
+Після бою сила волі не відновиться, тож бийтеся розважливо. Сила волі також падає, коли Ви провалюєте завдання з проникнення, наприклад злам замків.
+Tell me about the infiltration perks.
+Розкажіть про перки проникнення.
+The infiltration perks will help you navigate Pandora's Box faster.  It can be used to lockpick easier or bribe a rival girl to get out of trouble.
+Перки проникнення допоможуть швидше рухатися Скринькою Пандори. Ними можна легше зламувати замки або підкупити суперницю, щоб виплутатися з халепи.
+How many perks can I allocate?
+Скільки перків я можу розподілити?
+The number of perks you can allocate is your infiltration skill level plus one.
+Кількість перків, які можна розподілити, дорівнює Вашому рівню навички проникнення плюс один.
+Great!  What kind of challenge are you up to?
+Чудово! На який виклик Ви готові?
+An easy challenge please.
+Легкий виклик, будь ласка.
+Alright.  Let me fetch an easy mission for you, give me a minute.
+Гаразд. Зараз підберу Вам легку місію, дайте хвилину.
+A regular mission I guess.
+Звичайну місію, гадаю.
+Very good.  Let me fetch a regular mission for you, give me a minute.
+Дуже добре. Зараз підберу Вам звичайну місію, дайте хвилину.
+Give me something serious.
+Дайте мені щось серйозне.
+My pleasure, comrade DialogPlayerName.  Let me fetch a hard mission for you, give me a minute.
+Із задоволенням, товаришко DialogPlayerName. Зараз підберу Вам важку місію, дайте хвилину.
+I can take on anything.
+Я візьмуся за що завгодно.
+(She gives you a military salute.)  Let me fetch a harder mission for you, give me a minute.
+(Вона віддає Вам військове вітання.) Зараз підберу Вам іще важчу місію, дайте хвилину.
+Send me to hell comrade.
+Пошліть мене в пекло, товаришко.
+You will be remembered for years to come.  Let me fetch an extreme mission for you, give me a minute.
+Вас пам'ятатимуть довгі роки. Зараз підберу Вам екстремальну місію, дайте хвилину.
+Have you heard about Pandora's locks?
+Ви чули про замки Пандори?
+(She nods and starts to whisper.)  A few spies told me about them.  Pandora seems to be developing a new kind of padlock.
+(Вона киває і починає шепотіти.) Кілька шпигунок розповіли мені про них. Пандора, здається, розробляє новий різновид навісного замка.
+I don't think I'm ready.
+Не думаю, що я готова.
+Alright.  Let me know when you're ready.
+Гаразд. Скажіть, коли будете готові.
+(Wait for her.)
+(Зачекати на неї.)
+Why are you whispering?
+Чому Ви шепочете?
+(She continues to whisper.)  Shhhh.  They've put lots of effort to hide and protect this technology.  We could get in trouble.
+(Вона й далі шепоче.) Тсс. Вони доклали чимало зусиль, щоб сховати й захистити цю технологію. Ми можемо вскочити в халепу.
+(Whisper.)  I could steal that technology.
+(Пошепки.) Я могла б викрасти цю технологію.
+Are you sure?  You might have to search for weeks before you find it.  Pandora's Box is huge.
+Ви певні? Можливо, доведеться шукати тижнями, перш ніж Ви її знайдете. Скринька Пандори величезна.
+It sounds too dangerous for me.
+Для мене це звучить надто небезпечно.
+(She nods and stops whispering.)  Let's change subject.  Isn't the weather nice lately?
+(Вона киває і перестає шепотіти.) Змінимо тему. Хіба останнім часом не гарна погода?
+I'll do it comrade.
+Я це зроблю, товаришко.
+(She salutes and picks a disguise for you.)  I knew we could count on you.  Will you go now?
+(Вона віддає честь і підбирає Вам маскування.) Я знала, що на Вас можна покластися. Підете зараз?
+I need to prepare first.
+Мені треба спершу підготуватися.
+Can I tie you up if I win?
+Чи можу я зв'язати Вас, якщо виграю?
+No, I don't have time for that.  We'll play to hone our tactical skills.
+Ні, на це в мене немає часу. Зіграємо, щоб відточити тактичні навички.
+(Play Club Card with her.)
+(Зіграти з нею в клубні карти.)
+Let's talk about something else.
+Поговорімо про щось інше.
+Good, we have no time to waste.
+Добре, гаяти час не можна.
+What is that jail?
+Що то за в'язниця?
+Pandora's Box created a huge penitentiary facility, to jail many of our members at once.  We need to investigate the place so we can rescue our infiltrators.
+Скринька Пандори збудувала величезну в'язницю, щоб ув'язнювати багатьох наших учасниць одночасно. Треба розвідати це місце, щоб рятувати наших проникниць.
+I could get locked up to spy on it.
+Я могла б дати себе ув'язнити й шпигувати зсередини.
+If you're willing to get locked up, we will pay you comrade.  I can arrange your captivity, how long do you need?
+Якщо Ви готові дати себе ув'язнити, ми заплатимо, товаришко. Я можу влаштувати Ваше ув'язнення. Скільки часу Вам треба?
+You're already registered as a guard, you will not be admitted as a prisoner.
+Вас уже зареєстровано як охоронницю, в'язнем Вас не приймуть.
+I could infiltrate their guard staff.
+Я могла б проникнути до їхньої охорони.
+We could register you as a guard so you can spy on their structure.  For how long could you do it?
+Можемо зареєструвати Вас як охоронницю, щоб Ви розвідали їхній устрій. На який термін Ви готові?
+You're already registered as a guard, get to work comrade.
+Вас уже зареєстровано як охоронницю. До роботи, товаришко.
+What can I do as a prison guard?
+Що я можу робити як тюремна охоронниця?
+Guards have lots of power, let me explain... (The /pandora command can be used to do activities with inmates, use /help to get the list.)
+В охоронниць багато влади, зараз поясню... (Командою /pandora можна діяти з ув'язненими, список є в /help.)
+I will create a new prison cell right now.
+Я просто зараз створю нову тюремну камеру.
+I will infiltrate the current cells.
+Я проникну в теперішні камери.
+Go now comrade!  (In mixed online chat rooms, search for rooms that begins with "Pandora" to enter an active cell.)
+Ідіть зараз, товаришко! (У змішаних мережевих чат-кімнатах шукайте кімнати, чия назва починається з «Pandora», щоб увійти в діючу камеру.)
+Can I dress up as a guard?
+Чи можу я вбратися як охоронниця?
+You certainly can comrade.  (She helps you to dress up.)
+Авжеж можете, товаришко. (Вона допомагає Вам вбратися.)
+5 minutes.
+5 хвилин.
+Easy enough.  I will arrange a 5 minutes sentence for you.  Here's ${money=5} for the trouble.  Bring lots of information.
+Досить легко. Я влаштую Вам вирок на 5 хвилин. Ось ${money=5} за клопіт. Принесіть якомога більше відомостей.
+15 minutes.
+15 хвилин.
+Alright.  I will arrange a 15 minutes sentence for you.  Here's ${money=10} for the trouble.  Bring lots of information.
+Гаразд. Я влаштую Вам вирок на 15 хвилин. Ось ${money=10} за клопіт. Принесіть якомога більше відомостей.
+30 minutes.
+30 хвилин.
+Very well.  I will arrange a 30 minutes sentence for you.  Here's ${money=15} for the trouble.  Bring lots of information.
+Дуже добре. Я влаштую Вам вирок на 30 хвилин. Ось ${money=15} за клопіт. Принесіть якомога більше відомостей.
+1 hour.
+1 година.
+Good.  I will arrange a 1 hour sentence for you.  Here's ${money=25} for the trouble.  Bring lots of information.
+Добре. Я влаштую Вам вирок на 1 годину. Ось ${money=25} за клопіт. Принесіть якомога більше відомостей.
+4 hours.
+4 години.
+Impressive.  I will arrange a 4 hours sentence for you.  Here's ${money=40} for the trouble.  Bring lots of information.
+Вражає. Я влаштую Вам вирок на 4 години. Ось ${money=40} за клопіт. Принесіть якомога більше відомостей.
+12 hours.
+12 годин.
+Excellent!  I will arrange a 12 hours sentence for you.  Here's ${money=60} for the trouble.  Bring lots of information.
+Чудово! Я влаштую Вам вирок на 12 годин. Ось ${money=60} за клопіт. Принесіть якомога більше відомостей.
+24 hours.
+24 години.
+Wow!  I will arrange a 24 hours sentence for you.  Here's ${money=80} for the trouble.  Bring lots of information.
+Ого! Я влаштую Вам вирок на 24 години. Ось ${money=80} за клопіт. Принесіть якомога більше відомостей.
+Let me think about it first.
+Дайте мені спершу подумати.
+Think quickly, the clock is ticking.
+Думайте швидко, годинник цокає.
+Let's go!  (Get locked up.)
+Ходімо! (Дати себе ув'язнити.)
+Wait!  I've changed my mind.
+Стривайте! Я змінюю рішення.
+(She grumbles)  You're wasting my time comrade.
+(Вона бурчить.) Ви марнуєте мій час, товаришко.
+Easy enough.  I will prepare a 15 minutes guard shift for you.  Here's ${money=5} for the trouble.  Bring lots of information.
+Досить легко. Я підготую Вам 15-хвилинну зміну охоронниці. Ось ${money=5} за клопіт. Принесіть якомога більше відомостей.
+Alright.  I will prepare a 30 minutes guard shift for you.  Here's ${money=8} for the trouble.  Bring lots of information.
+Гаразд. Я підготую Вам 30-хвилинну зміну охоронниці. Ось ${money=8} за клопіт. Принесіть якомога більше відомостей.
+Very well.  I will prepare a 1 hour guard shift for you.  Here's ${money=12} for the trouble.  Bring lots of information.
+Дуже добре. Я підготую Вам зміну охоронниці на 1 годину. Ось ${money=12} за клопіт. Принесіть якомога більше відомостей.
+Good.  I will prepare a 4 hours guard shift for you.  Here's ${money=20} for the trouble.  Bring lots of information.
+Добре. Я підготую Вам зміну охоронниці на 4 години. Ось ${money=20} за клопіт. Принесіть якомога більше відомостей.
+8 hours.
+8 годин.
+Impressive.  I will prepare a 8 hours guard shift for you.  Here's ${money=25} for the trouble.  Bring lots of information.
+Вражає. Я підготую Вам зміну охоронниці на 8 годин. Ось ${money=25} за клопіт. Принесіть якомога більше відомостей.
+Excellent!  I will prepare a 12 hours guard shift for you.  Here's ${money=30} for the trouble.  Bring lots of information.
+Чудово! Я підготую Вам зміну охоронниці на 12 годин. Ось ${money=30} за клопіт. Принесіть якомога більше відомостей.
+Wow!  I will prepare a 24 hours guard shift for you.  Here's ${money=40} for the trouble.  Bring lots of information.
+Ого! Я підготую Вам зміну охоронниці на 24 години. Ось ${money=40} за клопіт. Принесіть якомога більше відомостей.
+(Back to main hall.)
+(Назад до головної зали.)
+USB key
+USB-ключ
+BDSM painting
+картина BDSM
+gold plated collar
+позолочений ошийник
+general ledger
+головна бухгалтерська книга
+silver vibrator
+срібний вібратор
+diamond ring
+діамантова каблучка
+porn star signed photo
+фото з автографом порнозірки
+Pandora's locks & keys
+замки й ключі Скриньки Пандори
+Poor TargetName has been kidnapped by Pandora's Box.  We need someone like you to go there and rescue her.
+Бідну TargetName викрала Скринька Пандори. Нам потрібна така, як Ви, щоб піти туди й врятувати її.
+Give me her profile.
+Дайте мені її профіль.
+(She gives you some information so you can rescue her.)  She really needs you.  It's time for your disguise comrade.
+(Вона дає Вам відомості, щоб Ви могли її врятувати.) Ви їй дуже потрібні. Час для маскування, товаришко.
+How will I recognize her?
+Як я її впізнаю?
+We have a specific target that you'll need to kidnap:  TargetName.  Restrain her and bring her back so we can arrange a prisoner exchange.
+У нас є конкретна ціль, яку Вам треба викрасти: TargetName. Зв'яжіть її і приведіть назад, щоб ми влаштували обмін в'язнями.
+She's a tough one?
+Вона міцний горішок?
+(She gives you some information so you can kidnap her.)  Don't let her escape.  It's time for your disguise comrade.
+(Вона дає Вам відомості, щоб Ви могли її викрасти.) Не дайте їй утекти. Час для маскування, товаришко.
+Where does she hang out?
+Де вона зазвичай буває?
+We need you to retrieve a stolen TargetName.  Get it back at any cost and sneak back in here quickly.
+Вам треба повернути вкрадений предмет: TargetName. Заберіть його будь-якою ціною і швидко прокрадіться назад сюди.
+Give me a description.
+Дайте мені опис.
+(She gives you some details on the item to retrieve.)  It belongs to us.  It's time for your disguise comrade.
+(Вона дає Вам подробиці про предмет, який треба повернути.) Він наш. Час для маскування, товаришко.
+I'll need more details.
+Мені треба більше подробиць.
+We need you to steal a TargetName for us.  Search for it, take it and bring it here without getting caught.
+Вам треба викрасти для нас предмет: TargetName. Знайдіть його, заберіть і принесіть сюди, щоб Вас не спіймали.
+How will I recognize it?
+Як я його впізнаю?
+(She gives you some details on the item to steal.)  They cannot keep it.  It's time for your disguise comrade.
+(Вона дає Вам подробиці про предмет, який треба викрасти.) Вони не можуть його лишити. Час для маскування, товаришко.
+It's easy to spot?
+Його легко помітити?
+It's getting late, the timing is perfect to send a cat burglar and get back some of our stolen goods.
+Вже пізно, час ідеальний, щоб послати нічну злодюжку і повернути частину наших вкрадених речей.
+I'll go steal after they close?
+Я піду красти, коли вони зачиняться?
+(She nods.)  Yes comrade.  Pandora's Box should be mostly empty, but you won't have much time.
+(Вона киває.) Так, товаришко. Скринька Пандори має бути майже порожня, але часу у Вас буде обмаль.
+What should I look for?
+Що мені шукати?
+Find the locked chests and picklock them.  Our stolen goods should be inside.
+Знайдіть замкнені скрині й відімкніть їх. Наші вкрадені речі мають бути всередині.
+How much time do I have?
+Скільки в мене часу?
+Around one hour.  Don't stay beyond that time or you'll get caught.
+Близько години. Не лишайтеся довше, інакше Вас спіймають.
+Do I keep the goods?
+Речі лишаються мені?
+No, you bring it back here and we'll pay you for half the value of what you found.
+Ні, Ви принесете їх сюди, а ми заплатимо Вам половину вартості знайденого.
+Is that legal?
+Це законно?
+Everything is legal if you don't caught comrade.  (She winks at you.)
+Усе законно, якщо Вас не спіймають, товаришко. (Вона Вам підморгує.)
+I'm ready.  What's my disguise?
+Я готова. Яке в мене маскування?
+(She produces a sexy cat burglar outfit for you.)  Perfect!  You're ready for your mission!
+(Вона дістає для Вас сексуальне вбрання нічної злодюжки.) Ідеально! Ви готові до місії!
+I've changed my mind.
+Я змінюю рішення.
+I'm sorry to hear that.  Come another time then.
+Шкода це чути. Тоді приходьте іншим разом.
+(Go to Pandora's Box.)
+(Іти до Скриньки Пандори.)
+Welcome back comrade.  Have you recovered our stolen goods?
+З поверненням, товаришко. Ви повернули наші вкрадені речі?
+The mission was a success.
+Місія була успішною.
+Congratulation comrade DialogPlayerName!  Your salary will be half of what you recovered.
+Вітаю, товаришко DialogPlayerName! Ваша платня становитиме половину того, що Ви повернули.
+I'm going back right now.
+Я повертаюся просто зараз.
+Sorry, I've failed.
+Вибачте, я провалилася.
+Don't be ashamed, I'm sure you've tried your best.  We'll send someone else.  You can pick another mission if you want.
+Не соромтеся, певна, Ви старалися як могли. Пошлемо когось іншого. Якщо хочете, можете взяти іншу місію.
+Give me a minute.  (Leave her.)
+Дайте мені хвилину. (Залишити її.)
+Since they are sending members to do damage on our buildings, it's only fair that we do the same.  I'll send you on a maid sabotage mission.
+Щойно вони шлють своїх учасниць шкодити нашим будівлям, буде справедливо відповісти тим самим. Пошлю Вас на місію саботажу покоївки.
+Sabotage how?
+Саботаж як саме?
+Find some paint within Pandora's Box and do graffities in all dead-end rooms.  They will need to clean-up for days.
+Знайдіть фарбу в Скриньці Пандори і намалюйте графіті в усіх тупикових кімнатах. Їм доведеться відмивати їх кілька днів.
+Where can I find paint?
+Де мені знайти фарбу?
+You won't be able to enter with paint cans, but you'll find some while you're inside.  The maid disguise will help you.
+Із банками фарби Вас не пустять, але всередині Ви її знайдете. Маскування покоївки допоможе.
+I'll play a maid?
+Я гратиму покоївку?
+(She nods.)  We'll send you with a maid costume, it should help you to find some paint to decorate the walls.
+(Вона киває.) Ми пошлемо Вас у костюмі покоївки, це має допомогти знайти фарбу, щоб прикрасити стіни.
+I get paid for graffities?
+Мені платять за графіті?
+Exactly comrade!  Damage at least fifty percent of the rooms and we'll pay you.  We'll give you a bonus if you damage everything.
+Саме так, товаришко! Пошкодьте щонайменше п'ятдесят відсотків кімнат, і ми заплатимо. Якщо пошкодите все, буде бонус.
+We'll send you disguised as a maid.  Make sure to decorate well.  (She winks at you.)  Be warned, the costume is sexy.
+Ми пошлемо Вас у маскуванні покоївки. Подбайте, щоб прикрасити як слід. (Вона Вам підморгує.) Попереджаю: костюм сексуальний.
+I can handle a silly costume.
+З дурним костюмом я впораюся.
+(She nods and dresses you up as a maid from Pandora.)  It's time to go comrade!
+(Вона киває і вбирає Вас як покоївку з Скриньки Пандори.) Час іти, товаришко!
+The sexier the better.
+Що сексуальніше, то краще.
+(She giggles and dresses you up as a maid from Pandora.)  It's time to go comrade!
+(Вона хихоче і вбирає Вас як покоївку з Скриньки Пандори.) Час іти, товаришко!
+(Stay silent and dress.)
+(Мовчки вбратися.)
+(She dresses you up as a maid from Pandora.)  It's time to go comrade!
+(Вона вбирає Вас як покоївку з Скриньки Пандори.) Час іти, товаришко!
+Welcome back comrade.  Are you the next Picasso of BDSM?
+З поверненням, товаришко. Ви наступна Picasso від BDSM?
+Congratulation comrade DialogPlayerName!  I'll remember not to hire you when I renovate my place.
+Вітаю, товаришко DialogPlayerName! Запам'ятаю, щоб не наймати Вас, коли ремонтуватиму своє житло.
+Yes!  Dress me up!
+Так! Вберіть мене!
+(She smiles and picks random clothes for you, to help you blend into Pandora's Box.)  Perfect!  Are you ready for your mission?
+(Вона усміхається і підбирає Вам випадковий одяг, щоб Ви злилися з Скринькою Пандори.) Ідеально! Ви готові до місії?
+Is it really needed?
+Це й справді потрібно?
+(She grumbles and picks random clothes for you, to help you blend into Pandora's Box.)  Alright!  Are you ready for your mission?
+(Вона бурчить і підбирає Вам випадковий одяг, щоб Ви злилися з Скринькою Пандори.) Гаразд! Ви готові до місії?
+(Disguise yourself.)
+(Замаскуватися.)
+(You pick some random clothes to blend easier into Pandora's Box.)  Very good!  Are you ready for your mission?
+(Ви підбираєте випадковий одяг, щоб легше злитися з Скринькою Пандори.) Дуже добре! Ви готові до місії?
+I'd like another disguise.
+Я хотіла б інше маскування.
+(You pick new random clothes to blend better into Pandora's Box.)  A good spy must dress well.
+(Ви підбираєте новий випадковий одяг, щоб краще злитися з Скринькою Пандори.) Добра шпигунка має вбиратися добре.
+I'm ready to go!
+Я готова йти!
+(She salutes you.)  Make us proud comrade DialogPlayerName.
+(Вона віддає Вам честь.) Зробіть нас гордими, товаришко DialogPlayerName.
+I'm the best.  I will be back quick.
+Я найкраща. Повернуся швидко.
+That's the spirit comrade!  The Bondage Club is proud of you.
+Оце дух, товаришко! Бондаж Клуб пишається Вами.
+I hope nothing will go wrong.
+Сподіваюся, нічого не піде шкереберть.
+Be more confident girl.  Go and make us proud!
+Будьте впевненіші, дівчино. Ідіть і зробіть нас гордими!
+Welcome back comrade.  Is your mission complete?
+З поверненням, товаришко. Місію завершено?
+Congratulation comrade DialogPlayerName!  (She salutes you.)  The Bondage Club is proud of you.
+Вітаю, товаришко DialogPlayerName! (Вона віддає Вам честь.) Бондаж Клуб пишається Вами.
+I've trashed the place.
+Я рознесла те місце.
+(You pick new random clothes to blend better into Pandora's Box.)  A true chameleon!
+(Ви підбираєте новий випадковий одяг, щоб краще злитися з Скринькою Пандори.) Справжній хамелеон!
+Can I keep the locks and keys?
+Чи можу я лишити собі замки й ключі?
+(She ponders.)  This is highly unusual, but you're such a great spy, you deserve it.  Keep them and serve the Bondage Club comrade.
+(Вона розмірковує.) Це дуже незвично, але Ви така чудова шпигунка, що заслужили. Лишіть їх собі і служіть Бондаж Клубу, товаришко.
+Thank you, comrade.
+Дякую, товаришко.
+(She nods quickly and gives you a sealed envelope with your salary.)  Come back anytime for more assignments.
+(Вона швидко киває і дає Вам запечатаний конверт із платнею.) Повертайтеся будь-коли по нові завдання.
+I was scared, but I did it.
+Мені було лячно, але я це зробила.
+(She cheers you up and gives you a sealed envelope with your salary.)  Come back anytime for more assignments.
+(Вона Вас підбадьорює і дає Вам запечатаний конверт із платнею.) Повертайтеся будь-коли по нові завдання.
+You should know that I never fail.
+Вам варто знати, що я ніколи не провалююся.
+(She bows her head and gives you a sealed envelope with your salary.)  Come back anytime for more assignments.
+(Вона схиляє голову і дає Вам запечатаний конверт із платнею.) Повертайтеся будь-коли по нові завдання.
+(She looks at the prisoner that came with you and grins.)  Comrade!  Who did you bring with you?
+(Вона дивиться на в'язня, яка прийшла з Вами, і шкіриться.) Товаришко! Кого Ви привели із собою?
+You think we can get a ransom for her?
+Думаєте, за неї можна взяти викуп?
+Absolutely.  We can keep her for ransom until they pay.  Would you like to get your cut?
+Авжеж. Можемо тримати її задля викупу, поки вони не заплатять. Хочете свою частку?
+This Pandora's bitch will make me rich and famous.
+Ця сука з Пандори зробить мене багатою і знаменитою.
+(She nods slowly.)  We can keep her for ransom until they pay.  Would you like to get your cut?
+(Вона повільно киває.) Можемо тримати її задля викупу, поки вони не заплатять. Хочете свою частку?
+I kidnapped one of their employees.
+Я викрала одну з їхніх працівниць.
+This is impressive.  We can keep her for ransom until they pay.  Would you like to get your cut?
+Це вражає. Можемо тримати її задля викупу, поки вони не заплатять. Хочете свою частку?
+Yes, I'll take the money.
+Так, я візьму гроші.
+Here you go comrade.  (She gives you a money envelope.)  Are you ready to go back?
+Прошу, товаришко. (Вона дає Вам конверт із грошима.) Готові повертатися?
+Actually, I could use a new slave.
+Взагалі-то мені б знадобилася нова рабиня.
+Very well, comrade.  We'll break her and send her to your room in 1 day.  Are you ready to go back?
+Дуже добре, товаришко. Ми її зламаємо і за день надішлемо до Вашої кімнати. Готові повертатися?
+No, but I want some infiltration training.
+Ні, але я хочу вишкіл із проникнення.
+Of course, comrade.  (She gives you great infiltration tricks.)  Are you ready to go back?
+Авжеж, товаришко. (Вона дає Вам чудові прийоми проникнення.) Готові повертатися?
+I don't want anything.
+Я нічого не хочу.
+You make us proud comrade.  (She salutes you.)  Are you ready to go back?
+Ви робите нас гордими, товаришко. (Вона віддає Вам честь.) Готові повертатися?
+Comrade DialogPlayerName!  (She gives you a military salute.)  What's wrong?  You look worried.
+Товаришко DialogPlayerName! (Вона віддає Вам військове вітання.) Що сталося? Ви виглядаєте стурбованою.
+Comrade DialogPlayerName!  Is there something troubling you?
+Товаришко DialogPlayerName! Вас щось тривожить?
+Hello!  Is there anything I can do to help you?
+Вітаю! Чи можу я чимось Вам допомогти?
+My friend was kidnapped.
+Мою подругу викрали.
+Sorry about that.  Pandora's Box has been causing lots of trouble lately.  Is there a ransom to pay?
+Шкода це чути. Скринька Пандори останнім часом завдає багато клопоту. Чи є викуп, який треба сплатити?
+I don't need anything.  (Leave her.)
+Мені нічого не треба. (Піти від неї.)
+I'm not paying.  I'll go free her.
+Я не платитиму. Я піду її визволити.
+That's what I wanted to hear comrade!  The Bondage Club will support you for that mission.  Are you ready for your disguise?
+Саме це я й хотіла почути, товаришко! Бондаж Клуб підтримає Вас у цій місії. Готові до маскування?
+Yes, the ransom amount is ${money=-100}.
+Так, сума викупу ${money=-100}.
+(She nods.)  That's the usual price.  Will you pay to free her?
+(Вона киває.) Це звична ціна. Заплатите, щоб її визволити?
+For how long they will keep her?
+Як довго вони її триматимуть?
+It depends on the guards and Dominatrixes.  Most victims are usually kept for a week.
+Це залежить від охоронниць і домінатрикс. Більшість жертв зазвичай тримають тиждень.
+Let's drop this.  (Leave her.)
+Киньмо це. (Піти від неї.)
+It's time to change.  (Find a disguise.)
+Час перевдягнутися. (Знайти маскування.)
+(You pick a random disguise together.)  Your friend is waiting for you.  Are you ready to go?
+(Ви разом підбираєте випадкове маскування.) Ваша подруга на Вас чекає. Готові йти?
+I'll do it later.
+Я зроблю це пізніше.
+Very well, you know where to find me when you're ready.  (She salutes you.)
+Дуже добре, Ви знаєте, де мене знайти, коли будете готові. (Вона віддає Вам честь.)
+I don't have enough money.
+У мене бракує грошей.
+I understand comrade.  It's a big sum and it might be used to finance more kidnappings.  Let me know if you get the funds.
+Розумію, товаришко. Сума велика, і її можуть пустити на нові викрадення. Скажіть, якщо зберете кошти.
+I'll pay right now.  (Give her ${money=-100}.)
+Я заплачу просто зараз. (Віддати їй ${money=-100}.)
+(She takes the money and arranges her liberation.)  Your friend should be back in a few minutes comrade.
+(Вона бере гроші й влаштовує її звільнення.) Ваша подруга має повернутися за кілька хвилин, товаришко.
+I don't know yet.
+Я ще не знаю.
+Think about it, comrade.  It's a big sum and it might be used to finance more kidnappings.
+Подумайте, товаришко. Сума велика, і її можуть пустити на нові викрадення.
+Thanks.  Take care.  (Leave her.)
+Дякую. Бережіть себе. (Піти від неї.)
+What happens to her?
+Що з нею буде?
+We will break her for Pandora's secrets. By the end of it, she will be your willing slave and forget all about Pandora's Box.
+Ми виб'ємо з неї таємниці Скриньки Пандори. Наприкінці вона стане Вашою охочою рабинею і забуде все про Скриньку Пандори.
+How long does it take?
+Скільки це триває?
+We will need to hold her for 3 days to ensure we complete the interrogation.
+Нам треба тримати її 3 дні, щоб напевне завершити допит.
+Will I get any reward?
+Чи буде мені якась винагорода?
+No. While we would normally reward for any information about Pandora's Box, interrogations do cost us quite a bit.
+Ні. Зазвичай ми нагороджуємо за будь-які відомості про Скриньку Пандори, але допити нам чимало коштують.
+Please proceed comrade.
+Прошу, продовжуйте, товаришко.
+Very well, the Club will be much safer thanks to you.
+Дуже добре, завдяки Вам у клубі стане значно безпечніше.
+Let me think about it. (Leave her.)
+Дайте мені подумати. (Піти від неї.)

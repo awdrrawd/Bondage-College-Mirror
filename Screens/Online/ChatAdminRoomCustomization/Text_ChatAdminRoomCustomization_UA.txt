@@ -1,0 +1,78 @@
+Title
+Налаштування чат-кімнати
+Desc
+Тут Ви можете вибрати власні фонові зображення і фонову музику для своєї кімнати, завантаживши зовнішні ресурси. Гравцям треба ввімкнути ці налаштування вручну.
+TitleMusicLibrary
+Це добірка музики без авторських прав, яку Ви можете використовувати.
+BackgroundImageLabel
+Власне фонове зображення:
+BackgroundImageNote
+Ви можете використовувати й ресурси гри, наприклад https://bondageprojects.com/images/school.jpg або Screens/Room/Platform/Background/Savannah/TentInterior.jpg
+BackgroundImageFillModeLabel
+Виберіть режим заповнення зображенням:
+BackgroundSizeModeFill
+Заповнити кімнату
+BackgroundSizeModeFillOriginalRatio
+Заповнити кімнату зі збереженням пропорцій
+BackgroundSizeModeShowFullOriginalRatio
+Усе зображення зі збереженням пропорцій
+BackgroundFilterLabel
+Кольоровий фільтр:
+BackgroundFilterNote
+Поверх фону можна накласти кольоровий фільтр. Наприклад, #00000080 приглушує світло.
+BackgroundMusicLabel
+Власна музика:
+BackgroundMusicNote
+Вкажіть адресу фонового музичного файлу mp3.
+BackgroundMusicSync
+Синхронізувати музичну доріжку для всієї кімнати
+ResetButtonTooltip
+Скинути
+OpenLibraryButtonTooltip
+Бібліотека
+MusicPlay
+Зіграти
+MusicPause
+Пауза
+ClearButtonTooltip
+Очистити все
+SaveButtonTooltip
+Зберегти
+CancelButtonTooltip
+Скасувати
+Return
+Повернутися
+MusicLibraryFantasyAmbience
+Атмосфера фентезі
+MusicLibraryHorrorAmbience
+Атмосфера жахів
+MusicLibraryWesternAmbience
+Атмосфера вестерну
+MusicLibraryPop2020
+Поп 2020
+MusicLibraryPop2022
+Поп 2022
+MusicLibraryProgressiveHouse2022
+Прогресив-хаус 2022
+MusicLibraryMetalInstrumental2021
+Інструментальний метал 2021
+MusicLibraryElectroDance2022
+Танцювальна електроніка 2022
+MusicLibraryElectroDance2023
+Танцювальна електроніка 2023
+MusicLibraryElectroRoyKnox
+Електроніка від Roy Knox
+MusicLibraryDanceElectroPop
+Танцювальний електропоп
+MusicLibraryDarkTechno
+Дарк-техно
+SectionBackground
+Задній фон
+SectionMusic
+Музика
+FillModeShort
+Режим заповнення
+PreviewEmpty
+Немає фонового зображення
+MusicSource
+Джерело

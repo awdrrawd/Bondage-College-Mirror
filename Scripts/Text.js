@@ -116,16 +116,17 @@ function TextPrefetchFile(file) {
  * Finds the text value linked to the tag in the buffer, partition the text value into separate parts using the given replacer keys, and then substitute them with replacer values
  * @template T
  * @param {string} textTag Tag for the text to find
- * @param {Record<string, T>} replacers An object mapping replacement terms to values. Note that {@link Node} elements are cloned prior to the replacement
+ * @param {Record<string, T>} replacers An object mapping replacement terms to values. Note that {@link Node} elements are cloned prior to the replacement unless `cloneNodes` is `false`
  * @param {object} [options]
  * @param {TextCache} [options.textCache] A custom text cache from which to retrieve the text; defaults to {@link TextScreenCache}
+ * @param {boolean} [options.cloneNodes] Whether {@link Node} replacers are cloned before insertion. Defaults to `true`. Cloning drops listeners added with {@link EventTarget.addEventListener}. When `false`, a node used more than once is moved rather than copied.
  * @returns {(string | T)[]} The text associated to the tag, split into a list according to the passed replacers. Missing tag texts will be interpreted as empty strings.
  */
 function TextSubstitute(textTag, replacers, options) {
-	const { textCache } = options ?? {};
+	const { textCache, cloneNodes = true } = options ?? {};
 	/** @type {(key: string) => string} */
 	const getter = textCache ? (key) => textCache.get(key) : TextGet;
-	return CommonStringPartitionReplace(getter(textTag), replacers);
+	return CommonStringPartitionReplace(getter(textTag), replacers, { cloneNodes });
 }
 
 const InterfaceStringsPath = "Screens/Interface.csv";

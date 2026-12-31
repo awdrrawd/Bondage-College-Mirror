@@ -1,0 +1,106 @@
+A gag will control your mouth, while I control your mind.
+Кляп контролюватиме Ваш рот, а я — Ваш розум.
+The tighter the better!  This also applies to gags.
+Що тугіше, то краще! Це стосується і кляпів.
+A silenced magician cannot do any harm.
+Замовкнута магиня не може заподіяти шкоди.
+Stop your futile mumblings.
+Припиніть своє марне бурмотіння.
+(She catches her breath, barely struggles and seems very proud of you.)
+(Вона переводить подих, ледве борсається і, здається, дуже Вами пишається.)
+(She releases and you dress back up.)  Sorry, you failed the test, you're not ready to learn yet.
+(Вона Вас звільняє, і Ви знову вдягаєтеся.) Вибачте, Ви провалили випробування, Ви ще не готові вчитися.
+(A prestigious magus from House Maiestas salutes you.)  Your reputation heralds you, great wizard DialogPlayerName.
+(Престижна магиня з дому Maiestas віддає Вам честь.) Ваша слава Вас випереджає, велика чарівнице DialogPlayerName.
+(A high sorcerer from House Vincula rushes to you.)  I've heard about you!  You're the powerful magician DialogPlayerName.
+(Верховна чаклунка з дому Vincula поспішає до Вас.) Я про Вас чула! Ви могутня магиня DialogPlayerName.
+(You meet one of the oracles from House Amplector.)  Sweetheart, you're more than a sage now, you're a legend.  (She gives you a hug.)
+(Ви зустрічаєте одну з оракулів дому Amplector.) Серденько, Ви вже не просто мудра, Ви легенда. (Вона Вас обіймає.)
+(A powerful warlock from House Corporis does a secret handshake with you.)  It's an honor to meet you, witch DialogPlayerName.
+(Могутня чорнокнижниця з дому Corporis робить із Вами таємне рукостискання.) Для мене честь зустріти Вас, відьмо DialogPlayerName.
+The pleasure is reciprocal, magus.
+Задоволення взаємне, магине.
+(You exchange a few words on the magic school and she changes subject.)  Have you heard of House Maiestas secret technique?
+(Ви обмінюєтеся кількома словами про школу магії, і вона змінює тему.) Ви чули про таємну техніку дому Maiestas?
+Hey!  Great to see you sorcerer!
+Гей! Рада Вас бачити, чаклунко!
+(You do a high five and chat a little, the subject changes quickly.)  You might be ready to learn Vincula's forbidden spell.
+(Ви даєте п'ять і трохи балакаєте, тема швидко змінюється.) Можливо, Ви готові вивчити заборонене заклинання Vincula.
+(Give the oracle a long warm hug.)
+(Міцно й тепло обійняти оракула.)
+(You share a warm and loving hug.)  The oracles have been talking.  Would you like to learn House Amplector ritual?
+(Ви ділите теплі й ніжні обійми.) Оракули говорили між собою. Хочете вивчити ритуал дому Amplector?
+The honor is mine, mighty warlock.
+Честь моя, могутня чорнокнижнице.
+(You talk about houses wars and she changes subject.)  The warlock inner circle is ready to teach you a dark spell, are you ready for it?
+(Ви говорите про війни домів, і вона змінює тему.) Внутрішнє коло чорнокнижниць готове навчити Вас темного заклинання. Ви готові?
+Sorry, I must hurry.  (Leave her.)
+Вибачте, мені треба поспішати. (Піти від неї.)
+Tell me of that secret technique.
+Розкажіть про ту таємну техніку.
+House Maiestas master's control and self-control.  We have developed a technique to cast much easier while being restrained.
+Дім Maiestas опанував контроль і самоконтроль. Ми розробили техніку, щоб накладати заклинання значно легше навіть у фіксаторах.
+Really?  What forbidden spell?
+Справді? Що за заборонене заклинання?
+We created a forbidden spell: the Stricta Lorum.  This magic will create, strap and tighten a magic armbinder on your opponent.
+Ми створили заборонене заклинання: Stricta Lorum. Ця магія створить, застебне і затягне магічний армбіндер на Вашій суперниці.
+I would love to learn more on that ritual.
+Я б дуже хотіла дізнатися більше про той ритуал.
+The oracles perfected the ritual of the flesh.  We repeat it everyday so being stripped doesn't affect our spellcasting ability.
+Оракули вдосконалили ритуал плоті. Ми повторюємо його щодня, тож роздягнення не впливає на нашу здатність накладати заклинання.
+The dark spell sounds interesting.
+Темне заклинання звучить цікаво.
+The dark spell name is: Nuda Caro.  It fully strips your opponent in one incantation, leaving only naked flesh to burn.
+Назва темного заклинання: Nuda Caro. Воно повністю роздягає Вашу суперницю одним промовлянням, лишаючи лише голу плоть на спалення.
+Can I learn this?
+Чи можу я цьому навчитися?
+(She nods.)  You could, but you must face me in battle first.  I must make sure you're ready.
+(Вона киває.) Могли б, але спершу маєте зійтися зі мною в бою. Я мушу переконатися, що Ви готові.
+I'm ready!  (Fight her.)
+Я готова! (Битися з нею.)
+Forget it.  (Leave her.)
+Забудьте. (Піти від неї.)
+(Release her.)
+(Звільнити її.)
+(You release her as she nods slowly.)  Wizard, you're ready to learn House Maestas secret self-control technique.
+(Ви звільняєте її, і вона повільно киває.) Чарівнице, Ви готові вивчити таємну техніку самоконтролю дому Maestas.
+(You release her as she gives you a high five.)  I'll teach you House Vincula forbidden armbinder spell: the Stricta Lorum.
+(Ви звільняєте її, і вона дає Вам п'ять.) Я навчу Вас забороненого заклинання армбіндера дому Vincula: Stricta Lorum.
+(Release and hug her.)
+(Звільнити її й обійняти.)
+(You release her and exchange a long hug.)  You're a true sage, I will teach you House Amplector ritual of the flesh.
+(Ви звільняєте її і обмінюєтеся довгими обіймами.) Ви справжня мудра, я навчу Вас ритуалу плоті дому Amplector.
+(Spank and release her.)
+(Шльопнути її й звільнити.)
+(She jumps from the pain as you release her.)  Witch, you're ready for House Corporis dark spell: Nuda Caro.
+(Вона підстрибує від болю, коли Ви її звільняєте.) Відьмо, Ви готові до темного заклинання дому Corporis: Nuda Caro.
+(Learn the self-control technique.)
+(Вивчити техніку самоконтролю.)
+(After hours and hours of bondage training, you feel that restraints won't hamper your spells too much.)  Congratulations, you did it.
+(Після довгих годин вишколу в бондажі Ви відчуваєте, що фіксатори не надто заважатимуть Вашим заклинанням.) Вітаю, у Вас вийшло.
+(Learn the Stricta Lorum spell.)
+(Вивчити заклинання Stricta Lorum.)
+(After hours and hours of spell casting, you master the Stricta Lorum spell.)  Magician!  You're ready for bondage magic battles.
+(Після довгих годин накладання заклинань Ви опановуєте Stricta Lorum.) Магине! Ви готові до боїв магії бондажу.
+(Learn the ritual of the flesh.)
+(Вивчити ритуал плоті.)
+(After hours and hours of nude training, you feel that being stripped won't affect your spells at all.)  Sweetie, you're the best.
+(Після довгих годин вишколу голою Ви відчуваєте, що роздягнення зовсім не вплине на Ваші заклинання.) Люба, Ви найкращі.
+(Learn the Nuda Caro spell.)
+(Вивчити заклинання Nuda Caro.)
+(After hours and hours of spell casting, you master the Nuda Caro spell.)  Strike first and your opponents won't stand a chance.
+(Після довгих годин накладання заклинань Ви опановуєте Nuda Caro.) Вдарте першою, і Ваші суперниці не матимуть жодного шансу.
+Thank you so much.
+Щиро дякую.
+It's been my pleasure.  Stay with us if you don't want to lose that knowledge.
+Мені було приємно. Лишайтеся з нами, якщо не хочете втратити це знання.
+(Leave her.)
+(Залишити її.)
+I will do better next time.
+Наступного разу я впораюся краще.
+(She nods.)  I'm sure you will.
+(Вона киває.) Певна, що так і буде.
+Can you teach me anyway?
+Чи можете Ви все одно мене навчити?
+(She shakes her head from left to right.)
+(Вона хитає головою зліва направо.)

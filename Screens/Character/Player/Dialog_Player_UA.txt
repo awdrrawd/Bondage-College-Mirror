@@ -59,12 +59,10 @@
 ###_NPC
 (You must have 30 minutes and be the admistrator of the locked room.)
 (Ви маєте мати 30 хвилин і бути адміністратором закритої кімнати.)
-###_PLAYER
-(Spend 120 minutes to get $100.)
-(Витратити 120 хвилин, що отримати $100.)
-###_NPC
-(GGTS gives you $100 and substracts 120 minutes to your total.)
-(GGTS дає вам $100 та віднімає 120 хвилин.)
+(Spend 120 minutes to get ${money=100}.)
+(Витратити 120 хвилин, щоб отримати ${money=100}.)
+(GGTS gives you ${money=100} and substracts 120 minutes to your total.)
+(GGTS видає Вам ${money=100} і віднімає 120 хвилин від накопиченого часу.)
 ###_PLAYER
 (Spend 200 minutes to get your own GGTS helmet.)
 (Витратити 200 хвилин, щоб отримати шолом GGTS.)
@@ -75,30 +73,30 @@
 (У вас недостатньо доступних хвилин або шолом уже є у вашому інвентарі.)
 ###_PLAYER
 (Adjust your bondage skill.)
-(Adjust your bondage skill.)
+(Налаштувати навичку бондажу.)
 ###_NPC
 (By default, you restrain using your full bondage skill.  You can use less of your skill and make it easier for your victims to escape.)
-(By default, you restrain using your full bondage skill.  You can use less of your skill and make it easier for your victims to escape.)
+(Типово, зв'язуючи, Ви застосовуєте всю навичку бондажу. Можна застосувати лише частину навички, щоб жертвам було легше вибратись.)
 ###_PLAYER
 (Adjust your evasion skill.)
-(Adjust your evasion skill.)
+(Налаштувати навичку вивільнення.)
 ###_NPC
 (By default, you struggle using your full evasion skill.  You can use less of your skill and make it harder for you to struggle free.)
-(By default, you struggle using your full evasion skill.  You can use less of your skill and make it harder for you to struggle free.)
+(Типово, намагаючись вибратись, Ви застосовуєте всю навичку вивільнення. Можна застосувати лише частину навички, щоб ускладнити собі вивільнення.)
 ###_PLAYER
 (Call the maids for help)
 (Покликати покоївок на допомогу)
 ###_NPC
 (The maids are not supposed to take room calls. This will result in punishment and public humiliation. Are you sure?)
-(The maids are not supposed to take room calls. This will result in punishment and public humiliation. Are you sure?)
+(Покоївки не повинні відповідати на виклики з кімнат. Це призведе до покарання і публічного приниження. Ви впевнені?)
 (The maids will be here shortly...)
-(The maids will be here shortly...)
+(Покоївки скоро будуть тут...)
 ###_PLAYER
 (Use your safeword.)
 (Використати стоп-слово.)
 ###_NPC
 (A safeword is serious and should not be used to cheat.  It can revert your clothes and restraints to when you entered the lobby, or release you completely.)
-(A safeword is serious and should not be used to cheat.  It can revert your clothes and restraints to when you entered the lobby, or release you completely.)
+(Стоп-слово — це серйозно, і його не можна використовувати для шахрайства. Воно може повернути одяг і пута до стану, у якому Ви увійшли до Головного лобі, або звільнити Вас повністю.)
 ###_PLAYER
 (Take a photo of yourself.)
 (Зробити селфі.)
@@ -117,66 +115,66 @@
 (Головне меню.)
 ###_PLAYER
 (Use your full bondage skill.  100%)
-(Use your full bondage skill.  100%)
+(Застосувати всю навичку бондажу.  100%)
 ###_NPC
 (You will now use your full bondage skill when using a restraint.  100%)
-(You will now use your full bondage skill when using a restraint.  100%)
+(Тепер, накладаючи пута, Ви застосовуватимете всю навичку бондажу.  100%)
 ###_PLAYER
 (Use most of your bondage skill.  75%)
-(Use most of your bondage skill.  75%)
+(Застосувати більшу частину навички бондажу.  75%)
 ###_NPC
 (You will now use most of your bondage skill when using a restraint.  75%)
-(You will now use most of your bondage skill when using a restraint.  75%)
+(Тепер, накладаючи пута, Ви застосовуватимете більшу частину навички бондажу.  75%)
 ###_PLAYER
 (Use half of your bondage skill.  50%)
-(Use half of your bondage skill.  50%)
+(Застосувати половину навички бондажу.  50%)
 ###_NPC
 (You will now use half of your bondage skill when using a restraint.  50%)
-(You will now use half of your bondage skill when using a restraint.  50%)
+(Тепер, накладаючи пута, Ви застосовуватимете половину навички бондажу.  50%)
 ###_PLAYER
 (Use very little of your bondage skill.  25%)
-(Use very little of your bondage skill.  25%)
+(Застосувати зовсім трохи навички бондажу.  25%)
 ###_NPC
 (You will now use very little of your bondage skill when using a restraint.  25%)
-(You will now use very little of your bondage skill when using a restraint.  25%)
+(Тепер, накладаючи пута, Ви застосовуватимете зовсім трохи навички бондажу.  25%)
 ###_PLAYER
 (Use none of your bondage skill.  0%)
-(Use none of your bondage skill.  0%)
+(Не застосовувати навичку бондажу.  0%)
 ###_NPC
 (You will now use none of your bondage skill when using a restraint.  0%)
-(You will now use none of your bondage skill when using a restraint.  0%)
+(Тепер, накладаючи пута, Ви не застосовуватимете навичку бондажу.  0%)
 ###_PLAYER
 (Don't change your skill.)
-(Don't change your skill.)
+(Не змінювати навичку.)
 (Use your full evasion skill.  100%)
-(Use your full evasion skill.  100%)
+(Застосувати всю навичку вивільнення.  100%)
 ###_NPC
 (You will now use your full evasion skill when trying to struggle free.  100%)
-(You will now use your full evasion skill when trying to struggle free.  100%)
+(Тепер, намагаючись вибратись, Ви застосовуватимете всю навичку вивільнення.  100%)
 ###_PLAYER
 (Use most of your evasion skill.  75%)
-(Use most of your evasion skill.  75%)
+(Застосувати більшу частину навички вивільнення.  75%)
 ###_NPC
 (You will now use most of your evasion skill when trying to struggle free.  75%)
-(You will now use most of your evasion skill when trying to struggle free.  75%)
+(Тепер, намагаючись вибратись, Ви застосовуватимете більшу частину навички вивільнення.  75%)
 ###_PLAYER
 (Use half of your evasion skill.  50%)
-(Use half of your evasion skill.  50%)
+(Застосувати половину навички вивільнення.  50%)
 ###_NPC
 (You will now use half of your evasion skill when trying to struggle free.  50%)
-(You will now use half of your evasion skill when trying to struggle free.  50%)
+(Тепер, намагаючись вибратись, Ви застосовуватимете половину навички вивільнення.  50%)
 ###_PLAYER
 (Use very little of your evasion skill.  25%)
-(Use very little of your evasion skill.  25%)
+(Застосувати зовсім трохи навички вивільнення.  25%)
 ###_NPC
 (You will now use very little of your evasion skill when trying to struggle free.  25%)
-(You will now use very little of your evasion skill when trying to struggle free.  25%)
+(Тепер, намагаючись вибратись, Ви застосовуватимете зовсім трохи навички вивільнення.  25%)
 ###_PLAYER
 (Use none of your evasion skill.  0%)
-(Use none of your evasion skill.  0%)
+(Не застосовувати навичку вивільнення.  0%)
 ###_NPC
 (You will now use none of your evasion skill when trying to struggle free.  0%)
-(You will now use none of your evasion skill when trying to struggle free.  0%)
+(Тепер, намагаючись вибратись, Ви не застосовуватимете навичку вивільнення.  0%)
 ###_PLAYER
 (Yes! Get me out of this room!)
 (Так! Заберіть мене з цієї кімнати!)

@@ -1,0 +1,2802 @@
+ActivityKiss
+Поцілунок
+ActivityFrenchKiss
+Французький поцілунок
+ActivityPoliteKiss
+Ввічливий поцілунок
+ActivityGaggedKiss
+Поцілунок із кляпом
+ActivityLick
+Лизати
+ActivitySuck
+Смоктати
+ActivityNibble
+Покусувати
+ActivityBite
+Кусати
+ActivityWhisper
+Звабливий шепіт
+ActivityTickle
+Лоскотати
+ActivityCaress
+Пестити
+ActivityClean
+Очистити
+ActivityPet
+Домашня тваринка
+ActivityCuddle
+Обіймати
+ActivityRub
+Розтирання тіла
+ActivityMassageHands
+Масаж рук
+ActivityMassageFeet
+Масаж ніг
+ActivityPolish
+Полірувати
+ActivityGrope
+Мацати
+ActivityPinch
+Ущипнути
+ActivitySpank
+Відшльопати
+ActivitySlap
+Ляпас
+ActivityTakeCare
+Доглянути
+ActivityPull
+Потягнути
+ActivityChoke
+Душити
+ActivityMasturbateTongue
+Мастурбація язиком
+ActivityMasturbateHand
+Мастурбація рукою
+ActivityMasturbateFist
+Мастурбація кулаком
+ActivityMasturbateFoot
+Мастурбація ступнями
+ActivityMasturbateItem
+Мастурбувати
+ActivityPenetrateSlow
+Повільне проникнення
+ActivityPenetrateFast
+Швидке проникнення
+ActivityReversePenetratePussy
+Зворотна піхва
+ActivityReversePenetrateAss
+Зворотний анус
+ActivityReverseSuckItem
+Зворотне смоктання
+ActivityHandGag
+Кляп рукою
+ActivityRestHead
+Покласти голову
+ActivitySpankItem
+Відшльопати
+ActivityShakeItem
+Потрусити
+ActivitySqueezeItem
+Стиснути
+ActivityBrushItem
+Чистити щіткою
+ActivityTickleItem
+Лоскотати
+ActivityRubItem
+Терти
+ActivityRollItem
+Катати
+ActivityPourItem
+Лити
+ActivityShockItem
+Ударити струмом
+ActivityInject
+Зробити ін'єкцію
+ActivityMoanGag
+Стогнати в кляп
+ActivityMoanGagWhimper
+Скиглити в кляп
+ActivityMoanGagAngry
+Кричати в кляп
+ActivityMoanGagGroan
+Охкати в кляп
+ActivityMoanGagTalk
+Говорити в кляп
+ActivityMoanGagGiggle
+Хихотіти в кляп
+ActivityGagKiss
+Поцілунок у кляп
+ActivitySpitOutGag
+Виплюнути предмет
+ActivityChewItem
+Жувати
+ActivityWiggle
+Погойдувати
+ActivityNod
+Кивнути
+ActivitySit
+Сісти
+ActivityStruggleArms
+Борсатися (руки)
+ActivityStruggleLegs
+Борсатися (ноги)
+ActivityStep
+Наступити
+ActivityKick
+Копнути
+ActivitySistersHug
+Сестринські обійми
+ActivityBrothersHandshake
+Братське рукостискання
+ActivitySiblingsCheekKiss
+Родинний поцілунок у щоку
+ActivitySiblingsHug
+Родинні обійми
+ActivitySipItem
+Ковтнути
+ActivityEatItem
+Їсти
+ActivityScratch
+Дряпати
+ActivityThrowItem
+Кинути предмет
+ActivityCollarGrab
+Схопити за ошийник
+ActivityDeepThroat
+Глибокий мінет
+ActivitySuckPenetrateItem
+Смоктати
+OrgasmFailResist0
+SourceCharacter мучиться від вібрацій, намагаючись зберегти PronounPossessive холоднокровність.
+OrgasmFailResist1
+SourceCharacter бореться з сильними вібраціями і ледве контролює PronounSelf.
+OrgasmFailResist2
+SourceCharacter опирається стимуляції, аж поки вона нарешті різко не обривається.
+OrgasmFailTimeout0
+Вібратори SourceCharacter різко зупиняються, залишаючи PronounPossessive в тремтінні, але з тим самим збудженням, що й раніше.
+OrgasmFailTimeout1
+SourceCharacter стогне й тремтить, стримуючись лише тому, що вібратори різко зупинилися.
+OrgasmFailTimeout2
+SourceCharacter звивається, намагаючись стриматися, і відчуває полегшення від раптового кінця мук PronounPossessive.
+OrgasmFailSurrender0
+SourceCharacter заплющує PronounPossessive очі й намагається відпустити PronounSelf, тримаючись на межі, аж поки все різко не зупиняється і не залишає PronounPossessive з відчуттям порожнечі.
+OrgasmFailSurrender1
+SourceCharacter стогне й беззвучно кричить, коли вібратори майже доводять PronounPossessive до межі, перш ніж зупинитися.
+OrgasmFailSurrender2
+SourceCharacter тремтить від задоволення, аж поки дражнення різко не закінчується, і залишається з тим самим збудженням, що й раніше.
+Orgasm0
+SourceCharacter тремтить і голосно стогне, отримуючи потужний оргазм.
+Orgasm1
+SourceCharacter б'ється і втрачає будь-який контроль, отримуючи інтенсивний оргазм.
+Orgasm2
+SourceCharacter беззвучно кричить і погойдує PronounPossessive стегнами, отримуючи чудовий оргазм.
+Orgasm3
+Від сильного задоволення SourceCharacter отримує нищівний оргазм.
+Orgasm4
+SourceCharacter заплющує PronounPossessive очі й відпускає PronounSelf, отримуючи прекрасний оргазм.
+Orgasm5
+SourceCharacter не може опиратися задоволенню і піддається сильному оргазму.
+Orgasm6
+Тремтячи й швидко стогнучи, SourceCharacter отримує шалений оргазм.
+Orgasm7
+SourceCharacter вибухає від задоволення, отримуючи величезний оргазм.
+Orgasm8
+Тіло SourceCharacter корчиться й ціпеніє, отримуючи довгий і міцний оргазм.
+Orgasm9
+SourceCharacter шаленіє від задоволення, даючи PronounObject два оргазми поспіль.
+OrgasmResist0
+Зібравши всю PronounPossessive силу, SourceCharacter спромагається стримати PronounPossessive наростаючий оргазм.
+OrgasmResist1
+SourceCharacter щосили бореться з PronounPossessive оргазмом і спромагається його стримати.
+OrgasmResist2
+Важко дихаючи й стогнучи, SourceCharacter спромагається стримати PronounPossessive оргазм.
+OrgasmResist3
+SourceCharacter відбиває PronounPossessive оргазм, що наближається, PronounPossessive сила волі сильніша за PronounPossessive потяги.
+OrgasmResist4
+SourceCharacter напружено зосереджується і спромагається вгамувати PronounPossessive оргазм, що наближається.
+OrgasmResist5
+SourceCharacter беззвучно кричить і щосили бореться, щоб нарешті опанувати PronounPossessive оргазм.
+OrgasmResist6
+Навіть тремтячи й майже без контролю, SourceCharacter може стримати PronounPossessive оргазм.
+OrgasmResist7
+Тіло SourceCharacter сіпається на всі боки, але вона спромагається відбити PronounPossessive оргазм.
+OrgasmResist8
+SourceCharacter медитує й глибоко дихає, опираючись PronounPossessive наростаючому оргазму.
+OrgasmResist9
+Завдяки чистій удачі або якомусь диву SourceCharacter спромагається побороти PronounPossessive оргазм.
+Label-ChatOther-ItemArms-Bite
+Укусити руку
+Label-ChatOther-ItemArms-Caress
+Пестити руки
+Label-ChatOther-ItemArms-Cuddle
+Обіймати
+Label-ChatOther-ItemArms-GaggedKiss
+Терти кляпом об руку
+Label-ChatOther-ItemArms-Grope
+Схопити руку
+Label-ChatOther-ItemArms-Inject
+Зробити ін'єкцію в руки
+Label-ChatOther-ItemArms-Kiss
+Поцілувати руку
+Label-ChatOther-ItemArms-Lick
+Лизати руку
+Label-ChatOther-ItemArms-MassageHands
+Масажувати руки
+Label-ChatOther-ItemArms-Nibble
+Покусувати руку
+Label-ChatOther-ItemArms-Pinch
+Ущипнути плече
+Label-ChatOther-ItemArms-PourItem
+Капнути на руку
+Label-ChatOther-ItemArms-RollItem
+Прокатати по руці
+Label-ChatOther-ItemArms-RubItem
+Терти об руку
+Label-ChatOther-ItemArms-Scratch
+Дряпати
+Label-ChatOther-ItemArms-ShockItem
+Ударити струмом руку
+Label-ChatOther-ItemArms-Spank
+Відшльопати руку
+Label-ChatOther-ItemArms-SpankItem
+Відшльопати руку
+Label-ChatOther-ItemArms-PowderItem
+Припудрити руку
+Label-ChatOther-ItemArms-Tickle
+Лоскотати руки
+Label-ChatOther-ItemArms-TickleItem
+Лоскотати руку
+Label-ChatOther-ItemArms-SiblingsHug
+Родинні обійми
+Label-ChatOther-ItemArms-SistersHug
+Сестринські обійми
+Label-ChatOther-ItemBoots-Bite
+Укусити ступню
+Label-ChatOther-ItemBoots-Caress
+Пестити ступні
+Label-ChatOther-ItemBoots-GaggedKiss
+Торкнутися ступні кляпом
+Label-ChatOther-ItemBoots-Kick
+Копнути ступню
+Label-ChatOther-ItemBoots-Kiss
+Поцілувати ступню
+Label-ChatOther-ItemBoots-Lick
+Лизати ступні
+Label-ChatOther-ItemBoots-MassageFeet
+Гратися зі ступнями
+Label-ChatOther-ItemBoots-MassageHands
+Масажувати ступні
+Label-ChatOther-ItemBoots-Nibble
+Покусувати ступні
+Label-ChatOther-ItemBoots-PoliteKiss
+Ввічливий поцілунок у ступню
+Label-ChatOther-ItemBoots-PourItem
+Капнути на ступні
+Label-ChatOther-ItemBoots-RollItem
+Прокатати по ступнях
+Label-ChatOther-ItemBoots-RubItem
+Терти об ступні
+Label-ChatOther-ItemBoots-Scratch
+Дряпати
+Label-ChatOther-ItemBoots-ShockItem
+Ударити струмом ступні
+Label-ChatOther-ItemBoots-Spank
+Відшльопати підошву
+Label-ChatOther-ItemBoots-SpankItem
+Відшльопати ступні
+Label-ChatOther-ItemBoots-PowderItem
+Припудрити ступні
+Label-ChatOther-ItemBoots-Suck
+Смоктати великий палець ноги
+Label-ChatOther-ItemBoots-TakeCare
+Полірувати нігті на ногах
+Label-ChatOther-ItemBoots-Tickle
+Лоскотати підошву
+Label-ChatOther-ItemBoots-TickleItem
+Лоскотати ступні
+Label-ChatOther-ItemBreast-Bite
+Укусити груди
+Label-ChatOther-ItemBreast-Caress
+Пестити груди
+Label-ChatOther-ItemBreast-GaggedKiss
+Притиснути кляп до грудей
+Label-ChatOther-ItemBreast-Grope
+Мацати груди
+Label-ChatOther-ItemBreast-Inject
+Зробити ін'єкцію в груди
+Label-ChatOther-ItemBreast-Kiss
+Поцілувати груди
+Label-ChatOther-ItemBreast-Lick
+Лизати груди
+Label-ChatOther-ItemBreast-MasturbateHand
+Мастурбувати груди
+Label-ChatOther-ItemBreast-MasturbateItem
+Мастурбувати груди
+Label-ChatOther-ItemBreast-PourItem
+Капнути на груди
+Label-ChatOther-ItemBreast-RestHead
+Покласти голову на груди
+Label-ChatOther-ItemBreast-RollItem
+Прокатати по грудях
+Label-ChatOther-ItemBreast-RubItem
+Терти об груди
+Label-ChatOther-ItemBreast-Scratch
+Дряпати
+Label-ChatOther-ItemBreast-ShockItem
+Ударити струмом груди
+Label-ChatOther-ItemBreast-Slap
+Дати ляпаса по грудях
+Label-ChatOther-ItemBreast-SpankItem
+Відшльопати груди
+Label-ChatOther-ItemBreast-PowderItem
+Припудрити груди
+Label-ChatOther-ItemBreast-Step
+Наступити на груди
+Label-ChatOther-ItemBreast-Tickle
+Лоскотати груди
+Label-ChatOther-ItemBreast-TickleItem
+Лоскотати груди
+Label-ChatOther-ItemBreast-ThrowItem
+Кинути
+Label-ChatOther-ItemButt-Bite
+Укусити сідниці
+Label-ChatOther-ItemButt-Caress
+Пестити сідниці
+Label-ChatOther-ItemButt-GaggedKiss
+Терти кляпом об сідниці
+Label-ChatOther-ItemButt-Grope
+Мацати сідниці
+Label-ChatOther-ItemButt-Inject
+Зробити ін'єкцію в сідниці
+Label-ChatOther-ItemButt-Kick
+Копнути сідниці
+Label-ChatOther-ItemButt-Kiss
+Поцілувати сідниці
+Label-ChatOther-ItemButt-MassageHands
+Масажувати сідниці
+Label-ChatOther-ItemButt-MasturbateFist
+Кулак в анус
+Label-ChatOther-ItemButt-MasturbateHand
+Палець в анус
+Label-ChatOther-ItemButt-MasturbateItem
+Мастурбувати сідниці
+Label-ChatOther-ItemButt-MasturbateTongue
+Мастурбувати анус язиком
+Label-ChatOther-ItemButt-PenetrateFast
+Швидке проникнення
+Label-ChatOther-ItemButt-PenetrateSlow
+Повільне проникнення
+Label-ChatOther-ItemButt-PourItem
+Капнути на сідниці
+Label-ChatOther-ItemButt-RollItem
+Прокатати по сідницях
+Label-ChatOther-ItemButt-RubItem
+Терти об сідниці
+Label-ChatOther-ItemButt-Scratch
+Дряпати
+Label-ChatOther-ItemButt-ShockItem
+Ударити струмом сідниці
+Label-ChatOther-ItemButt-Spank
+Відшльопати сідниці
+Label-ChatOther-ItemButt-SpankItem
+Відшльопати сідниці
+Label-ChatOther-ItemButt-PowderItem
+Припудрити сідниці
+Label-ChatOther-ItemButt-Step
+Втиснути ступню в анус
+Label-ChatOther-ItemButt-TickleItem
+Лоскотати сідниці
+Label-ChatOther-ItemEars-Bite
+Укусити вухо
+Label-ChatOther-ItemEars-Caress
+Пестити вухо
+Label-ChatOther-ItemEars-GaggedKiss
+Поцілунок кляпом у вухо
+Label-ChatOther-ItemEars-Kiss
+Поцілувати вухо
+Label-ChatOther-ItemEars-Lick
+Лизати вухо
+Label-ChatOther-ItemEars-Nibble
+Покусувати вухо
+Label-ChatOther-ItemEars-Pinch
+Ущипнути вухо
+Label-ChatOther-ItemEars-RollItem
+Прокатати по вуху
+Label-ChatOther-ItemEars-RubItem
+Терти об вухо
+Label-ChatOther-ItemEars-Scratch
+Дряпати
+Label-ChatOther-ItemEars-TickleItem
+Лоскотати вухо
+Label-ChatOther-ItemEars-Whisper
+Шепотіти у вухо
+Label-ChatOther-ItemFeet-Bite
+Укусити ногу
+Label-ChatOther-ItemFeet-Caress
+Пестити ногу
+Label-ChatOther-ItemFeet-GaggedKiss
+Торкнутися ноги кляпом
+Label-ChatOther-ItemFeet-Grope
+Мацати ногу
+Label-ChatOther-ItemFeet-Inject
+Зробити ін'єкцію в ноги
+Label-ChatOther-ItemFeet-Kick
+Копнути ноги
+Label-ChatOther-ItemFeet-Kiss
+Поцілувати ногу
+Label-ChatOther-ItemFeet-Lick
+Лизати ногу
+Label-ChatOther-ItemFeet-MassageHands
+Масажувати ногу
+Label-ChatOther-ItemFeet-MasturbateItem
+Мастурбувати ногу
+Label-ChatOther-ItemFeet-Nibble
+Покусувати ногу
+Label-ChatOther-ItemFeet-PourItem
+Капнути на ногу
+Label-ChatOther-ItemFeet-RollItem
+Прокатати по нозі
+Label-ChatOther-ItemFeet-RubItem
+Терти об ногу
+Label-ChatOther-ItemFeet-Scratch
+Дряпати
+Label-ChatOther-ItemFeet-ShockItem
+Ударити струмом ногу
+Label-ChatOther-ItemFeet-Spank
+Відшльопати ногу
+Label-ChatOther-ItemFeet-SpankItem
+Відшльопати ноги
+Label-ChatOther-ItemFeet-PowderItem
+Припудрити ноги
+Label-ChatOther-ItemFeet-Tickle
+Лоскотати ногу
+Label-ChatOther-ItemFeet-TickleItem
+Лоскотати ногу
+Label-ChatOther-ItemFeet-ThrowItem
+Кинути
+Label-ChatOther-ItemGlans-Caress
+Пестити головку
+Label-ChatOther-ItemGlans-GaggedKiss
+Поцілунок кляпом у головку
+Label-ChatOther-ItemGlans-Inject
+Зробити ін'єкцію в головку
+Label-ChatOther-ItemGlans-Kick
+Копнути головку
+Label-ChatOther-ItemGlans-Kiss
+Поцілувати головку
+Label-ChatOther-ItemGlans-Lick
+Лизати головку
+Label-ChatOther-ItemGlans-MasturbateFoot
+Мастурбувати головку ступнею
+Label-ChatOther-ItemGlans-MasturbateHand
+Мастурбувати головку
+Label-ChatOther-ItemGlans-MasturbateItem
+Пристрій на головку
+Label-ChatOther-ItemGlans-MasturbateTongue
+Мастурбувати головку язиком
+Label-ChatOther-ItemGlans-Nibble
+Покусувати головку
+Label-ChatOther-ItemGlans-RubItem
+Терти об головку
+Label-ChatOther-ItemGlans-ShockItem
+Ударити струмом головку
+Label-ChatOther-ItemGlans-Slap
+Дати ляпаса по головці
+Label-ChatOther-ItemGlans-SpankItem
+Відшльопати головку
+Label-ChatOther-ItemGlans-PowderItem
+Припудрити головку
+Label-ChatOther-ItemGlans-TickleItem
+Лоскотати головку
+Label-ChatOther-ItemHands-Bite
+Укусити кисть
+Label-ChatOther-ItemHands-Caress
+Пестити кисть
+Label-ChatOther-ItemHands-GaggedKiss
+Торкнутися кисті кляпом
+Label-ChatOther-ItemHands-Kiss
+Поцілувати кисть
+Label-ChatOther-ItemHands-Lick
+Лизати кисть
+Label-ChatOther-ItemHands-Nibble
+Покусувати кисть
+Label-ChatOther-ItemHands-PoliteKiss
+Ввічливий поцілунок у кисть
+Label-ChatOther-ItemHands-Scratch
+Дряпати
+Label-ChatOther-ItemHands-Spank
+Відшльопати кисть
+Label-ChatOther-ItemHands-SpankItem
+Відшльопати кисті
+Label-ChatOther-ItemHands-PowderItem
+Припудрити кисті
+Label-ChatOther-ItemHands-ShakeItem
+Потрусити
+Label-ChatOther-ItemHands-SqueezeItem
+Стиснути
+Label-ChatOther-ItemHands-Suck
+Смоктати пальці
+Label-ChatOther-ItemHands-TakeCare
+Полірувати нігті
+Label-ChatOther-ItemHands-BrothersHandshake
+Братське рукостискання
+Label-ChatOther-ItemHead-BrushItem
+Розчісувати волосся
+Label-ChatOther-ItemHead-Bite
+Кусати волосся
+Label-ChatOther-ItemHead-Caress
+Пестити обличчя
+Label-ChatOther-ItemHead-GaggedKiss
+Поцілунок кляпом у лоб
+Label-ChatOther-ItemHead-Kiss
+Поцілувати лоб
+Label-ChatOther-ItemHead-Pet
+Погладити голову
+Label-ChatOther-ItemHead-Pull
+Потягнути за волосся
+Label-ChatOther-ItemHead-Rub
+Терти груди об обличчя
+Label-ChatOther-ItemHead-Scratch
+Дряпати
+Label-ChatOther-ItemHead-Slap
+Дати ляпаса по обличчю
+Label-ChatOther-ItemHead-Step
+Терти ступнею об обличчя
+Label-ChatOther-ItemHead-TakeCare
+Розчісувати волосся
+Label-ChatOther-ItemHead-ThrowItem
+Кинути
+Label-ChatOther-ItemHood-RubItem
+Терти об голову
+Label-ChatOther-ItemHood-TickleItem
+Лоскотати голову
+Label-ChatOther-ItemLegs-Bite
+Укусити стегно
+Label-ChatOther-ItemLegs-Caress
+Пестити стегна
+Label-ChatOther-ItemLegs-GaggedKiss
+Терти кляпом об стегна
+Label-ChatOther-ItemLegs-Grope
+Мацати стегно
+Label-ChatOther-ItemLegs-Inject
+Зробити ін'єкцію в ноги
+Label-ChatOther-ItemLegs-Kick
+Копнути стегно
+Label-ChatOther-ItemLegs-Kiss
+Поцілувати стегно
+Label-ChatOther-ItemLegs-Lick
+Лизати стегно
+Label-ChatOther-ItemLegs-MassageHands
+Масажувати стегна
+Label-ChatOther-ItemLegs-MasturbateItem
+Мастурбувати стегно
+Label-ChatOther-ItemLegs-Nibble
+Покусувати стегна
+Label-ChatOther-ItemLegs-PourItem
+Капнути на стегно
+Label-ChatOther-ItemLegs-RestHead
+Покласти голову на коліна
+Label-ChatOther-ItemLegs-RollItem
+Прокатати по стегну
+Label-ChatOther-ItemLegs-RubItem
+Терти об стегно
+Label-ChatOther-ItemLegs-Scratch
+Дряпати
+Label-ChatOther-ItemLegs-ShockItem
+Ударити струмом стегно
+Label-ChatOther-ItemLegs-Sit
+Сісти на коліна
+Label-ChatOther-ItemLegs-Spank
+Відшльопати стегна
+Label-ChatOther-ItemLegs-SpankItem
+Відшльопати ноги
+Label-ChatOther-ItemLegs-PowderItem
+Припудрити ноги
+Label-ChatOther-ItemLegs-Tickle
+Лоскотати стегна
+Label-ChatOther-ItemLegs-TickleItem
+Лоскотати стегно
+Label-ChatOther-ItemMouth-Bite
+Укусити губи
+Label-ChatOther-ItemMouth-Caress
+Пестити щоку
+Label-ChatOther-ItemMouth-Clean
+Очистити рот
+Label-ChatOther-ItemMouth-EatItem
+Їсти
+Label-ChatOther-ItemMouth-FrenchKiss
+Французький поцілунок
+Label-ChatOther-ItemMouth-GaggedKiss
+Поцілунок кляпом у щоку
+Label-ChatOther-ItemMouth-GagKiss
+Поцілунок у кляп
+Label-ChatOther-ItemMouth-HandGag
+Затиснути рот рукою
+Label-ChatOther-ItemMouth-Kiss
+Поцілувати губи
+Label-ChatOther-ItemMouth-Lick
+Лизати губи
+Label-ChatOther-ItemMouth-MasturbateHand
+Пальці в рот
+Label-ChatOther-ItemMouth-Nibble
+Покусувати губи
+Label-ChatOther-ItemMouth-PenetrateFast
+Швидке проникнення
+Label-ChatOther-ItemMouth-PenetrateSlow
+Повільне проникнення
+Label-ChatOther-ItemMouth-PoliteKiss
+Поцілунок у щоку
+Label-ChatOther-ItemMouth-RollItem
+Прокатати по роті
+Label-ChatOther-ItemMouth-RubItem
+Терти об рот
+Label-ChatOther-ItemMouth-Scratch
+Дряпати
+Label-ChatOther-ItemMouth-SipItem
+Зробити ковток
+Label-ChatOther-ItemMouth-TickleItem
+Лоскотати рот
+Label-ChatOther-ItemMouth-ThrowItem
+Кинути
+Label-ChatOther-ItemMouth-ReversePenetrateAss
+Прийняти в анус
+Label-ChatOther-ItemMouth-ReversePenetratePussy
+Прийняти у піхву
+Label-ChatOther-ItemMouth-ReverseSuckItem
+Взяти в рот
+Label-ChatOther-ItemMouth-SiblingsCheekKiss
+Родинний поцілунок у щоку
+Label-ChatOther-ItemNeck-Bite
+Укусити шию
+Label-ChatOther-ItemNeck-Caress
+Пестити шию
+Label-ChatOther-ItemNeck-Choke
+Душити шию
+Label-ChatOther-ItemNeck-GaggedKiss
+Торкнутися шиї кляпом
+Label-ChatOther-ItemNeck-Inject
+Зробити ін'єкцію в шию
+Label-ChatOther-ItemNeck-Kiss
+Поцілувати шию
+Label-ChatOther-ItemNeck-Lick
+Лизати шию
+Label-ChatOther-ItemNeck-MassageHands
+Масажувати шию
+Label-ChatOther-ItemNeck-Nibble
+Покусувати шию
+Label-ChatOther-ItemNeck-RollItem
+Прокатати по шиї
+Label-ChatOther-ItemNeck-RubItem
+Терти об шию
+Label-ChatOther-ItemNeck-Scratch
+Дряпати
+Label-ChatOther-ItemNeck-ShockItem
+Ударити струмом шию
+Label-ChatOther-ItemNeck-Step
+Обережно поставити ступню на шию
+Label-ChatOther-ItemNeck-Tickle
+Лоскотати шию
+Label-ChatOther-ItemNeck-TickleItem
+Лоскотати шию
+Label-ChatOther-ItemNeck-CollarGrab
+Схопити за ошийник
+Label-ChatOther-ItemNipples-Bite
+Укусити сосок
+Label-ChatOther-ItemNipples-Caress
+Пестити соски
+Label-ChatOther-ItemNipples-GaggedKiss
+Притиснути кляп до соска
+Label-ChatOther-ItemNipples-Kiss
+Поцілувати сосок
+Label-ChatOther-ItemNipples-Lick
+Лизати сосок
+Label-ChatOther-ItemNipples-MasturbateItem
+Мастурбувати сосок
+Label-ChatOther-ItemNipples-Nibble
+Покусувати сосок
+Label-ChatOther-ItemNipples-Pinch
+Ущипнути сосок
+Label-ChatOther-ItemNipples-PourItem
+Капнути на сосок
+Label-ChatOther-ItemNipples-Pull
+Потягнути за соски
+Label-ChatOther-ItemNipples-RollItem
+Прокатати по соску
+Label-ChatOther-ItemNipples-RubItem
+Терти об сосок
+Label-ChatOther-ItemNipples-Scratch
+Дряпати
+Label-ChatOther-ItemNipples-ShockItem
+Ударити струмом сосок
+Label-ChatOther-ItemNipples-SpankItem
+Відшльопати соски
+Label-ChatOther-ItemNipples-PowderItem
+Припудрити соски
+Label-ChatOther-ItemNipples-Suck
+Смоктати сосок
+Label-ChatOther-ItemNipples-TickleItem
+Лоскотати сосок
+Label-ChatOther-ItemNose-Bite
+Укусити ніс
+Label-ChatOther-ItemNose-Caress
+Пестити ніс
+Label-ChatOther-ItemNose-Choke
+Затиснути ніздрі
+Label-ChatOther-ItemNose-Cuddle
+Тертися носами
+Label-ChatOther-ItemNose-GaggedKiss
+Торкнутися носа кляпом
+Label-ChatOther-ItemNose-Kiss
+Поцілувати ніс
+Label-ChatOther-ItemNose-Lick
+Лизати ніс
+Label-ChatOther-ItemNose-Nibble
+Покусувати ніс
+Label-ChatOther-ItemNose-Pet
+Тицьнути в ніс
+Label-ChatOther-ItemNose-Pinch
+Ущипнути ніс
+Label-ChatOther-ItemNose-Pull
+Потягнути за ніс
+Label-ChatOther-ItemNose-Rub
+Терти ніс
+Label-ChatOther-ItemNose-RubItem
+Терти об ніс
+Label-ChatOther-ItemNose-Scratch
+Дряпати
+Label-ChatOther-ItemNose-Step
+Змусити нюхати ступні
+Label-ChatOther-ItemNose-TickleItem
+Лоскотати ніс
+Label-ChatOther-ItemPelvis-Caress
+Пестити живіт
+Label-ChatOther-ItemPelvis-GaggedKiss
+Поцілунок кляпом у живіт
+Label-ChatOther-ItemPelvis-Grope
+Мацати живіт
+Label-ChatOther-ItemPelvis-Kiss
+Поцілувати живіт
+Label-ChatOther-ItemPelvis-Lick
+Лизати живіт
+Label-ChatOther-ItemPelvis-MassageHands
+Масажувати живіт
+Label-ChatOther-ItemPelvis-MasturbateItem
+Мастурбувати живіт
+Label-ChatOther-ItemPelvis-Nibble
+Покусувати живіт
+Label-ChatOther-ItemPelvis-Pinch
+Ущипнути живіт
+Label-ChatOther-ItemPelvis-PourItem
+Капнути на живіт
+Label-ChatOther-ItemPelvis-RollItem
+Прокатати по животі
+Label-ChatOther-ItemPelvis-RubItem
+Терти об живіт
+Label-ChatOther-ItemPelvis-Scratch
+Дряпати
+Label-ChatOther-ItemPelvis-ShockItem
+Ударити струмом живіт
+Label-ChatOther-ItemPelvis-Spank
+Відшльопати живіт
+Label-ChatOther-ItemPelvis-SpankItem
+Відшльопати живіт
+Label-ChatOther-ItemPelvis-PowderItem
+Припудрити живіт
+Label-ChatOther-ItemPelvis-Step
+Притиснути ступнею грудну клітку
+Label-ChatOther-ItemPelvis-Tickle
+Лоскотати живіт
+Label-ChatOther-ItemPelvis-TickleItem
+Лоскотати живіт
+Label-ChatOther-ItemPenis-ReversePenetrateAss
+Прийняти в анус
+Label-ChatOther-ItemPenis-Caress
+Пестити пеніс
+Label-ChatOther-ItemPenis-ReversePenetratePussy
+Прийняти пеніс
+Label-ChatOther-ItemPenis-GaggedKiss
+Тиснути кляпом у пеніс
+Label-ChatOther-ItemPenis-Kick
+Копнути пеніс
+Label-ChatOther-ItemPenis-Kiss
+Поцілувати пеніс
+Label-ChatOther-ItemPenis-Lick
+Лизати пеніс
+Label-ChatOther-ItemPenis-MasturbateFoot
+Мастурбувати пеніс ступнею
+Label-ChatOther-ItemPenis-MasturbateHand
+Мастурбувати пеніс
+Label-ChatOther-ItemPenis-MasturbateItem
+Пристрій на пеніс
+Label-ChatOther-ItemPenis-MasturbateTongue
+Мастурбувати пеніс язиком
+Label-ChatOther-ItemPenis-Nibble
+Покусувати пеніс
+Label-ChatOther-ItemPenis-PenetrateFast
+Швидке проникнення
+Label-ChatOther-ItemPenis-PenetrateSlow
+Повільне проникнення
+Label-ChatOther-ItemPenis-RubItem
+Терти об пеніс
+Label-ChatOther-ItemPenis-Scratch
+Дряпати
+Label-ChatOther-ItemPenis-ShockItem
+Ударити струмом пеніс
+Label-ChatOther-ItemPenis-Slap
+Дати ляпаса по пенісу
+Label-ChatOther-ItemPenis-SpankItem
+Відшльопати пеніс
+Label-ChatOther-ItemPenis-PowderItem
+Припудрити пеніс
+Label-ChatOther-ItemPenis-ReverseSuckItem
+Смоктати
+Label-ChatOther-ItemPenis-TickleItem
+Лоскотати пеніс
+Label-ChatOther-ItemPenis-SuckPenetrateItem
+Смоктати
+Label-ChatOther-ItemPenis-DeepThroat
+Глибокий мінет
+Label-ChatOther-ItemTorso-Bite
+Укусити спину
+Label-ChatOther-ItemTorso-Caress
+Пестити спину
+Label-ChatOther-ItemTorso-GaggedKiss
+Поцілунок кляпом у спину
+Label-ChatOther-ItemTorso-Kiss
+Поцілувати спину
+Label-ChatOther-ItemTorso-Lick
+Лизати спину
+Label-ChatOther-ItemTorso-MassageFeet
+Масаж спини ступнями
+Label-ChatOther-ItemTorso-MassageHands
+Масажувати спину
+Label-ChatOther-ItemTorso-Nibble
+Покусувати ребра
+Label-ChatOther-ItemTorso-PourItem
+Капнути на спину
+Label-ChatOther-ItemTorso-RollItem
+Прокатати по спині
+Label-ChatOther-ItemTorso-Rub
+Тертися тілами
+Label-ChatOther-ItemTorso-RubItem
+Терти об спину
+Label-ChatOther-ItemTorso-Scratch
+Дряпати
+Label-ChatOther-ItemTorso-ShockItem
+Ударити струмом спину
+Label-ChatOther-ItemTorso-Spank
+Відшльопати спину
+Label-ChatOther-ItemTorso-SpankItem
+Відшльопати спину
+Label-ChatOther-ItemTorso-PowderItem
+Припудрити спину
+Label-ChatOther-ItemTorso-Step
+Покласти ступні на спину
+Label-ChatOther-ItemTorso-Tickle
+Лоскотати ребра
+Label-ChatOther-ItemTorso-TickleItem
+Лоскотати спину
+Label-ChatOther-ItemTorso-ThrowItem
+Кинути на спину
+Label-ChatOther-ItemVulva-ReversePenetrateAss
+Прийняти в анус
+Label-ChatOther-ItemVulva-Caress
+Пестити піхву
+Label-ChatOther-ItemVulva-DeepThroat
+Глибокий мінет
+Label-ChatOther-ItemVulva-ReversePenetratePussy
+Прийняти у піхву
+Label-ChatOther-ItemVulva-GaggedKiss
+Тиснути кляпом у піхву
+Label-ChatOther-ItemVulva-Kick
+Копнути піхву
+Label-ChatOther-ItemVulva-Kiss
+Поцілувати статеві губи
+Label-ChatOther-ItemVulva-Lick
+Лизати статеві губи
+Label-ChatOther-ItemVulva-MasturbateFist
+Кулак у піхву
+Label-ChatOther-ItemVulva-MasturbateFoot
+Мастурбувати піхву ступнею
+Label-ChatOther-ItemVulva-MasturbateHand
+Палець у піхву
+Label-ChatOther-ItemVulva-MasturbateItem
+Пристрій на піхву
+Label-ChatOther-ItemVulva-MasturbateTongue
+Мастурбувати піхву язиком
+Label-ChatOther-ItemVulva-Nibble
+Покусувати статеві губи
+Label-ChatOther-ItemVulva-PenetrateFast
+Швидке проникнення
+Label-ChatOther-ItemVulva-PenetrateSlow
+Повільне проникнення
+Label-ChatOther-ItemVulva-RubItem
+Терти об вульву
+Label-ChatOther-ItemVulva-Scratch
+Дряпати
+Label-ChatOther-ItemVulva-ShockItem
+Ударити струмом вульву
+Label-ChatOther-ItemVulva-Slap
+Дати ляпаса по статевих губах
+Label-ChatOther-ItemVulva-SpankItem
+Відшльопати піхву
+Label-ChatOther-ItemVulva-PowderItem
+Припудрити піхву
+Label-ChatOther-ItemVulva-SuckPenetrateItem
+Смоктати
+Label-ChatOther-ItemVulva-ReverseSuckItem
+Смоктати
+Label-ChatOther-ItemVulva-TickleItem
+Лоскотати вульву
+Label-ChatOther-ItemVulvaPiercings-Caress
+Пестити клітор
+Label-ChatOther-ItemVulvaPiercings-GaggedKiss
+Поцілунок кляпом у клітор
+Label-ChatOther-ItemVulvaPiercings-Inject
+Зробити ін'єкцію в клітор
+Label-ChatOther-ItemVulvaPiercings-Kick
+Копнути клітор
+Label-ChatOther-ItemVulvaPiercings-Kiss
+Поцілувати клітор
+Label-ChatOther-ItemVulvaPiercings-Lick
+Лизати клітор
+Label-ChatOther-ItemVulvaPiercings-MasturbateFoot
+Мастурбувати клітор ступнею
+Label-ChatOther-ItemVulvaPiercings-MasturbateHand
+Пальцем по клітору
+Label-ChatOther-ItemVulvaPiercings-MasturbateItem
+Пристрій на клітор
+Label-ChatOther-ItemVulvaPiercings-MasturbateTongue
+Мастурбувати клітор язиком
+Label-ChatOther-ItemVulvaPiercings-Nibble
+Покусувати клітор
+Label-ChatOther-ItemVulvaPiercings-RubItem
+Терти об клітор
+Label-ChatOther-ItemVulvaPiercings-ShockItem
+Ударити струмом клітор
+Label-ChatOther-ItemVulvaPiercings-Slap
+Дати ляпаса по клітору
+Label-ChatOther-ItemVulvaPiercings-SpankItem
+Відшльопати клітор
+Label-ChatOther-ItemVulvaPiercings-PowderItem
+Припудрити клітор
+Label-ChatOther-ItemVulvaPiercings-TickleItem
+Лоскотати клітор
+Label-ChatSelf-ItemArms-Bite
+Укусити руку
+Label-ChatSelf-ItemArms-Caress
+Пестити руки
+Label-ChatSelf-ItemArms-Inject
+Зробити ін'єкцію в руки
+Label-ChatSelf-ItemArms-Kiss
+Поцілувати руку
+Label-ChatSelf-ItemArms-Lick
+Лизати руку
+Label-ChatSelf-ItemArms-MassageHands
+Масажувати руки
+Label-ChatSelf-ItemArms-Nibble
+Покусувати руку
+Label-ChatSelf-ItemArms-Pinch
+Ущипнути плече
+Label-ChatSelf-ItemArms-PourItem
+Капнути на руку
+Label-ChatSelf-ItemArms-RollItem
+Прокатати по руці
+Label-ChatSelf-ItemArms-RubItem
+Терти об руку
+Label-ChatSelf-ItemArms-Scratch
+Дряпати
+Label-ChatSelf-ItemArms-ShockItem
+Ударити струмом руку
+Label-ChatSelf-ItemArms-Spank
+Відшльопати руку
+Label-ChatSelf-ItemArms-SpankItem
+Відшльопати руку
+Label-ChatSelf-ItemArms-PowderItem
+Припудрити руку
+Label-ChatSelf-ItemArms-StruggleArms
+Борсатися в путах
+Label-ChatSelf-ItemArms-Tickle
+Лоскотати руку
+Label-ChatSelf-ItemArms-TickleItem
+Лоскотати руку
+Label-ChatSelf-ItemArms-Wiggle
+Погойдувати плечима
+Label-ChatSelf-ItemBoots-Bite
+Укусити ступню
+Label-ChatSelf-ItemBoots-Caress
+Пестити ступні
+Label-ChatSelf-ItemBoots-Kiss
+Поцілувати ступню
+Label-ChatSelf-ItemBoots-Lick
+Лизати ступні
+Label-ChatSelf-ItemBoots-MassageHands
+Масажувати ступні
+Label-ChatSelf-ItemBoots-Nibble
+Покусувати ступні
+Label-ChatSelf-ItemBoots-PoliteKiss
+Ввічливий поцілунок у ступню
+Label-ChatSelf-ItemBoots-PourItem
+Капнути на ступні
+Label-ChatSelf-ItemBoots-RollItem
+Прокатати по ступнях
+Label-ChatSelf-ItemBoots-RubItem
+Терти об ступні
+Label-ChatSelf-ItemBoots-Scratch
+Дряпати
+Label-ChatSelf-ItemBoots-ShockItem
+Ударити струмом ступні
+Label-ChatSelf-ItemBoots-Spank
+Відшльопати ступні
+Label-ChatSelf-ItemBoots-SpankItem
+Відшльопати ступні
+Label-ChatSelf-ItemBoots-PowderItem
+Припудрити ступні
+Label-ChatSelf-ItemBoots-Suck
+Смоктати великий палець ноги
+Label-ChatSelf-ItemBoots-TakeCare
+Полірувати нігті на ногах
+Label-ChatSelf-ItemBoots-Tickle
+Лоскотати ступні
+Label-ChatSelf-ItemBoots-TickleItem
+Лоскотати ступні
+Label-ChatSelf-ItemBoots-Wiggle
+Погойдувати ступнями
+Label-ChatSelf-ItemBreast-Caress
+Пестити груди
+Label-ChatSelf-ItemBreast-Grope
+Мацати груди
+Label-ChatSelf-ItemBreast-Inject
+Зробити ін'єкцію в груди
+Label-ChatSelf-ItemBreast-Kiss
+Поцілувати груди
+Label-ChatSelf-ItemBreast-Lick
+Лизати груди
+Label-ChatSelf-ItemBreast-MasturbateHand
+Мастурбувати груди
+Label-ChatSelf-ItemBreast-MasturbateItem
+Мастурбувати груди
+Label-ChatSelf-ItemBreast-PourItem
+Капнути на груди
+Label-ChatSelf-ItemBreast-RollItem
+Прокатати по грудях
+Label-ChatSelf-ItemBreast-RubItem
+Терти об груди
+Label-ChatSelf-ItemBreast-Scratch
+Дряпати
+Label-ChatSelf-ItemBreast-ShockItem
+Ударити струмом груди
+Label-ChatSelf-ItemBreast-Slap
+Дати ляпаса по грудях
+Label-ChatSelf-ItemBreast-SpankItem
+Відшльопати груди
+Label-ChatSelf-ItemBreast-PowderItem
+Припудрити груди
+Label-ChatSelf-ItemBreast-Tickle
+Лоскотати груди
+Label-ChatSelf-ItemBreast-TickleItem
+Лоскотати груди
+Label-ChatSelf-ItemBreast-ThrowItem
+Кинути
+Label-ChatSelf-ItemBreast-Wiggle
+Трясти грудьми
+Label-ChatSelf-ItemButt-Caress
+Пестити сідниці
+Label-ChatSelf-ItemButt-Grope
+Мацати сідниці
+Label-ChatSelf-ItemButt-Inject
+Зробити ін'єкцію в сідниці
+Label-ChatSelf-ItemButt-MassageHands
+Масажувати сідниці
+Label-ChatSelf-ItemButt-MasturbateFist
+Кулак в анус
+Label-ChatSelf-ItemButt-MasturbateHand
+Палець в анус
+Label-ChatSelf-ItemButt-MasturbateItem
+Мастурбувати сідниці
+Label-ChatSelf-ItemButt-PourItem
+Капнути на сідниці
+Label-ChatSelf-ItemButt-RollItem
+Прокатати по сідницях
+Label-ChatSelf-ItemButt-RubItem
+Терти об сідниці
+Label-ChatSelf-ItemButt-Scratch
+Дряпати
+Label-ChatSelf-ItemButt-ShockItem
+Ударити струмом сідниці
+Label-ChatSelf-ItemButt-Spank
+Відшльопати сідниці
+Label-ChatSelf-ItemButt-SpankItem
+Відшльопати сідниці
+Label-ChatSelf-ItemButt-PowderItem
+Припудрити сідниці
+Label-ChatSelf-ItemButt-TickleItem
+Лоскотати сідниці
+Label-ChatSelf-ItemButt-Wiggle
+Погойдувати сідницями
+Label-ChatSelf-ItemEars-Caress
+Пестити вухо
+Label-ChatSelf-ItemEars-Pinch
+Ущипнути вухо
+Label-ChatSelf-ItemEars-RollItem
+Прокатати по вуху
+Label-ChatSelf-ItemEars-RubItem
+Терти об вухо
+Label-ChatSelf-ItemEars-Scratch
+Дряпати
+Label-ChatSelf-ItemEars-TickleItem
+Лоскотати вухо
+Label-ChatSelf-ItemEars-Wiggle
+Погойдувати вухами
+Label-ChatSelf-ItemFeet-Bite
+Укусити ногу
+Label-ChatSelf-ItemFeet-Caress
+Пестити ноги
+Label-ChatSelf-ItemFeet-Inject
+Зробити ін'єкцію в ноги
+Label-ChatSelf-ItemFeet-MassageHands
+Масажувати ноги
+Label-ChatSelf-ItemFeet-MasturbateItem
+Мастурбувати ногу
+Label-ChatSelf-ItemFeet-PourItem
+Капнути на ногу
+Label-ChatSelf-ItemFeet-RollItem
+Прокатати по нозі
+Label-ChatSelf-ItemFeet-RubItem
+Терти об ногу
+Label-ChatSelf-ItemFeet-Scratch
+Дряпати
+Label-ChatSelf-ItemFeet-ShockItem
+Ударити струмом ногу
+Label-ChatSelf-ItemFeet-Spank
+Відшльопати ногу
+Label-ChatSelf-ItemFeet-SpankItem
+Відшльопати ногу
+Label-ChatSelf-ItemFeet-PowderItem
+Припудрити ногу
+Label-ChatSelf-ItemFeet-Tickle
+Лоскотати ступні
+Label-ChatSelf-ItemFeet-TickleItem
+Лоскотати ногу
+Label-ChatSelf-ItemFeet-ThrowItem
+Кинути
+Label-ChatSelf-ItemFeet-Wiggle
+Погойдувати ногами
+Label-ChatSelf-ItemGlans-Caress
+Пестити головку
+Label-ChatSelf-ItemGlans-Inject
+Зробити ін'єкцію в головку
+Label-ChatSelf-ItemGlans-MasturbateHand
+Мастурбувати головку
+Label-ChatSelf-ItemGlans-MasturbateItem
+Мастурбувати головку
+Label-ChatSelf-ItemGlans-RubItem
+Терти об головку
+Label-ChatSelf-ItemGlans-ShockItem
+Ударити струмом головку
+Label-ChatSelf-ItemGlans-Slap
+Дати ляпаса по головці
+Label-ChatSelf-ItemGlans-SpankItem
+Відшльопати головку
+Label-ChatSelf-ItemGlans-PowderItem
+Припудрити головку
+Label-ChatSelf-ItemGlans-TickleItem
+Лоскотати головку
+Label-ChatSelf-ItemHands-Bite
+Укусити кисть
+Label-ChatSelf-ItemHands-Caress
+Терти кисті одну об одну
+Label-ChatSelf-ItemHands-Kiss
+Поцілувати кисть
+Label-ChatSelf-ItemHands-Lick
+Лизати тильний бік кисті
+Label-ChatSelf-ItemHands-Nibble
+Покусувати кисть
+Label-ChatSelf-ItemHands-PoliteKiss
+Короткий поцілунок у кисть
+Label-ChatSelf-ItemHands-Scratch
+Дряпати
+Label-ChatSelf-ItemHands-Spank
+Відшльопати кисть іншою
+Label-ChatSelf-ItemHands-SpankItem
+Відшльопати кисті
+Label-ChatSelf-ItemHands-PowderItem
+Припудрити кисті
+Label-ChatSelf-ItemHands-SqueezeItem
+Стиснути
+Label-ChatSelf-ItemHands-Suck
+Смоктати пальці
+Label-ChatSelf-ItemHands-TakeCare
+Полірувати нігті
+Label-ChatSelf-ItemHands-Wiggle
+Погойдувати пальцями
+Label-ChatSelf-ItemHands-ShakeItem
+Потрусити
+Label-ChatSelf-ItemHead-BrushItem
+Розчісувати волосся
+Label-ChatSelf-ItemHead-Caress
+Пестити обличчя
+Label-ChatSelf-ItemHead-Nod
+Кивнути
+Label-ChatSelf-ItemHead-Pet
+Погладити голову
+Label-ChatSelf-ItemHead-Pull
+Потягнути за волосся
+Label-ChatSelf-ItemHead-Scratch
+Дряпати
+Label-ChatSelf-ItemHead-Slap
+Дати ляпаса по обличчю
+Label-ChatSelf-ItemHead-TakeCare
+Розчісувати волосся
+Label-ChatSelf-ItemHead-ThrowItem
+Кинути
+Label-ChatSelf-ItemHead-Wiggle
+Похитати головою
+Label-ChatSelf-ItemHood-RubItem
+Терти об голову
+Label-ChatSelf-ItemHood-TickleItem
+Лоскотати голову
+Label-ChatSelf-ItemLegs-Bite
+Укусити стегно
+Label-ChatSelf-ItemLegs-Caress
+Пестити стегна
+Label-ChatSelf-ItemLegs-Inject
+Зробити ін'єкцію в ноги
+Label-ChatSelf-ItemLegs-MassageHands
+Масажувати стегна
+Label-ChatSelf-ItemLegs-MasturbateItem
+Мастурбувати стегно
+Label-ChatSelf-ItemLegs-PourItem
+Капнути на стегно
+Label-ChatSelf-ItemLegs-RollItem
+Прокатати по стегну
+Label-ChatSelf-ItemLegs-RubItem
+Терти об стегно
+Label-ChatSelf-ItemLegs-Scratch
+Дряпати
+Label-ChatSelf-ItemLegs-ShockItem
+Ударити струмом стегно
+Label-ChatSelf-ItemLegs-Spank
+Відшльопати стегно
+Label-ChatSelf-ItemLegs-SpankItem
+Відшльопати ногу
+Label-ChatSelf-ItemLegs-PowderItem
+Припудрити ногу
+Label-ChatSelf-ItemLegs-StruggleLegs
+Битися в бондажі
+Label-ChatSelf-ItemLegs-Tickle
+Лоскотати стегна
+Label-ChatSelf-ItemLegs-TickleItem
+Лоскотати стегно
+Label-ChatSelf-ItemLegs-Wiggle
+Терти стегна одне об одне
+Label-ChatSelf-ItemMouth-Bite
+Укусити губи
+Label-ChatSelf-ItemMouth-Caress
+Пестити щоку
+Label-ChatSelf-ItemMouth-Clean
+Очистити рот
+Label-ChatSelf-ItemMouth-EatItem
+Їсти
+Label-ChatSelf-ItemMouth-HandGag
+Затиснути рот рукою
+Label-ChatSelf-ItemMouth-Lick
+Лизати губи
+Label-ChatSelf-ItemMouth-ChewItem
+Жувати предмет
+Label-ChatSelf-ItemMouth-MasturbateHand
+Пальці в рот
+Label-ChatSelf-ItemMouth-MoanGag
+Стогнати
+Label-ChatSelf-ItemMouth-MoanGagAngry
+Люто кричати
+Label-ChatSelf-ItemMouth-MoanGagGiggle
+Хихотіти
+Label-ChatSelf-ItemMouth-MoanGagGroan
+Відчайдушно охкати
+Label-ChatSelf-ItemMouth-MoanGagTalk
+Незв'язно бурмотіти
+Label-ChatSelf-ItemMouth-MoanGagWhimper
+Благально скиглити
+Label-ChatSelf-ItemMouth-Nibble
+Покусувати губи
+Label-ChatSelf-ItemMouth-RollItem
+Прокатати по роті
+Label-ChatSelf-ItemMouth-RubItem
+Терти об рот
+Label-ChatSelf-ItemMouth-Scratch
+Дряпати
+Label-ChatSelf-ItemMouth-SipItem
+Зробити ковток
+Label-ChatSelf-ItemMouth-TickleItem
+Лоскотати рот
+Label-ChatSelf-ItemMouth-ThrowItem
+Кинути
+Label-ChatSelf-ItemMouth-SpitOutGag
+Виплюнути предмет
+Label-ChatSelf-ItemNeck-Caress
+Пестити шию
+Label-ChatSelf-ItemNeck-Choke
+Душити себе
+Label-ChatSelf-ItemNeck-Inject
+Зробити ін'єкцію в шию
+Label-ChatSelf-ItemNeck-MassageHands
+Масажувати шию
+Label-ChatSelf-ItemNeck-RollItem
+Прокатати по шиї
+Label-ChatSelf-ItemNeck-RubItem
+Терти об шию
+Label-ChatSelf-ItemNeck-Scratch
+Дряпати
+Label-ChatSelf-ItemNeck-ShockItem
+Ударити струмом шию
+Label-ChatSelf-ItemNeck-Tickle
+Лоскотати шию
+Label-ChatSelf-ItemNeck-TickleItem
+Лоскотати шию
+Label-ChatSelf-ItemNeck-CollarGrab
+Схопити за ошийник
+Label-ChatSelf-ItemNipples-Caress
+Пестити сосок
+Label-ChatSelf-ItemNipples-Kiss
+Поцілувати сосок
+Label-ChatSelf-ItemNipples-Lick
+Лизати сосок
+Label-ChatSelf-ItemNipples-MasturbateItem
+Мастурбувати сосок
+Label-ChatSelf-ItemNipples-Nibble
+Покусувати сосок
+Label-ChatSelf-ItemNipples-Pinch
+Ущипнути сосок
+Label-ChatSelf-ItemNipples-PourItem
+Капнути на сосок
+Label-ChatSelf-ItemNipples-Pull
+Потягнути за соски
+Label-ChatSelf-ItemNipples-RollItem
+Прокатати по соску
+Label-ChatSelf-ItemNipples-RubItem
+Терти об сосок
+Label-ChatSelf-ItemNipples-Scratch
+Дряпати
+Label-ChatSelf-ItemNipples-ShockItem
+Ударити струмом сосок
+Label-ChatSelf-ItemNipples-SpankItem
+Відшльопати соски
+Label-ChatSelf-ItemNipples-PowderItem
+Припудрити соски
+Label-ChatSelf-ItemNipples-Suck
+Смоктати сосок
+Label-ChatSelf-ItemNipples-TickleItem
+Лоскотати сосок
+Label-ChatSelf-ItemNose-Caress
+Пестити ніс
+Label-ChatSelf-ItemNose-Choke
+Затиснути ніздрі
+Label-ChatSelf-ItemNose-Pet
+Тицьнути в ніс
+Label-ChatSelf-ItemNose-Pinch
+Ущипнути ніс
+Label-ChatSelf-ItemNose-Pull
+Потягнути за ніс
+Label-ChatSelf-ItemNose-Rub
+Терти ніс
+Label-ChatSelf-ItemNose-RubItem
+Терти об ніс
+Label-ChatSelf-ItemNose-Scratch
+Дряпати
+Label-ChatSelf-ItemNose-TickleItem
+Лоскотати ніс
+Label-ChatSelf-ItemNose-Wiggle
+Погойдувати носом
+Label-ChatSelf-ItemPelvis-Caress
+Пестити живіт
+Label-ChatSelf-ItemPelvis-MassageHands
+Масажувати живіт
+Label-ChatSelf-ItemPelvis-MasturbateItem
+Мастурбувати живіт
+Label-ChatSelf-ItemPelvis-Pinch
+Ущипнути живіт
+Label-ChatSelf-ItemPelvis-PourItem
+Капнути на живіт
+Label-ChatSelf-ItemPelvis-RollItem
+Прокатати по животі
+Label-ChatSelf-ItemPelvis-RubItem
+Терти об живіт
+Label-ChatSelf-ItemPelvis-Scratch
+Дряпати
+Label-ChatSelf-ItemPelvis-ShockItem
+Ударити струмом живіт
+Label-ChatSelf-ItemPelvis-Spank
+Відшльопати живіт
+Label-ChatSelf-ItemPelvis-SpankItem
+Відшльопати живіт
+Label-ChatSelf-ItemPelvis-PowderItem
+Припудрити живіт
+Label-ChatSelf-ItemPelvis-Tickle
+Лоскотати живіт
+Label-ChatSelf-ItemPelvis-TickleItem
+Лоскотати живіт
+Label-ChatSelf-ItemPelvis-Wiggle
+Погойдувати стегнами
+Label-ChatSelf-ItemPenis-Caress
+Пестити пеніс
+Label-ChatSelf-ItemPenis-MasturbateFist
+Стиснути пеніс у кулаці
+Label-ChatSelf-ItemPenis-MasturbateHand
+Мастурбувати пеніс
+Label-ChatSelf-ItemPenis-MasturbateItem
+Мастурбувати пеніс
+Label-ChatSelf-ItemPenis-RubItem
+Терти об пеніс
+Label-ChatSelf-ItemPenis-Scratch
+Дряпати
+Label-ChatSelf-ItemPenis-ShockItem
+Ударити струмом пеніс
+Label-ChatSelf-ItemPenis-Slap
+Дати ляпаса по пенісу
+Label-ChatSelf-ItemPenis-SpankItem
+Відшльопати пеніс
+Label-ChatSelf-ItemPenis-PowderItem
+Припудрити пеніс
+Label-ChatSelf-ItemPenis-TickleItem
+Лоскотати пеніс
+Label-ChatSelf-ItemTorso-Caress
+Пестити ребра
+Label-ChatSelf-ItemTorso-MassageHands
+Масажувати спину
+Label-ChatSelf-ItemTorso-PourItem
+Капнути на спину
+Label-ChatSelf-ItemTorso-RollItem
+Прокатати по спині
+Label-ChatSelf-ItemTorso-RubItem
+Терти об спину
+Label-ChatSelf-ItemTorso-Scratch
+Дряпати
+Label-ChatSelf-ItemTorso-ShockItem
+Ударити струмом спину
+Label-ChatSelf-ItemTorso-Spank
+Відшльопати ребра
+Label-ChatSelf-ItemTorso-SpankItem
+Відшльопати ребра
+Label-ChatSelf-ItemTorso-PowderItem
+Припудрити ребра
+Label-ChatSelf-ItemTorso-Tickle
+Лоскотати ребра
+Label-ChatSelf-ItemTorso-TickleItem
+Лоскотати спину
+Label-ChatSelf-ItemTorso-Wiggle
+Погойдувати тілом
+Label-ChatSelf-ItemTorso-ThrowItem
+Кинути
+Label-ChatSelf-ItemVulva-Caress
+Пестити піхву
+Label-ChatSelf-ItemVulva-MasturbateFist
+Кулак у піхву
+Label-ChatSelf-ItemVulva-MasturbateHand
+Мастурбувати піхву
+Label-ChatSelf-ItemVulva-MasturbateItem
+Мастурбувати вульву
+Label-ChatSelf-ItemVulva-RubItem
+Терти об вульву
+Label-ChatSelf-ItemVulva-Scratch
+Дряпати
+Label-ChatSelf-ItemVulva-ShockItem
+Ударити струмом вульву
+Label-ChatSelf-ItemVulva-Slap
+Дати ляпаса по піхві
+Label-ChatSelf-ItemVulva-SpankItem
+Відшльопати піхву
+Label-ChatSelf-ItemVulva-PowderItem
+Припудрити піхву
+Label-ChatSelf-ItemVulva-TickleItem
+Лоскотати вульву
+Label-ChatSelf-ItemVulvaPiercings-Caress
+Пестити клітор
+Label-ChatSelf-ItemVulvaPiercings-Inject
+Зробити ін'єкцію в клітор
+Label-ChatSelf-ItemVulvaPiercings-MasturbateHand
+Мастурбувати клітор
+Label-ChatSelf-ItemVulvaPiercings-MasturbateItem
+Мастурбувати клітор
+Label-ChatSelf-ItemVulvaPiercings-RubItem
+Терти об клітор
+Label-ChatSelf-ItemVulvaPiercings-ShockItem
+Ударити струмом клітор
+Label-ChatSelf-ItemVulvaPiercings-Slap
+Дати ляпаса по клітору
+Label-ChatSelf-ItemVulvaPiercings-SpankItem
+Відшльопати клітор
+Label-ChatSelf-ItemVulvaPiercings-PowderItem
+Припудрити клітор
+Label-ChatSelf-ItemVulvaPiercings-TickleItem
+Лоскотати клітор
+ChatOther-ItemArms-Bite
+SourceCharacter кусає руку TargetCharacter.
+ChatOther-ItemArms-Caress
+SourceCharacter пестить руки TargetCharacter.
+ChatOther-ItemArms-Cuddle
+SourceCharacter обіймається з TargetCharacter.
+ChatOther-ItemArms-GaggedKiss
+SourceCharacter тре PronounPossessive ActivityAsset об руку TargetCharacter.
+ChatOther-ItemArms-Grope
+SourceCharacter міцно хапає руку TargetCharacter.
+ChatOther-ItemArms-Inject
+SourceCharacter робить ін'єкцію в руку TargetCharacter.
+ChatOther-ItemArms-Kiss
+SourceCharacter цілує руку TargetCharacter.
+ChatOther-ItemArms-Lick
+SourceCharacter лиже руку TargetCharacter.
+ChatOther-ItemArms-MassageHands
+SourceCharacter масажує руки TargetCharacter.
+ChatOther-ItemArms-Nibble
+SourceCharacter покусує руку TargetCharacter.
+ChatOther-ItemArms-Pinch
+SourceCharacter щипає плече TargetCharacter.
+ChatOther-ItemArms-PourItem
+SourceCharacter ллє ActivityAsset на руку TargetCharacter.
+ChatOther-ItemArms-RollItem
+SourceCharacter катає ActivityAsset по руці TargetCharacter.
+ChatOther-ItemArms-RubItem
+SourceCharacter тре руку TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemArms-Scratch
+SourceCharacter дряпає руку TargetCharacter.
+ChatOther-ItemArms-ShockItem
+SourceCharacter б'є струмом руку TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemArms-Spank
+SourceCharacter шльопає руку TargetCharacter.
+ChatOther-ItemArms-SpankItem
+SourceCharacter б'є по руці TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemArms-PowderItem
+SourceCharacter припудрює руку TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemArms-Tickle
+SourceCharacter лоскоче руки TargetCharacter.
+ChatOther-ItemArms-TickleItem
+SourceCharacter лоскоче руку TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemArms-SiblingsHug
+SourceCharacter тепло обіймає TargetCharacter по-родинному.
+ChatOther-ItemArms-SistersHug
+SourceCharacter тепло обіймає TargetCharacter по-сестринськи.
+ChatOther-ItemBoots-Bite
+SourceCharacter кусає ступню TargetCharacter.
+ChatOther-ItemBoots-Caress
+SourceCharacter пестить ступні TargetCharacter.
+ChatOther-ItemBoots-GaggedKiss
+SourceCharacter торкається ступень TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBoots-Kick
+SourceCharacter копає TargetCharacter по TargetPronounPossessive ступні.
+ChatOther-ItemBoots-Kiss
+SourceCharacter цілує ступню TargetCharacter.
+ChatOther-ItemBoots-Lick
+SourceCharacter лиже ступню TargetCharacter.
+ChatOther-ItemBoots-MassageFeet
+SourceCharacter грається зі ступнями TargetCharacter, використовуючи PronounPossessive власні ступні.
+ChatOther-ItemBoots-MassageHands
+SourceCharacter масажує ступню TargetCharacter.
+ChatOther-ItemBoots-Nibble
+SourceCharacter покусує ступню TargetCharacter.
+ChatOther-ItemBoots-PoliteKiss
+SourceCharacter легко й ввічливо цілує ступню TargetCharacter.
+ChatOther-ItemBoots-PourItem
+SourceCharacter ллє ActivityAsset на ступні TargetCharacter.
+ChatOther-ItemBoots-RollItem
+SourceCharacter катає ActivityAsset по ступнях TargetCharacter.
+ChatOther-ItemBoots-RubItem
+SourceCharacter тре ступні TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBoots-Scratch
+SourceCharacter дряпає ступні TargetCharacter.
+ChatOther-ItemBoots-ShockItem
+SourceCharacter б'є струмом ступні TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBoots-Spank
+SourceCharacter шльопає підошву TargetCharacter.
+ChatOther-ItemBoots-SpankItem
+SourceCharacter б'є по ступнях TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBoots-PowderItem
+SourceCharacter припудрює ступні TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBoots-Suck
+SourceCharacter смокче великий палець ноги TargetCharacter.
+ChatOther-ItemBoots-TakeCare
+SourceCharacter чистить і полірує нігті на ногах TargetCharacter.
+ChatOther-ItemBoots-Tickle
+SourceCharacter лоскоче підошву TargetCharacter.
+ChatOther-ItemBoots-TickleItem
+SourceCharacter лоскоче ступні TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBreast-Bite
+SourceCharacter кусає груди TargetCharacter.
+ChatOther-ItemBreast-Caress
+SourceCharacter пестить груди TargetCharacter.
+ChatOther-ItemBreast-GaggedKiss
+SourceCharacter притискає PronounPossessive ActivityAsset до грудей TargetCharacter.
+ChatOther-ItemBreast-Grope
+SourceCharacter мацає груди TargetCharacter.
+ChatOther-ItemBreast-Inject
+SourceCharacter робить ін'єкцію в груди TargetCharacter.
+ChatOther-ItemBreast-Kiss
+SourceCharacter цілує груди TargetCharacter.
+ChatOther-ItemBreast-Lick
+SourceCharacter лиже груди TargetCharacter.
+ChatOther-ItemBreast-MasturbateHand
+SourceCharacter мастурбує груди TargetCharacter.
+ChatOther-ItemBreast-MasturbateItem
+SourceCharacter мастурбує груди TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBreast-PourItem
+SourceCharacter ллє ActivityAsset на груди TargetCharacter.
+ChatOther-ItemBreast-RestHead
+SourceCharacter кладе PronounPossessive голову на груди TargetCharacter.
+ChatOther-ItemBreast-RollItem
+SourceCharacter катає ActivityAsset по грудях TargetCharacter.
+ChatOther-ItemBreast-RubItem
+SourceCharacter тре груди TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBreast-Scratch
+SourceCharacter дряпає груди TargetCharacter.
+ChatOther-ItemBreast-ShockItem
+SourceCharacter б'є струмом груди TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBreast-Slap
+SourceCharacter ляскає по грудях TargetCharacter.
+ChatOther-ItemBreast-SpankItem
+SourceCharacter б'є по грудях TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBreast-PowderItem
+SourceCharacter припудрює груди TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBreast-Step
+SourceCharacter наступає на груди TargetCharacter.
+ChatOther-ItemBreast-Tickle
+SourceCharacter лоскоче груди TargetCharacter.
+ChatOther-ItemBreast-TickleItem
+SourceCharacter лоскоче груди TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemBreast-ThrowItem
+SourceCharacter кидає ActivityAsset на груди TargetCharacter.
+ChatOther-ItemButt-Bite
+SourceCharacter кусає сідниці TargetCharacter.
+ChatOther-ItemButt-Caress
+SourceCharacter пестить сідниці TargetCharacter.
+ChatOther-ItemButt-GaggedKiss
+SourceCharacter тре PronounPossessive ActivityAsset об сідниці TargetCharacter.
+ChatOther-ItemButt-Grope
+SourceCharacter мацає сідниці TargetCharacter.
+ChatOther-ItemButt-Inject
+SourceCharacter робить ін'єкцію в сідниці TargetCharacter.
+ChatOther-ItemButt-Kick
+SourceCharacter копає TargetCharacter по TargetPronounPossessive сідницях.
+ChatOther-ItemButt-Kiss
+SourceCharacter цілує сідниці TargetCharacter.
+ChatOther-ItemButt-MassageHands
+SourceCharacter масажує сідниці TargetCharacter.
+ChatOther-ItemButt-MasturbateFist
+SourceCharacter мастурбує анус TargetCharacter за допомогою PronounPossessive кулака.
+ChatOther-ItemButt-MasturbateHand
+SourceCharacter мастурбує анус TargetCharacter за допомогою PronounPossessive пальців.
+ChatOther-ItemButt-MasturbateItem
+SourceCharacter мастурбує сідниці TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemButt-MasturbateTongue
+SourceCharacter мастурбує анус TargetCharacter за допомогою PronounPossessive язика.
+ChatOther-ItemButt-PenetrateFast
+SourceCharacter грубо проникає в анус TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemButt-PenetrateSlow
+SourceCharacter повільно проникає в анус TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemButt-PourItem
+SourceCharacter ллє ActivityAsset на сідниці TargetCharacter.
+ChatOther-ItemButt-RollItem
+SourceCharacter катає ActivityAsset по сідницях TargetCharacter.
+ChatOther-ItemButt-RubItem
+SourceCharacter тре сідниці TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemButt-Scratch
+SourceCharacter дряпає сідниці TargetCharacter.
+ChatOther-ItemButt-ShockItem
+SourceCharacter б'є струмом сідниці TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemButt-Spank
+SourceCharacter шльопає сідниці TargetCharacter.
+ChatOther-ItemButt-SpankItem
+SourceCharacter б'є по сідницях TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemButt-PowderItem
+SourceCharacter припудрює груди TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemButt-Step
+SourceCharacter вдавлює PronounPossessive ступню в анус TargetCharacter.
+ChatOther-ItemButt-TickleItem
+SourceCharacter лоскоче сідниці TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemEars-Bite
+SourceCharacter кусає вухо TargetCharacter.
+ChatOther-ItemEars-Caress
+SourceCharacter пестить вухо TargetCharacter.
+ChatOther-ItemEars-GaggedKiss
+SourceCharacter цілує вухо TargetCharacter крізь кляп.
+ChatOther-ItemEars-Kiss
+SourceCharacter цілує вухо TargetCharacter.
+ChatOther-ItemEars-Lick
+SourceCharacter лиже вухо TargetCharacter.
+ChatOther-ItemEars-Nibble
+SourceCharacter покусує вухо TargetCharacter.
+ChatOther-ItemEars-Pinch
+SourceCharacter щипає вухо TargetCharacter.
+ChatOther-ItemEars-RollItem
+SourceCharacter катає ActivityAsset по вуху TargetCharacter.
+ChatOther-ItemEars-RubItem
+SourceCharacter тре вухо TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemEars-Scratch
+SourceCharacter дряпає вуха TargetCharacter.
+ChatOther-ItemEars-TickleItem
+SourceCharacter лоскоче вухо TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemEars-Whisper
+SourceCharacter повільно шепоче у вухо TargetCharacter.
+ChatOther-ItemFeet-Bite
+SourceCharacter кусає ногу TargetCharacter.
+ChatOther-ItemFeet-Caress
+SourceCharacter пестить ногу TargetCharacter.
+ChatOther-ItemFeet-GaggedKiss
+SourceCharacter прикладає PronounPossessive ActivityAsset до ноги TargetCharacter.
+ChatOther-ItemFeet-Grope
+SourceCharacter мацає ногу TargetCharacter.
+ChatOther-ItemFeet-Inject
+SourceCharacter робить ін'єкцію в ногу TargetCharacter.
+ChatOther-ItemFeet-Kick
+SourceCharacter копає TargetCharacter по TargetPronounPossessive нозі.
+ChatOther-ItemFeet-Kiss
+SourceCharacter цілує ногу TargetCharacter.
+ChatOther-ItemFeet-Lick
+SourceCharacter лиже ногу TargetCharacter.
+ChatOther-ItemFeet-MassageHands
+SourceCharacter масажує ногу TargetCharacter.
+ChatOther-ItemFeet-MasturbateItem
+SourceCharacter мастурбує ногу TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemFeet-Nibble
+SourceCharacter покусує ногу TargetCharacter.
+ChatOther-ItemFeet-PourItem
+SourceCharacter ллє ActivityAsset на ногу TargetCharacter.
+ChatOther-ItemFeet-RollItem
+SourceCharacter катає ActivityAsset по нозі TargetCharacter.
+ChatOther-ItemFeet-RubItem
+SourceCharacter тре ногу TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemFeet-Scratch
+SourceCharacter дряпає ногу TargetCharacter.
+ChatOther-ItemFeet-ShockItem
+SourceCharacter б'є струмом ногу TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemFeet-Spank
+SourceCharacter шльопає ногу TargetCharacter.
+ChatOther-ItemFeet-SpankItem
+SourceCharacter б'є по ступнях TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemFeet-PowderItem
+SourceCharacter припудрює ступні TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemFeet-Tickle
+SourceCharacter лоскоче ногу TargetCharacter.
+ChatOther-ItemFeet-TickleItem
+SourceCharacter лоскоче ногу TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemFeet-ThrowItem
+SourceCharacter кидає ActivityAsset до ніг TargetCharacter.
+ChatOther-ItemGlans-Caress
+SourceCharacter пестить головку TargetCharacter за допомогою PronounPossessive пальців.
+ChatOther-ItemGlans-GaggedKiss
+SourceCharacter цілує головку TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemGlans-Inject
+SourceCharacter робить ін'єкцію в головку TargetCharacter.
+ChatOther-ItemGlans-Kick
+SourceCharacter копає TargetCharacter по TargetPronounPossessive головці.
+ChatOther-ItemGlans-Kiss
+SourceCharacter цілує головку TargetCharacter.
+ChatOther-ItemGlans-Lick
+SourceCharacter лиже головку TargetCharacter.
+ChatOther-ItemGlans-MasturbateFoot
+SourceCharacter мастурбує головку TargetCharacter за допомогою PronounPossessive ступні.
+ChatOther-ItemGlans-MasturbateHand
+SourceCharacter мастурбує головку TargetCharacter за допомогою PronounPossessive пальців.
+ChatOther-ItemGlans-MasturbateItem
+SourceCharacter мастурбує головку TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemGlans-MasturbateTongue
+SourceCharacter мастурбує головку TargetCharacter за допомогою PronounPossessive язика.
+ChatOther-ItemGlans-Nibble
+SourceCharacter покусує головку TargetCharacter.
+ChatOther-ItemGlans-RubItem
+SourceCharacter тре головку TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemGlans-ShockItem
+SourceCharacter б'є струмом головку TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemGlans-Slap
+SourceCharacter ляскає по головці TargetCharacter.
+ChatOther-ItemGlans-SpankItem
+SourceCharacter б'є по головці TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemGlans-PowderItem
+SourceCharacter припудрює головку TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemGlans-TickleItem
+SourceCharacter лоскоче головку TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemHands-SqueezeItem
+SourceCharacter стискає ActivityAsset TargetCharacter.
+ChatOther-ItemHands-Bite
+SourceCharacter кусає кисть TargetCharacter.
+ChatOther-ItemHands-Caress
+SourceCharacter пестить кисть TargetCharacter.
+ChatOther-ItemHands-GaggedKiss
+SourceCharacter прикладає PronounPossessive ActivityAsset до кисті TargetCharacter.
+ChatOther-ItemHands-Kiss
+SourceCharacter цілує кисть TargetCharacter.
+ChatOther-ItemHands-Lick
+SourceCharacter лиже кисть TargetCharacter.
+ChatOther-ItemHands-Nibble
+SourceCharacter покусує кисть TargetCharacter.
+ChatOther-ItemHands-PoliteKiss
+SourceCharacter ввічливо цілує кисть TargetCharacter.
+ChatOther-ItemHands-Scratch
+SourceCharacter дряпає кисті TargetCharacter.
+ChatOther-ItemHands-Spank
+SourceCharacter шльопає кисть TargetCharacter.
+ChatOther-ItemHands-Suck
+SourceCharacter смокче пальці TargetCharacter.
+ChatOther-ItemHands-TakeCare
+SourceCharacter чистить і полірує нігті TargetCharacter.
+ChatOther-ItemHands-BrothersHandshake
+SourceCharacter робить із TargetCharacter PronounPossessive таємне братське рукостискання.
+ChatOther-ItemHead-Bite
+SourceCharacter кусає волосся TargetCharacter.
+ChatOther-ItemHead-BrushItem
+SourceCharacter розчісує волосся TargetCharacter.
+ChatOther-ItemHead-Caress
+SourceCharacter пестить обличчя TargetCharacter.
+ChatOther-ItemHead-GaggedKiss
+SourceCharacter цілує лоб TargetCharacter крізь кляп.
+ChatOther-ItemHead-Kiss
+SourceCharacter цілує TargetCharacter у лоб.
+ChatOther-ItemHead-Pet
+SourceCharacter ніжно гладить голову TargetCharacter.
+ChatOther-ItemHead-Pull
+SourceCharacter тягне TargetCharacter за волосся.
+ChatOther-ItemHead-Rub
+SourceCharacter треться PronounPossessive грудьми об обличчя TargetCharacter.
+ChatOther-ItemHead-Scratch
+SourceCharacter дряпає голову TargetCharacter.
+ChatOther-ItemHead-Slap
+SourceCharacter ляскає по обличчю TargetCharacter.
+ChatOther-ItemHead-Step
+SourceCharacter тре обличчя TargetCharacter PronounPossessive ступнею.
+ChatOther-ItemHead-TakeCare
+SourceCharacter розчісує волосся TargetCharacter.
+ChatOther-ItemHead-ThrowItem
+SourceCharacter кидає ActivityAsset на обличчя TargetCharacter.
+ChatOther-ItemHood-RubItem
+SourceCharacter тре голову TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemHood-TickleItem
+SourceCharacter лоскоче голову TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemLegs-Bite
+SourceCharacter кусає стегно TargetCharacter.
+ChatOther-ItemLegs-Caress
+SourceCharacter пестить стегно TargetCharacter.
+ChatOther-ItemLegs-GaggedKiss
+SourceCharacter тре PronounPossessive ActivityAsset об стегно TargetCharacter.
+ChatOther-ItemLegs-Grope
+SourceCharacter мацає стегно TargetCharacter.
+ChatOther-ItemLegs-Inject
+SourceCharacter робить ін'єкцію в стегно TargetCharacter.
+ChatOther-ItemLegs-Kick
+SourceCharacter копає TargetCharacter по TargetPronounPossessive стегну.
+ChatOther-ItemLegs-Kiss
+SourceCharacter цілує стегно TargetCharacter.
+ChatOther-ItemLegs-Lick
+SourceCharacter лиже стегно TargetCharacter.
+ChatOther-ItemLegs-MassageHands
+SourceCharacter масажує стегно TargetCharacter.
+ChatOther-ItemLegs-MasturbateItem
+SourceCharacter мастурбує стегно TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemLegs-Nibble
+SourceCharacter покусує стегно TargetCharacter.
+ChatOther-ItemLegs-PourItem
+SourceCharacter ллє ActivityAsset на стегно TargetCharacter.
+ChatOther-ItemLegs-RestHead
+SourceCharacter кладе PronounPossessive голову на коліна TargetCharacter.
+ChatOther-ItemLegs-RollItem
+SourceCharacter катає ActivityAsset по стегну TargetCharacter.
+ChatOther-ItemLegs-RubItem
+SourceCharacter тре стегно TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemLegs-Scratch
+SourceCharacter дряпає стегно TargetCharacter.
+ChatOther-ItemLegs-ShockItem
+SourceCharacter б'є струмом стегно TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemLegs-Sit
+SourceCharacter сідає на коліна TargetCharacter.
+ChatOther-ItemLegs-Spank
+SourceCharacter шльопає стегно TargetCharacter.
+ChatOther-ItemLegs-SpankItem
+SourceCharacter б'є по стегну TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemLegs-PowderItem
+SourceCharacter припудрює стегно TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemLegs-Tickle
+SourceCharacter лоскоче стегно TargetCharacter.
+ChatOther-ItemLegs-TickleItem
+SourceCharacter лоскоче стегно TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemMouth-Bite
+SourceCharacter кусає губи TargetCharacter.
+ChatOther-ItemMouth-Caress
+SourceCharacter пестить щоку TargetCharacter.
+ChatOther-ItemMouth-Clean
+SourceCharacter очищає рот TargetCharacter.
+ChatOther-ItemMouth-EatItem
+SourceCharacter кладе трохи ActivityAsset до рота TargetCharacter.
+ChatOther-ItemMouth-FrenchKiss
+SourceCharacter довго цілується з TargetCharacter по-французьки.
+ChatOther-ItemMouth-GaggedKiss
+SourceCharacter цілує щоку TargetCharacter крізь кляп.
+ChatOther-ItemMouth-GagKiss
+SourceCharacter цілує TargetCharacter в TargetPronounPossessive ActivityAsset.
+ChatOther-ItemMouth-HandGag
+SourceCharacter затискає рот TargetCharacter PronounPossessive долонею.
+ChatOther-ItemMouth-Kiss
+SourceCharacter цілує губи TargetCharacter.
+ChatOther-ItemMouth-Lick
+SourceCharacter лиже губи TargetCharacter.
+ChatOther-ItemMouth-MasturbateHand
+SourceCharacter запихає PronounPossessive пальці до рота TargetCharacter.
+ChatOther-ItemMouth-Nibble
+SourceCharacter покусує губи TargetCharacter.
+ChatOther-ItemMouth-PenetrateFast
+SourceCharacter грубо проникає в рот TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemMouth-PenetrateSlow
+SourceCharacter повільно проникає в рот TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemMouth-ReversePenetrateAss
+SourceCharacter трахає ActivityAsset TargetCharacter за допомогою PronounPossessive ануса.
+ChatOther-ItemMouth-ReversePenetratePussy
+SourceCharacter трахає ActivityAsset TargetCharacter за допомогою PronounPossessive піхви.
+ChatOther-ItemMouth-ReverseSuckItem
+SourceCharacter смокче ActivityAsset TargetCharacter.
+ChatOther-ItemMouth-PoliteKiss
+SourceCharacter дружньо цілує щоку TargetCharacter.
+ChatOther-ItemMouth-RollItem
+SourceCharacter катає ActivityAsset по роті TargetCharacter.
+ChatOther-ItemMouth-RubItem
+SourceCharacter тре рот TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemMouth-Scratch
+SourceCharacter дряпає губи TargetCharacter.
+ChatOther-ItemMouth-SipItem
+SourceCharacter дає TargetCharacter ковток із PronounPossessive ActivityAsset.
+ChatOther-ItemMouth-TickleItem
+SourceCharacter лоскоче рот TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemMouth-ThrowItem
+SourceCharacter кидає ActivityAsset у рот TargetCharacter.
+ChatOther-ItemMouth-SiblingsCheekKiss
+SourceCharacter ніжно, по-родинному цілує TargetCharacter у щоку.
+ChatOther-ItemNeck-Bite
+SourceCharacter кусає шию TargetCharacter.
+ChatOther-ItemNeck-Caress
+SourceCharacter пестить шию TargetCharacter.
+ChatOther-ItemNeck-Choke
+SourceCharacter стискає шию TargetCharacter.
+ChatOther-ItemNeck-GaggedKiss
+SourceCharacter прикладає PronounPossessive ActivityAsset до шиї TargetCharacter.
+ChatOther-ItemNeck-Inject
+SourceCharacter робить укол у шию TargetCharacter.
+ChatOther-ItemNeck-Kiss
+SourceCharacter цілує шию TargetCharacter.
+ChatOther-ItemNeck-Lick
+SourceCharacter лиже шию TargetCharacter.
+ChatOther-ItemNeck-MassageHands
+SourceCharacter масажує шию TargetCharacter.
+ChatOther-ItemNeck-Nibble
+SourceCharacter покусує шию TargetCharacter.
+ChatOther-ItemNeck-RollItem
+SourceCharacter котить ActivityAsset по шиї TargetCharacter.
+ChatOther-ItemNeck-RubItem
+SourceCharacter тре шию TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemNeck-Scratch
+SourceCharacter дряпає шию TargetCharacter.
+ChatOther-ItemNeck-ShockItem
+SourceCharacter б'є струмом шию TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemNeck-Step
+SourceCharacter ніжно кладе PronounPossessive ступню на шию TargetCharacter.
+ChatOther-ItemNeck-Tickle
+SourceCharacter лоскоче шию TargetCharacter.
+ChatOther-ItemNeck-TickleItem
+SourceCharacter лоскоче шию TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemNeck-CollarGrab
+SourceCharacter хапає ошийник TargetCharacter і притягує PronounObject ближче.
+ChatOther-ItemNipples-Bite
+SourceCharacter кусає сосок TargetCharacter.
+ChatOther-ItemNipples-Caress
+SourceCharacter пестить соски TargetCharacter.
+ChatOther-ItemNipples-GaggedKiss
+SourceCharacter притискає PronounPossessive ActivityAsset до соска TargetCharacter.
+ChatOther-ItemNipples-Kiss
+SourceCharacter цілує сосок TargetCharacter.
+ChatOther-ItemNipples-Lick
+SourceCharacter лиже сосок TargetCharacter.
+ChatOther-ItemNipples-MasturbateItem
+SourceCharacter стимулює сосок TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemNipples-Nibble
+SourceCharacter покусує сосок TargetCharacter.
+ChatOther-ItemNipples-Pinch
+SourceCharacter щипає сосок TargetCharacter.
+ChatOther-ItemNipples-PourItem
+SourceCharacter ллє ActivityAsset на сосок TargetCharacter.
+ChatOther-ItemNipples-Pull
+SourceCharacter тягне соски TargetCharacter.
+ChatOther-ItemNipples-RollItem
+SourceCharacter котить ActivityAsset по соску TargetCharacter.
+ChatOther-ItemNipples-RubItem
+SourceCharacter тре сосок TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemNipples-Scratch
+SourceCharacter дряпає соски TargetCharacter.
+ChatOther-ItemNipples-ShockItem
+SourceCharacter б'є струмом сосок TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemNipples-SpankItem
+SourceCharacter б'є сосок TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemNipples-PowderItem
+SourceCharacter припудрює сосок TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemNipples-Suck
+SourceCharacter смокче сосок TargetCharacter.
+ChatOther-ItemNipples-TickleItem
+SourceCharacter лоскоче сосок TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemNose-Bite
+SourceCharacter кусає ніс TargetCharacter.
+ChatOther-ItemNose-Caress
+SourceCharacter пестить ніс TargetCharacter.
+ChatOther-ItemNose-Choke
+SourceCharacter щільно затискає ніздрі TargetCharacter.
+ChatOther-ItemNose-Cuddle
+SourceCharacter торкається носом до носа TargetCharacter.
+ChatOther-ItemNose-GaggedKiss
+SourceCharacter тицяє PronounPossessive ActivityAsset у ніс TargetCharacter.
+ChatOther-ItemNose-Kiss
+SourceCharacter цілує ніс TargetCharacter.
+ChatOther-ItemNose-Lick
+SourceCharacter лиже ніс TargetCharacter.
+ChatOther-ItemNose-Nibble
+SourceCharacter покусує ніс TargetCharacter.
+ChatOther-ItemNose-Pet
+SourceCharacter легенько тицяє в ніс TargetCharacter.
+ChatOther-ItemNose-Pinch
+SourceCharacter щипає ніс TargetCharacter.
+ChatOther-ItemNose-Pull
+SourceCharacter тягне TargetCharacter за ніс.
+ChatOther-ItemNose-Rub
+SourceCharacter тре ніс TargetCharacter.
+ChatOther-ItemNose-RubItem
+SourceCharacter тре ніс TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemNose-Scratch
+SourceCharacter дряпає ніс TargetCharacter.
+ChatOther-ItemNose-Step
+SourceCharacter змушує TargetCharacter нюхати PronounPossessive ступні.
+ChatOther-ItemNose-TickleItem
+SourceCharacter лоскоче ніс TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPelvis-Caress
+SourceCharacter пестить живіт TargetCharacter.
+ChatOther-ItemPelvis-GaggedKiss
+SourceCharacter цілує живіт TargetCharacter з кляпом у роті.
+ChatOther-ItemPelvis-Grope
+SourceCharacter обмацує живіт TargetCharacter.
+ChatOther-ItemPelvis-Kiss
+SourceCharacter цілує живіт TargetCharacter.
+ChatOther-ItemPelvis-Lick
+SourceCharacter лиже живіт TargetCharacter.
+ChatOther-ItemPelvis-MassageHands
+SourceCharacter масажує живіт TargetCharacter.
+ChatOther-ItemPelvis-MasturbateItem
+SourceCharacter стимулює живіт TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPelvis-Nibble
+SourceCharacter покусує живіт TargetCharacter.
+ChatOther-ItemPelvis-Pinch
+SourceCharacter щипає живіт TargetCharacter.
+ChatOther-ItemPelvis-PourItem
+SourceCharacter ллє ActivityAsset на живіт TargetCharacter.
+ChatOther-ItemPelvis-RollItem
+SourceCharacter котить ActivityAsset по животі TargetCharacter.
+ChatOther-ItemPelvis-RubItem
+SourceCharacter тре живіт TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPelvis-Scratch
+SourceCharacter дряпає таз TargetCharacter.
+ChatOther-ItemPelvis-ShockItem
+SourceCharacter б'є струмом живіт TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPelvis-Spank
+SourceCharacter шльопає живіт TargetCharacter.
+ChatOther-ItemPelvis-SpankItem
+SourceCharacter б'є живіт TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPelvis-PowderItem
+SourceCharacter припудрює живіт TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPelvis-Step
+SourceCharacter вдавлює PronounPossessive ступню в груди TargetCharacter.
+ChatOther-ItemPelvis-Tickle
+SourceCharacter лоскоче живіт TargetCharacter.
+ChatOther-ItemPelvis-TickleItem
+SourceCharacter лоскоче живіт TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPenis-ReversePenetrateAss
+SourceCharacter трахає ActivityAsset TargetCharacter за допомогою PronounPossessive ануса.
+ChatOther-ItemPenis-Caress
+SourceCharacter пестить основу пеніса TargetCharacter за допомогою PronounPossessive пальців.
+ChatOther-ItemPenis-ReversePenetratePussy
+SourceCharacter трахає ActivityAsset TargetCharacter за допомогою PronounPossessive пеніса.
+ChatOther-ItemPenis-GaggedKiss
+SourceCharacter вдавлює PronounPossessive ActivityAsset в основу пеніса TargetCharacter.
+ChatOther-ItemPenis-Kick
+SourceCharacter б'є ногою TargetCharacter у TargetPronounPossessive пеніс.
+ChatOther-ItemPenis-Kiss
+SourceCharacter цілує основу пеніса TargetCharacter.
+ChatOther-ItemPenis-Lick
+SourceCharacter лиже основу пеніса TargetCharacter.
+ChatOther-ItemPenis-MasturbateFoot
+SourceCharacter стимулює пеніс TargetCharacter за допомогою PronounPossessive ступні.
+ChatOther-ItemPenis-MasturbateHand
+SourceCharacter стимулює пеніс TargetCharacter за допомогою PronounPossessive пальців.
+ChatOther-ItemPenis-MasturbateItem
+SourceCharacter використовує PronounPossessive ActivityAsset, щоб стимулювати пеніс TargetCharacter.
+ChatOther-ItemPenis-MasturbateTongue
+SourceCharacter стимулює пеніс TargetCharacter за допомогою PronounPossessive язика.
+ChatOther-ItemPenis-Nibble
+SourceCharacter покусує пеніс TargetCharacter.
+ChatOther-ItemPenis-RubItem
+SourceCharacter тре пеніс TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPenis-Scratch
+SourceCharacter дряпає пеніс TargetCharacter.
+ChatOther-ItemPenis-ShockItem
+SourceCharacter б'є струмом пеніс TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPenis-Slap
+SourceCharacter ляскає пеніс TargetCharacter.
+ChatOther-ItemPenis-SpankItem
+SourceCharacter б'є пеніс TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPenis-PowderItem
+SourceCharacter припудрює пеніс TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPenis-ReverseSuckItem
+SourceCharacter жадібно смокче ActivityAsset TargetCharacter.
+ChatOther-ItemPenis-TickleItem
+SourceCharacter лоскоче пеніс TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemPenis-SuckPenetrateItem
+SourceCharacter смокче ActivityAsset TargetCharacter.
+ChatOther-ItemPenis-DeepThroat
+SourceCharacter бере глибоко в горло ActivityAsset TargetCharacter.
+ChatOther-ItemTorso-Bite
+SourceCharacter кусає спину TargetCharacter.
+ChatOther-ItemTorso-Caress
+SourceCharacter пестить спину TargetCharacter.
+ChatOther-ItemTorso-GaggedKiss
+SourceCharacter цілує спину TargetCharacter з кляпом у роті.
+ChatOther-ItemTorso-Kiss
+SourceCharacter цілує спину TargetCharacter.
+ChatOther-ItemTorso-Lick
+SourceCharacter лиже спину TargetCharacter.
+ChatOther-ItemTorso-MassageFeet
+SourceCharacter масажує спину TargetCharacter за допомогою PronounPossessive ступень.
+ChatOther-ItemTorso-MassageHands
+SourceCharacter масажує спину TargetCharacter за допомогою PronounPossessive долонь.
+ChatOther-ItemTorso-Nibble
+SourceCharacter покусує ребра TargetCharacter.
+ChatOther-ItemTorso-PourItem
+SourceCharacter ллє ActivityAsset на спину TargetCharacter.
+ChatOther-ItemTorso-RollItem
+SourceCharacter котить ActivityAsset по спині TargetCharacter.
+ChatOther-ItemTorso-Rub
+SourceCharacter треться PronounPossessive тілом об тіло TargetCharacter.
+ChatOther-ItemTorso-RubItem
+SourceCharacter тре спину TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemTorso-Scratch
+SourceCharacter дряпає спину TargetCharacter.
+ChatOther-ItemTorso-ShockItem
+SourceCharacter б'є струмом спину TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemTorso-Spank
+SourceCharacter шльопає спину TargetCharacter.
+ChatOther-ItemTorso-SpankItem
+SourceCharacter б'є спину TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemTorso-PowderItem
+SourceCharacter припудрює спину TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemTorso-Step
+SourceCharacter кладе PronounPossessive ступні на спину TargetCharacter.
+ChatOther-ItemTorso-Tickle
+SourceCharacter лоскоче ребра TargetCharacter.
+ChatOther-ItemTorso-TickleItem
+SourceCharacter лоскоче спину TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemTorso-ThrowItem
+SourceCharacter кидає ActivityAsset на спину TargetCharacter.
+ChatOther-ItemVulva-ReversePenetrateAss
+SourceCharacter трахає ActivityAsset TargetCharacter за допомогою PronounPossessive ануса.
+ChatOther-ItemVulva-Caress
+SourceCharacter пестить вульву TargetCharacter за допомогою PronounPossessive пальців.
+ChatOther-ItemVulva-DeepThroat
+SourceCharacter бере глибоко в горло ActivityAsset TargetCharacter.
+ChatOther-ItemVulva-ReversePenetratePussy
+SourceCharacter трахає ActivityAsset TargetCharacter за допомогою PronounPossessive піхви.
+ChatOther-ItemVulva-GaggedKiss
+SourceCharacter вводить PronounPossessive ActivityAsset у піхву TargetCharacter.
+ChatOther-ItemVulva-Kick
+SourceCharacter б'є ногою TargetCharacter у TargetPronounPossessive вульву.
+ChatOther-ItemVulva-Kiss
+SourceCharacter цілує статеві губи TargetCharacter.
+ChatOther-ItemVulva-Lick
+SourceCharacter лиже статеві губи TargetCharacter.
+ChatOther-ItemVulva-MasturbateFist
+SourceCharacter стимулює піхву TargetCharacter за допомогою PronounPossessive цілого кулака.
+ChatOther-ItemVulva-MasturbateFoot
+SourceCharacter стимулює вульву TargetCharacter за допомогою PronounPossessive ступні.
+ChatOther-ItemVulva-MasturbateHand
+SourceCharacter стимулює вульву TargetCharacter за допомогою PronounPossessive пальців.
+ChatOther-ItemVulva-MasturbateItem
+SourceCharacter використовує PronounPossessive ActivityAsset, щоб стимулювати статеві губи TargetCharacter.
+ChatOther-ItemVulva-MasturbateTongue
+SourceCharacter стимулює вульву TargetCharacter за допомогою PronounPossessive язика.
+ChatOther-ItemVulva-Nibble
+SourceCharacter покусує статеві губи TargetCharacter.
+ChatOther-ItemVulva-PenetrateFast
+SourceCharacter грубо проникає в піхву TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulva-PenetrateSlow
+SourceCharacter повільно проникає в піхву TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulva-RubItem
+SourceCharacter тре вульву TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulva-Scratch
+SourceCharacter дряпає вульву TargetCharacter.
+ChatOther-ItemVulva-ShockItem
+SourceCharacter б'є струмом вульву TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulva-Slap
+SourceCharacter ляскає статеві губи TargetCharacter.
+ChatOther-ItemVulva-SpankItem
+SourceCharacter б'є вульву TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulva-PowderItem
+SourceCharacter припудрює вульву TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulva-SuckPenetrateItem
+SourceCharacter смокче ActivityAsset TargetCharacter.
+ChatOther-ItemVulva-ReverseSuckItem
+SourceCharacter жадібно смокче ActivityAsset TargetCharacter.
+ChatOther-ItemVulva-TickleItem
+SourceCharacter лоскоче вульву TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulvaPiercings-Caress
+SourceCharacter пестить клітор TargetCharacter за допомогою PronounPossessive пальців.
+ChatOther-ItemVulvaPiercings-GaggedKiss
+SourceCharacter цілує клітор TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulvaPiercings-Inject
+SourceCharacter робить укол у клітор TargetCharacter.
+ChatOther-ItemVulvaPiercings-Kick
+SourceCharacter б'є ногою TargetCharacter у TargetPronounPossessive клітор.
+ChatOther-ItemVulvaPiercings-Kiss
+SourceCharacter цілує клітор TargetCharacter.
+ChatOther-ItemVulvaPiercings-Lick
+SourceCharacter лиже клітор TargetCharacter.
+ChatOther-ItemVulvaPiercings-MasturbateFoot
+SourceCharacter стимулює клітор TargetCharacter за допомогою PronounPossessive ступні.
+ChatOther-ItemVulvaPiercings-MasturbateHand
+SourceCharacter стимулює клітор TargetCharacter за допомогою PronounPossessive пальців.
+ChatOther-ItemVulvaPiercings-MasturbateItem
+SourceCharacter використовує PronounPossessive ActivityAsset, щоб стимулювати клітор TargetCharacter.
+ChatOther-ItemVulvaPiercings-MasturbateTongue
+SourceCharacter стимулює клітор TargetCharacter за допомогою PronounPossessive язика.
+ChatOther-ItemVulvaPiercings-Nibble
+SourceCharacter покусує клітор TargetCharacter.
+ChatOther-ItemVulvaPiercings-RubItem
+SourceCharacter тре клітор TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulvaPiercings-ShockItem
+SourceCharacter б'є струмом клітор TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulvaPiercings-Slap
+SourceCharacter ляскає клітор TargetCharacter.
+ChatOther-ItemVulvaPiercings-SpankItem
+SourceCharacter б'є клітор TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulvaPiercings-PowderItem
+SourceCharacter припудрює клітор TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatOther-ItemVulvaPiercings-TickleItem
+SourceCharacter лоскоче клітор TargetCharacter за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemArms-Bite
+SourceCharacter кусає PronounPossessive руку.
+ChatSelf-ItemArms-Caress
+SourceCharacter пестить PronounPossessive руки.
+ChatSelf-ItemArms-Inject
+SourceCharacter робить укол у PronounPossessive руку.
+ChatSelf-ItemArms-Kiss
+SourceCharacter цілує PronounPossessive власну руку.
+ChatSelf-ItemArms-Lick
+SourceCharacter лиже PronounPossessive власну руку.
+ChatSelf-ItemArms-MassageHands
+SourceCharacter масажує PronounPossessive руки.
+ChatSelf-ItemArms-Nibble
+SourceCharacter покусує PronounPossessive власну руку.
+ChatSelf-ItemArms-Pinch
+SourceCharacter щипає PronounPossessive верхню частину руки.
+ChatSelf-ItemArms-PourItem
+SourceCharacter ллє ActivityAsset на PronounPossessive власну руку.
+ChatSelf-ItemArms-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власній руці.
+ChatSelf-ItemArms-RubItem
+SourceCharacter тре PronounPossessive власну руку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemArms-Scratch
+SourceCharacter дряпає PronounPossessive руку.
+ChatSelf-ItemArms-ShockItem
+SourceCharacter б'є струмом PronounPossessive власну руку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemArms-Spank
+SourceCharacter шльопає PronounPossessive власну руку.
+ChatSelf-ItemArms-SpankItem
+SourceCharacter б'є PronounPossessive руку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemArms-PowderItem
+SourceCharacter припудрює PronounPossessive руку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemArms-StruggleArms
+SourceCharacter борсається у PronounPossessive путах.
+ChatSelf-ItemArms-Tickle
+SourceCharacter лоскоче PronounPossessive руки.
+ChatSelf-ItemArms-TickleItem
+SourceCharacter лоскоче PronounPossessive власну руку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemArms-Wiggle
+SourceCharacter ворушить PronounPossessive плечима.
+ChatSelf-ItemBoots-Bite
+SourceCharacter кусає PronounPossessive ступню.
+ChatSelf-ItemBoots-Caress
+SourceCharacter пестить PronounPossessive ступні.
+ChatSelf-ItemBoots-Kiss
+SourceCharacter цілує PronounPossessive ступню.
+ChatSelf-ItemBoots-Lick
+SourceCharacter лиже PronounPossessive власні ступні.
+ChatSelf-ItemBoots-MassageHands
+SourceCharacter масажує PronounPossessive ступні.
+ChatSelf-ItemBoots-Nibble
+SourceCharacter покусує PronounPossessive власну ступню.
+ChatSelf-ItemBoots-PoliteKiss
+SourceCharacter залишає легкий поцілунок на PronounPossessive ступні.
+ChatSelf-ItemBoots-PourItem
+SourceCharacter ллє ActivityAsset на PronounPossessive власні ступні.
+ChatSelf-ItemBoots-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власних ступнях.
+ChatSelf-ItemBoots-RubItem
+SourceCharacter тре PronounPossessive власні ступні за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBoots-Scratch
+SourceCharacter дряпає PronounPossessive ступню.
+ChatSelf-ItemBoots-ShockItem
+SourceCharacter б'є струмом PronounPossessive власні ступні за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBoots-Spank
+SourceCharacter шльопає PronounPossessive власні ступні.
+ChatSelf-ItemBoots-SpankItem
+SourceCharacter б'є PronounPossessive ступні за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBoots-PowderItem
+SourceCharacter припудрює PronounPossessive ступні за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBoots-Suck
+SourceCharacter смокче PronounPossessive великий палець ноги.
+ChatSelf-ItemBoots-TakeCare
+SourceCharacter чистить і полірує PronounPossessive нігті на ногах.
+ChatSelf-ItemBoots-Tickle
+SourceCharacter лоскоче PronounPossessive власні ступні.
+ChatSelf-ItemBoots-TickleItem
+SourceCharacter лоскоче PronounPossessive власні ступні за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBoots-Wiggle
+SourceCharacter ворушить PronounPossessive ступнями.
+ChatSelf-ItemBreast-Caress
+SourceCharacter пестить PronounPossessive власні груди.
+ChatSelf-ItemBreast-Grope
+SourceCharacter обмацує PronounPossessive власні груди.
+ChatSelf-ItemBreast-Inject
+SourceCharacter робить укол у PronounPossessive груди.
+ChatSelf-ItemBreast-Kiss
+SourceCharacter цілує PronounPossessive власні груди.
+ChatSelf-ItemBreast-Lick
+SourceCharacter лиже PronounPossessive власні груди.
+ChatSelf-ItemBreast-MasturbateHand
+SourceCharacter стимулює PronounPossessive власні груди.
+ChatSelf-ItemBreast-MasturbateItem
+SourceCharacter стимулює PronounPossessive власні груди за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBreast-PourItem
+SourceCharacter ллє ActivityAsset на PronounPossessive власні груди.
+ChatSelf-ItemBreast-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власних грудях.
+ChatSelf-ItemBreast-RubItem
+SourceCharacter тре PronounPossessive власні груди за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBreast-Scratch
+SourceCharacter дряпає PronounPossessive груди.
+ChatSelf-ItemBreast-ShockItem
+SourceCharacter б'є струмом PronounPossessive власні груди за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBreast-Slap
+SourceCharacter ляскає PronounPossessive власні груди.
+ChatSelf-ItemBreast-SpankItem
+SourceCharacter б'є PronounPossessive груди за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBreast-PowderItem
+SourceCharacter припудрює PronounPossessive груди за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBreast-Tickle
+SourceCharacter лоскоче PronounPossessive власні груди.
+ChatSelf-ItemBreast-TickleItem
+SourceCharacter лоскоче PronounPossessive власні груди за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemBreast-ThrowItem
+SourceCharacter кидає ActivityAsset на PronounPossessive власні груди.
+ChatSelf-ItemBreast-Wiggle
+SourceCharacter трясе PronounPossessive грудьми.
+ChatSelf-ItemButt-Caress
+SourceCharacter пестить PronounPossessive сідниці.
+ChatSelf-ItemButt-Grope
+SourceCharacter обмацує PronounPossessive сідниці.
+ChatSelf-ItemButt-Inject
+SourceCharacter робить укол у PronounPossessive сідниці.
+ChatSelf-ItemButt-MassageHands
+SourceCharacter масажує PronounPossessive сідниці.
+ChatSelf-ItemButt-MasturbateFist
+SourceCharacter стимулює кулаком PronounPossessive анус.
+ChatSelf-ItemButt-MasturbateHand
+SourceCharacter стимулює пальцями PronounPossessive анус.
+ChatSelf-ItemButt-MasturbateItem
+SourceCharacter стимулює PronounPossessive власні сідниці за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemButt-PourItem
+SourceCharacter ллє ActivityAsset на PronounPossessive власні сідниці.
+ChatSelf-ItemButt-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власних сідницях.
+ChatSelf-ItemButt-RubItem
+SourceCharacter тре PronounPossessive власні сідниці за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemButt-Scratch
+SourceCharacter дряпає PronounPossessive сідниці.
+ChatSelf-ItemButt-ShockItem
+SourceCharacter б'є струмом PronounPossessive власні сідниці за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemButt-Spank
+SourceCharacter шльопає PronounSelf по сідницях.
+ChatSelf-ItemButt-SpankItem
+SourceCharacter б'є PronounPossessive сідниці за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemButt-PowderItem
+SourceCharacter припудрює PronounPossessive сідниці за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemButt-TickleItem
+SourceCharacter лоскоче PronounPossessive власні сідниці за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemButt-Wiggle
+SourceCharacter виляє PronounPossessive сідницями.
+ChatSelf-ItemEars-Caress
+SourceCharacter пестить PronounPossessive вухо.
+ChatSelf-ItemEars-Pinch
+SourceCharacter щипає PronounPossessive вухо.
+ChatSelf-ItemEars-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власному вусі.
+ChatSelf-ItemEars-RubItem
+SourceCharacter тре PronounPossessive власне вухо за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemEars-Scratch
+SourceCharacter дряпає PronounPossessive вухо.
+ChatSelf-ItemEars-TickleItem
+SourceCharacter лоскоче PronounPossessive власне вухо за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemEars-Wiggle
+SourceCharacter ворушить PronounPossessive вухами.
+ChatSelf-ItemFeet-Bite
+SourceCharacter кусає PronounPossessive ногу.
+ChatSelf-ItemFeet-Caress
+SourceCharacter пестить PronounPossessive ноги.
+ChatSelf-ItemFeet-Inject
+SourceCharacter робить укол у PronounPossessive ногу.
+ChatSelf-ItemFeet-MassageHands
+SourceCharacter масажує PronounPossessive ноги.
+ChatSelf-ItemFeet-MasturbateItem
+SourceCharacter стимулює PronounPossessive власну ногу за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemFeet-PourItem
+SourceCharacter ллє ActivityAsset на PronounPossessive власну ногу.
+ChatSelf-ItemFeet-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власній нозі.
+ChatSelf-ItemFeet-RubItem
+SourceCharacter тре PronounPossessive власну ногу за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemFeet-Scratch
+SourceCharacter дряпає PronounPossessive ногу.
+ChatSelf-ItemFeet-ShockItem
+SourceCharacter б'є струмом PronounPossessive власну ногу за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemFeet-Spank
+SourceCharacter шльопає PronounPossessive власну ногу.
+ChatSelf-ItemFeet-SpankItem
+SourceCharacter б'є PronounPossessive ногу за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemFeet-PowderItem
+SourceCharacter припудрює PronounPossessive ногу за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemFeet-Tickle
+SourceCharacter лоскоче PronounPossessive ноги.
+ChatSelf-ItemFeet-TickleItem
+SourceCharacter лоскоче PronounPossessive власну ногу за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemFeet-ThrowItem
+SourceCharacter кидає ActivityAsset у PronounPossessive власні ступні.
+ChatSelf-ItemFeet-Wiggle
+SourceCharacter ворушить PronounPossessive ногами.
+ChatSelf-ItemGlans-Caress
+SourceCharacter пестить PronounPossessive голівку.
+ChatSelf-ItemGlans-Inject
+SourceCharacter робить укол у PronounPossessive голівку.
+ChatSelf-ItemGlans-MasturbateHand
+SourceCharacter стимулює PronounPossessive голівку.
+ChatSelf-ItemGlans-MasturbateItem
+SourceCharacter стимулює PronounPossessive власну голівку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemGlans-RubItem
+SourceCharacter тре PronounPossessive власну голівку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemGlans-ShockItem
+SourceCharacter б'є струмом PronounPossessive власну голівку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemGlans-Slap
+SourceCharacter ляскає PronounPossessive голівку.
+ChatSelf-ItemGlans-SpankItem
+SourceCharacter б'є PronounPossessive голівку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemGlans-PowderItem
+SourceCharacter припудрює PronounPossessive голівку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemGlans-TickleItem
+SourceCharacter лоскоче PronounPossessive власну голівку за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemHands-Bite
+SourceCharacter кусає PronounPossessive руку.
+ChatSelf-ItemHands-Caress
+SourceCharacter тре PronounPossessive руки одна об одну.
+ChatSelf-ItemHands-Kiss
+SourceCharacter цілує PronounPossessive власну руку.
+ChatSelf-ItemHands-Lick
+SourceCharacter лиже тильний бік PronounPossessive руки.
+ChatSelf-ItemHands-Nibble
+SourceCharacter покусує PronounPossessive власну руку.
+ChatSelf-ItemHands-PoliteKiss
+SourceCharacter залишає легкий поцілунок на PronounPossessive руці.
+ChatSelf-ItemHands-Scratch
+SourceCharacter дряпає PronounPossessive руку.
+ChatSelf-ItemHands-Spank
+SourceCharacter шльопає PronounPossessive першу руку другою.
+ChatSelf-ItemHands-SqueezeItem
+SourceCharacter стискає PronounPossessive ActivityAsset.
+ChatSelf-ItemHands-Suck
+SourceCharacter смокче PronounPossessive пальці.
+ChatSelf-ItemHands-TakeCare
+SourceCharacter чистить і полірує PronounPossessive нігті.
+ChatSelf-ItemHands-Wiggle
+SourceCharacter ворушить PronounPossessive пальцями.
+ChatSelf-ItemHead-BrushItem
+SourceCharacter розчісує PronounPossessive волосся.
+ChatSelf-ItemHead-Caress
+SourceCharacter пестить PronounPossessive обличчя.
+ChatSelf-ItemHead-Nod
+SourceCharacter киває.
+ChatSelf-ItemHead-Pet
+SourceCharacter гладить PronounSelf по голові.
+ChatSelf-ItemHead-Pull
+SourceCharacter смикає PronounPossessive власне волосся.
+ChatSelf-ItemHead-Scratch
+SourceCharacter дряпає PronounPossessive голову.
+ChatSelf-ItemHead-Slap
+SourceCharacter ляскає PronounSelf по обличчю.
+ChatSelf-ItemHead-TakeCare
+SourceCharacter розчісує PronounPossessive волосся.
+ChatSelf-ItemHead-ThrowItem
+SourceCharacter кидає ActivityAsset на PronounPossessive власну голову.
+ChatSelf-ItemHead-Wiggle
+SourceCharacter хитає PronounPossessive головою.
+ChatSelf-ItemHood-RubItem
+SourceCharacter тре PronounPossessive власну голову за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemHood-TickleItem
+SourceCharacter лоскоче PronounPossessive власну голову за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemLegs-Bite
+SourceCharacter кусає PronounPossessive стегно.
+ChatSelf-ItemLegs-Caress
+SourceCharacter пестить PronounPossessive стегна.
+ChatSelf-ItemLegs-Inject
+SourceCharacter робить укол у PronounPossessive стегно.
+ChatSelf-ItemLegs-MassageHands
+SourceCharacter масажує PronounPossessive стегна.
+ChatSelf-ItemLegs-MasturbateItem
+SourceCharacter стимулює PronounPossessive власне стегно за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemLegs-PourItem
+SourceCharacter ллє ActivityAsset на PronounPossessive власне стегно.
+ChatSelf-ItemLegs-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власному стегні.
+ChatSelf-ItemLegs-RubItem
+SourceCharacter тре PronounPossessive власне стегно за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemLegs-Scratch
+SourceCharacter дряпає PronounPossessive ноги.
+ChatSelf-ItemLegs-ShockItem
+SourceCharacter б'є струмом PronounPossessive власне стегно за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemLegs-Spank
+SourceCharacter шльопає PronounPossessive власне стегно.
+ChatSelf-ItemLegs-SpankItem
+SourceCharacter б'є PronounPossessive стегно за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemLegs-PowderItem
+SourceCharacter припудрює PronounPossessive стегно за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemLegs-StruggleLegs
+SourceCharacter метається в PronounPossessive путах.
+ChatSelf-ItemLegs-Tickle
+SourceCharacter лоскоче PronounPossessive стегна.
+ChatSelf-ItemLegs-TickleItem
+SourceCharacter лоскоче PronounPossessive власне стегно за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemLegs-Wiggle
+SourceCharacter тре PronounPossessive стегна одне об одне.
+ChatSelf-ItemMouth-Bite
+SourceCharacter кусає PronounPossessive губи.
+ChatSelf-ItemMouth-Caress
+SourceCharacter пестить PronounPossessive власну щоку.
+ChatSelf-ItemMouth-Clean
+SourceCharacter витирає PronounPossessive рот.
+ChatSelf-ItemMouth-EatItem
+SourceCharacter їсть трохи ActivityAsset.
+ChatSelf-ItemMouth-HandGag
+SourceCharacter затискає PronounPossessive рукою PronounPossessive рот.
+ChatSelf-ItemMouth-Lick
+SourceCharacter лиже PronounPossessive губи.
+ChatSelf-ItemMouth-ChewItem
+SourceCharacter жує PronounPossessive ActivityAsset.
+ChatSelf-ItemMouth-MasturbateHand
+SourceCharacter засовує пальці в PronounPossessive рот.
+ChatSelf-ItemMouth-MoanGag
+SourceCharacter стогне в PronounPossessive кляп.
+ChatSelf-ItemMouth-MoanGagAngry
+SourceCharacter люто кричить у PronounPossessive ActivityAsset.
+ChatSelf-ItemMouth-MoanGagGiggle
+SourceCharacter хихоче в PronounPossessive ActivityAsset.
+ChatSelf-ItemMouth-MoanGagGroan
+SourceCharacter відчайдушно стогне в PronounPossessive ActivityAsset.
+ChatSelf-ItemMouth-MoanGagTalk
+SourceCharacter нерозбірливо бурмоче в PronounPossessive ActivityAsset.
+ChatSelf-ItemMouth-MoanGagWhimper
+SourceCharacter благально скиглить у PronounPossessive ActivityAsset.
+ChatSelf-ItemMouth-Nibble
+SourceCharacter покусує PronounPossessive губи.
+ChatSelf-ItemMouth-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власному роті.
+ChatSelf-ItemMouth-RubItem
+SourceCharacter тре PronounPossessive власний рот за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemMouth-Scratch
+SourceCharacter дряпає PronounPossessive рот.
+ChatSelf-ItemMouth-SipItem
+SourceCharacter робить ковток із PronounPossessive ActivityAsset.
+ChatSelf-ItemMouth-TickleItem
+SourceCharacter лоскоче PronounPossessive власний рот за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemMouth-ThrowItem
+SourceCharacter кидає ActivityAsset у PronounPossessive власний рот.
+ChatSelf-ItemMouth-SpitOutGag
+SourceCharacter випльовує PronounPossessive ActivityAsset.
+ChatSelf-ItemNeck-Caress
+SourceCharacter пестить PronounPossessive шию.
+ChatSelf-ItemNeck-Choke
+SourceCharacter душить PronounSelf.
+ChatSelf-ItemNeck-Inject
+SourceCharacter робить укол у PronounPossessive шию.
+ChatSelf-ItemNeck-MassageHands
+SourceCharacter масажує PronounPossessive шию.
+ChatSelf-ItemNeck-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власній шиї.
+ChatSelf-ItemNeck-RubItem
+SourceCharacter тре PronounPossessive власну шию за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNeck-Scratch
+SourceCharacter дряпає PronounPossessive шию.
+ChatSelf-ItemNeck-ShockItem
+SourceCharacter б'є струмом PronounPossessive власну шию за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNeck-Tickle
+SourceCharacter лоскоче PronounPossessive шию.
+ChatSelf-ItemNeck-TickleItem
+SourceCharacter лоскоче PronounPossessive власну шию за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNeck-CollarGrab
+SourceCharacter міцно тримається за PronounPossessive ошийник.
+ChatSelf-ItemNipples-Caress
+SourceCharacter пестить PronounPossessive соски.
+ChatSelf-ItemNipples-Kiss
+SourceCharacter цілує PronounPossessive власний сосок.
+ChatSelf-ItemNipples-Lick
+SourceCharacter лиже PronounPossessive власний сосок.
+ChatSelf-ItemNipples-MasturbateItem
+SourceCharacter стимулює PronounPossessive власний сосок за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNipples-Nibble
+SourceCharacter покусує PronounPossessive власний сосок.
+ChatSelf-ItemNipples-Pinch
+SourceCharacter щипає PronounPossessive власний сосок.
+ChatSelf-ItemNipples-PourItem
+SourceCharacter ллє ActivityAsset на PronounPossessive власний сосок.
+ChatSelf-ItemNipples-Pull
+SourceCharacter тягне PronounPossessive соски.
+ChatSelf-ItemNipples-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власному соску.
+ChatSelf-ItemNipples-RubItem
+SourceCharacter тре PronounPossessive власний сосок за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNipples-Scratch
+SourceCharacter дряпає PronounPossessive соски.
+ChatSelf-ItemNipples-ShockItem
+SourceCharacter б'є струмом PronounPossessive власний сосок за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNipples-SpankItem
+SourceCharacter б'є PronounPossessive власний сосок за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNipples-PowderItem
+SourceCharacter припудрює PronounPossessive власний сосок за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNipples-Suck
+SourceCharacter смокче PronounPossessive власний сосок.
+ChatSelf-ItemNipples-TickleItem
+SourceCharacter лоскоче PronounPossessive власний сосок за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNose-Caress
+SourceCharacter пестить PronounPossessive ніс.
+ChatSelf-ItemNose-Choke
+SourceCharacter щільно затискає PronounPossessive ніздрі.
+ChatSelf-ItemNose-Pet
+SourceCharacter легенько тицяє в PronounPossessive ніс.
+ChatSelf-ItemNose-Pinch
+SourceCharacter щипає PronounPossessive ніс.
+ChatSelf-ItemNose-Pull
+SourceCharacter тягне PronounPossessive ніс.
+ChatSelf-ItemNose-Rub
+SourceCharacter тре PronounPossessive ніс.
+ChatSelf-ItemNose-RubItem
+SourceCharacter тре PronounPossessive власний ніс за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNose-Scratch
+SourceCharacter дряпає PronounPossessive ніс.
+ChatSelf-ItemNose-TickleItem
+SourceCharacter лоскоче PronounPossessive власний ніс за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemNose-Wiggle
+SourceCharacter ворушить PronounPossessive носом.
+ChatSelf-ItemPelvis-Caress
+SourceCharacter пестить PronounPossessive живіт.
+ChatSelf-ItemPelvis-MassageHands
+SourceCharacter масажує PronounPossessive живіт.
+ChatSelf-ItemPelvis-MasturbateItem
+SourceCharacter стимулює PronounPossessive власний живіт за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPelvis-Pinch
+SourceCharacter щипає PronounPossessive власний живіт.
+ChatSelf-ItemPelvis-PourItem
+SourceCharacter ллє ActivityAsset на PronounPossessive власний живіт.
+ChatSelf-ItemPelvis-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власному животі.
+ChatSelf-ItemPelvis-RubItem
+SourceCharacter тре PronounPossessive власний живіт за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPelvis-Scratch
+SourceCharacter дряпає PronounPossessive таз.
+ChatSelf-ItemPelvis-ShockItem
+SourceCharacter б'є струмом PronounPossessive власний живіт за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPelvis-Spank
+SourceCharacter шльопає PronounPossessive власний живіт.
+ChatSelf-ItemPelvis-SpankItem
+SourceCharacter б'є PronounPossessive живіт за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPelvis-PowderItem
+SourceCharacter припудрює PronounPossessive живіт за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPelvis-Tickle
+SourceCharacter лоскоче PronounPossessive власний живіт.
+ChatSelf-ItemPelvis-TickleItem
+SourceCharacter лоскоче PronounPossessive власний живіт за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPelvis-Wiggle
+SourceCharacter виляє PronounPossessive стегнами.
+ChatSelf-ItemPenis-Caress
+SourceCharacter пестить PronounPossessive пеніс.
+ChatSelf-ItemPenis-MasturbateFist
+SourceCharacter стимулює кулаком PronounPossessive пеніс.
+ChatSelf-ItemPenis-MasturbateHand
+SourceCharacter стимулює PronounPossessive пеніс.
+ChatSelf-ItemPenis-MasturbateItem
+SourceCharacter стимулює PronounPossessive пеніс за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPenis-RubItem
+SourceCharacter тре PronounPossessive пеніс за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPenis-Scratch
+SourceCharacter дряпає PronounPossessive пеніс.
+ChatSelf-ItemPenis-ShockItem
+SourceCharacter б'є струмом PronounPossessive пеніс за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPenis-Slap
+SourceCharacter ляскає PronounPossessive пеніс.
+ChatSelf-ItemPenis-SpankItem
+SourceCharacter б'є PronounPossessive пеніс за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPenis-PowderItem
+SourceCharacter припудрює PronounPossessive пеніс за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemPenis-TickleItem
+SourceCharacter лоскоче PronounPossessive пеніс за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemTorso-Caress
+SourceCharacter пестить PronounPossessive ребра.
+ChatSelf-ItemTorso-MassageHands
+SourceCharacter масажує PronounPossessive спину.
+ChatSelf-ItemTorso-PourItem
+SourceCharacter ллє ActivityAsset на PronounPossessive власну спину.
+ChatSelf-ItemTorso-RollItem
+SourceCharacter котить ActivityAsset по PronounPossessive власній спині.
+ChatSelf-ItemTorso-RubItem
+SourceCharacter тре PronounPossessive власну спину за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemTorso-Scratch
+SourceCharacter дряпає PronounPossessive спину.
+ChatSelf-ItemTorso-ShockItem
+SourceCharacter б'є струмом PronounPossessive власну спину за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemTorso-Spank
+SourceCharacter шльопає PronounPossessive власні ребра.
+ChatSelf-ItemTorso-SpankItem
+SourceCharacter б'є PronounPossessive ребра за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemTorso-PowderItem
+SourceCharacter припудрює PronounPossessive ребра за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemTorso-Tickle
+SourceCharacter лоскоче PronounPossessive власні ребра.
+ChatSelf-ItemTorso-TickleItem
+SourceCharacter лоскоче PronounPossessive власну спину за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemTorso-Wiggle
+SourceCharacter виляє PronounPossessive тілом.
+ChatSelf-ItemTorso-ThrowItem
+SourceCharacter кидає ActivityAsset на PronounPossessive спину.
+ChatSelf-ItemVulva-Caress
+SourceCharacter пестить PronounPossessive вульву.
+ChatSelf-ItemVulva-MasturbateFist
+SourceCharacter стимулює кулаком PronounPossessive вульву.
+ChatSelf-ItemVulva-MasturbateHand
+SourceCharacter стимулює PronounPossessive вульву.
+ChatSelf-ItemVulva-MasturbateItem
+SourceCharacter стимулює PronounPossessive власну вульву за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulva-RubItem
+SourceCharacter тре PronounPossessive власну вульву за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulva-Scratch
+SourceCharacter дряпає PronounPossessive вульву.
+ChatSelf-ItemVulva-ShockItem
+SourceCharacter б'є струмом PronounPossessive власну вульву за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulva-Slap
+SourceCharacter ляскає PronounPossessive вульву.
+ChatSelf-ItemVulva-SpankItem
+SourceCharacter б'є PronounPossessive вульву за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulva-PowderItem
+SourceCharacter припудрює PronounPossessive вульву за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulva-TickleItem
+SourceCharacter лоскоче PronounPossessive власну вульву за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulvaPiercings-Caress
+SourceCharacter пестить PronounPossessive клітор.
+ChatSelf-ItemVulvaPiercings-Inject
+SourceCharacter робить укол у PronounPossessive клітор.
+ChatSelf-ItemVulvaPiercings-MasturbateHand
+SourceCharacter стимулює PronounPossessive клітор.
+ChatSelf-ItemVulvaPiercings-MasturbateItem
+SourceCharacter стимулює PronounPossessive власний клітор за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulvaPiercings-RubItem
+SourceCharacter тре PronounPossessive власний клітор за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulvaPiercings-ShockItem
+SourceCharacter б'є струмом PronounPossessive власний клітор за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulvaPiercings-Slap
+SourceCharacter ляскає PronounPossessive клітор.
+ChatSelf-ItemVulvaPiercings-SpankItem
+SourceCharacter б'є PronounPossessive клітор за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulvaPiercings-PowderItem
+SourceCharacter припудрює PronounPossessive клітор за допомогою PronounPossessive ActivityAsset.
+ChatSelf-ItemVulvaPiercings-TickleItem
+SourceCharacter лоскоче PronounPossessive власний клітор за допомогою PronounPossessive ActivityAsset.

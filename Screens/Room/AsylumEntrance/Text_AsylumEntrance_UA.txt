@@ -1,0 +1,20 @@
+Exit
+Покинути дурку
+Profile
+Ваш профіль
+ChatRoom
+Чат-кімнати дурки
+Bedroom
+Ваша спальня
+Meeting
+Простір для зустрічей
+Therapy
+Кімната терапії
+RemainingTime
+Час, що лишився:
+IsolationTime
+Час покарання:
+GGTS
+Система тренування хороших дівчат
+ForceGGTS
+Примусовий GGTS

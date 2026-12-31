@@ -1,0 +1,432 @@
+(She checks your gag.)  Prisoners don't need to be understood.
+(Вона перевіряє Ваш кляп.) В'язнів не обов'язково розуміти.
+(She pouts.)  You're tough, but I represent the law and you're still under arrest.
+(Вона надуває губи.) Ви міцні, але я уособлюю закон, і Ви досі під арештом.
+(She smiles and laughs.)  You really thought you could defeat the law?  You are under arrest.
+(Вона усміхається і сміється.) Ви справді думали, що здолаєте закон? Ви під арештом.
+Well played fellow guard.  Let's get back to work before we get caught playing.
+Добре зіграно, колего-вартова. Повернімося до роботи, поки нас не застали за грою.
+Don't be bitter fellow guard, it was a good game.  Let's get back to work before we get caught playing.
+Не ображайтеся, колего-вартова, партія була добра. Повернімося до роботи, поки нас не застали за грою.
+(A Dominatrix takes you away from the guard.)  So, we've caught the infamous DialogPlayerName.  You'll never forget this lesson.
+(Домінатрикс забирає Вас від вартової.) Отже, ми спіймали горезвісну DialogPlayerName. Цей урок Ви не забудете.
+(A Dominatrix takes you away from the guard.)  You've been on list for a while DialogPlayerName.  I'll teach you a lesson.
+(Домінатрикс забирає Вас від вартової.) Ви вже якийсь час у списку, DialogPlayerName. Я дам Вам урок.
+(A Dominatrix takes you away from the guard.)  (She cracks her knuckles.)  So, you're a troublemaker?  I'll teach you a lesson.
+(Домінатрикс забирає Вас від вартової.) (Вона хрустить кісточками.) Значить, Ви порушниця спокою? Я дам Вам урок.
+(A Dominatrix takes you away from the guard.)  (She stares at you.)  You've caused some trouble?  Then it's time for your lesson.
+(Домінатрикс забирає Вас від вартової.) (Вона пильно дивиться на Вас.) Наробили клопоту? Тоді час для Вашого уроку.
+(She sighs and reluctantly allows you to gag her.)
+(Вона зітхає і неохоче дозволяє Вам заткнути їй рот кляпом.)
+(You remove her gag and she grumbles.)  Are you finally coming back to your senses?
+(Ви виймаєте їй кляп, і вона бурчить.) Ви нарешті отямилися?
+(She seems angry as you push earplugs inside.)  How can I follow your orders now?
+(Вона, здається, сердита, поки Ви запихаєте беруші.) Як мені тепер виконувати Ваші накази?
+(You pull the earplugs out.)  You're only adding more time to your sentence.
+(Ви витягаєте беруші.) Ви лише додаєте собі строк.
+(She struggles as you restrain her arms securely.)  You're breaking the law again.
+(Вона пручається, поки Ви надійно фіксуєте їй руки.) Ви знову порушуєте закон.
+(You free her arms and she stretches.)  You're still under arrest.
+(Ви звільняєте їй руки, і вона потягується.) Ви досі під арештом.
+(She thrashes as you restrain her legs.)  You better carry me then!
+(Вона борсається, поки Ви фіксуєте їй ноги.) Тоді вже несіть мене!
+(You release her legs.)  Justice will strike you down like a hammer.
+(Ви звільняєте їй ноги.) Правосуддя вдарить по Вас, як молот.
+(She grumbles as you restrain her feet.)  This will be reported in your trial.
+(Вона бурчить, поки Ви фіксуєте їй ступні.) Це зазначать на Вашому суді.
+(You release her feet.)  Let's walk until you get caught.
+(Ви звільняєте їй ступні.) Ходімо, поки Вас не спіймають.
+(She grumbles as you restrain her feet.)  How can I follow you now?
+(Вона бурчить, поки Ви фіксуєте їй ступні.) Як мені тепер іти за Вами?
+(She adjusts her neck to the new collar.)  Soon you will wear the Box collar.
+(Вона поправляє на шиї новий ошийник.) Незабаром на Вас буде ошийник Скриньки.
+(You remove the collar from her neck.)  Too late, the crime has been done.
+(Ви знімаєте ошийник з її шиї.) Запізно, злочин уже вчинено.
+(She struggles to avoid the belt but you're able to strap it on her.)  Are you serious?
+(Вона пручається, щоб уникнути пояса, але Вам вдається його застебнути.) Ви серйозно?
+(She sighs as you unlock the belt.)  Can you make up your mind?
+(Вона зітхає, коли Ви відмикаєте пояс.) Може, вже визначитеся?
+(She stays silent as you strap the device on her head.)
+(Вона мовчить, коли Ви застібаєте пристрій їй на голову.)
+(You release her head as she nods rapidly.)  That's better, but you're still in trouble.
+(Ви звільняєте їй голову, і вона швидко киває.) Так краще, але Ви все одно в халепі.
+(You put the hood on her head as she goes silent.)
+(Ви надягаєте капюшон їй на голову, і вона замовкає.)
+(She grins as you remove the hood from her head.)  You will never get out of here.
+(Вона шкіриться, коли Ви знімаєте капюшон з її голови.) Ви звідси ніколи не вийдете.
+(You strap the item on her nose as she sighs.)  Is that a joke to you?
+(Ви пристібаєте предмет їй на ніс, поки вона зітхає.) Для Вас це жарт?
+(She nods as you remove the device.)  Someday Pandora's Box will make you pay.
+(Вона киває, коли Ви знімаєте пристрій.) Колись Скринька Пандори змусить Вас заплатити.
+(You strap the harness on her torso.)  Causing more trouble will only extend your jail time.
+(Ви застібаєте на ній портупею.) Новий клопіт лише подовжить Ваш тюремний строк.
+(She stretches as you release her from the harness.)  You're only toying with me?
+(Вона потягується, коли Ви звільняєте її від портупеї.) Ви просто граєтеся зі мною?
+(She jumps as you slide the device inside.)  How dare you?  You're under arrest!
+(Вона підстрибує, коли Ви вводите пристрій.) Як Ви смієте? Ви під арештом!
+(She sighs as you remove the plug.)  Your butt will rot in jail.
+(Вона зітхає, коли Ви виймаєте пробку.) Ваш зад згниє у в'язниці.
+(She holds her breath as you use the item.)  Pandora's police won't be kind with you.
+(Вона затамовує подих, коли Ви застосовуєте предмет.) Поліція «Пандори» не буде до Вас лагідною.
+(She wiggles her breast slowly as you remove the device.)  Enjoy your freedom while it lasts.
+(Вона повільно похитує грудьми, поки Ви знімаєте пристрій.) Насолоджуйтеся свободою, поки вона є.
+(She whimpers as you use the device on her breast.)  Another violation to add to the list.
+(Вона скиглить, коли Ви застосовуєте пристрій до її грудей.) Ще одне порушення до списку.
+(She takes a deep breath and stays silent as you remove the device.)
+(Вона глибоко вдихає і мовчить, поки Ви знімаєте пристрій.)
+(A guard bows her head to you.)  It's an honor to protect and serve you Miss.
+(Вартова схиляє перед Вами голову.) Для мене честь захищати Вас і служити Вам, міс.
+(A guard salutes you.)  The Box isn't going to clean itself little maid.  Do you have anything to report?
+(Вартова віддає Вам честь.) Скринька сама не прибереться, маленька покоївко. Є що доповісти?
+(A guard greets you.)  Hello cosplayer.  I hope you're not causing any trouble.
+(Вартова Вас вітає.) Вітаю, косплеєрко. Сподіваюся, Ви не наробите клопоту.
+(A guard gives you a friendly handshake.)  I hope your patrol is going well.  Do you have anything to report?
+(Вартова дружньо тисне Вам руку.) Сподіваюся, патруль іде добре. Є що доповісти?
+(A guard is staring at you.)  Hey there, you're a good girl?  I hope you're not causing any trouble.
+(Вартова дивиться на Вас.) Гей, Ви хороша дівчинка? Сподіваюся, Ви не наробите клопоту.
+Who are you?
+Хто Ви?
+I'm guard DialogCharacterName.  I serve and protect Pandora's Box.
+Я вартова DialogCharacterName. Я служу Скриньці Пандори і захищаю її.
+Am I under arrest?
+Я під арештом?
+Not yet.  Is there any reason I should arrest you?
+Ще ні. Є причина Вас арештувати?
+I'm a good girl.
+Я гарна дівчинка.
+Let's do a quick quiz then.  We'll see if you're a good girl or not.
+Тоді влаштуймо коротку перевірку. Побачимо, чи Ви хороша дівчинка.
+I don't cause trouble.
+Я не наробию клопоту.
+Let's do a quick quiz, we'll see if you're a troublemaker or not.
+Влаштуймо коротку перевірку, побачимо, чи Ви порушниця спокою.
+I'm bad to the bone.
+Я погана до мозку кісток.
+Is that so?  Then you're under arrest!  Surrender right now.
+Отак? Тоді Ви під арештом! Здавайтеся негайно.
+(Look around.)
+(Озирнутися.)
+Not yet little cosplay girl.  Is there any reason I should arrest you?
+Ще ні, маленька косплеєрко. Є причина Вас арештувати?
+I'm a good cosplay girl.
+Я хороша дівчина-косплеєрка.
+Is that so?  Then you're under arrest!  Surrender right now cosplay girl.
+Отак? Тоді Ви під арештом! Здавайтеся негайно, дівчино-косплеєрко.
+There's nothing to report.
+Доповідати нічого.
+That's perfect.  (She starts to inspect you.)  How come I've never seen you before?  Are you new?
+Чудово. (Вона починає Вас оглядати.) Чому я Вас раніше не бачила? Ви нова?
+Everything is under control.
+Усе під контролем.
+Control is the name of the game.  (She looks at you.)  Did you miss the morning meeting?  Or are you new?
+Контроль — ось уся суть гри. (Вона дивиться на Вас.) Ви пропустили ранкову нараду? Чи Ви нова?
+A spy is among us.
+Серед нас шпигунка.
+A spy!   (She gets nervous.)  Who is she?  Do you have a description?
+Шпигунка! (Вона нервує.) Хто вона? У Вас є опис?
+That's perfect.  (She starts to inspect you.)  Are you a new maid?  I've never seen you before.
+Чудово. (Вона починає Вас оглядати.) Ви нова покоївка? Я Вас раніше не бачила.
+There's a water leak to clean.
+Треба прибрати протікання.
+I don't care about that.  (She starts to inspect you.)  Are you a new maid?  I've never seen you before.
+Мені байдуже. (Вона починає Вас оглядати.) Ви нова покоївка? Я Вас раніше не бачила.
+Everything is under control?
+Усе під контролем?
+(She nods.)  We've had rumors of spies from other BDSM clubs, but they won't fool me.
+(Вона киває.) Ходили чутки про шпигунок з інших BDSM-клубів, але мене їм не ошукати.
+Give me your outfit.
+Віддайте мені свою форму.
+(She takes a step back.)  What?  Miss, I cannot give you my guard outfit.
+(Вона відступає на крок.) Що? Міс, я не можу віддати Вам форму вартової.
+I need to go.  (Go explore.)
+Мені треба йти. (Ідіть досліджувати.)
+A quiz?
+Перевірка?
+Absolutely.  We'll see if you know Pandora's Box and if you're a good member.
+Авжеж. Побачимо, чи Ви знаєте Скриньку Пандори і чи Ви хороша учасниця.
+I don't have time for a quiz.
+У мене немає часу на перевірку.
+I don't care.  You'll do the quiz, or I'll throw your ass in jail.
+Мені байдуже. Ви пройдете перевірку, або я запхаю Ваш зад до в'язниці.
+How does it work?
+Як це працює?
+I will ask you five questions.  If you fail two of them, you're in trouble.
+Я поставлю Вам п'ять запитань. Якщо завалите два, у Вас будуть неприємності.
+What happens if I win or lose?
+Що буде, якщо я виграю або програю?
+If you succeed, you can carry on with your day.  If you fail, I will arrest you.
+Якщо впораєтеся, можете далі жити своїм днем. Якщо провалите, я Вас арештую.
+Fine, let's do the quiz.
+Гаразд, починаймо перевірку.
+(Fight her.)
+(Битися з нею.)
+What is the best BDSM club in town?
+Який найкращий BDSM-клуб у місті?
+I don't know.
+Я не знаю.
+Pandora's Box.
+Скринька Пандори.
+The Bondage Club.
+Бондаж Клуб.
+The Boudoir.
+Будуар.
+Who rules Pandora's Box?
+Хто править Скринькою Пандори?
+The Mistresses.
+Господині.
+The Bosses.
+Боси.
+The Dominatrixes.
+Домінатрикси.
+If you see someone that causes trouble, who will you seek?
+Якщо побачите порушницю спокою, до кого звернетеся?
+A guard.
+Вартова.
+A maid.
+Покоївка.
+A dominatrix.
+Домінатрикс.
+If you need help with restraints, who will you seek?
+Якщо знадобиться допомога з фіксаторами, до кого звернетеся?
+In BDSM, what does SSC stands for?
+У BDSM що означає SSC?
+Secondary School Certificate
+Атестат про середню освіту.
+Silly Stupid Cunt.
+Дурна тупа пизда.
+Shibari Suspension Ceiling
+Підвісна стеля шібарі.
+Safe Sane Consensual.
+Безпечно, розсудливо, за згодою.
+How would you label someone that gets pleasure from being in pain?
+Як Ви назвете того, хто отримує насолоду від болю?
+A masochist.
+Мазохістка.
+A slut.
+Шльондра.
+A sadist.
+Садистка.
+An idiot.
+Ідіотка.
+How would you label someone that gets pleasure from inflicting pain?
+Як Ви назвете того, хто отримує насолоду, завдаючи болю?
+What will you use if you want to stop a scene immediately?
+Чим Ви скористаєтеся, щоб негайно зупинити сцену?
+Curse words.
+Лайки.
+Safe words.
+Стоп-слова.
+Bad words.
+Погані слова.
+What kind of limit should never be broken?
+Яку межу ніколи не можна переступати?
+A hard limit.
+Жорстка межа.
+A soft limit.
+М'яка межа.
+Speed limits.
+Обмеження швидкості.
+When is it allowed to bring minors to the Box?
+Коли до Скриньки можна приводити неповнолітніх?
+Always.
+Завжди.
+Only on daytime.
+Лише вдень.
+Never.
+Ніколи.
+Only if she's mature.
+Лише якщо вона зріла.
+What item do most submissive wear to show that they are owned?
+Який предмет носить більшість сабмісивів, щоб показати, що в них є власник?
+Restraints.
+Фіксатори.
+A gag.
+Кляп.
+A chastity belt.
+Пояс цнотливості.
+A collar.
+Ошийник.
+That's enough, you did fine at the quiz.  You're free to go.
+Досить, Ви добре пройшли перевірку. Можете йти.
+You failed the quiz girl.  It's time to educate and punish you.  You are under arrest.
+Ви завалили перевірку, дівчино. Час Вас навчити й покарати. Ви під арештом.
+That wasn't too bad.
+Це було не так уже й погано.
+Of course, we're not here to trick you but to protect you.  Carry on girl.
+Авжеж, ми тут не щоб Вас ошукати, а щоб захистити. Ідіть далі, дівчино.
+Thanks.  (Go explore.)
+Дякую. (Ідіть досліджувати.)
+I've been a guard for a while.
+Я вже якийсь час вартова.
+(She seems a little suspicious.)  My memory must be failing then.  Carry on fellow guard.
+(Вона здається трохи підозріливою.) Тоді, мабуть, пам'ять мене підводить. Продовжуйте, колего-вартова.
+(She seems very suspicious.)  That's impossible!  I know all the old guards.  I will put you under arrest right now.
+(Вона здається дуже підозріливою.) Це неможливо! Я знаю всіх давніх вартових. Я зараз же Вас арештую.
+Yes, I'm a new guard.
+Так, я нова вартова.
+Very well, let me know if you need help with your job.  We support each other in the force.
+Дуже добре, скажіть, якщо знадобиться допомога з роботою. У службі ми підтримуємо одна одну.
+(She inspects you some more.)  This is strange, I've already met the new guards.  I will put you under arrest for safety.
+(Вона оглядає Вас ще трохи.) Це дивно, я вже бачила нових вартових. Заради безпеки я Вас арештую.
+(Try to change subject.)  Do you play cards?
+(Спробуйте змінити тему.) Ви граєте в карти?
+Of course!  This job is so boring, it's the only way to stay awake.  Let's play one game for honor.
+Авжеж! Робота така нудна, лише так і не заснеш. Зіграймо одну партію заради честі.
+Don't try to change subject!  I will put you under arrest for safety.
+Не намагайтеся змінити тему! Заради безпеки я Вас арештую.
+You got me, I'm actually a spy.
+Ви мене викрили, насправді я шпигунка.
+A spy!   Surrender right now!  You are under arrest.
+Шпигунка! Здавайтеся негайно! Ви під арештом.
+(Give a false description.)
+(Дайте хибний опис.)
+(She takes notes.)  Thanks a lot, I will keep my eyes open for her.
+(Вона нотує.) Щиро дякую, я пильнуватиму її.
+(She looks at you.)  You know what?  I've never seen you in the force.  I think you're the spy!  I will arrest you for safety.
+(Вона дивиться на Вас.) Знаєте що? Я ніколи не бачила Вас у службі. Гадаю, шпигунка — це Ви! Заради безпеки я Вас арештую.
+(Describe yourself cleverly.)
+(Кмітливо опишіть себе.)
+(She takes notes.)  Thanks a lot, I will keep my eyes open.  She will never fool me.
+(Вона нотує.) Щиро дякую, я пильнуватиму. Вона мене ніколи не ошукає.
+(She seems really angry.)  You think you're funny?  You're under arrest!
+(Вона, здається, справді сердита.) Вам смішно? Ви під арештом!
+I'm the spy!
+Шпигунка — це я!
+Surrender right now!  You are under arrest.
+Здавайтеся негайно! Ви під арештом.
+(Play Club Card with her.)
+(Зіграти з нею в клубні карти.)
+Have a pleasant day fellow guard.  Let me know if you need backup.
+Приємного дня, колего-вартова. Скажіть, якщо знадобиться підкріплення.
+Take care.  (Go explore.)
+Бережіть себе. (Ідіть досліджувати.)
+I've been a maid for a while.
+Я вже якийсь час покоївка.
+(She ponders.)  I guess I've missed a few meetings.  Carry on little maid.
+(Вона розмірковує.) Мабуть, я пропустила кілька нарад. Продовжуйте, маленька покоївко.
+(She seems very suspicious.)  That's impossible!  I know all the old maids.  I will put you under arrest right now.
+(Вона здається дуже підозріливою.) Це неможливо! Я знаю всіх давніх покоївок. Я зараз же Вас арештую.
+Yes, I'm a new maid.
+Так, я нова покоївка.
+It makes sense.  As a new maid, please report anything suspicious to me.  You can carry on.
+Логічно. Як нова покоївка, повідомляйте мені про все підозріле. Можете йти далі.
+(She inspects you some more.)  This is strange, I've already met the new maids.  I will put you under arrest for safety.
+(Вона оглядає Вас ще трохи.) Це дивно, я вже бачила нових покоївок. Заради безпеки я Вас арештую.
+(She looks at you.)  You know what?  I've never seen you before.  I think you're the spy!  I will arrest you for safety.
+(Вона дивиться на Вас.) Знаєте що? Я ніколи Вас раніше не бачила. Гадаю, шпигунка — це Ви! Заради безпеки я Вас арештую.
+Keep the Box clean little maid.  Let me know if you see anything suspicious.
+Тримайте Скриньку в чистоті, маленька покоївко. Скажіть, якщо побачите щось підозріле.
+I'm sorry Miss Dominatrix.  I cannot give you my outfit.
+Перепрошую, міс домінатрикс. Я не можу віддати Вам свою форму.
+I'll take it by force.  (Fight her.)
+Я заберу силою. (Бийтеся з нею.)
+Fine, get lost.  (Go explore.)
+Гаразд, забирайтеся. (Ідіть досліджувати.)
+(Surrender.)
+(Здатися.)
+(You surrender as she quickly restrains you.)  A Dominatrix will come to interrogate you.
+(Ви здаєтеся, поки вона швидко Вас фіксує.) Домінатрикс прийде Вас допитати.
+How about a bribe?
+Може, хабар?
+Trying to bribe an officer?   That's more prison time for you.  (She takes notes.)
+Хабар службовиці? Це ще строк для Вас. (Вона нотує.)
+(Wait for the Dominatrix.)
+(Зачекайте на домінатрикс.)
+You're still under arrest you know?  Surrender to the law and we'll have mercy for you.
+Ви досі під арештом, якщо що. Скоріться закону, і ми Вас помилуємо.
+I'm the law now.
+Тепер закон — це я.
+(She grumbles.)  Don't make me laugh.  Pandora's law will crush you like an ant.
+(Вона бурчить.) Не смішіть мене. Закон «Пандори» розчавить Вас, як мураху.
+(Bring her with you.)
+(Візьміть її з собою.)
+Freeze!  You're not allowed to do that!  (She will follow you from room to room.)
+Ані руш! Вам не можна цього робити! (Вона йтиме за Вами з кімнати в кімнату.)
+(Leave her here.)
+(Залиште її тут.)
+Let me go and I'll shorten your sentence.  (She will no longer follow you.)
+Відпустіть мене, і я скорочу Вам строк. (Вона більше не йтиме за Вами.)
+(Strip her naked.)
+(Роздягніть її догола.)
+(She seems really angry as you strip her naked.)  This uniform is sacred!
+(Вона, здається, дуже сердита, поки Ви роздягаєте її догола.) Ця форма священна!
+(Wear her clothes.)
+(Вдягнути її одяг.)
+(She shakes her head no as you dress up as a guard.)  Nobody will fall for that.
+(Вона хитає головою, поки Ви перевдягаєтеся вартовою.) На це ніхто не поведеться.
+(Leave her.)
+(Залишити її.)
+Under arrest?  What do you mean?
+Під арештом? Що Ви маєте на увазі?
+You will understand very soon.  A Dominatrix will come to pick you in a few minutes.
+Дуже скоро зрозумієте. За кілька хвилин домінатрикс прийде за Вами.
+You're not arresting me girl.
+Ви мене не арештуєте, дівчино.
+You're already arrested.  A Dominatrix will come to pick you in a few minutes.
+Вас уже арештовано. За кілька хвилин домінатрикс прийде за Вами.
+I will accept it Miss.
+Я це прийму, міс.
+Perfect.  A Dominatrix will come to pick you in a few minutes.
+Чудово. За кілька хвилин домінатрикс прийде за Вами.
+(Scream in your gag.)
+(Кричати у кляп.)
+Scream all you want.  A Dominatrix will come to pick you in a few minutes.
+Кричіть скільки завгодно. За кілька хвилин домінатрикс прийде за Вами.
+(Thrash in your bondage.)
+(Битися у своєму бондажі.)
+This is pointless.  A Dominatrix will come to pick you in a few minutes.
+Це марно. За кілька хвилин домінатрикс прийде за Вами.
+(Bow your head and stay silent.)
+(Схилити голову й мовчати.)
+I will have my revenge.
+Я ще помщуся.
+(She smirks.)  Aren't you cute?  Stop that nonsense, the Dominatrix is coming.
+(Вона криво посміхається.) Яка ж Ви мила? Годі цієї маячні, домінатрикс уже йде.
+Freeze!  (A guard stops you.)  You are DialogPlayerName from the Bondage Club.  You are under arrest!
+Ані руш! (Вартова Вас зупиняє.) Ви DialogPlayerName із Бондаж Клубу. Ви під арештом!
+You're mistaken.
+Ви помиляєтеся.
+I know who you are.  Surrender or I will crush you.
+Я знаю, хто Ви. Здавайтеся, інакше я Вас розчавлю.
+(Your victim screams for help to the guard.)  Stop your kidnapping!  You are under arrest!
+(Ваша жертва кличе вартову на допомогу.) Припиніть викрадення! Ви під арештом!
+She's roleplaying.
+Вона грає роль.
+(Your victim tells the truth to the guard.)  This is not funny.  Surrender right now!
+(Ваша жертва каже вартовій правду.) Це не смішно. Здавайтеся негайно!
+(The guard seems to recognize the other guard you're carrying.)  You cannot kidnap a guard!  You are under arrest!
+(Вартова, здається, впізнає іншу вартову, яку Ви несете.) Не можна викрадати вартову! Ви під арештом!
+She lost a bet against me.
+Вона програла мені парі.
+(Your victim shakes her head no and whimpers for help.)  This is against the law.  Surrender right now!
+(Ваша жертва хитає головою і скиглить, кличучи на допомогу.) Це проти закону. Здавайтеся негайно!
+(As soon as you cross the guard, the Dominatrix explains who she is and her current kidnapping.)  Stop!  What's going on?
+(Щойно Ви проходите повз вартову, домінатрикс пояснює, хто вона і що її викрадають.) Стійте! Що відбувається?
+I'm in charge.  I will explain everything.
+Тут керую я. Я все поясню.
+(The Dominatrix starts to argue and the guard stops you both.)  You!  (She points at you.)  What's going on?
+(Домінатрикс починає сперечатися, і вартова зупиняє Вас обох.) Ви! (Вона тицяє у Вас.) Що відбувається?
+She's lying.
+Вона бреше.
+(The Dominatrix repeats her name and how she's getting kidnapped.)  Enough!  You're under arrest!
+(Домінатрикс повторює своє ім'я і те, як її викрадають.) Досить! Ви під арештом!
+(You surrender as she quickly restrains you.)  Unbelievable!  A Dominatrix will come to interrogate you.
+(Ви здаєтеся, поки вона швидко Вас фіксує.) Неймовірно! Домінатрикс прийде Вас допитати.
+This girl is a spy from the Bondage Club.
+Ця дівчина — шпигунка з Бондаж Клубу.
+(She takes a step back.)  Oh my!  Please take her to our prison Miss Dominatrix.  You could gag her to prevent this misunderstanding.
+(Вона відступає на крок.) Ой леле! Будь ласка, відведіть її до нашої в'язниці, міс домінатрикс. Можете вставити їй кляп, щоб уникнути цього непорозуміння.
+(She seems alerted.)  This is serious!  You're under arrest for now.  A Dominatrix will come to sort this situation.
+(Вона, здається, насторожена.) Це серйозно! Поки що Ви під арештом. Домінатрикс прийде з цим розібратися.
+This brat is simply trying to get punished.
+Ця нахаба просто напрошується на покарання.
+(She starts to laugh.)  Of course!   I should have guessed it.  Please carry on Miss Dominatrix, sorry for the trouble.
+(Вона починає сміятися.) Авжеж! Я мала здогадатися. Продовжуйте, будь ласка, міс домінатрикс, перепрошую за клопіт.
+(She doesn't seem to believe you.)  This is fishy, you're under arrest for now.  A Dominatrix will come to sort this situation.
+(Здається, вона Вам не вірить.) Це підозріло, поки що Ви під арештом. Домінатрикс прийде з цим розібратися.
+I can't tell you or I'll have to kill you.
+Не можу сказати, інакше доведеться Вас убити.
+Very funny.  (She doesn't seem amused.)  You're under arrest!  A Dominatrix will come to sort this situation.
+Дуже смішно. (Здається, їй не смішно.) Ви під арештом! Домінатрикс прийде з цим розібратися.
+Have a wonderful day Miss Dominatrix.  I will keep this place safe.
+Чудового дня, міс домінатрикс. Я стерегтиму це місце.

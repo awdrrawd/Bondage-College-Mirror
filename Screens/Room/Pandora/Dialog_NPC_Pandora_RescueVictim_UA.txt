@@ -1,0 +1,34 @@
+(She seems to wonder.)  Why are you gagged miss?
+(Вона, здається, дивується.) Чому у Вас кляп, Міс?
+Miss DialogPlayerName.  It's an honor to be rescued by you.
+Міс DialogPlayerName. Для мене честь, що Ви мене рятуєте.
+I've seen you before!  You're DialogPlayerName from the Bondage Club!  Are you here to rescue me?
+Я Вас уже бачила! Ви DialogPlayerName з Бондаж Клубу! Ви тут, щоб мене врятувати?
+Who are you?  Are you here to rescue me?
+Хто Ви? Ви тут, щоб мене врятувати?
+Who are you?
+Хто Ви?
+I'm DialogCharacterName from the Bondage Club.  I was kidnapped and put in here.  Are we getting out together?
+Я DialogCharacterName з Бондаж Клубу. Мене викрали й посадили сюди. Ми виберемося разом?
+I'm here to rescue you.
+Я тут, щоб Вас урятувати.
+(She nods happily.)  Thank you so much Miss, you're the best.
+(Вона радісно киває.) Щиро дякую, Міс, Ви найкраща.
+Where is the exit?
+Де вихід?
+(She shrugs.)  I'm sorry, I don't know.
+(Вона знизує плечима.) Пробачте, я не знаю.
+(Bring her with you.)
+(Візьміть її з собою.)
+(She nods her head and starts to follow you.)  I can smell freedom!
+(Вона киває і починає йти за Вами.) Я чую запах свободи!
+(Leave her here.)
+(Залиште її тут.)
+(She nods and stops moving.)  I hope you have a good plan.
+(Вона киває і зупиняється.) Сподіваюся, у Вас є добрий план.
+(Strip her naked.)
+(Роздягніть її догола.)
+(You strip her naked as she struggles.)  What kind of rescue mission is that?
+(Ви роздягаєте її догола, поки вона пручається.) Що це за рятувальна місія?
+I cannot talk now.  (Leave her.)
+Я не можу зараз говорити. (Залишити її.)

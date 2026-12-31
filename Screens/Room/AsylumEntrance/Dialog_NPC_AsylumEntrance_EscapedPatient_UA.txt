@@ -1,0 +1,120 @@
+(She imitates your gagged speech and giggles.)
+(Вона імітує Вашу мову крізь кляп і хихоче.)
+(A nervous asylum patient crosses your path.)  Oh!  Hello nurse DialogPlayerName.  What are you doing here?
+(Схвильована пацієнтка психіатричної лікарні перетинає Вам шлях.) О! Вітаю, медсестро DialogPlayerName. Що Ви тут робите?
+(An asylum patient tries to run from you but get stuck in a dead end.)  What do you want?
+(Пацієнтка психіатричної лікарні намагається втекти від Вас, але опиняється в глухому куті.) Чого Ви хочете?
+(You surprise a suspicious looking asylum patient.)  Oh my!  You've scared me.  What's going on?
+(Ви застаєте зненацька підозрілу пацієнтку.) О боже! Ви мене налякали. Що відбувається?
+(She surrenders to you.)  You got me nurse DialogPlayerName.  What do you want from me?
+(Вона здається Вам.) Ви мене спіймали, медсестро DialogPlayerName. Чого Ви від мене хочете?
+(She checks your bondage and grins.)  I'll never return to the asylum!
+(Вона перевіряє Ваш бондаж і шкіриться.) Я ніколи не повернуся до психіатричної лікарні!
+Who are you?
+Хто Ви?
+Me?  I'm nobody!  Can I go now?
+Я? Я ніхто! Я вже можу йти?
+You seem nervous.
+Здається, Ви нервуєте.
+No, no, no, no.  Why would I be nervous?  (She looks even more nervous.)
+Ні, ні, ні, ні. Чого б мені нервувати? (Вона виглядає ще більш схвильованою.)
+Have I seen you before?
+Ми раніше зустрічалися?
+Maybe, it's a small world after all.
+Можливо, світ і справді тісний.
+(Let her go.)
+(Відпустити її.)
+Are you a committed patient?
+Вас помістили сюди як пацієнтку?
+Yes, I mean no.  I'm not going back there!  (She raises her fists.)
+Так, тобто ні. Я туди не повернуся! (Вона піднімає кулаки.)
+Did you escape from the asylum?
+Ви втекли з психіатричної лікарні?
+(She raises her fists.)  I'm not going back there!
+(Вона піднімає кулаки.) Я туди не повернуся!
+I'm here to bring you back girl.
+Я тут, щоб повернути Вас, дівчино.
+I'll bring you back by force.  (Fight her.)
+Я поверну Вас силою. (Битися з нею.)
+Don't hurt me!
+Не завдавайте мені болю!
+You're pathetic.  Get out of my face.
+Ви жалюгідні. Геть з очей.
+Maybe we can make a deal.
+Можливо, ми домовимося.
+A deal?  What kind of deal?
+Домовитися? Що за угода?
+Pay me and I'll let you go.
+Заплатіть мені, і я Вас відпущу.
+Forget it, you won't get any money from me.
+Забудьте, грошей від мене Ви не отримаєте.
+You're so corrupted.  Take these ${money=5} and leave me alone.
+Які ж Ви продажні. Візьміть ${money=5} і залиште мене в спокої.
+Come to my room, you can hide there.
+Ходімо до моєї кімнати, там Ви можете сховатися.
+No way, I'm not following a nurse anywhere.
+Нізащо, я нікуди не піду за медсестрою.
+I guess there are worse plans than that.  Alright then, I'll follow you.
+Гадаю, бувають плани й гірші. Гаразд, тоді я піду за Вами.
+I won't drag you by your hair.  (Fight her.)
+Я не тягтиму Вас за волосся. (Битися з нею.)
+It's a pleasure doing business with you.
+Приємно мати з Вами справу.
+Yeah, yeah, yeah.  Can I go now?
+Так, так, так. Я вже можу йти?
+(Bring her to your room.)
+(Привести її до своєї кімнати.)
+NOEXIT
+NOEXIT
+You fought well.
+Ви добре билися.
+Thanks, but nobody can win against the system.
+Дякую, але систему не перемогти.
+I'm bringing you back to the asylum.
+Я повертаю Вас до психіатричної лікарні.
+Why are you so cruel?  Fine!  I'll go back with you.
+Чому Ви такі жорстокі? Гаразд! Я повернуся з Вами.
+I feel like keeping you for myself.
+Мені хочеться залишити Вас собі.
+(She looks nervous.)  What does that mean?  Where are we going?
+(Вона виглядає схвильованою.) Що це означає? Куди ми йдемо?
+I'm feeling merciful.  I'll let you go.
+Я Вас пожалію. Я Вас відпущу.
+Really?  Wow, thank you so much!  You're the best.
+Справді? Ого, щиро дякую! Ви найкращі.
+(Take her back to the asylum.)
+(Відвести її назад до психіатричної лікарні.)
+(You bring her back to asylum where she gets fully restrained.  They congratulate you and pay you ${money=15} for your work.)
+(Ви повертаєте її до психіатричної лікарні, де її повністю фіксують. Вас вітають і платять ${money=15} за роботу.)
+Welcome home girl.
+Ласкаво просимо додому, дівчино.
+(She sighs and bows her head.)
+(Вона зітхає і схиляє голову.)
+Don't try to escape again.
+Не намагайтеся втекти знову.
+(She shakes her head no.)
+(Вона заперечно хитає головою.)
+(Get your money and leave her.)
+(Взяти гроші й залишити її.)
+You're a tough patient.
+Ви стійка пацієнтка.
+Yep.  And now it's time for us to split.  Have fun struggling little nurse.
+Авжеж. А тепер нам час розійтися. Розважайтеся, борсаючись, маленька медсестро.
+Enough!  Don't hurt me anymore.
+Досить! Більше не завдавайте мені болю.
+It was so easy to defeat you.  Have fun struggling little nurse.
+Вас було так легко здолати. Розважайтеся, борсаючись, маленька медсестро.
+What will you do now?
+Що Ви тепер робитимете?
+It's none of your business, I'm going now.  Have fun struggling little nurse.
+Це не Ваша справа, я йду. Розважайтеся, борсаючись, маленька медсестро.
+You cannot leave me like that.
+Ви не можете залишити мене отак.
+(She turns around and walks away with a grin on her face.)
+(Вона повертається і йде геть із посмішкою.)
+I'll crush you next time!
+Наступного разу я Вас розчавлю!
+You won't be able to run forever.
+Ви не зможете тікати вічно.
+(Back to main hall.)
+(Назад до головної зали.)

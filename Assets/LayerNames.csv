@@ -1607,6 +1607,14 @@ ItemArmsCeilingShacklesChain,Chain
 ItemArmsCeilingShacklesCuffs,Cuffs
 ItemArmsChains,Chains
 ItemArmsChainsSuspension,Suspension Chain
+ItemArmsFiddleArms,Arms and Hands
+ItemArmsFiddleFrame,Steel Frame
+ItemArmsFiddleHardware,Trim
+ItemArmsFiddleLockPin,Pin
+ItemArmsFiddleCylinder,Lock Pin
+ItemArmsFiddleMittens,Mittens
+ItemArmsFiddleSleeves,Latex Sleeves
+ItemArmsFiddleSleeveShine,Sleeve Shine
 ItemArmsFullLatexSuitBase,Straps
 ItemArmsFullLatexSuitLatex,Suit
 ItemArmsFullLatexSuitLock,Lock
